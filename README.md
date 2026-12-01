@@ -13,7 +13,15 @@ en/<slug>/privacy/                  polityka prywatnosci EN                     
 assets/site.js                      DANE: e-mail studia (STUDIO.email) i lista aplikacji (APPS)
 assets/style.css                    wyglad
 assets/<slug>.svg                   ikona aplikacji
+assets/logo.svg, logo-kwadrat.svg   znak studia (gwiazdozbior "M"); PNG: logo-1024/512, apple-touch-icon, og-image
+favicon.ico                         ikona karty przegladarki (16-64 px)
+marka/ , en/brand/                  logo i materialy dla prasy (pliki, kolory, opis studia)
+prywatnosc/ , en/privacy/           prywatnosc samej strony
+404.html                            strona bledu (sciezki od / - dziala tylko na domenie glownej)
 ```
+
+Logo: zmiany tylko w `assets/logo.svg` (i `logo-kwadrat.svg` = to samo bez zaokraglenia). PNG eksportowane
+z przegladarki (canvas) i zmniejszone przez Pillow - po zmianie znaku trzeba je wygenerowac ponownie.
 
 ## Podglad lokalny
 `python -m http.server 8137 --directory strona` i http://localhost:8137 (albo konfiguracja `strona`
@@ -31,10 +39,10 @@ w `.claude/launch.json`).
 - Privacy Policy URL: `https://<adres>/en/<slug>/privacy/` (PL: `https://<adres>/<slug>/polityka-prywatnosci/`)
 
 ## Publikacja
-Repozytorium studia jest prywatne, a GitHub Pages z prywatnego repo wymaga platnego planu — dlatego
-strona idzie do **osobnego publicznego repozytorium** (zawartosc katalogu `strona/`), np.
-`SenseiNein213.github.io` (adres `https://senseinein213.github.io/`) albo `mysticapp-www`
-(adres `https://senseinein213.github.io/mysticapp-www/`). Linki sa wzgledne, wiec dziala pod kazdym adresem.
-Plik `.nojekyll` wylacza przetwarzanie Jekyll.
+Strona dziala pod **https://senseinein213.github.io/** (publiczne repozytorium `SenseiNein213/SenseiNein213.github.io`,
+GitHub Pages z galezi `main`). Zrodlem prawdy jest katalog `strona/` w repozytorium studia; po zmianach skopiuj
+jego zawartosc do klona repozytorium strony, zrob commit i push — Pages przebuduje strone w ok. minute.
+Repozytorium studia jest prywatne, a Pages z prywatnego repo wymaga platnego planu, stad osobne repo.
+Linki sa wzgledne, wiec strona dziala tez pod wlasna domena. Plik `.nojekyll` wylacza Jekyll.
 
-Przed publikacja: uzupelnij `STUDIO.email` w `assets/site.js` (adres jest publiczny).
+Kontakt (`STUDIO.email` w `assets/site.js`) jest publiczny.
