@@ -10,6 +10,7 @@ en/index.html                       strona glowna EN
 <slug>/polityka-prywatnosci/        polityka prywatnosci PL
 en/<slug>/index.html                strona aplikacji EN (#help)
 en/<slug>/privacy/                  polityka prywatnosci EN                             -> Privacy Policy URL
+tinypaws/usun-konto/, en/tinypaws/delete-account/   usuwanie konta (Google Play: "Delete account URL")
 assets/site.js                      DANE: e-mail studia (STUDIO.email) i lista aplikacji (APPS)
 assets/style.css                    wyglad
 assets/<slug>.svg                   ikona aplikacji

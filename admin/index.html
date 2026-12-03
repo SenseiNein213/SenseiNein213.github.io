@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel moderatora | MysticApp Creations Studio</title>
+  <meta name="theme-color" content="#141a3a">
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/admin.css">
+</head>
+<body class="admin">
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+
+  <header class="wrap top">
+    <a class="brand" href="../">
+      <img src="../assets/logo.svg" alt="" width="32" height="32">
+      <span>MysticApp <small>Creations Studio</small></span>
+    </a>
+    <div class="who" id="who" hidden>
+      <span id="who-email"></span>
+      <button type="button" class="link" id="logout">Wyloguj</button>
+    </div>
+  </header>
+
+  <main id="tresc" class="wrap admin-main">
+    <h1>Panel moderatora</h1>
+
+    <!-- Logowanie -->
+    <section id="login" class="card login" hidden>
+      <p class="lead">Zaloguj się kontem moderatora (tym samym adresem e-mail co w aplikacji).</p>
+      <form id="login-form">
+        <label>Adres e-mail <input type="email" id="email" autocomplete="username" required></label>
+        <label>Hasło <input type="password" id="password" autocomplete="current-password" required></label>
+        <button type="submit" class="primary">Zaloguj</button>
+      </form>
+      <p class="hint">Logujesz się w aplikacji przez Google i nie masz hasła?
+        <button type="button" class="link" id="reset">Wyślij link do ustawienia hasła</button> na adres wpisany wyżej.</p>
+      <p class="msg" id="login-msg" role="status"></p>
+    </section>
+
+    <!-- Brak uprawnień -->
+    <section id="denied" class="card" hidden>
+      <p class="lead">To konto nie jest moderatorem.</p>
+      <p>Identyfikator konta: <code id="denied-uid"></code></p>
+      <p class="hint">Moderatorów dopisuje się na serwerze (zmienna <code>ADMIN_UIDS</code>).</p>
+    </section>
+
+    <!-- Panel -->
+    <section id="panel" hidden>
+      <ul class="stats" id="stats"></ul>
+
+      <nav class="tabs" role="tablist" aria-label="Sekcje panelu">
+        <button type="button" role="tab" data-tab="queue" aria-selected="true">Zgłoszenia <span class="count" id="count-queue"></span></button>
+        <button type="button" role="tab" data-tab="appeals" aria-selected="false">Odwołania <span class="count" id="count-appeals"></span></button>
+        <button type="button" role="tab" data-tab="bans" aria-selected="false">Zablokowani <span class="count" id="count-bans"></span></button>
+        <button type="button" class="link refresh" id="refresh">Odśwież</button>
+      </nav>
+
+      <p class="msg" id="panel-msg" role="status"></p>
+      <div id="tab-queue" class="tab"></div>
+      <div id="tab-appeals" class="tab" hidden></div>
+      <div id="tab-bans" class="tab" hidden></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Każda decyzja trafia do autora z uzasadnieniem (DSA art. 17), a zgłaszający dostaje wynik. Zgłoszenia sprawdzaj w ciągu 24 godzin.</p>
+  </footer>
+
+  <script src="../assets/admin.js"></script>
+</body>
+</html>
