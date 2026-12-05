@@ -90,7 +90,7 @@
     <p>Bir şehir seçtiğinde uygulama, tahmin almak için onun koordinatlarını Open-Meteo'ya (open-meteo.com) gönderir — senin hakkında veri ve hesap kimliği olmadan. Amaç: sıcak ve don uyarıları (GDPR md. 6(1)(a) — özelliği açarak verdiğin rıza).</p>
 
     <h3>7. Anlık bildirimler (oturum açtığında ve bildirimlere izin verdiğinde)</h3>
-    <p>Oturum açtığında ve telefonunda bildirimlere izin verdiğinde, telefonun Google'dan (Firebase Cloud Messaging) veya Apple'dan (APNs) bir bildirim tanımlayıcısı alır. Bunu sunucumuzda hesap kimliğin, telefonun işletim sistemi, dil ve seçtiğin bildirim türleriyle (ve sessiz saatlerle) birlikte saklarız. Bildirimin metni (ör. “Ola ilacı verdi”, “Yeni yorum”) Google'ın veya Apple'ın sunucularından geçer. Bildirim türlerini Daha fazla → Hesap bölümünden kapatabilirsin. Tanımlayıcıyı oturumu kapattığında, hesabını sildiğinde veya Google ya da Apple artık geçerli olmadığını bildirdiğinde (ör. uygulama kaldırıldıktan sonra) sileriz. Amaç: onay verdiğin bildirimler (GDPR md. 6(1)(a)).</p>
+    <p>Oturum açtığında ve telefonunda bildirimlere izin verdiğinde, telefonun Google'dan (Firebase Cloud Messaging) veya Apple'dan (APNs) bir bildirim tanımlayıcısı alır. Bunu sunucumuzda hesap kimliğin, telefonun işletim sistemi, dil ve seçtiğin bildirim türleriyle (ve sessiz saatlerle) birlikte saklarız. Bildirimin metni (ör. “Ola ilacı verdi”, “Yeni yorum”) Google'ın veya Apple'ın sunucularından geçer. Bildirim türlerini Diğer → Hesap bölümünden kapatabilirsin. Tanımlayıcıyı oturumu kapattığında, hesabını sildiğinde veya Google ya da Apple artık geçerli olmadığını bildirdiğinde (ör. uygulama kaldırıldıktan sonra) sileriz. Amaç: onay verdiğin bildirimler (GDPR md. 6(1)(a)).</p>
 
     <h3>8. Bağlantıyla açılan web sayfaları (yalnızca bağlantıyı sen oluşturduğunda)</h3>
     <p>Bazı özellikler, rastgele ve tahmin edilmesi zor bir adreste bir sayfa oluşturur. Sayfa yalnızca seçtiğin verileri içerir ve arama motorları tarafından dizine eklenmez — ancak bağlantıyı alan veya QR kodunu tarayan herkes onu açabilir.</p>
@@ -104,6 +104,10 @@
 
     <h3>9. Arkadaşlara önerme (yalnızca bir kod kullandığında)</h3>
     <p>Her hesabın bir davet kodu vardır. Bir arkadaşın kodunu girdiğinde, kimin kimin kodunu ne zaman kullandığını ve ödülün verilip verilmediğini kaydederiz. Bir e-posta adresinin ödülü birden fazla kez alamaması için kodu giren kişinin e-posta adresinin bir özetini (SHA-256 hash) da saklarız — adres bundan okunamaz. Ödül (3 gün Plus) RevenueCat aracılığıyla verilir ve RevenueCat yalnızca hesap kimliğini alır. Öneren kişi yalnızca arkadaş sayısını görür, onların verilerini görmez. Bir hesap silindiğinde kodu ve hesap kimliğini kaldırırız; ödülün tekrar alınamaması için e-posta özeti kalır. Amaç: katıldığın davet programı (GDPR md. 6(1)(b)) ve kötüye kullanımın önlenmesi (GDPR md. 6(1)(f)).</p>
+
+    <h3>10. Çökme raporları (varsayılan olarak açık) ve anonim istatistikler (yalnızca rızanla)</h3>
+    <p>Uygulama bir hata nedeniyle kapanırsa, bir sonraki açılışta hatanın açıklamasını sunucumuza gönderir: yığın izi (stack trace), uygulama sürümü, sistem sürümü ve telefon modeli — hayvan verileri, fotoğraflar, hesap ve e-posta adresi olmadan. Amaç: hataların düzeltilmesi (GDPR md. 6(1)(f)). Bunu Diğer → Verilerin → Çökme raporları bölümünden kapatabilirsin.</p>
+    <p>Kabul edersen (birkaç günlük kullanımdan sonra bir kez sorarız; varsayılan olarak kapalı), uygulama günde bir kez anonim istatistikler gönderir: rastgele bir kurulum kimliği (hesabınla bağlantılı değil), gün, platform, uygulama sürümü ve kullanılan özelliklerin adları (ör. “Kontrol”, “Tartım”). Bunlardan yalnızca toplam sayılar hesaplarız: 1, 7 ve 30 gün sonra kaç kişinin geri döndüğü ve hangi özelliklerin kullanıldığı. Amaç: rızana dayanarak uygulamanın geliştirilmesi (GDPR md. 6(1)(a)). Rızanı istediğin zaman Diğer → Verilerin → Anonim istatistikler bölümünden geri çekebilirsin; uygulama o zaman veri göndermeyi bırakır ve yeni bir kimlik oluşturur. Veriler yalnızca AB'deki kendi sunucumuzda tutulur — Google Analytics, Firebase Analytics veya başka şirketler olmadan.</p>
 
     <h2>İzinler</h2>
     <ul>
@@ -125,7 +129,8 @@
     <ul>
       <li>Telefonunda — sen silene veya uygulamayı kaldırana kadar.</li>
       <li>Hesap, senkronizasyon, ortak bakım ve topluluk verileri — hesabını silene kadar (veya bir gönderiyi, yorumu ya da fotoğrafı kendin silersen daha önce). Moderasyon kayıtları — 12 ay; moderatör tarafından kaldırılan fotoğraflar — 6 ay.</li>
-      <li><strong>Hesabını uygulamada silmek</strong> (Daha fazla → Hesap → Hesabı sil) verileri sunucumuzdan ve oturum açma hesabını kaldırır; yedeklerden en geç 14 gün sonra kaybolurlar. Silme işlemini uygulama olmadan da talep edebilirsin: <a href="../delete-account/">hesabını nasıl silersin</a>.</li>
+      <li><strong>Hesabını uygulamada silmek</strong> (Diğer → Hesap → Hesabı sil) verileri sunucumuzdan ve oturum açma hesabını kaldırır; yedeklerden en geç 14 gün sonra kaybolurlar. Silme işlemini uygulama olmadan da talep edebilirsin: <a href="../delete-account/">hesabını nasıl silersin</a>.</li>
+      <li>Çökme raporları — 90 gün; anonim istatistikler — 400 gün.</li>
       <li>RevenueCat'teki ve mağazalardaki satın alma geçmişi — bu hizmetlerin kurallarına ve vergi mevzuatına göre.</li>
     </ul>
 

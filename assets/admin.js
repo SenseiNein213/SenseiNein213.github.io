@@ -143,6 +143,7 @@
       loadConfig();
       loadContent();
       loadActions();
+      loadHealth();
     }).catch(function (e) {
       if (e.status === 403) { show("denied"); $("denied-uid").textContent = session.uid || ""; return; }
       if (e.message === "SESSION_EXPIRED" || e.status === 401) { session = null; save(); show("login"); say("login-msg", "Sesja wygasła — zaloguj się ponownie.", true); return; }
@@ -431,6 +432,41 @@
     });
   }
 
+  // ---------- awarie i statystyki (etap 8, własny serwer) ----------
+
+  function pct(n, total) { return total ? Math.round(100 * n / total) + "%" : "—"; }
+
+  function loadHealth() {
+    Promise.all([api("usage"), api("crashes")]).then(function (res) { renderHealth(res[0], res[1].groups || []); })
+      .catch(function () { var box = $("tab-health"); box.textContent = ""; box.appendChild(el("p", { class: "empty", text: "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)." })); });
+  }
+
+  function renderHealth(u, groups) {
+    var box = $("tab-health");
+    box.textContent = "";
+    var r = u.retention || { cohort: 0, d1: 0, d7: 0, d30: 0 };
+    box.appendChild(el("article", { class: "item" }, [
+      el("b", { text: "Statystyki (tylko osoby, które się zgodziły)" }),
+      el("p", { class: "content", text: "Aktywni: dziś " + u.dau + " · 7 dni " + u.wau + " · 30 dni " + u.mau +
+        Object.keys(u.platforms || {}).map(function (k) { return " · " + k + " " + u.platforms[k]; }).join("") }),
+      el("p", { class: "content", text: "Powroty (nowi z 60 dni: " + r.cohort + "): po 1 dniu " + pct(r.d1, r.cohort) + " · po 7 dniach " + pct(r.d7, r.cohort) + " · po 30 dniach " + pct(r.d30, r.cohort) }),
+      el("p", { class: "content", text: "Funkcje (30 dni, liczba osób): " + (Object.keys(u.features || {}).map(function (k) { return k + " " + u.features[k]; }).join(" · ") || "brak danych") })
+    ]));
+    box.appendChild(el("h3", { text: "Awarie — 30 dni (" + groups.length + " przyczyn)" }));
+    if (!groups.length) { box.appendChild(el("p", { class: "empty", text: "Brak awarii." })); return; }
+    groups.forEach(function (g) {
+      var details = el("details", {}, [el("summary", { text: "Pokaż stos wywołań" }), el("pre", { class: "stack", text: g.sample })]);
+      box.appendChild(el("article", { class: "item" }, [
+        el("div", { class: "row" }, [
+          el("b", { text: g.count + "× · " + g.platform + " " + g.version }),
+          el("span", { class: "when", text: "ostatnio " + when(g.lastAt) })
+        ]),
+        el("p", { class: "content", text: g.title }),
+        details
+      ]));
+    });
+  }
+
   // ---------- zdarzenia ----------
 
   $("login-form").addEventListener("submit", function (ev) {
@@ -520,7 +556,7 @@
   document.querySelectorAll(".tabs [role=tab]").forEach(function (tab) {
     tab.addEventListener("click", function () {
       document.querySelectorAll(".tabs [role=tab]").forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-      ["queue", "appeals", "bans", "log"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
+      ["queue", "appeals", "bans", "log", "health"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
     });
   });
 
