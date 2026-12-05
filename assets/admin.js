@@ -144,6 +144,8 @@
       loadContent();
       loadActions();
       loadHealth();
+      loadVets();
+      loadBadges();
     }).catch(function (e) {
       if (e.status === 403) { show("denied"); $("denied-uid").textContent = session.uid || ""; return; }
       if (e.message === "SESSION_EXPIRED" || e.status === 401) { session = null; save(); show("login"); say("login-msg", "Sesja wygasła — zaloguj się ponownie.", true); return; }
@@ -409,7 +411,7 @@
 
   // ---------- dziennik działań moderatorów (etap 5) ----------
 
-  var ACTION_LOG = { keep: "zostawione", hide: "ukryte", remove: "usunięte", ban: "ban", unban: "zdjęty ban" };
+  var ACTION_LOG = { keep: "zostawione", hide: "ukryte", remove: "usunięte", ban: "ban", unban: "zdjęty ban", vet_on: "odznaka weterynarza nadana", vet_reject: "wniosek o odznakę odrzucony", vet_off: "odznaka weterynarza cofnięta" };
   var KIND = { post: "post", comment: "komentarz", user: "profil" };
 
   function loadActions() {
@@ -428,6 +430,80 @@
           el("span", { class: "when", text: when(a.at) + " · moderator " + a.admin + (a.reverted ? " · cofnięte po odwołaniu" : "") })
         ]),
         a.reason ? el("p", { class: "content", text: "Powód: " + a.reason }) : null
+      ]));
+    });
+  }
+
+  // ---------- baza weterynarzy: zgłoszenia przychodni i opinii (etap 10) ----------
+
+  function loadVets() {
+    api("vets").then(function (res) { renderVets(res.items || []); })
+      .catch(function () { var box = $("tab-vets"); box.textContent = ""; box.appendChild(el("p", { class: "empty", text: "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)." })); });
+  }
+
+  function renderVets(items) {
+    var box = $("tab-vets");
+    box.textContent = "";
+    $("count-vets").textContent = items.length ? String(items.length) : "";
+    if (!items.length) { box.appendChild(el("p", { class: "empty", text: "Brak zgłoszeń." })); return; }
+    items.forEach(function (it) {
+      function decide(action) {
+        api("vets/decide", { kind: it.kind, id: it.id, action: action }).then(loadVets).catch(function (e) { alert(apiError(e)); });
+      }
+      box.appendChild(el("article", { class: "item" }, [
+        el("div", { class: "row" }, [
+          el("b", { text: (it.kind === "place" ? "Przychodnia" : "Opinia") + " · " + it.title }),
+          el("span", { class: "when", text: it.reports + " zgł." })
+        ]),
+        el("p", { class: "content", text: it.text }),
+        it.reasons.length ? el("p", { class: "content", text: "Powody: " + it.reasons.join(", ") }) : null,
+        el("div", { class: "actions" }, [
+          el("button", { type: "button", class: "primary", text: "Ukryj", onclick: function () { decide("hide"); } }),
+          el("button", { type: "button", class: "link", text: "Zostaw", onclick: function () { decide("keep"); } })
+        ])
+      ]));
+    });
+  }
+
+  // ---------- odznaka zweryfikowanego weterynarza (etap 10) ----------
+
+  function loadBadges() {
+    api("vetclaims").then(renderBadges)
+      .catch(function () { var box = $("tab-badges"); box.textContent = ""; box.appendChild(el("p", { class: "empty", text: "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)." })); });
+  }
+
+  function renderBadges(res) {
+    var box = $("tab-badges");
+    var claims = res.claims || [], vets = res.vets || [];
+    box.textContent = "";
+    $("count-badges").textContent = claims.length ? String(claims.length) : "";
+    box.appendChild(el("p", { class: "hint", text: "Sprawdź numer w publicznym rejestrze izby lekarsko-weterynaryjnej kraju z wniosku (imię i nazwisko, numer prawa wykonywania zawodu). Gdy się nie zgadza albo nie da się sprawdzić — odrzuć z uzasadnieniem." }));
+    if (!claims.length) box.appendChild(el("p", { class: "empty", text: "Brak wniosków." }));
+    claims.forEach(function (c) {
+      var answer = el("input", { type: "text", placeholder: "Uzasadnienie (wymagane przy odrzuceniu)", "aria-label": "Uzasadnienie" });
+      function decide(approve) {
+        if (!approve && !answer.value.trim()) { alert("Wpisz uzasadnienie odrzucenia."); return; }
+        api("vetclaims/decide", { id: c.id, approve: approve, answer: answer.value.trim() }).then(loadBadges).catch(function (e) { alert(apiError(e)); });
+      }
+      box.appendChild(el("article", { class: "item" }, [
+        head(c.author, [el("span", { class: "when", text: when(c.createdAt) })]),
+        el("p", { class: "content", text: "Kraj: " + c.country + " · numer: " + c.license + (c.clinic ? " · przychodnia: " + c.clinic : "") }),
+        c.note ? el("p", { class: "content", text: "Uwagi: " + c.note }) : null,
+        answer,
+        el("div", { class: "actions" }, [
+          el("button", { type: "button", class: "primary", text: "Nadaj odznakę", onclick: function () { decide(true); } }),
+          el("button", { type: "button", class: "link", text: "Odrzuć", onclick: function () { decide(false); } })
+        ])
+      ]));
+    });
+    box.appendChild(el("h3", { text: "Osoby z odznaką (" + vets.length + ")" }));
+    vets.forEach(function (v) {
+      box.appendChild(el("article", { class: "item" }, [
+        head(v, [el("button", { type: "button", class: "link", text: "Cofnij odznakę", onclick: function () {
+          var reason = prompt("Powód cofnięcia odznaki (trafi do użytkownika):");
+          if (!reason || !reason.trim()) return;
+          api("vetclaims/revoke", { uid: v.uid, reason: reason.trim() }).then(loadBadges).catch(function (e) { alert(apiError(e)); });
+        } })])
       ]));
     });
   }
@@ -556,7 +632,7 @@
   document.querySelectorAll(".tabs [role=tab]").forEach(function (tab) {
     tab.addEventListener("click", function () {
       document.querySelectorAll(".tabs [role=tab]").forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-      ["queue", "appeals", "bans", "log", "health"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
+      ["queue", "appeals", "bans", "log", "vets", "badges", "health"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
     });
   });
 
