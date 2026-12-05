@@ -80,6 +80,17 @@ a:hover { text-decoration-thickness: 2px; }
 .lang a { opacity: 0.75; }
 .lang a:hover { opacity: 1; }
 
+/* 7 języków (strony aplikacji): na wąskim ekranie przełącznik zawija się pod logo */
+.top { flex-wrap: wrap; }
+.lang { flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 600px) {
+  .lang { flex-basis: 100%; justify-content: flex-start; gap: 2px; margin-top: -8px; }
+  .lang a, .lang span { padding: 4px 8px; }
+}
+
+/* nazwa aplikacji w danym języku pod nazwą główną */
+.local-name { display: block; font-size: 0.55em; font-weight: 400; opacity: 0.75; margin-top: 4px; }
+
 /* ---------- Niebo (strona glowna) ---------- */
 
 .sky {

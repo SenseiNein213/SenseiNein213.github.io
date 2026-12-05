@@ -43,7 +43,8 @@ var TEXT = {
 };
 
 (function () {
-  var lang = document.documentElement.lang === "en" ? "en" : "pl";
+  // strony w innych jezykach (de, es, fr, it, pt) dostaja teksty angielskie, nie polskie
+  var lang = /^pl/.test(document.documentElement.lang) ? "pl" : "en";
   var t = TEXT[lang];
   var assets = document.body.getAttribute("data-assets") || "assets/";
   var SVG = "http://www.w3.org/2000/svg";

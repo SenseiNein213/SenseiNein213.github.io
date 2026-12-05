@@ -12,7 +12,8 @@
 
   var REASONS = {
     spam: "Spam / reklama", nudity: "Nagość", violence: "Przemoc", animal_harm: "Krzywdzenie zwierząt",
-    harassment: "Nękanie", hate: "Nienawiść", illegal: "Nielegalne", other: "Inne"
+    harassment: "Nękanie", hate: "Nienawiść", illegal: "Nielegalne", other: "Inne",
+    auto_nsfw: "Automat: możliwa nagość (sprawdź zdjęcie)"
   };
   var PRESETS = [
     "", "Reklama, spam lub link — zasady społeczności pkt 5.", "Sprzedaż lub oddawanie zwierząt — zasady pkt 5.",
@@ -112,7 +113,7 @@
   }
 
   function apiError(e) {
-    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem." };
+    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków)." };
     return map[e.message] || ("Błąd: " + e.message);
   }
 
@@ -138,6 +139,10 @@
       renderQueue(res[1].groups || []);
       renderAppeals(res[2].appeals || []);
       renderBans(res[3].bans || []);
+      loadCampaigns();
+      loadConfig();
+      loadContent();
+      loadActions();
     }).catch(function (e) {
       if (e.status === 403) { show("denied"); $("denied-uid").textContent = session.uid || ""; return; }
       if (e.message === "SESSION_EXPIRED" || e.status === 401) { session = null; save(); show("login"); say("login-msg", "Sesja wygasła — zaloguj się ponownie.", true); return; }
@@ -150,16 +155,129 @@
     var items = [
       [s.openReports, "zgłoszeń czeka", s.openReports > 0], [s.openAppeals, "odwołań czeka", s.openAppeals > 0],
       [s.users, "profili"], [s.posts, "postów"], [s.postsToday, "postów dziś"], [s.commentsToday, "komentarzy dziś"],
-      [s.activeBans, "aktywnych banów"], [s.mediaMb + " MB", "zdjęcia"]
+      [s.activeBans, "aktywnych banów"], [String(s.mediaMb).replace(".", ",") + " MB", "zdjęcia na dysku" + (s.mediaFiles != null ? " (" + s.mediaFiles + " plików)" : "")]
     ];
     var ul = $("stats");
     ul.textContent = "";
     items.forEach(function (it) {
       ul.appendChild(el("li", { class: it[2] ? "alert" : "" }, [el("b", { text: String(it[0]) }), el("span", { text: it[1] })]));
     });
+    renderWeekly(s.weekly);
     $("count-queue").textContent = s.openReports ? String(s.openReports) : "";
     $("count-appeals").textContent = s.openAppeals ? String(s.openAppeals) : "";
     $("count-bans").textContent = s.activeBans ? String(s.activeBans) : "";
+  }
+
+  function renderWeekly(w) {
+    $("weekly-now").textContent = w ? ("Teraz: „" + w.pl + "” — do " + when(w.until) + ".") : "Brak tematu.";
+    if (w) { $("weekly-pl").value = w.pl; $("weekly-en").value = w.en; }
+  }
+
+  // ---------- ustawienia aplikacji (zdalna konfiguracja, etap 5) ----------
+
+  var configFlags = {};
+
+  function loadConfig() {
+    api("config").then(function (c) {
+      configFlags = c.flags || {};
+      $("config-paused").checked = !!c.communityPaused;
+      $("config-pl").value = c.messagePl || "";
+      $("config-en").value = c.messageEn || "";
+      $("config-min-android").value = c.minAndroid || 0;
+      $("config-min-ios").value = c.minIos || 0;
+      $("config-now").textContent = c.updatedAt ? ("Wersja " + c.version + ", zmienione " + when(c.updatedAt) + "." + (c.communityPaused ? " Społeczność WSTRZYMANA." : "")) : "Domyślne ustawienia.";
+    }).catch(function () { $("config-now").textContent = "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)."; });
+  }
+
+  function saveConfig() {
+    var body = {
+      communityPaused: $("config-paused").checked,
+      messagePl: $("config-pl").value.trim(),
+      messageEn: $("config-en").value.trim(),
+      minAndroid: parseInt($("config-min-android").value, 10) || 0,
+      minIos: parseInt($("config-min-ios").value, 10) || 0,
+      flags: configFlags
+    };
+    if (body.communityPaused && !confirm("Wstrzymać społeczność? Nikt (poza moderatorami) nie doda posta, komentarza ani reakcji.")) return;
+    say("config-msg", "Zapisuję…");
+    api("config/save", body).then(function () {
+      say("config-msg", "Zapisane. Aplikacje pobiorą zmianę w ciągu kilku minut (przy otwarciu).");
+      loadConfig();
+    }).catch(function (e) { say("config-msg", apiError(e), true); });
+  }
+
+  // ---------- poprawki treści zdrowotnych (etap 7) ----------
+
+  function loadContent() {
+    var lang = $("content-lang").value;
+    api("content", { lang: lang }).then(function (p) {
+      var keys = Object.keys(p.texts || {}).sort();
+      $("content-now").textContent = keys.length ? ("Wersja " + p.version + ", poprawki w tym języku: " + keys.length + ".") : "Brak poprawek w tym języku — telefony pokazują teksty z aplikacji.";
+      var list = $("content-list");
+      list.textContent = "";
+      keys.forEach(function (k) {
+        var li = document.createElement("li");
+        var code = document.createElement("code");
+        code.textContent = k;
+        var text = document.createElement("span");
+        text.textContent = " — " + p.texts[k] + " ";
+        var edit = document.createElement("button");
+        edit.type = "button"; edit.className = "link"; edit.textContent = "Edytuj";
+        edit.addEventListener("click", function () { $("content-key").value = k; $("content-text").value = p.texts[k]; $("content-text").focus(); });
+        var del = document.createElement("button");
+        del.type = "button"; del.className = "link"; del.textContent = "Usuń";
+        del.addEventListener("click", function () {
+          if (confirm("Usunąć poprawkę " + k + "? Telefony wrócą do tekstu z aplikacji.")) saveContent(k, "");
+        });
+        li.appendChild(code); li.appendChild(text); li.appendChild(edit); li.appendChild(del);
+        list.appendChild(li);
+      });
+    }).catch(function () { $("content-now").textContent = "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)."; });
+  }
+
+  function saveContent(key, text) {
+    say("content-msg", "Zapisuję…");
+    api("content/save", { lang: $("content-lang").value, key: key, text: text }).then(function () {
+      say("content-msg", text ? "Zapisane. Telefony pobiorą poprawkę przy następnym otwarciu aplikacji." : "Usunięte.");
+      if (text) { $("content-key").value = ""; $("content-text").value = ""; }
+      loadContent();
+    }).catch(function (e) { say("content-msg", apiError(e), true); });
+  }
+
+  // ---------- linki kampanii ----------
+
+  function campaignLink() {
+    var name = $("campaign-name").value.trim().toLowerCase();
+    var ok = /^[a-z0-9][a-z0-9-]{0,39}$/.test(name);
+    var link = ok ? API + "/p/" + APP + "/go/" + name + "?to=" + $("campaign-target").value : "";
+    $("campaign-link").textContent = link || (name ? "Nazwa: małe litery, cyfry i myślniki (np. wiosna-2027)." : "");
+    $("campaign-copy").disabled = !link;
+    return link;
+  }
+
+  function loadCampaigns() {
+    api("campaigns").then(function (res) {
+      var list = res.campaigns || [];
+      var table = $("campaign-stats");
+      var body = table.querySelector("tbody");
+      body.textContent = "";
+      list.forEach(function (c) {
+        body.appendChild(el("tr", {}, [el("td", { text: c.campaign }), el("td", { text: String(c.today) }), el("td", { text: String(c.last7) }),
+          el("td", { text: String(c.total) }), el("td", { text: c.lastDay })]));
+      });
+      table.hidden = list.length === 0;
+    }).catch(function () { $("campaign-stats").hidden = true; });
+  }
+
+  function saveWeekly(days) {
+    var body = { pl: $("weekly-pl").value.trim(), en: $("weekly-en").value.trim(), days: days };
+    if (days > 0 && !body.pl) { say("weekly-msg", "Wpisz temat po polsku.", true); return; }
+    say("weekly-msg", "Zapisuję…");
+    api("topic", body).then(function () {
+      say("weekly-msg", days > 0 ? "Temat ustawiony — aplikacja pokaże go nad postami." : "Temat usunięty.");
+      if (days <= 0) { $("weekly-pl").value = ""; $("weekly-en").value = ""; }
+      return api("stats").then(renderStats);
+    }).catch(function (e) { say("weekly-msg", apiError(e), true); });
   }
 
   function head(user, extra) {
@@ -288,6 +406,31 @@
     });
   }
 
+  // ---------- dziennik działań moderatorów (etap 5) ----------
+
+  var ACTION_LOG = { keep: "zostawione", hide: "ukryte", remove: "usunięte", ban: "ban", unban: "zdjęty ban" };
+  var KIND = { post: "post", comment: "komentarz", user: "profil" };
+
+  function loadActions() {
+    api("actions").then(function (res) { renderActions(res.actions || []); })
+      .catch(function () { var box = $("tab-log"); box.textContent = ""; box.appendChild(el("p", { class: "empty", text: "Serwer jeszcze nie ma dziennika (wdróż nową wersję)." })); });
+  }
+
+  function renderActions(list) {
+    var box = $("tab-log");
+    box.textContent = "";
+    if (!list.length) { box.appendChild(el("p", { class: "empty", text: "Brak decyzji." })); return; }
+    list.forEach(function (a) {
+      box.appendChild(el("article", { class: "item" }, [
+        el("div", { class: "row" }, [
+          el("b", { text: (ACTION_LOG[a.action] || a.action) + " · " + (KIND[a.targetKind] || a.targetKind) + (a.target ? " · " + a.target.nick : "") }),
+          el("span", { class: "when", text: when(a.at) + " · moderator " + a.admin + (a.reverted ? " · cofnięte po odwołaniu" : "") })
+        ]),
+        a.reason ? el("p", { class: "content", text: "Powód: " + a.reason }) : null
+      ]));
+    });
+  }
+
   // ---------- zdarzenia ----------
 
   $("login-form").addEventListener("submit", function (ev) {
@@ -304,6 +447,38 @@
       .catch(function (e) { say("login-msg", loginError(e.message), true); });
   });
 
+  // logowanie linkiem z e-maila (etap 5): bez hasła; link jednorazowy, ważny krótko
+  $("email-link").addEventListener("click", function () {
+    var email = $("email").value.trim();
+    if (!email) { say("login-msg", "Najpierw wpisz adres e-mail.", true); $("email").focus(); return; }
+    try { localStorage.setItem(STORE + "-link-email", email); } catch (e) { /* tryb prywatny */ }
+    firebase("accounts:sendOobCode", { requestType: "EMAIL_SIGNIN", email: email, continueUrl: location.origin + location.pathname, canHandleCodeInApp: true })
+      .then(function () { say("login-msg", "Wysłaliśmy link na " + email + ". Otwórz go na tym urządzeniu."); })
+      .catch(function (e) { say("login-msg", /OPERATION_NOT_ALLOWED/.test(e.message) ? "Logowanie linkiem nie jest włączone w Firebase (Authentication → E-mail/hasło → Link e-mail)." : loginError(e.message), true); });
+  });
+
+  function finishEmailLink() {
+    var q = new URLSearchParams(location.search);
+    if (q.get("mode") !== "signIn" || !q.get("oobCode")) return false;
+    var email = null;
+    try { email = localStorage.getItem(STORE + "-link-email"); } catch (e) { /* tryb prywatny */ }
+    if (!email) email = prompt("Podaj adres e-mail, na który wysłano link:");
+    history.replaceState(null, "", location.pathname);
+    if (!email) return false;
+    show("login");
+    say("login-msg", "Loguję…");
+    firebase("accounts:signInWithEmailLink", { email: email, oobCode: q.get("oobCode") })
+      .then(function (j) {
+        session = { idToken: j.idToken, refreshToken: j.refreshToken, expires: Date.now() + Number(j.expiresIn) * 1000, email: j.email, uid: j.localId };
+        save();
+        try { localStorage.removeItem(STORE + "-link-email"); } catch (e) { /* tryb prywatny */ }
+        say("login-msg", "");
+        refresh();
+      })
+      .catch(function (e) { say("login-msg", "Link wygasł albo był już użyty — wyślij nowy. (" + e.message + ")", true); });
+    return true;
+  }
+
   $("reset").addEventListener("click", function () {
     var email = $("email").value.trim();
     if (!email) { say("login-msg", "Najpierw wpisz adres e-mail.", true); $("email").focus(); return; }
@@ -319,11 +494,33 @@
   });
 
   $("refresh").addEventListener("click", refresh);
+  $("weekly-form").addEventListener("submit", function (ev) { ev.preventDefault(); saveWeekly(parseInt($("weekly-days").value, 10)); });
+  $("weekly-clear").addEventListener("click", function () { saveWeekly(0); });
+  $("config-form").addEventListener("submit", function (ev) { ev.preventDefault(); saveConfig(); });
+  $("content-lang").addEventListener("change", loadContent);
+  $("content-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var key = $("content-key").value.trim();
+    var text = $("content-text").value.trim();
+    if (!/^(emergency_|alert_|diet_tip_)[a-z0-9_]+$/.test(key)) { say("content-msg", "Klucz musi zaczynać się od emergency_, alert_ albo diet_tip_.", true); return; }
+    if (!text) { say("content-msg", "Wpisz tekst (żeby usunąć poprawkę, użyj „Usuń” na liście).", true); return; }
+    saveContent(key, text);
+  });
+  $("campaign-name").addEventListener("input", campaignLink);
+  $("campaign-target").addEventListener("change", campaignLink);
+  $("campaign-form").addEventListener("submit", function (ev) { ev.preventDefault(); });
+  $("campaign-copy").addEventListener("click", function () {
+    var link = campaignLink();
+    if (!link) return;
+    (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(function () {
+      say("campaign-msg", "Skopiowane. Kliknięcia pojawią się w tabeli poniżej.");
+    }).catch(function () { say("campaign-msg", "Zaznacz link i skopiuj go ręcznie.", true); });
+  });
 
   document.querySelectorAll(".tabs [role=tab]").forEach(function (tab) {
     tab.addEventListener("click", function () {
       document.querySelectorAll(".tabs [role=tab]").forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-      ["queue", "appeals", "bans"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
+      ["queue", "appeals", "bans", "log"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
     });
   });
 
@@ -335,5 +532,5 @@
   }, 120000);
 
   load();
-  start();
+  if (!finishEmailLink()) start();
 })();

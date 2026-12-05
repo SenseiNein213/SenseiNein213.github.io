@@ -35,6 +35,7 @@
         <label>Hasło <input type="password" id="password" autocomplete="current-password" required></label>
         <button type="submit" class="primary">Zaloguj</button>
       </form>
+      <p class="hint"><button type="button" class="link" id="email-link">Wyślij link do logowania bez hasła</button> na adres wpisany wyżej (link działa raz, na tym urządzeniu).</p>
       <p class="hint">Logujesz się w aplikacji przez Google i nie masz hasła?
         <button type="button" class="link" id="reset">Wyślij link do ustawienia hasła</button> na adres wpisany wyżej.</p>
       <p class="msg" id="login-msg" role="status"></p>
@@ -51,10 +52,74 @@
     <section id="panel" hidden>
       <ul class="stats" id="stats"></ul>
 
+      <form class="card weekly" id="weekly-form">
+        <h2>Temat tygodnia</h2>
+        <p class="hint" id="weekly-now">Brak tematu.</p>
+        <label>Po polsku <input type="text" id="weekly-pl" maxlength="120" placeholder="np. Gdzie śpi Twój zwierzak?"></label>
+        <label>Po angielsku (pozostałe języki) <input type="text" id="weekly-en" maxlength="120" placeholder="e.g. Where does your pet sleep?"></label>
+        <label>Ile dni <select id="weekly-days"><option value="3">3</option><option value="7" selected>7</option><option value="14">14</option></select></label>
+        <div class="actions">
+          <button type="submit" class="primary">Ustaw temat</button>
+          <button type="button" class="link" id="weekly-clear">Usuń temat</button>
+        </div>
+        <p class="msg" id="weekly-msg" role="status"></p>
+      </form>
+
+      <form class="card weekly" id="config-form">
+        <h2>Ustawienia aplikacji</h2>
+        <p class="hint" id="config-now">Wczytuję…</p>
+        <label class="check"><input type="checkbox" id="config-paused"> Wstrzymaj społeczność (wyłącznik awaryjny: bez nowych postów, komentarzy i reakcji; czytanie działa)</label>
+        <label>Komunikat dla wszystkich — po polsku <input type="text" id="config-pl" maxlength="300" placeholder="np. Dziś wieczorem krótka przerwa techniczna."></label>
+        <label>Komunikat — po angielsku (pozostałe języki) <input type="text" id="config-en" maxlength="300"></label>
+        <label>Minimalna wersja Android (versionCode, 0 = bez wymuszenia) <input type="number" id="config-min-android" min="0" step="1"></label>
+        <label>Minimalna wersja iOS (numer buildu, 0 = bez wymuszenia) <input type="number" id="config-min-ios" min="0" step="1"></label>
+        <div class="actions">
+          <button type="submit" class="primary">Zapisz ustawienia</button>
+        </div>
+        <p class="msg" id="config-msg" role="status"></p>
+      </form>
+
+      <form class="card weekly" id="content-form">
+        <h2>Poprawki treści zdrowotnych</h2>
+        <p class="hint">Gdy weterynarz wskaże błąd w objawie alarmowym, alercie albo wskazówce żywieniowej: wpisz klucz z pliku audytu (np. <code>emergency_breathing_text</code>) i poprawiony tekst. Telefony pobiorą go bez nowej wersji aplikacji. Zachowaj miejsca na wartości (np. <code>%1$s</code>). Pusty tekst przywraca tekst z aplikacji.</p>
+        <label>Język <select id="content-lang">
+          <option value="pl">polski</option><option value="en">angielski</option><option value="de">niemiecki</option><option value="es">hiszpański</option>
+          <option value="fr">francuski</option><option value="it">włoski</option><option value="pt">portugalski</option>
+        </select></label>
+        <label>Klucz <input type="text" id="content-key" maxlength="80" pattern="(emergency_|alert_|diet_tip_)[a-z0-9_]+" placeholder="emergency_breathing_text" autocomplete="off"></label>
+        <label>Poprawiony tekst <textarea id="content-text" maxlength="600" rows="3"></textarea></label>
+        <div class="actions">
+          <button type="submit" class="primary">Zapisz poprawkę</button>
+        </div>
+        <p class="msg" id="content-msg" role="status"></p>
+        <p class="hint" id="content-now">Wczytuję…</p>
+        <ul class="content-list" id="content-list"></ul>
+      </form>
+
+      <form class="card weekly campaign" id="campaign-form">
+        <h2>Linki kampanii</h2>
+        <p class="hint">Link do posta na Instagramie, plakatu czy wydarzenia w sklepie. Z aplikacją otwiera wybrany ekran, bez niej stronę ze sklepami. Liczymy tylko kliknięcia (bez danych osób).</p>
+        <label>Nazwa kampanii <input type="text" id="campaign-name" maxlength="40" pattern="[a-z0-9][a-z0-9\-]{0,39}" placeholder="np. wiosna-2027" autocomplete="off"></label>
+        <label>Co otworzyć w aplikacji <select id="campaign-target">
+          <option value="today">Dziś</option><option value="pets">Zwierzaki</option><option value="community">Społeczność</option>
+          <option value="more">Więcej</option><option value="referral">Poleć znajomym</option><option value="plus">Plus</option><option value="checklist">Checklisty</option>
+        </select></label>
+        <div class="actions">
+          <output id="campaign-link" class="link-out" aria-live="polite"></output>
+          <button type="button" class="primary" id="campaign-copy" disabled>Kopiuj link</button>
+        </div>
+        <p class="msg" id="campaign-msg" role="status"></p>
+        <table class="campaigns" id="campaign-stats" hidden>
+          <thead><tr><th scope="col">Kampania</th><th scope="col">Dziś</th><th scope="col">7 dni</th><th scope="col">90 dni</th><th scope="col">Ostatnio</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </form>
+
       <nav class="tabs" role="tablist" aria-label="Sekcje panelu">
         <button type="button" role="tab" data-tab="queue" aria-selected="true">Zgłoszenia <span class="count" id="count-queue"></span></button>
         <button type="button" role="tab" data-tab="appeals" aria-selected="false">Odwołania <span class="count" id="count-appeals"></span></button>
         <button type="button" role="tab" data-tab="bans" aria-selected="false">Zablokowani <span class="count" id="count-bans"></span></button>
+        <button type="button" role="tab" data-tab="log" aria-selected="false">Dziennik</button>
         <button type="button" class="link refresh" id="refresh">Odśwież</button>
       </nav>
 
@@ -62,6 +127,7 @@
       <div id="tab-queue" class="tab"></div>
       <div id="tab-appeals" class="tab" hidden></div>
       <div id="tab-bans" class="tab" hidden></div>
+      <div id="tab-log" class="tab" hidden></div>
     </section>
   </main>
 

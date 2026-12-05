@@ -15,7 +15,7 @@
 .msg.error { color: #b42318; }
 
 label { display: block; font-size: 15px; font-weight: 600; margin: 0 0 12px; }
-input[type=email], input[type=password], textarea, select {
+input[type=email], input[type=password], input[type=text], textarea, select {
   display: block; width: 100%; margin-top: 4px; font: inherit; font-weight: 400;
   padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); color: var(--ink);
 }
@@ -70,3 +70,20 @@ code { font-size: 14px; background: var(--paper); padding: 1px 6px; border-radiu
   .photos img { width: 96px; height: 96px; }
   .when { margin-left: 0; width: 100%; }
 }
+
+/* Temat tygodnia */
+.weekly { margin: 0 0 22px; }
+.weekly h2 { margin: 0 0 4px; font-size: 20px; }
+.weekly .actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+
+/* Linki kampanii */
+.campaign .link-out { font-family: ui-monospace, Consolas, monospace; font-size: 14px; word-break: break-all; flex: 1 1 280px; }
+.campaigns { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14px; }
+.campaigns th, .campaigns td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.campaigns td:not(:first-child), .campaigns th:not(:first-child) { text-align: right; }
+
+/* Ustawienia aplikacji */
+label.check { display: flex; gap: 10px; align-items: flex-start; }
+label.check input { width: auto; margin-top: 4px; }
+.content-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; font-size: 0.92rem; }
+.content-list code { font-size: 0.85rem; }
