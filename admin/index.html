@@ -73,6 +73,9 @@
         <label>Komunikat — po angielsku (pozostałe języki) <input type="text" id="config-en" maxlength="300"></label>
         <label>Minimalna wersja Android (versionCode, 0 = bez wymuszenia) <input type="number" id="config-min-android" min="0" step="1"></label>
         <label>Minimalna wersja iOS (numer buildu, 0 = bez wymuszenia) <input type="number" id="config-min-ios" min="0" step="1"></label>
+        <label class="check"><input type="checkbox" id="config-video-tab"> Zakładka „Filmiki” (pionowe filmy) włączona</label>
+        <label>Zakładka „Filmiki” od tylu postów z filmem (0 = od razu) <input type="number" id="config-video-threshold" min="0" step="1"></label>
+        <p class="hint" id="config-video-now"></p>
         <div class="actions">
           <button type="submit" class="primary">Zapisz ustawienia</button>
         </div>

@@ -188,6 +188,11 @@
       $("config-en").value = c.messageEn || "";
       $("config-min-android").value = c.minAndroid || 0;
       $("config-min-ios").value = c.minIos || 0;
+      $("config-video-tab").checked = configFlags.video_tab !== false;
+      $("config-video-threshold").value = c.videoTabThreshold == null ? 20 : c.videoTabThreshold;
+      var vt = c.videoTabThreshold == null ? 20 : c.videoTabThreshold;
+      $("config-video-now").textContent = "Posty z filmem: " + (c.videoPosts || 0) + " (próg " + vt + "). " +
+        (configFlags.video_tab === false ? "Zakładka wyłączona." : ((c.videoPosts || 0) >= vt ? "Zakładka widoczna w aplikacji." : "Zakładka jeszcze ukryta — filmy są w zwykłym feedzie."));
       $("config-now").textContent = c.updatedAt ? ("Wersja " + c.version + ", zmienione " + when(c.updatedAt) + "." + (c.communityPaused ? " Społeczność WSTRZYMANA." : "")) : "Domyślne ustawienia.";
     }).catch(function () { $("config-now").textContent = "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)."; });
   }
@@ -199,8 +204,10 @@
       messageEn: $("config-en").value.trim(),
       minAndroid: parseInt($("config-min-android").value, 10) || 0,
       minIos: parseInt($("config-min-ios").value, 10) || 0,
+      videoTabThreshold: Math.max(0, parseInt($("config-video-threshold").value, 10) || 0),
       flags: configFlags
     };
+    configFlags.video_tab = $("config-video-tab").checked;
     if (body.communityPaused && !confirm("Wstrzymać społeczność? Nikt (poza moderatorami) nie doda posta, komentarza ani reakcji.")) return;
     say("config-msg", "Zapisuję…");
     api("config/save", body).then(function () {
