@@ -1,12 +1,15 @@
 <!doctype html><meta charset="utf-8"><title>przekaz</title>
 <script>
-// Pomocnik: pobiera plakat z tej domeny i przekazuje go do okna, ktore otworzylo te strone (postMessage).
+// Pomocnik: pobiera plakaty z tej domeny i przekazuje je do okna, ktore otworzylo te strone (postMessage).
 (async () => {
-  const f = new URLSearchParams(location.search).get('f') || 'plakat-en-US.png';
-  const r = await fetch(f + '?t=' + Date.now());
-  const buf = await r.arrayBuffer();
-  if (window.opener) window.opener.postMessage({ typ: 'plakat', name: f, buf }, '*', [buf]);
-  document.body.textContent = 'ok ' + f;
-  setTimeout(() => window.close(), 800);
+  const all = ['en-US', 'es-ES', 'pt-BR', 'tr-TR', 'uk-UA', 'ja-JP'];
+  const out = {};
+  for (const l of all) {
+    const r = await fetch('plakat-' + l + '.png?t=' + Date.now());
+    out[l] = await r.arrayBuffer();
+  }
+  if (window.opener) window.opener.postMessage({ typ: 'plakaty', out }, '*', Object.values(out));
+  document.body.textContent = 'ok — mozesz zamknac';
+  setTimeout(() => window.close(), 1200);
 })();
 </script>
