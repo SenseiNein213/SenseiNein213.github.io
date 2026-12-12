@@ -1,4 +1,4 @@
-/* Panel moderatora społeczności (pakiet 8). Bez bibliotek: logowanie Firebase przez REST (e-mail + hasło),
+/* Panel moderatora społeczności (pakiet 8; od 1.1 jako aplikacja webowa). Bez bibliotek: logowanie Firebase przez REST (e-mail + hasło),
    moderacja przez API serwera studia (/{app}/v1/feed/admin/...). Uprawnienia sprawdza serwer (ADMIN_UIDS).
    Treści użytkowników wstawiamy wyłącznie jako tekst (textContent) — nigdy jako HTML. */
 (function () {
@@ -51,7 +51,11 @@
     var m = $(id);
     m.textContent = text || "";
     m.classList.toggle("error", !!error);
+    if (id !== "panel-msg") return;
+    clearTimeout(toastTimer);
+    if (text) toastTimer = setTimeout(function () { m.textContent = ""; }, error ? 9000 : 4500);
   }
+  var toastTimer = 0;
 
   // ---------- sesja (Firebase Auth REST) ----------
 
@@ -113,29 +117,29 @@
   }
 
   function apiError(e) {
-    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", stale_config: "Ktoś zmienił ustawienia w międzyczasie. Kliknij „Odśwież” i wprowadź zmianę jeszcze raz.", bad_percent: "Znak % obok miejsca na wartość (np. %1$s) psuje tekst. Napisz „procent”.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków).", message_too_long: "Komunikat może mieć najwyżej 300 znaków.",
-      bad_data: "Niepoprawny klucz albo wartość.", bad_region: "Kod kraju to dwie wielkie litery, np. PL.", bad_free_pets: "Limit zwierzaków: od 1 do 50.", bad_review_streak: "Prośba o ocenę: od 1 do 60 dni.", bad_legal: "Niepoprawna zasada prawa.", cannot_revert: "Tej zmiany nie da się cofnąć." };
+    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_rank: "Serwer nie zna tej rangi.", bad_days: "Wybierz czas blokady.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", stale_config: "Ktoś zmienił ustawienia w międzyczasie. Kliknij „Odśwież” i wprowadź zmianę jeszcze raz.", bad_percent: "Znak % obok miejsca na wartość (np. %1$s) psuje tekst. Napisz „procent”.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków).", message_too_long: "Komunikat może mieć najwyżej 300 znaków.",
+      bad_data: "Niepoprawny klucz albo wartość.", bad_region: "Kod kraju to dwie wielkie litery, np. PL.", bad_free_pets: "Limit zwierzaków: od 1 do 50.", bad_review_streak: "Prośba o ocenę: od 1 do 60 dni.", bad_legal: "Niepoprawna zasada prawa.", cannot_ban_admin: "Konta z dostępem do panelu nie można zbanować.", cannot_revert: "Tej zmiany nie da się cofnąć." };
     return map[e.message] || ("Błąd: " + e.message);
   }
 
   // ---------- widoki ----------
 
   function show(view) {
-    ["login", "denied", "panel"].forEach(function (v) { $(v).hidden = v !== view; });
+    ["loading", "login", "denied", "panel"].forEach(function (v) { $(v).hidden = v !== view; });
     $("who").hidden = view === "login";
     if (session) $("who-email").textContent = session.email || "";
   }
 
   function start() {
     if (!session) { show("login"); return; }
+    show("loading");
     refresh();
   }
 
   function refresh() {
-    say("panel-msg", "Wczytuję…");
+    $("refresh").setAttribute("aria-busy", "true");
     Promise.all([api("stats"), api("queue"), api("appeals"), api("bans")]).then(function (res) {
       show("panel");
-      say("panel-msg", "");
       renderStats(res[0]);
       renderQueue(res[1].groups || []);
       renderAppeals(res[2].appeals || []);
@@ -150,34 +154,90 @@
       loadBadges();
       loadReports();
       loadHistory();
+      if (accounts.length <= 20) loadAccounts(false); // dłuższej, doczytanej listy nie zwijamy
     }).catch(function (e) {
       if (e.status === 403) { show("denied"); $("denied-uid").textContent = session.uid || ""; return; }
       if (e.message === "SESSION_EXPIRED" || e.status === 401) { session = null; save(); show("login"); say("login-msg", "Sesja wygasła — zaloguj się ponownie.", true); return; }
       show("panel");
+      $("sky-text").textContent = "Nie ma połączenia z serwerem";
       say("panel-msg", "Nie udało się wczytać danych: " + e.message, true);
-    });
+    }).then(function () { $("refresh").removeAttribute("aria-busy"); });
   }
+
+  /** Po decyzji: tylko to, co się zmieniło. Niezapisane formularze i pisane uzasadnienia zostają. */
+  function reloadQueues() {
+    Promise.all([api("stats"), api("queue"), api("appeals"), api("bans")]).then(function (res) {
+      renderStats(res[0]); renderQueue(res[1].groups || []); renderAppeals(res[2].appeals || []); renderBans(res[3].bans || []);
+      loadActions();
+      loadAccounts(false);
+    }).catch(function (e) { say("panel-msg", apiError(e), true); });
+  }
+
+  /** Teksty wpisane na liście (klucz wpisu → tekst), żeby odświeżenie listy ich nie skasowało. */
+  function drafts(box) {
+    var out = {};
+    box.querySelectorAll("textarea[data-key]").forEach(function (t) { if (t.value.trim()) out[t.dataset.key] = t.value; });
+    return out;
+  }
+
+  function dirty(id) { return !!$(id).dataset.dirty; }
 
   function renderStats(s) {
     var items = [
-      [s.openReports, "zgłoszeń czeka", s.openReports > 0], [s.openAppeals, "odwołań czeka", s.openAppeals > 0],
       [s.users, "profili"], [s.posts, "postów"], [s.postsToday, "postów dziś"], [s.commentsToday, "komentarzy dziś"],
-      [s.activeBans, "aktywnych banów"], [String(s.mediaMb).replace(".", ",") + " MB", "zdjęcia na dysku" + (s.mediaFiles != null ? " (" + s.mediaFiles + " plików)" : "")]
+      [s.activeBans, "zablokowanych"], [String(s.mediaMb).replace(".", ",") + " MB", "zdjęć na dysku" + (s.mediaFiles != null ? " (" + s.mediaFiles + " plików)" : "")]
     ];
     var ul = $("stats");
     ul.textContent = "";
     items.forEach(function (it) {
-      ul.appendChild(el("li", { class: it[2] ? "alert" : "" }, [el("b", { text: String(it[0]) }), el("span", { text: it[1] })]));
+      ul.appendChild(el("li", {}, [el("b", { text: String(it[0]) }), el("span", { text: it[1] })]));
     });
     renderWeekly(s.weekly);
-    $("count-queue").textContent = s.openReports ? String(s.openReports) : "";
-    $("count-appeals").textContent = s.openAppeals ? String(s.openAppeals) : "";
+    waiting("queue", s.openReports);
+    waiting("appeals", s.openAppeals);
     $("count-bans").textContent = s.activeBans ? String(s.activeBans) : "";
+  }
+
+  // ---------- co czeka: liczniki w menu i ekran Start ----------
+
+  var TODO = [
+    ["queue", "moderacja", ["zgłoszenie do sprawdzenia", "zgłoszenia do sprawdzenia", "zgłoszeń do sprawdzenia"]],
+    ["appeals", "moderacja", ["odwołanie od decyzji", "odwołania od decyzji", "odwołań od decyzji"]],
+    ["badges", "weterynarze", ["wniosek o odznakę weterynarza", "wnioski o odznakę weterynarza", "wniosków o odznakę weterynarza"]],
+    ["vets", "weterynarze", ["zgłoszona przychodnia lub opinia", "zgłoszone przychodnie lub opinie", "zgłoszonych przychodni lub opinii"]],
+    ["reports", "tresci", ["zgłoszony błąd w treści", "zgłoszone błędy w treści", "zgłoszonych błędów w treści"]]
+  ];
+  var waits = {};
+
+  /** Polska odmiana po liczbie: 1 / 2–4 / reszta. */
+  function plural(n, forms) {
+    if (n === 1) return forms[0];
+    var d = n % 10, h = n % 100;
+    return d >= 2 && d <= 4 && (h < 12 || h > 14) ? forms[1] : forms[2];
+  }
+
+  function waiting(name, n) {
+    waits[name] = n || 0;
+    $("count-" + name).textContent = n ? String(n) : "";
+    var sum = function (view) { return TODO.reduce(function (a, t) { return a + (t[1] === view ? waits[t[0]] || 0 : 0); }, 0); };
+    [["nav-mod", "moderacja"], ["nav-wet", "weterynarze"], ["nav-tresci", "tresci"]].forEach(function (x) {
+      var v = sum(x[1]);
+      document.querySelectorAll("[data-count=" + x[0] + "]").forEach(function (c) { c.textContent = v ? String(v) : ""; });
+    });
+    var open = TODO.filter(function (t) { return waits[t[0]]; });
+    var all = open.reduce(function (a, t) { return a + waits[t[0]]; }, 0);
+    $("sky").dataset.state = all ? "busy" : "clear";
+    $("sky-text").textContent = all ? plural(all, ["Czeka", "Czekają", "Czeka"]) + " na Ciebie " + all + " " + plural(all, ["sprawa", "sprawy", "spraw"]) : "Nic nie czeka, w społeczności spokój";
+    var box = $("todo");
+    box.textContent = "";
+    open.forEach(function (t) {
+      box.appendChild(el("a", { href: "#" + t[1] + "/" + t[0] }, [el("span", { class: "count", text: String(waits[t[0]]) }), el("span", { text: plural(waits[t[0]], t[2]) }), el("span", { text: "Otwórz" })]));
+    });
   }
 
   function renderWeekly(w) {
     $("weekly-now").textContent = w ? ("Teraz: „" + w.pl + "” — do " + when(w.until) + ".") : "Brak tematu.";
-    if (w) { $("weekly-pl").value = w.pl; $("weekly-en").value = w.en; }
+    if (w && !dirty("weekly-form")) { $("weekly-pl").value = w.pl; $("weekly-en").value = w.en; }
   }
 
   // ---------- ustawienia aplikacji (zdalna konfiguracja, etap 5) ----------
@@ -229,6 +289,7 @@
 
   function loadConfig() {
     api("config").then(function (c) {
+      if (dirty("config-form") && configLoaded) return; // niezapisane zmiany mają pierwszeństwo
       configFlags = c.flags || {};
       configLoaded = c;
       setLangs("config-messages", c.messages);
@@ -249,6 +310,7 @@
       $("config-min-ios").value = c.minIos || 0;
       $("config-free-pets").value = c.freePets || 3;
       $("config-video-tab").checked = configFlags.video_tab !== false;
+      $("config-guest").checked = configFlags.community_guest === true;
       $("config-video-threshold").value = c.videoTabThreshold == null ? 20 : c.videoTabThreshold;
       var vt = c.videoTabThreshold == null ? 20 : c.videoTabThreshold;
       $("config-video-now").textContent = "Posty z filmem: " + (c.videoPosts || 0) + " (próg " + vt + "). " +
@@ -284,6 +346,7 @@
       flags: configFlags
     });
     configFlags.video_tab = $("config-video-tab").checked;
+    if ($("config-guest").checked) configFlags.community_guest = true; else delete configFlags.community_guest;
     if (body.communityPaused && !confirm("Wstrzymać społeczność? Nikt (poza moderatorami) nie doda posta, komentarza ani reakcji.")) return;
     var raised = [["Android", "minAndroid"], ["iOS", "minIos"]].filter(function (m) { return body[m[1]] > (configLoaded[m[1]] || 0); });
     if (raised.length && !confirm("UWAGA: minimalna wersja rośnie (" + raised.map(function (m) { return m[0] + ": " + (configLoaded[m[1]] || 0) + " → " + body[m[1]]; }).join(", ") +
@@ -384,17 +447,21 @@
   function renderReports(d) {
     var box = $("tab-reports");
     box.textContent = "";
-    $("count-reports").textContent = d.open ? String(d.open) : "";
+    waiting("reports", d.open);
     if (!(d.items || []).length) { box.appendChild(el("p", { class: "empty", text: "Nikt jeszcze nie zgłosił błędu." })); return; }
+    var foreign = [];
     d.items.forEach(function (r) {
+      var body = el("p", { class: "content", text: r.text });
+      if (!r.done) foreign.push({ node: body, text: r.text });
       box.appendChild(el("article", { class: "item" }, [
         el("div", { class: "row" }, [el("code", { text: r.key }), el("span", { class: "when", text: r.lang + " · " + r.platform + " " + r.version + " · " + when(r.at) })]),
-        el("p", { class: "content", text: r.text }),
+        body,
         el("button", { type: "button", class: "link", text: r.done ? "Otwórz ponownie" : "Załatwione", onclick: function () {
           api("reports/done", { id: r.id, done: !r.done }).then(renderReports).catch(function (e) { say("panel-msg", apiError(e), true); });
         } })
       ]));
     });
+    translateAll(foreign);
   }
 
   // ---------- historia zmian (1.1) ----------
@@ -461,23 +528,153 @@
     say("weekly-msg", "Zapisuję…");
     api("topic", body).then(function () {
       say("weekly-msg", days > 0 ? "Temat ustawiony — aplikacja pokaże go nad postami." : "Temat usunięty.");
+      clean("weekly-form");
       if (days <= 0) { $("weekly-pl").value = ""; $("weekly-en").value = ""; }
       return api("stats").then(renderStats);
     }).catch(function (e) { say("weekly-msg", apiError(e), true); });
   }
 
   function head(user, extra) {
-    var kids = [el("img", { class: "avatar", alt: "", src: user && user.avatar ? media(user.avatar) : "../assets/logo.svg" })];
+    var kids = [el("img", { class: "avatar", alt: "", src: user && user.avatar ? media(user.avatar) : "../assets/tinypaws-ikona.png" })];
     kids.push(el("span", { class: "nick", text: user ? user.nick : "(konto usunięte)" }));
+    if (user) kids.push.apply(kids, rankTags(user));
     (extra || []).forEach(function (x) { kids.push(x); });
     return el("div", { class: "item-head" }, kids);
   }
 
+  // ---------- tłumaczenie na polski (robi je nasz serwer) ----------
+
+  /** Pod [holder] wstawia polski tekst, a oryginał chowa do rozwinięcia. Bez silnika tłumaczeń zostaje oryginał. */
+  function translateAll(list) {
+    list = list.filter(function (x) { return x.text && x.text.trim(); }).slice(0, 60);
+    if (!list.length) return;
+    api("translate", { texts: list.map(function (x) { return x.text; }), lang: "pl" }).then(function (res) {
+      (res.items || []).forEach(function (t, i) {
+        var node = list[i] && list[i].node;
+        if (!t || !node || !node.parentNode) return;
+        var name = (LANGS.filter(function (l) { return l[0] === t.from; })[0] || [])[1];
+        var old = node.textContent;
+        node.textContent = t.text;
+        node.after(el("details", { class: "original" }, [el("summary", { text: "Przetłumaczono automatycznie" + (name ? " (" + name + ")" : "") + ". Pokaż oryginał" }), el("p", { text: old })]));
+      });
+    }).catch(function () { /* zostaje oryginał */ });
+  }
+
+  // ---------- konta: lista, rangi, blokowanie ----------
+
+  var RANKS = { founder: "Założyciel aplikacji", moderator: "Moderacja", helper: "Pomocna łapka", tester: "Ekipa testowa", veteran: "Weteran" };
+  var rankKeys = Object.keys(RANKS);
+  var accounts = [], accountsAsk = 0;
+
+  function rankTags(u) { return (u.ranks || []).map(function (k) { return el("span", { class: "tag rank", text: RANKS[k] || k }); }); }
+
+  /** „+tester -veteran” → „nadano: Tester, odebrano: Weteran”. */
+  function rankLog(text) {
+    var by = { "+": [], "-": [] };
+    text.trim().split(/\s+/).forEach(function (t) { if (by[t[0]]) by[t[0]].push(RANKS[t.slice(1)] || t.slice(1)); });
+    return [by["+"].length ? "nadano: " + by["+"].join(", ") : "", by["-"].length ? "odebrano: " + by["-"].join(", ") : ""].filter(Boolean).join(", ");
+  }
+
+  function loadAccounts(more) {
+    var ask = ++accountsAsk;
+    api("accounts", { query: $("accounts-query").value.trim(), filter: $("accounts-filter").value, offset: more ? accounts.length : 0 }).then(function (d) {
+      if (ask !== accountsAsk) return; // w międzyczasie wpisano coś innego
+      rankKeys = d.ranks || rankKeys;
+      accounts = more ? accounts.concat(d.accounts || []) : d.accounts || [];
+      $("accounts-now").textContent = d.total ? "Znaleziono: " + d.total : "Nie ma takich kont.";
+      $("accounts-more").hidden = !d.more;
+      renderAccounts();
+    }).catch(function (e) {
+      if (ask === accountsAsk) $("accounts-now").textContent = e.status === 404 ? "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)." : apiError(e);
+    });
+  }
+
+  function renderAccounts() {
+    var box = $("accounts-list");
+    box.textContent = "";
+    accounts.forEach(function (a) {
+      var tags = rankTags(a);
+      if (a.admin) tags.push(el("span", { class: "tag", text: "Ma dostęp do panelu" }));
+      if (a.vet) tags.push(el("span", { class: "tag", text: "Weterynarz" }));
+      if (a.plus) tags.push(el("span", { class: "tag", text: "Plus" }));
+      if (a.ban) tags.push(el("span", { class: "status banned", text: a.ban.permanent ? "Ban na stałe" : "Ban do " + when(a.ban.until) }));
+      box.appendChild(el("button", { type: "button", class: "account", onclick: function () { openAccount(a); } }, [
+        el("img", { class: "avatar", alt: "", src: a.avatar ? media(a.avatar) : "../assets/tinypaws-ikona.png" }),
+        el("span", { class: "main" }, [
+          el("span", { class: "top" }, [el("span", { class: "nick", text: a.nick || "Konto bez profilu" })].concat(tags)),
+          el("span", { class: "sub", text: a.nick
+            ? a.posts + " " + plural(a.posts, ["post", "posty", "postów"]) + ", " + a.comments + " " + plural(a.comments, ["komentarz", "komentarze", "komentarzy"]) + (a.reported ? ", zgłoszeń: " + a.reported : "")
+            : "Używa tylko kopii i wspólnej opieki, " + a.uid.slice(0, 8) })
+        ])
+      ]));
+    });
+  }
+
+  function openAccount(a) {
+    var d = $("account");
+    d.textContent = "";
+    function done(text) { d.close(); say("panel-msg", text); reloadQueues(); }
+    var note = el("p", { class: "msg", role: "status" });
+    function fail(e) { note.textContent = apiError(e); note.classList.add("error"); d.querySelectorAll("button").forEach(function (b) { b.disabled = false; }); }
+    function send(path, body, text) { d.querySelectorAll("button.act, button.primary").forEach(function (b) { b.disabled = true; }); api(path, body).then(function () { done(text); }).catch(fail); }
+
+    var facts = [["Identyfikator", a.uid], ["Od", a.since ? when(a.since) : ""]];
+    if (a.nick) facts.push(["Ostatni wpis", a.lastActive ? when(a.lastActive) : "jeszcze nic nie napisano"], ["Posty i komentarze", a.posts + " i " + a.comments], ["Zgłoszenia innych osób", String(a.reported)]);
+    facts.push(["Kopia i wspólna opieka", a.household ? "włączona" : "wyłączona"]);
+    d.appendChild(el("div", { class: "dialog-head" }, [
+      el("img", { class: "avatar", alt: "", src: a.avatar ? media(a.avatar) : "../assets/tinypaws-ikona.png" }),
+      el("h2", { id: "account-title", text: a.nick || "Konto bez profilu" }),
+      el("button", { type: "button", class: "link close", text: "Zamknij", onclick: function () { d.close(); } })
+    ]));
+    d.appendChild(el("dl", { class: "facts" }, [].concat.apply([], facts.filter(function (f) { return f[1]; }).map(function (f) { return [el("dt", { text: f[0] }), el("dd", { text: f[1] })]; }))));
+
+    if (!a.nick) {
+      d.appendChild(el("p", { class: "hint", text: "Ta osoba nie założyła profilu w społeczności, więc nie ma komu nadać rangi ani czego blokować." }));
+      d.showModal();
+      return;
+    }
+    var boxes = rankKeys.map(function (k) {
+      var i = el("input", { type: "checkbox", value: k });
+      i.checked = (a.ranks || []).indexOf(k) >= 0;
+      return el("label", {}, [i, el("span", { text: RANKS[k] || k })]);
+    });
+    d.appendChild(el("h3", { text: "Rangi" }));
+    d.appendChild(el("p", { class: "hint", text: "Widać je przy nicku w społeczności. O nowej randze wysyłamy powiadomienie. Ranga „Moderacja” to tylko oznaczenie, nie daje dostępu do panelu." }));
+    d.appendChild(el("div", { class: "ranks" }, boxes));
+    d.appendChild(el("button", { type: "button", class: "primary", text: "Zapisz rangi", onclick: function () {
+      send("ranks", { uid: a.uid, ranks: boxes.map(function (b) { return b.firstChild; }).filter(function (i) { return i.checked; }).map(function (i) { return i.value; }) }, "Rangi zapisane.");
+    } }));
+
+    d.appendChild(el("h3", { text: "Blokada" }));
+    if (a.ban) {
+      d.appendChild(el("p", { class: "content", text: (a.ban.permanent ? "Na stałe. " : "Do " + when(a.ban.until) + ". ") + "Powód: " + a.ban.reason }));
+      d.appendChild(el("button", { type: "button", class: "act ghost", text: "Odbanuj", onclick: function () { send("unban", { uid: a.uid }, "Ban zdjęty."); } }));
+    } else if (a.admin) {
+      d.appendChild(el("p", { class: "hint", text: "To konto ma dostęp do panelu, więc nie można go tu zablokować." }));
+    } else {
+      var days = el("select", { "aria-label": "Na jak długo" }, [["1", "Na 1 dzień"], ["7", "Na 7 dni"], ["30", "Na 30 dni"], ["-1", "Na stałe"]].map(function (o) { return el("option", { value: o[0], text: o[1] }); }));
+      days.value = "7";
+      var reason = el("textarea", { placeholder: "Powód. Ta osoba go zobaczy i może się odwołać.", maxlength: "1000", "aria-label": "Powód" });
+      var preset = el("select", { "aria-label": "Gotowy powód", onchange: function () { if (preset.value) reason.value = preset.value; } },
+        PRESETS.map(function (p) { return el("option", { value: p, text: p || "Gotowy powód…" }); }));
+      d.appendChild(el("div", { class: "ban-form" }, [days, preset, reason, el("button", { type: "button", class: "act danger", text: "Zbanuj", onclick: function () {
+        if (!reason.value.trim()) { note.textContent = "Wpisz powód."; note.classList.add("error"); reason.focus(); return; }
+        if (!confirm("Zbanować " + a.nick + " (" + days.options[days.selectedIndex].text.toLowerCase() + ")?")) return;
+        send("ban", { uid: a.uid, days: Number(days.value), reason: reason.value.trim() }, "Ban zapisany. Ta osoba dostała powiadomienie z powodem.");
+      } })]));
+    }
+    d.appendChild(note);
+    d.showModal();
+  }
+
   function renderQueue(groups) {
-    var box = $("tab-queue");
+    var box = $("tab-queue"), typed = drafts(box);
     box.textContent = "";
     if (!groups.length) { box.appendChild(el("p", { class: "empty", text: "Brak zgłoszeń do sprawdzenia." })); return; }
+    var foreign = [];
     groups.forEach(function (g) {
+      var body = g.text ? el("p", { class: "content", text: g.text }) : null;
+      if (body) foreign.push({ node: body, text: g.text });
       var reasons = el("div", { class: "reasons" }, Object.keys(g.reasons || {}).map(function (r) {
         return el("span", { class: "reason", text: (REASONS[r] || r) + " × " + g.reasons[r] });
       }));
@@ -486,7 +683,8 @@
       }));
       var details = (g.details || []).length ? el("ul", { class: "details" }, g.details.map(function (d) { return el("li", { text: d }); })) : null;
 
-      var reason = el("textarea", { placeholder: "Uzasadnienie dla autora (wymagane przy ukryciu, usunięciu i banie)", maxlength: "1000" });
+      var reason = el("textarea", { placeholder: "Uzasadnienie dla autora (wymagane przy ukryciu, usunięciu i banie)", maxlength: "1000", "data-key": g.kind + g.targetId });
+      reason.value = typed[g.kind + g.targetId] || "";
       var preset = el("select", { "aria-label": "Gotowe uzasadnienie", onchange: function () { if (preset.value) reason.value = preset.value; } },
         PRESETS.map(function (p) { return el("option", { value: p, text: p || "Gotowe uzasadnienie…" }); }));
       var ban = el("select", { "aria-label": "Ban autora" }, [
@@ -502,8 +700,9 @@
         if (banDays === -1 && !confirm("Zbanować autora na stałe?")) return;
         buttons.forEach(function (b) { b.disabled = true; });
         api("decide", { kind: g.kind, targetId: g.targetId, action: action, reason: reason.value.trim(), banDays: banDays }).then(function () {
+          reason.value = "";
           say("panel-msg", "Zapisano decyzję. Autor i zgłaszający dostali powiadomienie.");
-          refresh();
+          reloadQueues();
         }).catch(function (e) {
           buttons.forEach(function (b) { b.disabled = false; });
           note.textContent = apiError(e);
@@ -525,7 +724,7 @@
           el("span", { class: "status " + g.status, text: STATUS[g.status] || g.status }),
           el("span", { class: "when", text: g.count + " zgł. · od " + when(g.firstAt) })
         ]),
-        g.text ? el("p", { class: "content", text: g.text }) : null,
+        body,
         (g.photos || []).length ? photos : null,
         reasons,
         details,
@@ -537,20 +736,26 @@
         ])
       ]));
     });
+    translateAll(foreign);
   }
 
   function renderAppeals(list) {
-    var box = $("tab-appeals");
+    var box = $("tab-appeals"), typed = drafts(box);
     box.textContent = "";
     if (!list.length) { box.appendChild(el("p", { class: "empty", text: "Brak odwołań." })); return; }
+    var foreign = [];
     list.forEach(function (a) {
-      var answer = el("textarea", { placeholder: "Odpowiedź dla użytkownika", maxlength: "1000" });
+      var body = el("p", { class: "content", text: a.text });
+      foreign.push({ node: body, text: a.text });
+      var answer = el("textarea", { placeholder: "Odpowiedź dla użytkownika", maxlength: "1000", "data-key": "a" + a.id });
+      answer.value = typed["a" + a.id] || "";
       var buttons = [];
       function decide(accept) {
         buttons.forEach(function (b) { b.disabled = true; });
         api("appeal", { id: a.id, accept: accept, answer: answer.value.trim() }).then(function () {
+          answer.value = "";
           say("panel-msg", accept ? "Odwołanie uwzględnione — decyzja cofnięta." : "Odwołanie odrzucone.");
-          refresh();
+          reloadQueues();
         }).catch(function (e) {
           buttons.forEach(function (b) { b.disabled = false; });
           say("panel-msg", apiError(e), true);
@@ -564,10 +769,11 @@
           el("span", { class: "when", text: when(a.createdAt) })
         ]),
         el("p", { class: "hint", text: "Uzasadnienie decyzji: " + (a.actionReason || "—") }),
-        el("p", { class: "content", text: a.text }),
+        body,
         el("div", { class: "decide" }, [answer, el("div", { class: "row" }, buttons)])
       ]));
     });
+    translateAll(foreign);
   }
 
   function renderBans(list) {
@@ -578,7 +784,7 @@
       var btn = el("button", { type: "button", class: "act ghost", text: "Odbanuj", onclick: function () {
         if (!confirm("Zdjąć ban z " + b.user.nick + "?")) return;
         btn.disabled = true;
-        api("unban", { uid: b.user.uid }).then(function () { say("panel-msg", "Ban zdjęty."); refresh(); })
+        api("unban", { uid: b.user.uid }).then(function () { say("panel-msg", "Ban zdjęty."); reloadQueues(); })
           .catch(function (e) { btn.disabled = false; say("panel-msg", apiError(e), true); });
       } });
       box.appendChild(el("article", { class: "item" }, [
@@ -594,8 +800,8 @@
 
   // ---------- dziennik działań moderatorów (etap 5) ----------
 
-  var ACTION_LOG = { keep: "zostawione", hide: "ukryte", remove: "usunięte", ban: "ban", unban: "zdjęty ban", vet_on: "odznaka weterynarza nadana", vet_reject: "wniosek o odznakę odrzucony", vet_off: "odznaka weterynarza cofnięta" };
-  var KIND = { post: "post", comment: "komentarz", user: "profil" };
+  var ACTION_LOG = { keep: "zostawione", hide: "ukryte", remove: "usunięte", ban: "ban", unban: "zdjęty ban", vet_on: "odznaka weterynarza nadana", vet_reject: "wniosek o odznakę odrzucony", vet_off: "odznaka weterynarza cofnięta", ranks: "zmiana rang" };
+  var LOG_KIND = { post: "post", comment: "komentarz", user: "profil" };
 
   function loadActions() {
     api("actions").then(function (res) { renderActions(res.actions || []); })
@@ -609,10 +815,10 @@
     list.forEach(function (a) {
       box.appendChild(el("article", { class: "item" }, [
         el("div", { class: "row" }, [
-          el("b", { text: (ACTION_LOG[a.action] || a.action) + " · " + (KIND[a.targetKind] || a.targetKind) + (a.target ? " · " + a.target.nick : "") }),
+          el("b", { text: (ACTION_LOG[a.action] || a.action) + " · " + (LOG_KIND[a.targetKind] || a.targetKind) + (a.target ? " · " + a.target.nick : "") }),
           el("span", { class: "when", text: when(a.at) + " · moderator " + a.admin + (a.reverted ? " · cofnięte po odwołaniu" : "") })
         ]),
-        a.reason ? el("p", { class: "content", text: "Powód: " + a.reason }) : null
+        a.reason ? el("p", { class: "content", text: a.action === "ranks" ? rankLog(a.reason) : "Powód: " + a.reason }) : null
       ]));
     });
   }
@@ -627,11 +833,11 @@
   function renderVets(items) {
     var box = $("tab-vets");
     box.textContent = "";
-    $("count-vets").textContent = items.length ? String(items.length) : "";
+    waiting("vets", items.length);
     if (!items.length) { box.appendChild(el("p", { class: "empty", text: "Brak zgłoszeń." })); return; }
     items.forEach(function (it) {
       function decide(action) {
-        api("vets/decide", { kind: it.kind, id: it.id, action: action }).then(loadVets).catch(function (e) { alert(apiError(e)); });
+        api("vets/decide", { kind: it.kind, id: it.id, action: action }).then(loadVets).catch(function (e) { say("panel-msg", apiError(e), true); });
       }
       box.appendChild(el("article", { class: "item" }, [
         el("div", { class: "row" }, [
@@ -659,14 +865,14 @@
     var box = $("tab-badges");
     var claims = res.claims || [], vets = res.vets || [];
     box.textContent = "";
-    $("count-badges").textContent = claims.length ? String(claims.length) : "";
+    waiting("badges", claims.length);
     box.appendChild(el("p", { class: "hint", text: "Sprawdź numer w publicznym rejestrze izby lekarsko-weterynaryjnej kraju z wniosku (imię i nazwisko, numer prawa wykonywania zawodu). Gdy się nie zgadza albo nie da się sprawdzić — odrzuć z uzasadnieniem." }));
     if (!claims.length) box.appendChild(el("p", { class: "empty", text: "Brak wniosków." }));
     claims.forEach(function (c) {
       var answer = el("input", { type: "text", placeholder: "Uzasadnienie (wymagane przy odrzuceniu)", "aria-label": "Uzasadnienie" });
       function decide(approve) {
-        if (!approve && !answer.value.trim()) { alert("Wpisz uzasadnienie odrzucenia."); return; }
-        api("vetclaims/decide", { id: c.id, approve: approve, answer: answer.value.trim() }).then(loadBadges).catch(function (e) { alert(apiError(e)); });
+        if (!approve && !answer.value.trim()) { say("panel-msg", "Wpisz uzasadnienie odrzucenia.", true); return; }
+        api("vetclaims/decide", { id: c.id, approve: approve, answer: answer.value.trim() }).then(loadBadges).catch(function (e) { say("panel-msg", apiError(e), true); });
       }
       box.appendChild(el("article", { class: "item" }, [
         head(c.author, [el("span", { class: "when", text: when(c.createdAt) })]),
@@ -685,7 +891,7 @@
         head(v, [el("button", { type: "button", class: "link", text: "Cofnij odznakę", onclick: function () {
           var reason = prompt("Powód cofnięcia odznaki (trafi do użytkownika):");
           if (!reason || !reason.trim()) return;
-          api("vetclaims/revoke", { uid: v.uid, reason: reason.trim() }).then(loadBadges).catch(function (e) { alert(apiError(e)); });
+          api("vetclaims/revoke", { uid: v.uid, reason: reason.trim() }).then(loadBadges).catch(function (e) { say("panel-msg", apiError(e), true); });
         } })])
       ]));
     });
@@ -823,11 +1029,14 @@
       .catch(function () { say("login-msg", "Wysłaliśmy link, jeśli to konto istnieje. Sprawdź skrzynkę (także spam)."); });
   });
 
-  $("logout").addEventListener("click", function () {
-    session = null;
-    save();
-    show("login");
+  ["logout", "denied-logout"].forEach(function (id) {
+    $(id).addEventListener("click", function () {
+      session = null;
+      save();
+      location.reload(); // po wylogowaniu na stronie nie zostają dane kont
+    });
   });
+  $("skip").addEventListener("click", function (ev) { ev.preventDefault(); $("tresc").focus(); });
 
   $("refresh").addEventListener("click", refresh);
   $("weekly-form").addEventListener("submit", function (ev) { ev.preventDefault(); saveWeekly(parseInt($("weekly-days").value, 10)); });
@@ -863,26 +1072,74 @@
     }).catch(function () { say("campaign-msg", "Zaznacz link i skopiuj go ręcznie.", true); });
   });
 
-  document.querySelectorAll(".tabs [role=tab]").forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      document.querySelectorAll(".tabs [role=tab]").forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-      ["queue", "appeals", "bans", "log", "vets", "badges", "reports", "history", "health", "analytics"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
+  var searchTimer = 0;
+  $("accounts-form").addEventListener("submit", function (ev) { ev.preventDefault(); clearTimeout(searchTimer); loadAccounts(false); });
+  $("accounts-query").addEventListener("input", function () { clearTimeout(searchTimer); searchTimer = setTimeout(function () { loadAccounts(false); }, 300); });
+  $("accounts-filter").addEventListener("change", function () { loadAccounts(false); });
+  $("accounts-more").addEventListener("click", function () { loadAccounts(true); });
+  $("account").addEventListener("click", function (ev) { if (ev.target === $("account")) $("account").close(); });
+
+  // ---------- nawigacja: adres #sekcja albo #sekcja/część, więc działa „wstecz” ----------
+
+  function menu(open) {
+    $("side").classList.toggle("open", open);
+    $("more").setAttribute("aria-expanded", String(open));
+  }
+
+  function route() {
+    var parts = location.hash.slice(1).split("/");
+    var views = Array.prototype.slice.call(document.querySelectorAll("[data-view]"));
+    var view = views.filter(function (v) { return v.dataset.view === parts[0]; })[0] || views[0];
+    var changed = view.hidden;
+    views.forEach(function (v) { v.hidden = v !== view; });
+    document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === view.dataset.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    var tabs = Array.prototype.slice.call(view.querySelectorAll("[data-sub]"));
+    var tab = tabs.filter(function (t) { return t.dataset.sub === parts[1]; })[0];
+    if (tab) {
+      tabs.forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); t.tabIndex = t === tab ? 0 : -1; });
+      view.querySelectorAll("[data-pane]").forEach(function (p) { p.hidden = p.dataset.pane !== tab.dataset.sub; });
+    }
+    menu(false);
+    if (changed) window.scrollTo(0, 0);
+  }
+  document.querySelectorAll("[data-sub]").forEach(function (t) {
+    t.tabIndex = t.getAttribute("aria-selected") === "true" ? 0 : -1;
+    t.addEventListener("click", function () { history.replaceState(null, "", "#" + t.closest("[data-view]").dataset.view + "/" + t.dataset.sub); route(); });
+    t.addEventListener("keydown", function (ev) {
+      if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+      var all = Array.prototype.slice.call(t.parentNode.children);
+      var next = all[(all.indexOf(t) + (ev.key === "ArrowRight" ? 1 : all.length - 1)) % all.length];
+      next.click(); next.focus();
     });
   });
+  $("more").addEventListener("click", function (ev) { ev.stopPropagation(); menu(!$("side").classList.contains("open")); });
+  document.addEventListener("click", function (ev) { if (!$("side").contains(ev.target)) menu(false); });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") menu(false); });
+  window.addEventListener("hashchange", route);
+  var hour = new Date().getHours();
+  document.querySelector("[data-view=start] h1").textContent = hour >= 18 || hour < 5 ? "Dobry wieczór" : "Dzień dobry";
+
+  // instalacja jako aplikacja (Chrome, Edge, Android); na iPhonie: Udostępnij → Do ekranu początkowego
+  var installer = null;
+  window.addEventListener("beforeinstallprompt", function (ev) { ev.preventDefault(); installer = ev; $("install").hidden = false; });
+  $("install").addEventListener("click", function () { if (installer) { installer.prompt(); installer = null; $("install").hidden = true; } });
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(function () { /* panel działa też bez tego */ });
 
   // niezapisane zmiany w formularzach: automatyczne odświeżenie nie może ich skasować
   document.querySelectorAll("#panel form").forEach(function (f) {
-    if (f.id !== "campaign-form") f.addEventListener("input", function () { f.dataset.dirty = "1"; });
+    if (f.id === "campaign-form" || f.id === "accounts-form") return; // nic tu nie zapisujemy
+    f.addEventListener("input", function (ev) { if (ev.target.id !== "content-lang" && ev.target.id !== "data-kind") f.dataset.dirty = "1"; });
   });
   $("refresh").addEventListener("click", function () { document.querySelectorAll("#panel form").forEach(function (f) { delete f.dataset.dirty; }); });
 
   // co 2 minuty odśwież (nowe zgłoszenia), gdy karta jest widoczna
   // (nie w trakcie pisania uzasadnienia — odświeżenie skasowałoby wpisany tekst)
   setInterval(function () {
-    var typing = Array.prototype.some.call(document.querySelectorAll("#panel .tab textarea"), function (t) { return t.value.trim() || t === document.activeElement; });
-    if (session && !$("panel").hidden && document.visibilityState === "visible" && !typing && !document.querySelector("#panel form[data-dirty]")) refresh();
+    var typing = Array.prototype.some.call(document.querySelectorAll("#panel .pane .item textarea, #panel .pane .item input"), function (t) { return t.value.trim() || t === document.activeElement; });
+    if (session && !$("panel").hidden && !$("account").open && document.visibilityState === "visible" && !typing && !document.querySelector("#panel form[data-dirty]")) refresh();
   }, 120000);
 
   load();
+  route();
   if (!finishEmailLink()) start();
 })();
