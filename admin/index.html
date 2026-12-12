@@ -73,9 +73,35 @@
         <label>Komunikat — po angielsku (pozostałe języki) <input type="text" id="config-en" maxlength="300"></label>
         <label>Minimalna wersja Android (versionCode, 0 = bez wymuszenia) <input type="number" id="config-min-android" min="0" step="1"></label>
         <label>Minimalna wersja iOS (numer buildu, 0 = bez wymuszenia) <input type="number" id="config-min-ios" min="0" step="1"></label>
+        <label>Darmowe zwierzaki (limit bez Plus, 1–50; działa od wersji 1.1) <input type="number" id="config-free-pets" min="1" max="50" step="1"></label>
         <label class="check"><input type="checkbox" id="config-video-tab"> Zakładka „Filmiki” (pionowe filmy) włączona</label>
         <label>Zakładka „Filmiki” od tylu postów z filmem (0 = od razu) <input type="number" id="config-video-threshold" min="0" step="1"></label>
         <p class="hint" id="config-video-now"></p>
+
+        <h3>Od wersji 1.1</h3>
+        <details><summary>Komunikat na ekranie Dziś w 12 językach</summary>
+          <p class="hint">Brak tekstu w danym języku = angielski. Starsze wersje pokazują dwa pola wyżej.</p>
+          <div id="config-messages"></div>
+          <label>Tylko kraje (kody po przecinku, np. PL, DE; puste = wszystkie) <input type="text" id="config-regions" maxlength="200" autocomplete="off"></label>
+          <label>System <select id="config-platform"><option value="">Android i iOS</option><option value="android">tylko Android</option><option value="ios">tylko iOS</option></select></label>
+        </details>
+        <details><summary>Baner promocji na ekranie Dziś</summary>
+          <div id="config-promo"></div>
+          <label>Dokąd prowadzi <select id="config-promo-target"><option value="">nigdzie (sam tekst)</option><option value="plus">Plus</option><option value="referral">Poleć znajomym</option><option value="community">Społeczność</option><option value="pets">Zwierzaki</option><option value="more">Więcej</option><option value="checklist">Checklisty</option></select></label>
+          <label>Pokazuj do (włącznie; puste = bez końca) <input type="date" id="config-promo-until"></label>
+        </details>
+        <details><summary>Dopisek do „Co nowego”</summary><div id="config-whatsnew"></div></details>
+        <details><summary>Funkcje i Plus</summary>
+          <p class="hint">Odznacz, żeby wyłączyć funkcję w aplikacji (awaryjnie, bez nowej wersji).</p>
+          <div id="config-flags"></div>
+          <p class="hint">Zaznacz, żeby udostępnić funkcję Plus wszystkim za darmo.</p>
+          <div id="config-free"></div>
+          <label>Prośba o ocenę: od ilu dni serii przeglądów (1–60) <input type="number" id="config-review" min="1" max="60" step="1"></label>
+        </details>
+        <details><summary>Prawo w krajach</summary>
+          <p class="hint">Jedna zasada w wierszu: <code>AU corn_snake banned</code>. Wartości: banned (zakaz), restricted (sprawdź przepisy), ok (usuń ostrzeżenie z aplikacji).</p>
+          <label>Zasady <textarea id="config-legal" rows="4" spellcheck="false"></textarea></label>
+        </details>
         <div class="actions">
           <button type="submit" class="primary">Zapisz ustawienia</button>
         </div>
@@ -87,9 +113,10 @@
         <p class="hint">Gdy weterynarz wskaże błąd w objawie alarmowym, alercie albo wskazówce żywieniowej: wpisz klucz z pliku audytu (np. <code>emergency_breathing_text</code>) i poprawiony tekst. Telefony pobiorą go bez nowej wersji aplikacji. Zachowaj miejsca na wartości (np. <code>%1$s</code>). Pusty tekst przywraca tekst z aplikacji.</p>
         <label>Język <select id="content-lang">
           <option value="pl">polski</option><option value="en">angielski</option><option value="de">niemiecki</option><option value="es">hiszpański</option>
-          <option value="fr">francuski</option><option value="it">włoski</option><option value="pt">portugalski</option>
+          <option value="fr">francuski</option><option value="it">włoski</option><option value="pt">portugalski</option><option value="nl">niderlandzki</option>
+          <option value="cs">czeski</option><option value="tr">turecki</option><option value="uk">ukraiński</option><option value="ja">japoński</option>
         </select></label>
-        <label>Klucz <input type="text" id="content-key" maxlength="80" pattern="(emergency_|alert_|diet_tip_)[a-z0-9_]+" placeholder="emergency_breathing_text" autocomplete="off"></label>
+        <label>Klucz <input type="text" id="content-key" maxlength="80" pattern="(emergency_|alert_|diet_tip_|stasis_)[a-z0-9_]+" placeholder="emergency_breathing_text" autocomplete="off"></label>
         <label>Poprawiony tekst <textarea id="content-text" maxlength="600" rows="3"></textarea></label>
         <div class="actions">
           <button type="submit" class="primary">Zapisz poprawkę</button>
@@ -97,6 +124,18 @@
         <p class="msg" id="content-msg" role="status"></p>
         <p class="hint" id="content-now">Wczytuję…</p>
         <ul class="content-list" id="content-list"></ul>
+      </form>
+
+      <form class="card weekly" id="data-form">
+        <h2>Normy, pokarmy i ukrywanie treści</h2>
+        <p class="hint">Działa we wszystkich językach od wersji 1.1. Pusta wartość przywraca to, co jest w aplikacji. Nazwy gatunków, pól i pokarmów są w pliku audytu (kolumna id).</p>
+        <label>Co zmieniasz <select id="data-kind"><option value="norm">norma gatunku</option><option value="food">ocena pokarmu</option><option value="hide">ukrycie treści</option></select></label>
+        <label>Klucz <input type="text" id="data-key" maxlength="90" autocomplete="off" placeholder="budgie.weight_g"></label>
+        <label>Wartość <input type="text" id="data-value" maxlength="20" autocomplete="off" placeholder="25-45"></label>
+        <p class="hint" id="data-help"></p>
+        <div class="actions"><button type="submit" class="primary">Zapisz</button></div>
+        <p class="msg" id="data-msg" role="status"></p>
+        <ul class="content-list" id="data-list"></ul>
       </form>
 
       <form class="card weekly campaign" id="campaign-form">
@@ -125,6 +164,8 @@
         <button type="button" role="tab" data-tab="log" aria-selected="false">Dziennik</button>
         <button type="button" role="tab" data-tab="vets" aria-selected="false">Weterynarze <span class="count" id="count-vets"></span></button>
         <button type="button" role="tab" data-tab="badges" aria-selected="false">Odznaki <span class="count" id="count-badges"></span></button>
+        <button type="button" role="tab" data-tab="reports" aria-selected="false">Błędy w treści <span class="count" id="count-reports"></span></button>
+        <button type="button" role="tab" data-tab="history" aria-selected="false">Historia zmian</button>
         <button type="button" role="tab" data-tab="health" aria-selected="false">Awarie i statystyki</button>
         <button type="button" role="tab" data-tab="analytics" aria-selected="false">Analityka</button>
         <button type="button" class="link refresh" id="refresh">Odśwież</button>
@@ -137,6 +178,8 @@
       <div id="tab-log" class="tab" hidden></div>
       <div id="tab-vets" class="tab" hidden></div>
       <div id="tab-badges" class="tab" hidden></div>
+      <div id="tab-reports" class="tab" hidden></div>
+      <div id="tab-history" class="tab" hidden></div>
       <div id="tab-health" class="tab" hidden></div>
       <div id="tab-analytics" class="tab" hidden></div>
     </section>

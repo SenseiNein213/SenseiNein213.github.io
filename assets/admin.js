@@ -113,7 +113,8 @@
   }
 
   function apiError(e) {
-    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków)." };
+    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków).", message_too_long: "Komunikat może mieć najwyżej 300 znaków.",
+      bad_data: "Niepoprawny klucz albo wartość.", bad_region: "Kod kraju to dwie wielkie litery, np. PL.", bad_free_pets: "Limit zwierzaków: od 1 do 50.", bad_review_streak: "Prośba o ocenę: od 1 do 60 dni.", bad_legal: "Niepoprawna zasada prawa.", cannot_revert: "Tej zmiany nie da się cofnąć." };
     return map[e.message] || ("Błąd: " + e.message);
   }
 
@@ -147,6 +148,8 @@
       loadAnalytics();
       loadVets();
       loadBadges();
+      loadReports();
+      loadHistory();
     }).catch(function (e) {
       if (e.status === 403) { show("denied"); $("denied-uid").textContent = session.uid || ""; return; }
       if (e.message === "SESSION_EXPIRED" || e.status === 401) { session = null; save(); show("login"); say("login-msg", "Sesja wygasła — zaloguj się ponownie.", true); return; }
@@ -180,15 +183,71 @@
   // ---------- ustawienia aplikacji (zdalna konfiguracja, etap 5) ----------
 
   var configFlags = {};
+  /** Cała wczytana konfiguracja — zapis zmienia tylko pola z formularza, reszta zostaje. */
+  var configLoaded = null;
+
+  var LANGS = [["pl", "polski"], ["en", "angielski"], ["de", "niemiecki"], ["es", "hiszpański"], ["fr", "francuski"], ["it", "włoski"],
+    ["pt", "portugalski"], ["nl", "niderlandzki"], ["cs", "czeski"], ["tr", "turecki"], ["uk", "ukraiński"], ["ja", "japoński"]];
+  var FLAGS = [["review_prompt", "Prośba o ocenę w sklepie"], ["family_tree", "Drzewo rodzinne"], ["food_amount", "Ilość jedzenia i wykres"],
+    ["emergency_guide", "Tryb alarmowy z pytaniami"], ["month_recap", "Podsumowanie miesiąca"], ["seasonal_tips", "Porady sezonowe"], ["content_report", "„Zgłoś błąd w treści”"]];
+  var FREE = [["more_photos", "Zdjęcia bez limitu"], ["export", "Eksport danych"], ["pdf_pro", "Raport PDF Pro"], ["year_report", "Raport roczny"], ["supplies", "Zapasy"],
+    ["recurring", "Stałe wydatki"], ["insights", "Wnioski"], ["feeding_plan", "Plan karmienia"], ["syringe", "Karmienie strzykawką"], ["litters", "Mioty"],
+    ["pedigree", "Rodowód"], ["family_tree", "Drzewo rodzinne"], ["food_chart", "Wykres jedzenia"], ["homes", "Domy"], ["voice", "Notatki głosowe"], ["film", "Film ze zdjęć"], ["sync", "Synchronizacja"]];
+
+  function langInputs(id) {
+    LANGS.forEach(function (l) {
+      $(id).appendChild(el("label", { text: l[1] + " " }, [el("input", { type: "text", maxlength: "300", "data-lang": l[0] })]));
+    });
+  }
+  function setLangs(id, map) { $(id).querySelectorAll("input").forEach(function (i) { i.value = (map || {})[i.dataset.lang] || ""; }); }
+  function getLangs(id) {
+    var out = {};
+    $(id).querySelectorAll("input").forEach(function (i) { if (i.value.trim()) out[i.dataset.lang] = i.value.trim(); });
+    return out;
+  }
+  function checks(id, list) {
+    list.forEach(function (f) { $(id).appendChild(el("label", { class: "check" }, [el("input", { type: "checkbox", "data-name": f[0] }), " " + f[1]])); });
+  }
+  function legalText(map) {
+    return Object.keys(map || {}).sort().map(function (c) { return Object.keys(map[c]).sort().map(function (s) { return c + " " + s + " " + map[c][s]; }).join("\n"); }).join("\n");
+  }
+  /** Wiersze „AU corn_snake banned” → obiekt; zły wiersz = wyjątek z jego treścią. */
+  function parseLegal(text) {
+    var out = {};
+    text.split("\n").forEach(function (line) {
+      var l = line.trim();
+      if (!l) return;
+      var m = /^([A-Z]{2})\s+([a-z_]+)\s+(banned|restricted|ok)$/.exec(l);
+      if (!m) throw new Error(l);
+      (out[m[1]] = out[m[1]] || {})[m[2]] = m[3];
+    });
+    return out;
+  }
+  ["config-messages", "config-promo", "config-whatsnew"].forEach(langInputs);
+  checks("config-flags", FLAGS);
+  checks("config-free", FREE);
 
   function loadConfig() {
     api("config").then(function (c) {
       configFlags = c.flags || {};
+      configLoaded = c;
+      setLangs("config-messages", c.messages);
+      setLangs("config-promo", c.promo);
+      setLangs("config-whatsnew", c.whatsNew);
+      $("config-regions").value = (c.messageRegions || []).join(", ");
+      $("config-platform").value = c.messagePlatform || "";
+      $("config-promo-target").value = c.promoTarget || "";
+      $("config-promo-until").value = c.promoUntil || "";
+      $("config-review").value = c.reviewStreak || 7;
+      $("config-legal").value = legalText(c.legal);
+      $("config-flags").querySelectorAll("input").forEach(function (i) { i.checked = configFlags[i.dataset.name] !== false; });
+      $("config-free").querySelectorAll("input").forEach(function (i) { i.checked = (c.freeFeatures || []).indexOf(i.dataset.name) >= 0; });
       $("config-paused").checked = !!c.communityPaused;
       $("config-pl").value = c.messagePl || "";
       $("config-en").value = c.messageEn || "";
       $("config-min-android").value = c.minAndroid || 0;
       $("config-min-ios").value = c.minIos || 0;
+      $("config-free-pets").value = c.freePets || 3;
       $("config-video-tab").checked = configFlags.video_tab !== false;
       $("config-video-threshold").value = c.videoTabThreshold == null ? 20 : c.videoTabThreshold;
       var vt = c.videoTabThreshold == null ? 20 : c.videoTabThreshold;
@@ -199,21 +258,35 @@
   }
 
   function saveConfig() {
-    var body = {
+    // bez wczytanych ustawień zapis skasowałby pola, których formularz nie zna
+    if (!configLoaded) { say("config-msg", "Ustawienia jeszcze się nie wczytały. Odśwież panel i spróbuj ponownie.", true); return; }
+    var legal;
+    try { legal = parseLegal($("config-legal").value); } catch (e) { say("config-msg", "Nie rozumiem zasady prawa: „" + e.message + "”.", true); return; }
+    var regions = $("config-regions").value.toUpperCase().split(/[\s,;]+/).filter(Boolean);
+    var free = (configLoaded.freeFeatures || []).filter(function (f) { return !FREE.some(function (x) { return x[0] === f; }); });
+    $("config-free").querySelectorAll("input").forEach(function (i) { if (i.checked) free.push(i.dataset.name); });
+    $("config-flags").querySelectorAll("input").forEach(function (i) { if (i.checked) delete configFlags[i.dataset.name]; else configFlags[i.dataset.name] = false; });
+    var body = Object.assign({}, configLoaded, {
+      messages: getLangs("config-messages"), promo: getLangs("config-promo"), whatsNew: getLangs("config-whatsnew"),
+      messageRegions: regions, messagePlatform: $("config-platform").value,
+      promoTarget: $("config-promo-target").value, promoUntil: $("config-promo-until").value,
+      reviewStreak: parseInt($("config-review").value, 10) || 7, freeFeatures: free, legal: legal,
       communityPaused: $("config-paused").checked,
       messagePl: $("config-pl").value.trim(),
       messageEn: $("config-en").value.trim(),
       minAndroid: parseInt($("config-min-android").value, 10) || 0,
       minIos: parseInt($("config-min-ios").value, 10) || 0,
       videoTabThreshold: Math.max(0, parseInt($("config-video-threshold").value, 10) || 0),
+      freePets: parseInt($("config-free-pets").value, 10) || 3,
       flags: configFlags
-    };
+    });
     configFlags.video_tab = $("config-video-tab").checked;
     if (body.communityPaused && !confirm("Wstrzymać społeczność? Nikt (poza moderatorami) nie doda posta, komentarza ani reakcji.")) return;
     say("config-msg", "Zapisuję…");
     api("config/save", body).then(function () {
       say("config-msg", "Zapisane. Aplikacje pobiorą zmianę w ciągu kilku minut (przy otwarciu).");
       loadConfig();
+      loadHistory();
     }).catch(function (e) { say("config-msg", apiError(e), true); });
   }
 
@@ -222,6 +295,7 @@
   function loadContent() {
     var lang = $("content-lang").value;
     api("content", { lang: lang }).then(function (p) {
+      renderData(p);
       var keys = Object.keys(p.texts || {}).sort();
       $("content-now").textContent = keys.length ? ("Wersja " + p.version + ", poprawki w tym języku: " + keys.length + ".") : "Brak poprawek w tym języku — telefony pokazują teksty z aplikacji.";
       var list = $("content-list");
@@ -253,6 +327,99 @@
       if (text) { $("content-key").value = ""; $("content-text").value = ""; }
       loadContent();
     }).catch(function (e) { say("content-msg", apiError(e), true); });
+  }
+
+  // ---------- normy, pokarmy, ukrywanie (1.1) ----------
+
+  var DATA_HELP = {
+    norm: ["budgie.weight_g", "25-45", "Klucz: gatunek.pole. Zakres „25-45” albo jedna liczba. Aplikacja odrzuci wartość ponad 3 razy inną niż wbudowana."],
+    food: ["rabbit.peas", "avoid", "Klucz: dieta.pokarm. Wartości: ok (można), sometimes (czasem), avoid (nie), toxic (trujące)."],
+    hide: ["fact_canary_2", "1", "Klucz: fact_… albo food:dieta.pokarm. Wartość 1 = ukryj."]
+  };
+
+  function dataHelp() {
+    var h = DATA_HELP[$("data-kind").value];
+    $("data-key").placeholder = h[0]; $("data-value").placeholder = h[1]; $("data-help").textContent = h[2];
+  }
+
+  function renderData(p) {
+    var list = $("data-list");
+    list.textContent = "";
+    var rows = [];
+    Object.keys(p.norms || {}).forEach(function (k) { rows.push(["norm:" + k, p.norms[k].join("-")]); });
+    Object.keys(p.foods || {}).forEach(function (k) { rows.push(["food:" + k, p.foods[k]]); });
+    (p.hidden || []).forEach(function (k) { rows.push(["hide:" + k, "1"]); });
+    if (!rows.length) list.appendChild(el("li", { text: "Brak zmian — telefony używają wartości z aplikacji." }));
+    rows.forEach(function (r) {
+      list.appendChild(el("li", {}, [el("code", { text: r[0] }), " = " + r[1] + " ",
+        el("button", { type: "button", class: "link", text: "Usuń", onclick: function () {
+          if (confirm("Usunąć zmianę " + r[0] + "? Telefony wrócą do wartości z aplikacji.")) saveData(r[0], "");
+        } })]));
+    });
+  }
+
+  function saveData(key, value) {
+    say("data-msg", "Zapisuję…");
+    api("content/data", { key: key, value: value }).then(function () {
+      say("data-msg", value ? "Zapisane. Telefony pobiorą zmianę przy następnym otwarciu aplikacji." : "Przywrócone.");
+      loadContent(); loadHistory();
+    }).catch(function (e) { say("data-msg", apiError(e), true); });
+  }
+
+  // ---------- zgłoszenia błędów w treści (1.1) ----------
+
+  function loadReports() {
+    api("reports").then(renderReports)
+      .catch(function () { $("tab-reports").textContent = "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)."; });
+  }
+
+  function renderReports(d) {
+    var box = $("tab-reports");
+    box.textContent = "";
+    $("count-reports").textContent = d.open ? String(d.open) : "";
+    if (!(d.items || []).length) { box.appendChild(el("p", { class: "empty", text: "Nikt jeszcze nie zgłosił błędu." })); return; }
+    d.items.forEach(function (r) {
+      box.appendChild(el("article", { class: "item" }, [
+        el("div", { class: "row" }, [el("code", { text: r.key }), el("span", { class: "when", text: r.lang + " · " + r.platform + " " + r.version + " · " + when(r.at) })]),
+        el("p", { class: "content", text: r.text }),
+        el("button", { type: "button", class: "link", text: r.done ? "Otwórz ponownie" : "Załatwione", onclick: function () {
+          api("reports/done", { id: r.id, done: !r.done }).then(renderReports).catch(function (e) { say("panel-msg", apiError(e), true); });
+        } })
+      ]));
+    });
+  }
+
+  // ---------- historia zmian (1.1) ----------
+
+  function loadHistory() {
+    api("history").then(renderHistory)
+      .catch(function () { $("tab-history").textContent = "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)."; });
+  }
+
+  /** Przy ustawieniach pokazujemy tylko pola, które się zmieniły. */
+  function historyText(h) {
+    if (h.kind !== "config") return (h.before || "(z aplikacji)") + "  →  " + (h.after || "(z aplikacji)");
+    var a = JSON.parse(h.before), b = JSON.parse(h.after);
+    return Object.keys(b).filter(function (k) { return JSON.stringify(a[k]) !== JSON.stringify(b[k]); })
+      .map(function (k) { return k + ": " + JSON.stringify(a[k]) + " → " + JSON.stringify(b[k]); }).join("\n") || "bez różnic";
+  }
+
+  function renderHistory(d) {
+    var box = $("tab-history");
+    box.textContent = "";
+    if (!(d.items || []).length) { box.appendChild(el("p", { class: "empty", text: "Brak zmian od wdrożenia historii." })); return; }
+    d.items.forEach(function (h) {
+      var name = h.kind === "config" ? "Ustawienia aplikacji" : h.kind === "text" ? "Tekst " + h.key + " (" + h.lang + ")" : h.key;
+      box.appendChild(el("article", { class: "item" }, [
+        el("div", { class: "row" }, [el("b", { text: name }), el("span", { class: "when", text: when(h.at) + " · " + h.admin.slice(0, 8) })]),
+        el("pre", { class: "stack", text: historyText(h) }),
+        el("button", { type: "button", class: "link", text: "Przywróć stan sprzed tej zmiany", onclick: function () {
+          if (!confirm("Przywrócić poprzednią wartość: " + name + "?")) return;
+          api("history/revert", { id: h.id }).then(function (res) { renderHistory(res); loadConfig(); loadContent(); say("panel-msg", "Przywrócone."); })
+            .catch(function (e) { say("panel-msg", apiError(e), true); });
+        } })
+      ]));
+    });
   }
 
   // ---------- linki kampanii ----------
@@ -585,11 +752,11 @@
     box.appendChild(el("h3", { text: "Urządzenia z 30 dni (" + (d.devices || []).length + ")" }));
     if ((d.devices || []).length) box.appendChild(statTable(["Urządzenie", "System", "Wersja / model", "Język", "Pierwszy raz", "Ostatnio", "Dni", "Starty"],
       d.devices.map(function (x) {
-        return [x.id, x.platform === "ios" ? "iPhone / iPad" : "Android", x.platform === "ios" ? (x.version ? "build " + x.version : "—") : ((x.model || "—") + (x.os ? " · " + x.os : "")),
+        return [x.id, x.platform === "ios" ? "iPhone / iPad" : "Android", x.platform === "ios" ? (x.version ? "build " + x.version : "—") : ((x.version ? x.version + " · " : "") + (x.model || "—") + (x.os ? " · " + x.os : "")),
           x.lang || "—", x.firstDay, x.lastDay, x.days, x.starts];
       })));
     box.appendChild(el("p", { class: "empty", text: "Start = pobranie konfiguracji przy otwarciu aplikacji (najwyżej raz na 5–15 minut). Urządzenie rozpoznajemy po skrócie adresu IP i opisu telefonu; samego adresu nie zapisujemy. " +
-      "Liczby są przybliżone: zmiana sieci (Wi-Fi / komórkowa) daje nowy wiersz, a dwa takie same telefony w jednej sieci — jeden. iPhone nie podaje modelu, Android nie podaje wersji aplikacji. Dokładne instalacje pokazują sklepy." }));
+      "Liczby są przybliżone: zmiana sieci (Wi-Fi / komórkowa) daje nowy wiersz, a dwa takie same telefony w jednej sieci — jeden. iPhone nie podaje modelu, a Android podaje wersję aplikacji dopiero od 1.1. Dokładne instalacje pokazują sklepy." }));
   }
 
   // ---------- zdarzenia ----------
@@ -663,9 +830,17 @@
     ev.preventDefault();
     var key = $("content-key").value.trim();
     var text = $("content-text").value.trim();
-    if (!/^(emergency_|alert_|diet_tip_)[a-z0-9_]+$/.test(key)) { say("content-msg", "Klucz musi zaczynać się od emergency_, alert_ albo diet_tip_.", true); return; }
+    if (!/^(emergency_|alert_|diet_tip_|stasis_)[a-z0-9_]+$/.test(key)) { say("content-msg", "Klucz musi zaczynać się od emergency_, alert_, diet_tip_ albo stasis_.", true); return; }
     if (!text) { say("content-msg", "Wpisz tekst (żeby usunąć poprawkę, użyj „Usuń” na liście).", true); return; }
     saveContent(key, text);
+  });
+  $("data-kind").addEventListener("change", dataHelp);
+  dataHelp();
+  $("data-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var key = $("data-key").value.trim(), value = $("data-value").value.trim();
+    if (!key || !value) { say("data-msg", "Wpisz klucz i wartość.", true); return; }
+    saveData($("data-kind").value + ":" + key, value);
   });
   $("campaign-name").addEventListener("input", campaignLink);
   $("campaign-target").addEventListener("change", campaignLink);
@@ -681,15 +856,23 @@
   document.querySelectorAll(".tabs [role=tab]").forEach(function (tab) {
     tab.addEventListener("click", function () {
       document.querySelectorAll(".tabs [role=tab]").forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-      ["queue", "appeals", "bans", "log", "vets", "badges", "health", "analytics"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
+      ["queue", "appeals", "bans", "log", "vets", "badges", "reports", "history", "health", "analytics"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
     });
   });
+
+  // niezapisane zmiany w formularzach: automatyczne odświeżenie nie może ich skasować
+  var formDirty = false;
+  document.querySelectorAll("#panel form").forEach(function (f) {
+    f.addEventListener("input", function () { formDirty = true; });
+    f.addEventListener("submit", function () { formDirty = false; });
+  });
+  $("refresh").addEventListener("click", function () { formDirty = false; });
 
   // co 2 minuty odśwież (nowe zgłoszenia), gdy karta jest widoczna
   // (nie w trakcie pisania uzasadnienia — odświeżenie skasowałoby wpisany tekst)
   setInterval(function () {
-    var typing = Array.prototype.some.call(document.querySelectorAll("#panel textarea"), function (t) { return t.value.trim() || t === document.activeElement; });
-    if (session && !$("panel").hidden && document.visibilityState === "visible" && !typing) refresh();
+    var typing = Array.prototype.some.call(document.querySelectorAll("#panel .tab textarea"), function (t) { return t.value.trim() || t === document.activeElement; });
+    if (session && !$("panel").hidden && document.visibilityState === "visible" && !typing && !formDirty) refresh();
   }, 120000);
 
   load();

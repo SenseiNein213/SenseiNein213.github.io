@@ -93,3 +93,8 @@ label.check input { width: auto; margin-top: 4px; }
 .stat th, .stat td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .stat th { color: var(--muted); font-weight: 600; }
 .stat tr:last-child td { border-bottom: 0; }
+
+/* Ustawienia od 1.1: zwijane grupy */
+.weekly details { border-top: 1px solid var(--line); padding: 10px 0; }
+.weekly summary { cursor: pointer; font-weight: 600; }
+.weekly h3 { margin: 18px 0 4px; font-size: 17px; }
