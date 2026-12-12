@@ -144,6 +144,7 @@
       loadContent();
       loadActions();
       loadHealth();
+      loadAnalytics();
       loadVets();
       loadBadges();
     }).catch(function (e) {
@@ -550,6 +551,47 @@
     });
   }
 
+  // ---------- analityka: starty aplikacji i urządzenia (2026-12-12) ----------
+
+  function loadAnalytics() {
+    api("starts").then(renderAnalytics)
+      .catch(function () { var box = $("tab-analytics"); box.textContent = ""; box.appendChild(el("p", { class: "empty", text: "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)." })); });
+  }
+
+  function statTable(headers, rows) {
+    return el("div", { class: "stat-wrap" }, [el("table", { class: "stat" }, [
+      el("thead", {}, [el("tr", {}, headers.map(function (h) { return el("th", { text: h }); }))]),
+      el("tbody", {}, rows.map(function (r) { return el("tr", {}, r.map(function (c) { return el("td", { text: String(c) }); })); }))
+    ])]);
+  }
+
+  function mapText(m) { var k = Object.keys(m || {}); return k.length ? k.map(function (x) { return x + " " + m[x]; }).join(" · ") : "0"; }
+
+  function renderAnalytics(d) {
+    var box = $("tab-analytics");
+    box.textContent = "";
+    var today = (d.days || [])[0] || { starts: 0, devices: 0, newDevices: 0, ios: 0, android: 0 };
+    var c = d.consents || {};
+    box.appendChild(el("article", { class: "item" }, [
+      el("b", { text: "Urządzenia" }),
+      el("p", { class: "content", text: "Ostatni dzień: " + today.starts + " startów · " + today.devices + " urządzeń (" + today.ios + " iPhone / iPad, " + today.android + " Android) · nowych " + today.newDevices }),
+      el("p", { class: "content", text: "Unikalne urządzenia: 7 dni " + d.devices7 + " · 30 dni " + d.devices30 }),
+      el("p", { class: "content", text: "Zgody i konta: statystyki za zgodą (30 dni) — " + mapText(c.usage) + " · powiadomienia (zalogowani) — " + mapText(c.push) + " · profile w społeczności — " + (c.profiles || 0) })
+    ]));
+    box.appendChild(el("h3", { text: "Dzień po dniu (14 dni)" }));
+    if (!(d.days || []).length) { box.appendChild(el("p", { class: "empty", text: "Brak danych — liczenie zaczyna się od wdrożenia tej funkcji." })); }
+    else box.appendChild(statTable(["Dzień", "Starty", "Urządzenia", "Nowe", "iPhone / iPad", "Android"],
+      d.days.map(function (x) { return [x.day, x.starts, x.devices, x.newDevices, x.ios, x.android]; })));
+    box.appendChild(el("h3", { text: "Urządzenia z 30 dni (" + (d.devices || []).length + ")" }));
+    if ((d.devices || []).length) box.appendChild(statTable(["Urządzenie", "System", "Wersja / model", "Język", "Pierwszy raz", "Ostatnio", "Dni", "Starty"],
+      d.devices.map(function (x) {
+        return [x.id, x.platform === "ios" ? "iPhone / iPad" : "Android", x.platform === "ios" ? (x.version ? "build " + x.version : "—") : ((x.model || "—") + (x.os ? " · " + x.os : "")),
+          x.lang || "—", x.firstDay, x.lastDay, x.days, x.starts];
+      })));
+    box.appendChild(el("p", { class: "empty", text: "Start = pobranie konfiguracji przy otwarciu aplikacji (najwyżej raz na 5–15 minut). Urządzenie rozpoznajemy po skrócie adresu IP i opisu telefonu; samego adresu nie zapisujemy. " +
+      "Liczby są przybliżone: zmiana sieci (Wi-Fi / komórkowa) daje nowy wiersz, a dwa takie same telefony w jednej sieci — jeden. iPhone nie podaje modelu, Android nie podaje wersji aplikacji. Dokładne instalacje pokazują sklepy." }));
+  }
+
   // ---------- zdarzenia ----------
 
   $("login-form").addEventListener("submit", function (ev) {
@@ -639,7 +681,7 @@
   document.querySelectorAll(".tabs [role=tab]").forEach(function (tab) {
     tab.addEventListener("click", function () {
       document.querySelectorAll(".tabs [role=tab]").forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-      ["queue", "appeals", "bans", "log", "vets", "badges", "health"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
+      ["queue", "appeals", "bans", "log", "vets", "badges", "health", "analytics"].forEach(function (name) { $("tab-" + name).hidden = name !== tab.dataset.tab; });
     });
   });
 
