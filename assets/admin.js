@@ -113,7 +113,7 @@
   }
 
   function apiError(e) {
-    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków).", message_too_long: "Komunikat może mieć najwyżej 300 znaków.",
+    var map = { reason_required: "Wpisz uzasadnienie — autor je zobaczy.", not_found: "Ta treść już nie istnieje.", not_admin: "To konto nie jest moderatorem.", bad_key: "Ten klucz nie jest treścią zdrowotną.", bad_lang: "Nieznany język.", stale_config: "Ktoś zmienił ustawienia w międzyczasie. Kliknij „Odśwież” i wprowadź zmianę jeszcze raz.", bad_percent: "Znak % obok miejsca na wartość (np. %1$s) psuje tekst. Napisz „procent”.", text_too_long: "Tekst jest za długi (najwyżej 600 znaków).", message_too_long: "Komunikat może mieć najwyżej 300 znaków.",
       bad_data: "Niepoprawny klucz albo wartość.", bad_region: "Kod kraju to dwie wielkie litery, np. PL.", bad_free_pets: "Limit zwierzaków: od 1 do 50.", bad_review_streak: "Prośba o ocenę: od 1 do 60 dni.", bad_legal: "Niepoprawna zasada prawa.", cannot_revert: "Tej zmiany nie da się cofnąć." };
     return map[e.message] || ("Błąd: " + e.message);
   }
@@ -192,7 +192,7 @@
     ["emergency_guide", "Tryb alarmowy z pytaniami"], ["month_recap", "Podsumowanie miesiąca"], ["seasonal_tips", "Porady sezonowe"], ["content_report", "„Zgłoś błąd w treści”"]];
   var FREE = [["more_photos", "Zdjęcia bez limitu"], ["export", "Eksport danych"], ["pdf_pro", "Raport PDF Pro"], ["year_report", "Raport roczny"], ["supplies", "Zapasy"],
     ["recurring", "Stałe wydatki"], ["insights", "Wnioski"], ["feeding_plan", "Plan karmienia"], ["syringe", "Karmienie strzykawką"], ["litters", "Mioty"],
-    ["pedigree", "Rodowód"], ["family_tree", "Drzewo rodzinne"], ["food_chart", "Wykres jedzenia"], ["homes", "Domy"], ["voice", "Notatki głosowe"], ["film", "Film ze zdjęć"], ["sync", "Synchronizacja"]];
+    ["pedigree", "Rodowód"], ["family_tree", "Drzewo rodzinne"], ["food_chart", "Wykres jedzenia"], ["homes", "Domy"], ["voice", "Notatki głosowe"], ["film", "Film ze zdjęć"]];
 
   function langInputs(id) {
     LANGS.forEach(function (l) {
@@ -257,6 +257,9 @@
     }).catch(function () { $("config-now").textContent = "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)."; });
   }
 
+  /** Zapisane: automatyczne odświeżanie znów może wczytać ten formularz. */
+  function clean(id) { delete $(id).dataset.dirty; }
+
   function saveConfig() {
     // bez wczytanych ustawień zapis skasowałby pola, których formularz nie zna
     if (!configLoaded) { say("config-msg", "Ustawienia jeszcze się nie wczytały. Odśwież panel i spróbuj ponownie.", true); return; }
@@ -282,9 +285,13 @@
     });
     configFlags.video_tab = $("config-video-tab").checked;
     if (body.communityPaused && !confirm("Wstrzymać społeczność? Nikt (poza moderatorami) nie doda posta, komentarza ani reakcji.")) return;
+    var raised = [["Android", "minAndroid"], ["iOS", "minIos"]].filter(function (m) { return body[m[1]] > (configLoaded[m[1]] || 0); });
+    if (raised.length && !confirm("UWAGA: minimalna wersja rośnie (" + raised.map(function (m) { return m[0] + ": " + (configLoaded[m[1]] || 0) + " → " + body[m[1]]; }).join(", ") +
+      "). To numer buildu, nie „1.1”. Każdy z niższym numerem zobaczy tylko „Zaktualizuj aplikację”. Zapisać?")) return;
     say("config-msg", "Zapisuję…");
     api("config/save", body).then(function () {
       say("config-msg", "Zapisane. Aplikacje pobiorą zmianę w ciągu kilku minut (przy otwarciu).");
+      clean("config-form");
       loadConfig();
       loadHistory();
     }).catch(function (e) { say("config-msg", apiError(e), true); });
@@ -324,7 +331,7 @@
     say("content-msg", "Zapisuję…");
     api("content/save", { lang: $("content-lang").value, key: key, text: text }).then(function () {
       say("content-msg", text ? "Zapisane. Telefony pobiorą poprawkę przy następnym otwarciu aplikacji." : "Usunięte.");
-      if (text) { $("content-key").value = ""; $("content-text").value = ""; }
+      if (text) { $("content-key").value = ""; $("content-text").value = ""; clean("content-form"); }
       loadContent();
     }).catch(function (e) { say("content-msg", apiError(e), true); });
   }
@@ -332,8 +339,8 @@
   // ---------- normy, pokarmy, ukrywanie (1.1) ----------
 
   var DATA_HELP = {
-    norm: ["budgie.weight_g", "25-45", "Klucz: gatunek.pole. Zakres „25-45” albo jedna liczba. Aplikacja odrzuci wartość ponad 3 razy inną niż wbudowana."],
-    food: ["rabbit.peas", "avoid", "Klucz: dieta.pokarm. Wartości: ok (można), sometimes (czasem), avoid (nie), toxic (trujące)."],
+    norm: ["budgie.weight_g", "25-45", "Klucz: gatunek.pole. Zakres „25-45” albo jedna liczba. Temperatury w °C. Aplikacja odrzuci wartość ponad 3 razy inną niż wbudowana, a temperaturę różną o więcej niż 5 °C."],
+    food: ["rabbit.peas", "avoid", "Klucz: dieta.pokarm. Wartości: ok (można), sometimes (czasem), avoid (nie), toxic (trujące). Pokarmu trującego w aplikacji nie da się tu złagodzić."],
     hide: ["fact_canary_2", "1", "Klucz: fact_… albo food:dieta.pokarm. Wartość 1 = ukryj."]
   };
 
@@ -362,6 +369,7 @@
     say("data-msg", "Zapisuję…");
     api("content/data", { key: key, value: value }).then(function () {
       say("data-msg", value ? "Zapisane. Telefony pobiorą zmianę przy następnym otwarciu aplikacji." : "Przywrócone.");
+      clean("data-form");
       loadContent(); loadHistory();
     }).catch(function (e) { say("data-msg", apiError(e), true); });
   }
@@ -840,7 +848,9 @@
     ev.preventDefault();
     var key = $("data-key").value.trim(), value = $("data-value").value.trim();
     if (!key || !value) { say("data-msg", "Wpisz klucz i wartość.", true); return; }
-    saveData($("data-kind").value + ":" + key, value);
+    var full = $("data-kind").value + ":" + key;
+    if (!confirm("Zmienić we wszystkich telefonach i językach:\n" + full + " = " + value + "?")) return;
+    saveData(full, value);
   });
   $("campaign-name").addEventListener("input", campaignLink);
   $("campaign-target").addEventListener("change", campaignLink);
@@ -861,18 +871,16 @@
   });
 
   // niezapisane zmiany w formularzach: automatyczne odświeżenie nie może ich skasować
-  var formDirty = false;
   document.querySelectorAll("#panel form").forEach(function (f) {
-    f.addEventListener("input", function () { formDirty = true; });
-    f.addEventListener("submit", function () { formDirty = false; });
+    if (f.id !== "campaign-form") f.addEventListener("input", function () { f.dataset.dirty = "1"; });
   });
-  $("refresh").addEventListener("click", function () { formDirty = false; });
+  $("refresh").addEventListener("click", function () { document.querySelectorAll("#panel form").forEach(function (f) { delete f.dataset.dirty; }); });
 
   // co 2 minuty odśwież (nowe zgłoszenia), gdy karta jest widoczna
   // (nie w trakcie pisania uzasadnienia — odświeżenie skasowałoby wpisany tekst)
   setInterval(function () {
     var typing = Array.prototype.some.call(document.querySelectorAll("#panel .tab textarea"), function (t) { return t.value.trim() || t === document.activeElement; });
-    if (session && !$("panel").hidden && document.visibilityState === "visible" && !typing && !formDirty) refresh();
+    if (session && !$("panel").hidden && document.visibilityState === "visible" && !typing && !document.querySelector("#panel form[data-dirty]")) refresh();
   }, 120000);
 
   load();
