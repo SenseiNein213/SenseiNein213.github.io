@@ -14,6 +14,7 @@ var APPS = [
     platforms: ["iPhone", "Android (beta)"],
     appStore: "https://apps.apple.com/app/id6842184305",
     googlePlay: "",
+    shot: { pl: "tinypaws/telefon-pl-3.webp", en: "tinypaws/telefon-en-3.webp" }, // telefon na karcie aplikacji
     pl: {
       name: "Małe Łapki",
       subtitle: "Dziennik zdrowia małych zwierząt",
@@ -30,13 +31,13 @@ var APPS = [
 var TEXT = {
   pl: {
     soon: "Wkrótce", live: "Dostępna",
-    more: "Poznaj aplikację", help: "Pomoc", privacy: "Prywatność",
+    more: "Poznaj aplikację", store: "Pobierz z App Store", help: "Pomoc", privacy: "Prywatność",
     helpAnchor: "#pomoc", privacyPath: "polityka-prywatnosci/",
     future: "Miejsce na kolejną aplikację"
   },
   en: {
     soon: "Coming soon", live: "Available",
-    more: "About the app", help: "Help", privacy: "Privacy",
+    more: "About the app", store: "Download on the App Store", help: "Help", privacy: "Privacy",
     helpAnchor: "#help", privacyPath: "privacy/",
     future: "Room for the next app"
   }
@@ -77,28 +78,35 @@ var TEXT = {
   if (list) {
     APPS.forEach(function (app) {
       var x = app[lang];
-      var li = el("li", { "class": "app-row" });
-      li.appendChild(el("img", { "class": "icon", src: assets + app.icon, alt: "", width: "96", height: "96" }));
-
-      var body = el("div", {});
-      var name = el("div", { "class": "name" });
+      var li = el("li", { "class": "app-card" });
+      var about = el("div", { "class": "app-info" });
+      var head = el("div", { "class": "head" });
+      head.appendChild(el("img", { "class": "icon", src: assets + app.icon, alt: "", width: "84", height: "84" }));
+      var names = el("div", {});
       var h3 = el("h3", {});
       h3.appendChild(el("a", { href: app.slug + "/" }, x.name));
-      name.appendChild(h3);
-      name.appendChild(el("span", { "class": "subtitle" }, x.subtitle));
-      body.appendChild(name);
-      body.appendChild(el("p", { "class": "desc" }, x.desc));
+      names.appendChild(h3);
+      names.appendChild(el("span", { "class": "subtitle" }, x.subtitle));
+      head.appendChild(names);
+      about.appendChild(head);
+      about.appendChild(el("p", { "class": "desc" }, x.desc));
+
+      var actions = el("div", { "class": "actions" });
+      actions.appendChild(el("a", { href: app.slug + "/" }, t.more));
+      if (app.appStore) actions.appendChild(el("a", { href: app.appStore, rel: "noopener" }, t.store));
+      about.appendChild(actions);
+
       var links = el("div", { "class": "links" });
-      links.appendChild(el("a", { href: app.slug + "/" }, t.more));
       links.appendChild(el("a", { href: app.slug + "/" + t.helpAnchor }, t.help));
       links.appendChild(el("a", { href: app.slug + "/" + t.privacyPath }, t.privacy));
-      body.appendChild(links);
-      li.appendChild(body);
+      about.appendChild(links);
+      li.appendChild(about);
 
-      var tags = el("div", { "class": "tags" });
-      tags.appendChild(el("span", { "class": "tag status" }, t[app.status]));
-      app.platforms.forEach(function (p) { tags.appendChild(el("span", { "class": "tag" }, p)); });
-      li.appendChild(tags);
+      if (app.shot) {
+        var shot = el("div", { "class": "shot" });
+        shot.appendChild(el("img", { src: assets + app.shot[lang], alt: "", width: "560", height: "1150", loading: "lazy" }));
+        li.appendChild(shot);
+      }
       list.appendChild(li);
     });
   }

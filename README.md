@@ -28,6 +28,9 @@ z przegladarki (canvas) i zmniejszone przez Pillow - po zmianie znaku trzeba je 
 `python -m http.server 8137 --directory strona` i http://localhost:8137 (albo konfiguracja `strona`
 w `.claude/launch.json`).
 
+Strona Tiny Paws (hero z laka, telefony, gatunki) sklada `python scripts/strona-tinypaws.py` (`--grafiki` = nowe zrzuty i ikony);
+teksty funkcji trzyma komentarz `dane:` w HTML, naglowki sa w skrypcie.
+
 ## Nowa aplikacja na stronie
 1. Dodaj wpis do `APPS` w `assets/site.js` (nazwy, podtytul, opis PL/EN, status `soon`/`live`).
    Lista i mapa gwiazd uzupelnia sie same — kazda aplikacja zajmuje kolejna gwiazde.
@@ -40,10 +43,10 @@ w `.claude/launch.json`).
 - Privacy Policy URL: `https://<adres>/en/<slug>/privacy/` (PL: `https://<adres>/<slug>/polityka-prywatnosci/`)
 
 ## Publikacja
-Strona dziala pod **https://senseinein213.github.io/** (publiczne repozytorium `SenseiNein213/SenseiNein213.github.io`,
+Strona dziala pod **https://mysticapp.pl/** (domena w pliku `CNAME`; stary adres senseinein213.github.io przekierowuje; publiczne repozytorium `SenseiNein213/SenseiNein213.github.io`,
 GitHub Pages z galezi `main`). Zrodlem prawdy jest katalog `strona/` w repozytorium studia; po zmianach skopiuj
 jego zawartosc do klona repozytorium strony, zrob commit i push — Pages przebuduje strone w ok. minute.
 Repozytorium studia jest prywatne, a Pages z prywatnego repo wymaga platnego planu, stad osobne repo.
-Linki sa wzgledne, wiec strona dziala tez pod wlasna domena. Plik `.nojekyll` wylacza Jekyll.
+Plik `.nojekyll` wylacza Jekyll.
 
 Kontakt (`STUDIO.email` w `assets/site.js`) jest publiczny.

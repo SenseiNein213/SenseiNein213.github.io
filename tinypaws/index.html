@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Małe Łapki — dziennik zdrowia małych zwierząt | MysticApp Creations Studio</title>
   <meta name="description" content="Waga, leki, szczepienia i codzienny przegląd królika, chomika, świnki morskiej i 20 innych gatunków. Pomoc i kontakt.">
+  <meta property="og:title" content="Tiny Paws: Małe zwierzęta ukrywają chorobę.">
+  <meta property="og:description" content="Waga, leki, szczepienia i codzienny przegląd królika, chomika, świnki morskiej i 20 innych gatunków. Pomoc i kontakt.">
+  <meta property="og:image" content="https://mysticapp.pl/assets/tinypaws/podglad.jpg">
+  <meta property="og:url" content="https://mysticapp.pl/tinypaws/">
+  <link rel="canonical" href="https://mysticapp.pl/tinypaws/">
   <meta name="theme-color" content="#2f7d5b">
   <link rel="icon" href="../assets/tinypaws-192.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -22,7 +27,7 @@
   <link rel="alternate" hreflang="uk" href="../uk/tinypaws/">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body class="app-page" data-assets="../assets/">
+<body class="app-page tp" data-assets="../assets/">
   <a class="skip" href="#tresc">Przejdź do treści</a>
 
   <header class="wrap top">
@@ -46,66 +51,79 @@
     </nav>
   </header>
 
-  <main id="tresc">
-    <div class="wrap app-hero">
-      <img class="icon" src="../assets/tinypaws-ikona.png" alt="Ikona aplikacji Małe Łapki" width="128" height="128">
-      <div>
-        <h1>Małe Łapki</h1>
-        <p class="subtitle">Dziennik zdrowia małych zwierząt</p>
-        <div class="tags">
-          <span class="tag status">W App Store</span>
-          <span class="tag">iPhone</span>
-          <span class="tag">Android (beta)</span>
+  <main id="content">
+    <!-- dane: {"title": "Małe Łapki", "sub": "Dziennik zdrowia małych zwierząt", "iconAlt": "Ikona aplikacji Małe Łapki", "stores": ["Pobierz z App Store", "Android: dołącz do testów"], "note": "Małe Łapki są już w App Store (w krajach UE pojawią się wkrótce).", "h2": "Co potrafi", "sectionNote": "Działa bez konta i bez internetu — dane zostają w Twoim telefonie. Konto (darmowe) jest potrzebne tylko do synchronizacji, wspólnej opieki i społeczności.", "features": [["Codzienny przegląd", "Kilka pytań dziennie: apetyt, picie, kupki, zachowanie. Aplikacja zauważa, gdy objaw powtarza się kilka dni z rzędu."], ["Waga i normy gatunku", "Wykres wagi z normą dla dorosłego zwierzęcia, trendem i wagą docelową. Ostrzeżenie przy szybkim spadku."], ["Leki o czasie", "Dawki o wybranych godzinach, kuracje na kilka dni, zapas leku i przypomnienie z przyciskiem „Podane”."], ["Plan opieki", "Szczepienia, odrobaczanie, pazurki i kontrole. Zalecany plan dla gatunku dodasz jednym dotknięciem."], ["Raport dla weterynarza", "Plik PDF z wagą, przeglądami, lekami i szczepieniami, gotowy do wysłania lub wydruku przed wizytą."], ["Fotodziennik i karta zwierzaka", "Zdjęcia z datą i wiekiem, porównanie „jak rósł” i karta do udostępnienia w mediach społecznościowych."], ["Wspólna opieka i społeczność", "Domownicy i opiekun na wakacje widzą te same leki i zadania. W społeczności — zdjęcia i porady innych opiekunów małych zwierząt."]], "species": "Gatunki: królik, chomik, świnka morska, szczur, mysz, myszoskoczek, szynszyla, koszatniczka, fretka, jeż pigmejski, lotopałanka, papużka falista, nimfa, kanarek, nierozłączka, zeberka, ryżowiec, inny ptak, agama brodata, gekon lamparci, żółw lądowy, żółw wodny, wąż zbożowy, rudosterka zielonolica oraz „inny”. Aplikacja jest dostępna po polsku, angielsku, niemiecku, hiszpańsku, francusku, portugalsku, włosku, turecku, niderlandzku, japońsku, czesku i ukraińsku."} -->
+    <div class="meadow">
+      <div class="wrap">
+        <div class="intro-col">
+          <p class="app-name"><img src="../assets/tinypaws-192.png" alt="Ikona aplikacji Małe Łapki" width="56" height="56"><span><strong>Małe Łapki</strong>Dziennik zdrowia małych zwierząt</span></p>
+          <h1>Małe zwierzęta ukrywają chorobę.</h1>
+          <p class="lead">Małe Łapki pomagają zauważyć ją wcześniej: ostrzegają, gdy waga spada, pilnują leków i przygotowują PDF dla weterynarza. Za darmo i bez zakładania konta.</p>
+          <div class="stores">
+            <a class="btn" href="https://apps.apple.com/app/id6842184305" rel="noopener">Pobierz z App Store</a>
+            <a class="btn alt" href="beta/">Android: dołącz do testów</a>
+          </div>
+          <p class="store-note">Małe Łapki są już w App Store (w krajach UE pojawią się wkrótce).</p>
         </div>
-        <div class="stores">
-          <a class="btn" href="https://apps.apple.com/app/id6842184305" rel="noopener">Pobierz z App Store</a>
-          <a class="btn alt" href="beta/">Android: dołącz do testów</a>
-        </div>
-        <p class="store-note">Małe Łapki są już w App Store (w krajach UE pojawią się wkrótce).</p>
+        <div class="phone-col"><img class="phone" src="../assets/tinypaws/telefon-pl-3.webp" width="560" height="1150" alt="Cały dzień na jednym ekranie" fetchpriority="high"></div>
       </div>
+      <svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0,96 C220,20 420,36 660,84 C900,132 1180,28 1440,72 L1440,220 L0,220Z" fill="#a9d694"/></svg>
+      <div class="wrap friends"><img src="../assets/tinypaws/zwierzaki.svg" width="920" height="740" alt=""></div>
+      <svg class="hills front" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 C260,18 520,34 760,62 C1010,92 1240,40 1440,22 L1440,160 L0,160Z" fill="#3c9e52"/></svg>
     </div>
 
-    <section class="lede">
+    <section class="story weight">
       <div class="wrap">
-        <p class="intro">Małe zwierzęta długo ukrywają chorobę, dlatego liczy się codzienna obserwacja i regularne ważenie. Małe Łapki zbierają w jednym miejscu wagę, leki, szczepienia, wizyty i wydatki, znają normy każdego gatunku i ostrzegają, gdy coś się od nich odbiega.</p>
+        <div class="say">
+          <h2>Zauważ, gdy waga spada</h2>
+          <p>Wykres wagi z normą dla dorosłego zwierzęcia, trendem i wagą docelową. Ostrzeżenie przy szybkim spadku.</p>
+        </div>
+        <div class="stage"><img class="phone" src="../assets/tinypaws/telefon-pl-1.webp" width="560" height="1150" alt="Zauważ, gdy waga spada" loading="lazy"></div>
       </div>
     </section>
 
-    <section>
+    <section class="story meds">
+      <div class="wrap">
+        <div class="say">
+          <h2>Leki i opieka bez zapominania</h2>
+          <p>Dawki o wybranych godzinach, kuracje na kilka dni, zapas leku i przypomnienie z przyciskiem „Podane”.</p>
+        </div>
+        <div class="stage"><img class="phone" src="../assets/tinypaws/telefon-pl-2.webp" width="560" height="1150" alt="Leki i opieka bez zapominania" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="animals">
+      <div class="wrap">
+        <h2>Króliki, gryzonie, ptaki i gady</h2>
+        <p class="section-note">Opieka dopasowana do gatunku</p>
+        <ul class="faces">
+          <li><img src="../assets/tinypaws/rabbit.webp" width="160" height="160" alt="" loading="lazy"><span>Królik</span></li>
+          <li><img src="../assets/tinypaws/guinea.webp" width="160" height="160" alt="" loading="lazy"><span>Świnka morska</span></li>
+          <li><img src="../assets/tinypaws/budgie.webp" width="160" height="160" alt="" loading="lazy"><span>Papużka falista</span></li>
+          <li><img src="../assets/tinypaws/rat.webp" width="160" height="160" alt="" loading="lazy"><span>Szczur</span></li>
+          <li><img src="../assets/tinypaws/dragon.webp" width="160" height="160" alt="" loading="lazy"><span>Agama brodata</span></li>
+          <li><img src="../assets/tinypaws/hamster.webp" width="160" height="160" alt="" loading="lazy"><span>Chomik</span></li>
+          <li><img src="../assets/tinypaws/ferret.webp" width="160" height="160" alt="" loading="lazy"><span>Fretka</span></li>
+          <li><img src="../assets/tinypaws/tortoise.webp" width="160" height="160" alt="" loading="lazy"><span>Żółw lądowy</span></li>
+          <li><img src="../assets/tinypaws/cockatiel.webp" width="160" height="160" alt="" loading="lazy"><span>Nimfa</span></li>
+          <li><img src="../assets/tinypaws/chinchilla.webp" width="160" height="160" alt="" loading="lazy"><span>Szynszyla</span></li>
+          <li><img src="../assets/tinypaws/gecko.webp" width="160" height="160" alt="" loading="lazy"><span>Gekon lamparci</span></li>
+        </ul>
+        <p class="species">Gatunki: królik, chomik, świnka morska, szczur, mysz, myszoskoczek, szynszyla, koszatniczka, fretka, jeż pigmejski, lotopałanka, papużka falista, nimfa, kanarek, nierozłączka, zeberka, ryżowiec, inny ptak, agama brodata, gekon lamparci, żółw lądowy, żółw wodny, wąż zbożowy, rudosterka zielonolica oraz „inny”. Aplikacja jest dostępna po polsku, angielsku, niemiecku, hiszpańsku, francusku, portugalsku, włosku, turecku, niderlandzku, japońsku, czesku i ukraińsku.</p>
+      </div>
+    </section>
+
+    <section class="rest">
       <div class="wrap">
         <h2>Co potrafi</h2>
         <p class="section-note">Działa bez konta i bez internetu — dane zostają w Twoim telefonie. Konto (darmowe) jest potrzebne tylko do synchronizacji, wspólnej opieki i społeczności.</p>
-        <ul class="features">
-          <li>
-            <h3>Codzienny przegląd</h3>
-            <p>Kilka pytań dziennie: apetyt, picie, kupki, zachowanie. Aplikacja zauważa, gdy objaw powtarza się kilka dni z rzędu.</p>
-          </li>
-          <li>
-            <h3>Waga i normy gatunku</h3>
-            <p>Wykres wagi z normą dla dorosłego zwierzęcia, trendem i wagą docelową. Ostrzeżenie przy szybkim spadku.</p>
-          </li>
-          <li>
-            <h3>Leki o czasie</h3>
-            <p>Dawki o wybranych godzinach, kuracje na kilka dni, zapas leku i przypomnienie z przyciskiem „Podane”.</p>
-          </li>
-          <li>
-            <h3>Plan opieki</h3>
-            <p>Szczepienia, odrobaczanie, pazurki i kontrole. Zalecany plan dla gatunku dodasz jednym dotknięciem.</p>
-          </li>
-          <li>
-            <h3>Raport dla weterynarza</h3>
-            <p>Plik PDF z wagą, przeglądami, lekami i szczepieniami, gotowy do wysłania lub wydruku przed wizytą.</p>
-          </li>
-          <li>
-            <h3>Fotodziennik i karta zwierzaka</h3>
-            <p>Zdjęcia z datą i wiekiem, porównanie „jak rósł” i karta do udostępnienia w mediach społecznościowych.</p>
-          </li>
-          <li>
-            <h3>Wspólna opieka i społeczność</h3>
-            <p>Domownicy i opiekun na wakacje widzą te same leki i zadania. W społeczności — zdjęcia i porady innych opiekunów małych zwierząt.</p>
-          </li>
+        <ul class="tiles">
+          <li><img src="../assets/tinypaws/tile_checkmark_seal_fill.webp" width="56" height="56" alt="" loading="lazy"><div><h3>Codzienny przegląd</h3><p>Kilka pytań dziennie: apetyt, picie, kupki, zachowanie. Aplikacja zauważa, gdy objaw powtarza się kilka dni z rzędu.</p></div></li>
+          <li><img src="../assets/tinypaws/tile_calendar_badge_checkmark.webp" width="56" height="56" alt="" loading="lazy"><div><h3>Plan opieki</h3><p>Szczepienia, odrobaczanie, pazurki i kontrole. Zalecany plan dla gatunku dodasz jednym dotknięciem.</p></div></li>
+          <li><img src="../assets/tinypaws/tile_doc_text.webp" width="56" height="56" alt="" loading="lazy"><div><h3>Raport dla weterynarza</h3><p>Plik PDF z wagą, przeglądami, lekami i szczepieniami, gotowy do wysłania lub wydruku przed wizytą.</p></div></li>
+          <li><img src="../assets/tinypaws/tile_photo_stack_fill.webp" width="56" height="56" alt="" loading="lazy"><div><h3>Fotodziennik i karta zwierzaka</h3><p>Zdjęcia z datą i wiekiem, porównanie „jak rósł” i karta do udostępnienia w mediach społecznościowych.</p></div></li>
+          <li><img src="../assets/tinypaws/tile_person_3_fill.webp" width="56" height="56" alt="" loading="lazy"><div><h3>Wspólna opieka i społeczność</h3><p>Domownicy i opiekun na wakacje widzą te same leki i zadania. W społeczności — zdjęcia i porady innych opiekunów małych zwierząt.</p></div></li>
         </ul>
-        <p class="species">Gatunki: królik, chomik, świnka morska, szczur, mysz, myszoskoczek, szynszyla, koszatniczka, fretka, jeż pigmejski, lotopałanka, papużka falista, nimfa, kanarek, nierozłączka, zeberka, ryżowiec, inny ptak, agama brodata, gekon lamparci, żółw lądowy, żółw wodny, wąż zbożowy, rudosterka zielonolica oraz „inny”. Aplikacja jest dostępna po polsku, angielsku, niemiecku, hiszpańsku, francusku, portugalsku, włosku, turecku, niderlandzku, japońsku, czesku i ukraińsku.</p>
       </div>
     </section>
 
