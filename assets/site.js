@@ -3,7 +3,7 @@
 
 var STUDIO = {
   name: "MysticApp Creations Studio",
-  email: "senseinein@gmail.com" // publiczny - trafia tez do App Store / Google Play
+  email: "hello@mysticapp.pl" // publiczny - trafia tez do App Store / Google Play
 };
 
 var APPS = [
