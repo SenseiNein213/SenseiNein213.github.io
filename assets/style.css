@@ -396,3 +396,13 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
 @media (max-width: 820px) {
   .principles, .about, .brand-hero { grid-template-columns: 1fr; }
 }
+
+/* przyciski sklepow na stronie aplikacji */
+.stores { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.stores .btn {
+  display: inline-block; padding: 12px 20px; border-radius: 14px;
+  background: #2f7d5b; color: #fff; font-weight: 600; text-decoration: none;
+}
+.stores .btn:hover { background: #25684b; }
+.stores .btn.alt { background: #1b3b2a; }
+.store-note { margin: 10px 0 0; font-size: 15px; color: var(--muted); }

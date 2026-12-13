@@ -9,20 +9,20 @@ var STUDIO = {
 var APPS = [
   {
     slug: "tinypaws",
-    icon: "tinypaws.svg",
-    status: "soon", // soon | live
-    platforms: ["iPhone", "Android"],
-    appStore: "", // link po publikacji
+    icon: "tinypaws-ikona.png",
+    status: "live", // soon | live
+    platforms: ["iPhone", "Android (beta)"],
+    appStore: "https://apps.apple.com/app/id6842184305",
     googlePlay: "",
     pl: {
       name: "Małe Łapki",
       subtitle: "Dziennik zdrowia małych zwierząt",
-      desc: "Waga, leki, szczepienia i codzienny przegląd królika, chomika, świnki morskiej i 15 innych gatunków. Aplikacja zna normy każdego gatunku i ostrzega, gdy coś się od nich odbiega."
+      desc: "Waga, leki, szczepienia i codzienny przegląd królika, chomika, świnki morskiej i 20 innych gatunków. Aplikacja zna normy każdego gatunku i ostrzega, gdy coś się od nich odbiega."
     },
     en: {
       name: "Tiny Paws",
       subtitle: "Health log for small pets",
-      desc: "Weight, medication, vaccinations and a daily check for rabbits, hamsters, guinea pigs and 15 other species. The app knows what is normal for each species and warns you when something is off."
+      desc: "Weight, medication, vaccinations and a daily check for rabbits, hamsters, guinea pigs and 20 other species. The app knows what is normal for each species and warns you when something is off."
     }
   }
 ];
