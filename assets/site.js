@@ -14,6 +14,8 @@ var APPS = [
     platforms: ["iPhone", "Android (beta)"],
     appStore: "https://apps.apple.com/app/id6842184305",
     googlePlay: "",
+    site: { pl: "https://tinypawsapp.com/pl/", en: "https://tinypawsapp.com/" }, // wlasna domena aplikacji (bez niej: <slug>/)
+    privacyPath: "privacy/",
     shot: { pl: "tinypaws/telefon-pl-3.webp", en: "tinypaws/telefon-en-3.webp" }, // telefon na karcie aplikacji
     pl: {
       name: "Małe Łapki",
@@ -78,13 +80,14 @@ var TEXT = {
   if (list) {
     APPS.forEach(function (app) {
       var x = app[lang];
+      var home = app.site ? app.site[lang] : app.slug + "/";
       var li = el("li", { "class": "app-card" });
       var about = el("div", { "class": "app-info" });
       var head = el("div", { "class": "head" });
       head.appendChild(el("img", { "class": "icon", src: assets + app.icon, alt: "", width: "84", height: "84" }));
       var names = el("div", {});
       var h3 = el("h3", {});
-      h3.appendChild(el("a", { href: app.slug + "/" }, x.name));
+      h3.appendChild(el("a", { href: home }, x.name));
       names.appendChild(h3);
       names.appendChild(el("span", { "class": "subtitle" }, x.subtitle));
       head.appendChild(names);
@@ -92,13 +95,13 @@ var TEXT = {
       about.appendChild(el("p", { "class": "desc" }, x.desc));
 
       var actions = el("div", { "class": "actions" });
-      actions.appendChild(el("a", { href: app.slug + "/" }, t.more));
+      actions.appendChild(el("a", { href: home }, t.more));
       if (app.appStore) actions.appendChild(el("a", { href: app.appStore, rel: "noopener" }, t.store));
       about.appendChild(actions);
 
       var links = el("div", { "class": "links" });
-      links.appendChild(el("a", { href: app.slug + "/" + t.helpAnchor }, t.help));
-      links.appendChild(el("a", { href: app.slug + "/" + t.privacyPath }, t.privacy));
+      links.appendChild(el("a", { href: home + t.helpAnchor }, t.help));
+      links.appendChild(el("a", { href: home + (app.privacyPath || t.privacyPath) }, t.privacy));
       about.appendChild(links);
       li.appendChild(about);
 
@@ -165,7 +168,7 @@ var TEXT = {
       var p = slots[idx];
       var right = p[0] < 430;
       var g = sv("g", { "class": "app-star" });
-      var a = sv("a", { href: app.slug + "/" });
+      var a = sv("a", { href: app.site ? app.site[lang] : app.slug + "/" });
       a.appendChild(sv("circle", { "class": "halo", cx: p[0], cy: p[1], r: 44, fill: "url(#glow)" }));
       // Gwiazda czteroramienna.
       var x = p[0], y = p[1], R = 17, r = 3.4;

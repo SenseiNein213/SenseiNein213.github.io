@@ -529,3 +529,13 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
   .app-card .app-info { padding-bottom: 0; }
   .app-card .shot { height: 360px; width: 260px; max-width: 100%; margin: 0 auto; }
 }
+
+/* podstrony na tinypawsapp.com (testy, prywatnosc, usuwanie konta) */
+.tp { --serif: var(--round); }
+.tp .brand { font-weight: 800; font-size: 18px; }
+.tp .brand .local-name { display: inline; font-size: 0.85em; margin-left: 4px; font-weight: 600; }
+.tp.sub h1, .tp.sub h2, .tp.sub .step .n { font-weight: 800 !important; }
+.tp.sub .doc h2 { font-size: 24px; }
+.tp.sub .doc .back { font-weight: 700; }
+.tp h1, .tp h2 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 400px) { .tp h1, .tp.sub .doc h1 { font-size: 33px; } .tp .stores .btn { padding: 14px 20px; } }
