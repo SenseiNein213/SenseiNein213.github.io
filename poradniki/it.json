@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Guide",
+  "homeNote": "Pesi sani, come pesare a casa e un calcolatore che ti dice se un cambiamento conta.",
+  "all": "Vedi tutte le guide",
+  "indexTitle": "Quanto dovrebbe pesare il tuo animale?",
+  "indexLead": "Guide brevi e con le fonti sul peso sano dei piccoli animali: intervalli di peso, come pesarli a casa e un calcolatore che ti dice se un cambiamento conta.",
+  "indexDescription": "Guide al peso sano di conigli, porcellini d’India, criceti, ratti e pappagallini ondulati: valori in grammi, come pesare a casa e quando chiamare il veterinario.",
+  "short": "La risposta breve",
+  "andUp": "da {x} in su",
+  "ranges": "Peso sano da adulto",
+  "calc": "Il peso è cambiato troppo?",
+  "calcNote": "Inserisci due pesi. Li confrontiamo come fa l’app Tiny Paws: un calo del 5% è un primo avviso, il 10% vuol dire che è ora di chiamare il veterinario.",
+  "before": "Peso precedente",
+  "now": "Peso attuale",
+  "rBad": "Il peso è sceso del {p}%. È un calo grosso. Chiama oggi stesso un veterinario che cura piccoli animali, anche se il tuo sembra stare bene.",
+  "rWarn": "Il peso è sceso del {p}%. Pesalo di nuovo domani alla stessa ora e tieni d’occhio quanto mangia e le feci. Se continua a scendere, chiama il veterinario.",
+  "rOk": "Il peso è cambiato del {p}%. Rientra nelle normali variazioni da un giorno all’altro. Continua a pesare.",
+  "rUp": "Il peso è salito del {p}%. Va bene per un cucciolo che sta ancora crescendo. In un adulto, se continua a salire, parlane con il veterinario.",
+  "rEmpty": "Scrivi entrambi i pesi per vedere il risultato.",
+  "weigh": "Come pesarlo a casa",
+  "vet": "Quando chiamare il veterinario",
+  "app": "Lascia che l’app tenga d’occhio i numeri",
+  "appText": "Tiny Paws disegna il grafico del peso, si ricorda quando tocca pesare di nuovo e ti avvisa se il numero scende. Le funzioni di base sono gratuite e non serve un account.",
+  "sources": "Fonti",
+  "checked": "Dati controllati il {date}. Questa guida ti aiuta a notare presto un cambiamento. Non sostituisce la visita di un veterinario.",
+  "more": "Altre guide sul peso",
+  "dir": "guide",
+  "over": "oltre {x}",
+  "rOdd": "Qualcosa non torna. Controlla i due numeri, vanno in grammi."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "quanto-pesa-un-coniglio",
+   "animal": "rabbit",
+   "name": "Coniglio",
+   "title": "Quanto deve pesare un coniglio? Tabella del peso per razza",
+   "h1": "Quanto deve pesare un coniglio?",
+   "description": "Il peso sano del coniglio per taglia, dai nani di 0,9 kg ai giganti oltre i 5 kg, con tabella per razza, calcolatore e segnali che richiedono il veterinario.",
+   "answer": "Dipende dalla razza. I conigli piccoli pesano da 0,9 a 2,7 kg, i medi da 2,7 a 4,1 kg, i grandi da 4,1 a 5 kg e i giganti più di 5 kg. Per il tuo coniglio, un peso stabile conta più di un numero uguale a quello della tabella.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Razze piccole",
+     900,
+     2700,
+     "Nano colorato (Netherland Dwarf), Holland Lop, Mini Rex, olandese"
+    ],
+    [
+     "Razze medie",
+     2700,
+     4100,
+     "Rex, arlecchino, English Spot"
+    ],
+    [
+     "Razze grandi",
+     4100,
+     5000,
+     "Nuova Zelanda, ariete inglese, californiano"
+    ],
+    [
+     "Razze giganti",
+     5000,
+     null,
+     "Gigante delle Fiandre, Checkered Giant"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Peso massimo da esposizione per razza",
+     "p": [
+      "L’associazione americana degli allevatori di conigli (ARBA) fissa un limite massimo per la maggior parte delle razze. Sono limiti per le esposizioni, non limiti di salute, e molti conigli di casa ne restano un po’ fuori. Sono comunque un riferimento comodo se conosci la razza del tuo coniglio."
+     ],
+     "table": [
+      [
+       "Razza",
+       "Massimo da esposizione"
+      ],
+      [
+       "Nano colorato (Netherland Dwarf)",
+       2.5
+      ],
+      [
+       "Hotot nano",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Testa di leone (Lionhead)",
+       3.75
+      ],
+      [
+       "Holland Lop",
+       4
+      ],
+      [
+       "Mini Rex",
+       4.5
+      ],
+      [
+       "Himalayano",
+       4.5
+      ],
+      [
+       "Olandese (Dutch)",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Nuova Zelanda",
+       12
+      ],
+      [
+       "Ariete francese",
+       "nessun massimo"
+      ],
+      [
+       "Gigante delle Fiandre",
+       "nessun massimo, spesso oltre 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "È un incrocio? Usa le mani",
+     "p": [
+      "La maggior parte dei conigli di casa non ha un pedigree, quindi una tabella per razza aiuta solo fino a un certo punto. Passa le dita con delicatezza lungo le costole e la spina dorsale. Dovresti sentirle sotto uno strato sottile e morbido. Se le senti appuntite, il coniglio potrebbe essere troppo magro. Se non le trovi proprio, potrebbe avere del peso di troppo.",
+      "Il pelo lungo nasconde molto, quindi fidati delle dita più che degli occhi."
+     ]
+    }
+   ],
+   "steps": [
+    "Metti un trasportino o una scatola su una bilancia da cucina o per neonati e azzerala.",
+    "Lascia che il coniglio entri da solo, oppure mettilo dentro con una mano sotto il petto e una sotto il posteriore.",
+    "Aspetta che stia fermo e leggi il peso in grammi.",
+    "Annotalo con la data. Pesalo sempre alla stessa ora, ogni settimana o ogni due."
+   ],
+   "vet": [
+    "Il tuo coniglio non mangia o non fa feci. Chiama subito e non aspettare domani: più di 6 ore senza cibo sono già pericolose, qualunque cosa dica la bilancia.",
+    "Il peso è sceso del 10%, per esempio da 2 kg a 1,8 kg.",
+    "Il peso continua a calare settimana dopo settimana, anche di poco.",
+    "Senti la spina dorsale o le anche più sporgenti di prima."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-un-porcellino-d-india",
+   "animal": "guinea",
+   "name": "Porcellino d’India",
+   "title": "Quanto pesa un porcellino d’India? Maschi e femmine",
+   "h1": "Quanto deve pesare un porcellino d’India?",
+   "description": "Un porcellino d’India adulto pesa da 700 a 1200 g: le femmine da 700 a 900 g, i maschi da 900 a 1200 g. Come pesarlo ogni settimana e quando un calo preoccupa.",
+   "answer": "La maggior parte dei porcellini d’India (o cavie) adulti pesa da 700 a 1200 g. Le femmine di solito stanno tra 700 e 900 g, i maschi tra 900 e 1200 g. Pesa il tuo una volta a settimana: nei porcellini d’India un lento calo di peso può essere l’unico segno che qualcosa non va.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Femmine",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Maschi",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Cuccioli appena nati",
+     45,
+     120,
+     "di solito da 100 a 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Alcuni porcellini sani pesano di più",
+     "p": [
+      "Le tabelle non concordano del tutto. Una più recente, usata dai veterinari per animali esotici, arriva a 1300 g per le femmine e a 1600 g per i maschi. Quindi un maschio grande di 1300 g non è per forza sovrappeso, e una femmina piccola di 700 g non è per forza magra.",
+      "Quello che ti serve è sapere cosa è normale per il tuo porcellino. Quando lo sai, ogni cambiamento salta all’occhio."
+     ]
+    },
+    {
+     "h": "Perché una volta a settimana",
+     "p": [
+      "I porcellini d’India nascondono la malattia finché non stanno molto male. Prendendolo in braccio non ti accorgi che mancano 50 g, ma una bilancia da cucina lo mostra. I problemi ai denti spesso si vedono prima così: il porcellino va ancora alla ciotola, ma mangia sempre meno.",
+      "Anche Metropolitan Guinea Pig Rescue, che trova casa ai porcellini d’India nella zona di Washington DC, consiglia la stessa routine: pesarli ogni settimana, alla stessa ora e in grammi."
+     ]
+    }
+   ],
+   "steps": [
+    "Metti una scatolina aperta o una ciotola sulla bilancia da cucina e premi il tasto tara.",
+    "Mettici dentro il porcellino. Un pezzetto di cetriolo o di peperone lo aiuta a stare fermo.",
+    "Leggi il peso in grammi e annotalo.",
+    "Ripeti ogni settimana nello stesso giorno, prima delle verdure del mattino. Con la pancia piena pesa di più."
+   ],
+   "vet": [
+    "Il tuo porcellino mangia molto meno o ha smesso di mangiare. Non aspettare la prossima pesata, chiama il giorno stesso.",
+    "Il peso è sceso del 10%, per esempio da 1000 g a 900 g, in una settimana o nel giro di diverse settimane.",
+    "Perde saliva, ha il pelo bagnato sotto il mento o il cibo gli cade dalla bocca.",
+    "Il peso cala per tre pesate di fila."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-un-criceto",
+   "animal": "hamster",
+   "name": "Criceto",
+   "title": "Quanto pesa un criceto? Siriano, russo, cinese e roborovski",
+   "h1": "Quanto deve pesare un criceto?",
+   "description": "Un criceto siriano pesa da 110 a 140 g, un cinese da 40 a 60 g, un nano russo da 35 a 50 g e un roborovski da 20 a 30 g. Come pesarlo e quando preoccuparsi.",
+   "answer": "Dipende dal tipo. Un criceto siriano di solito pesa da 110 a 140 g, un cinese da 40 a 60 g, un nano russo da 35 a 50 g e un roborovski appena da 20 a 30 g. Quindi, prima di preoccuparti, controlla di guardare il dato giusto per il tuo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Siriano (dorato)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Cinese",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Nano russo",
+     35,
+     50,
+     "Campbell e winter white"
+    ],
+    [
+     "Roborovski",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Non sai che criceto hai?",
+     "p": [
+      "La taglia è l’indizio più rapido. Un siriano è lungo circa 15-20 cm e vive da solo. I nani sono più o meno la metà, o anche meno. I roborovski sono i più piccoli e veloci, con le sopracciglia chiare e senza striscia sulla schiena.",
+      "Se hai ancora dubbi, un veterinario per animali esotici te lo dice in un minuto."
+     ]
+    },
+    {
+     "h": "Un siriano sano può pesare meno o di più",
+     "p": [
+      "Un’altra tabella usata dai veterinari indica siriani adulti a partire da 85 g. Alcuni siriani grandi superano i 140 g e stanno benissimo. Anche le tasche guanciali piene di cibo possono aggiungere qualche grammo, quindi pesalo in un momento tranquillo."
+     ]
+    },
+    {
+     "h": "Animale minuscolo, numeri minuscoli",
+     "p": [
+      "Per un roborovski di 25 g, perdere il 10% vuol dire perdere solo 2,5 g. A occhio o in mano non te ne accorgeresti mai. Usa una bilancia che segni almeno i singoli grammi. Per i nani è ancora meglio una che segni i decimi di grammo."
+     ]
+    }
+   ],
+   "steps": [
+    "Metti un bicchiere alto o una scatolina sulla bilancia e premi il tasto tara.",
+    "Lascia che il criceto entri da solo, oppure raccoglilo con il bicchiere. È più facile la sera, quando è sveglio.",
+    "Leggi il peso in grammi prima che esca di nuovo.",
+    "Annotalo. Una volta a settimana è un buon ritmo."
+   ],
+   "vet": [
+    "Diarrea acquosa o sedere bagnato e sporco, soprattutto se è fiacco. Chiama subito: la malattia della coda bagnata (wet tail) può essere mortale in pochi giorni.",
+    "Il peso è sceso del 10%, per esempio da 120 g a 108 g.",
+    "Il tuo criceto mangia meno, sbava o non riesce a mangiare cibo duro. I denti troppo lunghi sono una causa frequente.",
+    "Beve molto e intanto continua a dimagrire."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-un-ratto-domestico",
+   "animal": "rat",
+   "name": "Ratto",
+   "title": "Quanto pesa un ratto domestico? Maschi e femmine",
+   "h1": "Quanto deve pesare un ratto domestico?",
+   "description": "Una femmina adulta pesa circa da 200 a 450 g e un maschio da 300 a 650 g, a seconda della fonte. Scopri il peso normale del tuo ratto e quando un calo conta.",
+   "answer": "Le femmine adulte di solito pesano tra 200 e 450 g, i maschi tra 300 e 650 g. L’intervallo è ampio perché nemmeno le tabelle veterinarie sono d’accordo. Il peso del tuo ratto nel tempo ti dice molto più di qualsiasi numero preso da solo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Femmine, tabella di riferimento",
+     200,
+     325,
+     "Merck, dati sui roditori da compagnia"
+    ],
+    [
+     "Femmine, guida per proprietari",
+     350,
+     450,
+     "Merck, versione per proprietari"
+    ],
+    [
+     "Maschi, tabella di riferimento",
+     300,
+     500,
+     "Merck, dati sui roditori da compagnia"
+    ],
+    [
+     "Maschi, guida per proprietari",
+     450,
+     650,
+     "Merck, versione per proprietari"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Perché le tabelle non coincidono",
+     "p": [
+      "Abbiamo messo entrambe le serie di numeri di proposito. Vengono dallo stesso manuale veterinario, eppure differiscono di più di 100 g. I ratti variano molto in base a linea, sesso, età e alimentazione.",
+      "Quindi, se la tua femmina pesa 280 g ed è vispa, attiva e mangia, non c’è motivo di farla ingrassare fino a 400 g."
+     ]
+    },
+    {
+     "h": "I ratti nani sono più leggeri",
+     "p": [
+      "Queste tabelle parlano di ratti di taglia standard. I ratti nani (dwarf) restano molto più piccoli e non sono sottopeso solo perché lo dice una tabella standard. Confrontali piuttosto con i loro pesi precedenti."
+     ]
+    },
+    {
+     "h": "Tieni d’occhio i più anziani",
+     "p": [
+      "I ratti vivono circa due o tre anni, e nel corso della vita sono comuni problemi respiratori, tumori e disturbi ai denti. Spesso il peso cambia prima che tu noti altro. Un nodulo che cresce può persino nascondere un dimagrimento, perché il totale resta uguale mentre il ratto si assottiglia. Oltre a leggere la bilancia, tocca la schiena e le anche."
+     ]
+    }
+   ],
+   "steps": [
+    "Metti una ciotola profonda o una scatolina sulla bilancia da cucina e premi il tasto tara.",
+    "Aggiungi un bocconcino e lascia entrare il ratto.",
+    "Leggi il peso in grammi quando smette di muoversi.",
+    "Annotalo per ogni ratto separatamente. Per un adulto sano basta una volta a settimana."
+   ],
+   "vet": [
+    "Respiro rumoroso o affannoso, qualunque sia il peso.",
+    "Il peso è sceso del 10%, per esempio da 400 g a 360 g.",
+    "Il tuo ratto ha smesso di mangiare, sta ingobbito o ha il pelo arruffato.",
+    "I denti davanti sembrano troppo lunghi o storti, oppure lascia il cibo masticato a metà."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-un-pappagallino-ondulato",
+   "animal": "budgie",
+   "name": "Pappagallino ondulato",
+   "title": "Quanto pesa un pappagallino ondulato? Comune e inglese",
+   "h1": "Quanto deve pesare un pappagallino ondulato?",
+   "description": "Quasi tutti i pappagallini ondulati pesano 28-34 g, gli inglesi 34-45 g. Perché contano 3 grammi, come pesarli a casa e quando chiamare il veterinario.",
+   "answer": "La maggior parte dei pappagallini ondulati (o cocorite) pesa da 28 a 34 g. Le varietà più grandi, come gli ondulati inglesi, pesano circa da 34 a 45 g. In un uccellino così piccolo, perdere 3 g è già circa il 10% del corpo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Ondulato comune",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Varietà più grandi",
+     34,
+     45,
+     "compresi gli ondulati inglesi"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Le piume nascondono tutto",
+     "p": [
+      "Un pappagallino malato gonfia le piume, quindi sembra rotondo proprio quando sta dimagrendo. Per questo un’occhiata tra le sbarre ti dice poco, mentre una bilancia che segna i grammi te lo fa vedere.",
+      "Puoi anche sentire lo sterno, la cresta ossea al centro del petto. Dovrebbe avere del muscolo morbido su entrambi i lati. Se sporge come il bordo di un righello, il tuo uccellino è troppo magro."
+     ]
+    },
+    {
+     "h": "Un pappagallino può pesare troppo?",
+     "p": [
+      "Sì, soprattutto se mangia solo semi e vola poco. Se un ondulato comune mese dopo mese sale oltre il suo peso abituale, parla della dieta con un veterinario aviario. Cambia l’alimentazione piano piano e intanto pesalo ogni giorno. Alcuni uccelli preferiscono restare a digiuno piuttosto che assaggiare qualcosa di nuovo, e il manuale Merck consiglia di chiamare il veterinario se un uccello perde più del 10% durante il cambio."
+     ]
+    }
+   ],
+   "steps": [
+    "Usa una bilancia che segni i singoli grammi o più precisa. Mettici sopra un piccolo posatoio o una scatolina e premi il tasto tara.",
+    "Allenalo con il miglio: sale, riceve il premio, scende.",
+    "Pesalo di prima mattina, prima della colazione e dopo le prime feci.",
+    "Segna il peso una volta a settimana, oppure ogni giorno se è malato o sta cambiando alimentazione."
+   ],
+   "vet": [
+    "Il tuo pappagallino sta con le piume gonfie sul fondo della gabbia, o la coda si muove su e giù a ogni respiro. Gli uccelli possono peggiorare nel giro di poche ore.",
+    "Ha smesso di mangiare o non ci sono quasi feci.",
+    "Il peso è sceso del 10%, per esempio da 30 g a 27 g.",
+    "Senti lo sterno più sporgente di prima."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

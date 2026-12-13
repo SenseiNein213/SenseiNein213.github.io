@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Gidsen",
+  "homeNote": "Gezonde gewichten, thuis wegen en een rekenhulp die laat zien of een verandering ertoe doet.",
+  "all": "Bekijk alle gidsen",
+  "indexTitle": "Hoeveel hoort je huisdier te wegen?",
+  "indexLead": "Korte gidsen met bronvermelding over het gezonde gewicht van kleine huisdieren, met richtlijnen, uitleg over thuis wegen en een rekenhulp die laat zien of een verandering ertoe doet.",
+  "indexDescription": "Gezond gewicht van konijnen, cavia’s, hamsters, ratten en grasparkieten: richtlijnen in grammen, hoe je thuis weegt en wanneer je de dierenarts belt.",
+  "short": "Het korte antwoord",
+  "andUp": "vanaf {x}",
+  "ranges": "Gezond gewicht van volwassen dieren",
+  "calc": "Is het gewicht te veel veranderd?",
+  "calcNote": "Vul twee metingen in. We vergelijken ze op dezelfde manier als de app Tiny Paws: 5% eraf is een vroege waarschuwing, bij 10% eraf is het tijd om de dierenarts te bellen.",
+  "before": "Eerder gewicht",
+  "now": "Gewicht nu",
+  "rBad": "{p}% eraf. Dat is veel. Bel vandaag nog een dierenarts die kleine huisdieren behandelt, ook als je dier er prima uitziet.",
+  "rWarn": "{p}% eraf. Weeg morgen op hetzelfde tijdstip nog eens en let goed op het eten en de ontlasting. Blijft het gewicht dalen, bel dan de dierenarts.",
+  "rOk": "{p}% verschil. Dat hoort bij de normale schommelingen van dag tot dag. Blijf wegen.",
+  "rUp": "{p}% erbij. Prima voor een jong dier dat nog groeit. Komt een volwassen dier steeds verder aan, bespreek het dan met je dierenarts.",
+  "rEmpty": "Vul beide gewichten in om het resultaat te zien.",
+  "weigh": "Zo weeg je thuis",
+  "vet": "Wanneer bel je de dierenarts?",
+  "app": "Laat de app op de cijfers letten",
+  "appText": "Tiny Paws tekent de gewichtsgrafiek, onthoudt wanneer je weer moet wegen en waarschuwt je als het gewicht daalt. De basis is gratis en werkt zonder account.",
+  "sources": "Bronnen",
+  "checked": "Cijfers gecontroleerd op {date}. Deze gids helpt je een verandering vroeg op te merken. Hij vervangt geen onderzoek door een dierenarts.",
+  "more": "Meer gidsen over gewicht",
+  "dir": "gidsen",
+  "over": "meer dan {x}",
+  "rOdd": "Dat klopt niet. Controleer beide getallen, ze moeten in gram zijn."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "gewicht-konijn",
+   "animal": "rabbit",
+   "name": "Konijn",
+   "title": "Hoeveel moet een konijn wegen? Gewicht per ras in een tabel",
+   "h1": "Hoeveel moet een konijn wegen?",
+   "description": "Gezond gewicht van konijnen, van dwergen vanaf 0,9 kg tot reuzen van meer dan 5 kg. Met een tabel per ras, een rekenhulp en signalen voor de dierenarts.",
+   "answer": "Dat hangt af van het ras. Kleine konijnen wegen 0,9 tot 2,7 kg, middelgrote 2,7 tot 4,1 kg, grote 4,1 tot 5 kg en reuzen meer dan 5 kg. Voor jouw eigen konijn is een stabiel gewicht belangrijker dan precies in een tabel passen.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Kleine rassen",
+     900,
+     2700,
+     "Kleurdwerg, Nederlandse hangoordwerg, Mini Rex, Hollander"
+    ],
+    [
+     "Middelgrote rassen",
+     2700,
+     4100,
+     "Rex, Japanner, Engelse schek"
+    ],
+    [
+     "Grote rassen",
+     4100,
+     5000,
+     "Nieuw-Zeelander, Engelse hangoor, Californian"
+    ],
+    [
+     "Reuzenrassen",
+     5000,
+     null,
+     "Vlaamse reus, Lotharinger (Checkered Giant)"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Maximaal showgewicht per ras",
+     "p": [
+      "De Amerikaanse konijnenfokkersvereniging ARBA stelt voor de meeste rassen een bovengrens vast. Die geldt voor shows en is geen gezondheidsgrens. Veel konijnen die als huisdier leven, vallen er net buiten. Weet je welk ras je konijn is, dan heb je er toch een handig houvast aan."
+     ],
+     "table": [
+      [
+       "Ras",
+       "Maximaal showgewicht"
+      ],
+      [
+       "Kleurdwerg (Netherland Dwarf)",
+       2.5
+      ],
+      [
+       "Dwerghotot",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Leeuwenkopkonijn",
+       3.75
+      ],
+      [
+       "Nederlandse hangoordwerg (Holland Lop)",
+       4
+      ],
+      [
+       "Mini Rex",
+       4.5
+      ],
+      [
+       "Rus (Himalayan)",
+       4.5
+      ],
+      [
+       "Hollander",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Nieuw-Zeelander",
+       12
+      ],
+      [
+       "Franse hangoor",
+       "geen maximum"
+      ],
+      [
+       "Vlaamse reus",
+       "geen maximum, vaak meer dan 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "Een kruising? Gebruik je handen",
+     "p": [
+      "De meeste konijnen komen zonder stamboom in huis, dus een rassentabel helpt je maar een eindje op weg. Ga met je vingers zachtjes langs de ribben en de ruggengraat. Je hoort ze te voelen onder een dun, zacht laagje. Voelen ze scherp aan, dan is je konijn misschien te mager. Kun je ze helemaal niet vinden, dan is het misschien te zwaar.",
+      "Een lange vacht verbergt veel, dus ga liever op je gevoel af dan op wat je ziet."
+     ]
+    }
+   ],
+   "steps": [
+    "Zet een reismand of doos op een keukenweegschaal of babyweegschaal en zet de weegschaal op nul.",
+    "Laat je konijn er zelf in springen, of til het erin met één hand onder de borst en één onder het achterwerk.",
+    "Wacht tot het stilzit en lees het gewicht in grammen af.",
+    "Schrijf het op met de datum erbij. Weeg elke week of om de week, steeds op hetzelfde tijdstip."
+   ],
+   "vet": [
+    "Je konijn eet niet of keutelt niet. Bel meteen en wacht niet tot morgen: meer dan 6 uur zonder eten is al gevaarlijk, wat de weegschaal ook zegt.",
+    "Het gewicht is met 10% gedaald, bijvoorbeeld van 2 kg naar 1,8 kg.",
+    "Het gewicht zakt week na week, ook al is het steeds maar een beetje.",
+    "De ruggengraat of heupen voelen scherper aan dan eerst."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-cavia",
+   "animal": "guinea",
+   "name": "Cavia",
+   "title": "Hoeveel moet een cavia wegen? Gewicht van beren en zeugen",
+   "h1": "Hoeveel moet een cavia wegen?",
+   "description": "Volwassen cavia’s wegen 700 tot 1.200 g: zeugen 700 tot 900 g, beren 900 tot 1.200 g. Zo weeg je elke week en zo weet je wanneer je de dierenarts belt.",
+   "answer": "De meeste volwassen cavia’s wegen 700 tot 1.200 g. Zeugen wegen meestal 700 tot 900 g en beren 900 tot 1.200 g. Weeg je cavia één keer per week: langzaam afvallen kan bij cavia’s het enige teken zijn dat er iets mis is.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Zeugen (vrouwtjes)",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Beren (mannetjes)",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Pasgeboren jongen",
+     45,
+     120,
+     "meestal 100 tot 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Sommige gezonde cavia’s wegen meer",
+     "p": [
+      "De tabellen zijn het niet helemaal eens. Een nieuwere referentietabel die dierenartsen voor bijzondere dieren gebruiken, loopt tot 1.300 g voor zeugen en 1.600 g voor beren. Een grote beer van 1.300 g is dus niet automatisch te dik, en een kleine zeug van 700 g niet automatisch te mager.",
+      "Het gaat erom wat voor jouw cavia normaal is. Weet je dat eenmaal, dan valt elke verandering op."
+     ]
+    },
+    {
+     "h": "Waarom elke week",
+     "p": [
+      "Cavia’s verbergen dat ze ziek zijn tot ze er heel slecht aan toe zijn. Dat er 50 g af is, voel je niet als je ze optilt, maar een keukenweegschaal laat het wel zien. Gebitsproblemen merk je vaak het eerst op deze manier: de cavia komt nog wel naar de voerbak, maar eet steeds minder.",
+      "Metropolitan Guinea Pig Rescue, een opvang die cavia’s herplaatst in de omgeving van Washington DC, raadt hetzelfde aan: weeg elke week, op hetzelfde tijdstip, in grammen."
+     ]
+    }
+   ],
+   "steps": [
+    "Zet een kleine open doos of kom op een keukenweegschaal en druk op tarra.",
+    "Zet je cavia erin. Met een stukje komkommer of paprika blijft hij makkelijker stilzitten.",
+    "Lees het gewicht in grammen af en schrijf het op.",
+    "Doe dit elke week op dezelfde dag, vóór de groente van de ochtend. Een volle buik weegt mee."
+   ],
+   "vet": [
+    "Je cavia eet veel minder of helemaal niet meer. Wacht niet tot je weer gaat wegen, maar bel dezelfde dag nog.",
+    "Het gewicht is met 10% gedaald, bijvoorbeeld van 1.000 g naar 900 g, binnen een week of in de loop van meerdere weken.",
+    "Je cavia kwijlt, heeft een natte vacht onder de kin of laat eten uit de bek vallen.",
+    "Het gewicht is drie wegingen op rij gedaald."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-hamster",
+   "animal": "hamster",
+   "name": "Hamster",
+   "title": "Hoeveel weegt een hamster? Syrische hamster, dwerg en Roborovski",
+   "h1": "Hoeveel moet een hamster wegen?",
+   "description": "Een Syrische hamster weegt 110 tot 140 g, een Chinese 40 tot 60 g, een Russische dwerghamster 35 tot 50 g en een Roborovski 20 tot 30 g. Zo weeg je thuis.",
+   "answer": "Dat hangt af van de soort. Een Syrische hamster weegt meestal 110 tot 140 g, een Chinese hamster 40 tot 60 g, een Russische dwerghamster 35 tot 50 g en een Roborovski maar 20 tot 30 g. Kijk dus eerst welke soort je hebt voordat je je zorgen maakt.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Syrische hamster (goudhamster)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Chinese hamster",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Russische dwerghamster",
+     35,
+     50,
+     "Campbelli en winterwitte"
+    ],
+    [
+     "Roborovski",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Weet je niet welke hamster je hebt?",
+     "p": [
+      "De grootte is de snelste aanwijzing. Een Syrische hamster is ongeveer 15 tot 20 cm lang en leeft alleen. Dwerghamsters zijn grofweg half zo groot of nog kleiner. Roborovski’s zijn het kleinst en het snelst, met lichte wenkbrauwen en zonder streep over de rug.",
+      "Twijfel je nog, dan kan een dierenarts voor bijzondere dieren het je zo vertellen."
+     ]
+    },
+    {
+     "h": "Een gezonde Syrische hamster kan lichter of zwaarder zijn",
+     "p": [
+      "In een andere tabel die dierenartsen gebruiken, begint het gewicht van volwassen Syrische hamsters bij 85 g. Sommige grote Syrische hamsters wegen meer dan 140 g en zijn kerngezond. Ook wangzakken vol eten kunnen een paar gram schelen, dus weeg op een rustig moment."
+     ]
+    },
+    {
+     "h": "Klein dier, kleine getallen",
+     "p": [
+      "Als een Roborovski van 25 g 10% afvalt, is dat maar 2,5 g. Dat zou je nooit zien of voelen. Gebruik een weegschaal die minstens hele grammen aangeeft. Voor dwerghamsters is een weegschaal die tienden van grammen laat zien nog beter."
+     ]
+    }
+   ],
+   "steps": [
+    "Zet een hoge beker of een doosje op de weegschaal en druk op tarra.",
+    "Laat je hamster erin klimmen of schep hem op met de beker. Dat gaat ’s avonds het makkelijkst, als hij wakker is.",
+    "Lees het gewicht in grammen af voordat hij er weer uit klimt.",
+    "Schrijf het op. Eén keer per week is een goed ritme."
+   ],
+   "vet": [
+    "Waterige diarree of natte, vieze billen, vooral als je hamster sloom is. Bel meteen: wet tail (natte staart) kan binnen een paar dagen dodelijk zijn.",
+    "Het gewicht is met 10% gedaald, bijvoorbeeld van 120 g naar 108 g.",
+    "Je hamster eet minder, kwijlt of krijgt hard voer niet weg. Te lange tanden zijn vaak de oorzaak.",
+    "Je hamster drinkt veel en wordt toch steeds magerder."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-rat",
+   "animal": "rat",
+   "name": "Rat",
+   "title": "Hoeveel weegt een tamme rat? Gewicht van vrouwtjes en mannetjes",
+   "h1": "Hoeveel moet een tamme rat wegen?",
+   "description": "Volwassen vrouwtjesratten wegen zo’n 200 tot 450 g en mannetjes 300 tot 650 g, afhankelijk van de bron. Ontdek wat normaal is voor jouw rat.",
+   "answer": "Volwassen vrouwtjesratten wegen meestal tussen 200 en 450 g, mannetjes tussen 300 en 650 g. Dat loopt ver uiteen omdat zelfs tabellen voor dierenartsen het niet met elkaar eens zijn. Hoe het gewicht van je eigen rat verloopt, zegt veel meer dan één los getal.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Vrouwtjes, referentietabel",
+     200,
+     325,
+     "Merck, gegevens over knaagdieren als huisdier"
+    ],
+    [
+     "Vrouwtjes, gids voor baasjes",
+     350,
+     450,
+     "Merck, versie voor huisdiereigenaren"
+    ],
+    [
+     "Mannetjes, referentietabel",
+     300,
+     500,
+     "Merck, gegevens over knaagdieren als huisdier"
+    ],
+    [
+     "Mannetjes, gids voor baasjes",
+     450,
+     650,
+     "Merck, versie voor huisdiereigenaren"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Waarom de tabellen niet overeenkomen",
+     "p": [
+      "We laten hierboven bewust beide reeksen zien. Ze komen uit hetzelfde diergeneeskundige handboek en verschillen toch meer dan 100 g. Ratten lopen sterk uiteen, afhankelijk van hun foklijn, geslacht, leeftijd en voer.",
+      "Weegt jouw vrouwtje dus 280 g en is ze levendig, actief en eet ze, dan is er geen reden om haar vet te mesten tot 400 g."
+     ]
+    },
+    {
+     "h": "Dwergratten zijn lichter",
+     "p": [
+      "Deze tabellen gaan over gewone ratten. Dwergratten (dwarf) blijven veel kleiner en zijn niet te licht alleen omdat een tabel voor gewone ratten dat zegt. Vergelijk ze liever met hun eigen eerdere gewicht."
+     ]
+    },
+    {
+     "h": "Let extra op oudere ratten",
+     "p": [
+      "Ratten worden ongeveer twee tot drie jaar oud, en ademhalingsproblemen, tumoren en gebitsproblemen komen in die tijd veel voor. Vaak verandert het gewicht al voordat je iets anders merkt. Een groeiende bult kan gewichtsverlies zelfs verbergen, omdat het totaal gelijk blijft terwijl de rat magerder wordt. Kijk dus niet alleen op de weegschaal, maar voel ook aan de rug en de heupen."
+     ]
+    }
+   ],
+   "steps": [
+    "Zet een diepe kom of een doosje op een keukenweegschaal en druk op tarra.",
+    "Leg er iets lekkers in en laat je rat erin klimmen.",
+    "Lees het gewicht in grammen af zodra je rat stilzit.",
+    "Schrijf het voor elke rat apart op. Voor een gezonde volwassen rat is één keer per week genoeg."
+   ],
+   "vet": [
+    "Hoorbare of moeizame ademhaling, bij welk gewicht dan ook.",
+    "Het gewicht is met 10% gedaald, bijvoorbeeld van 400 g naar 360 g.",
+    "Je rat eet niet meer, zit met een bolle rug of heeft een opgezette vacht.",
+    "De voortanden lijken te lang of scheef, of er blijft half gekauwd eten liggen."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-grasparkiet",
+   "animal": "budgie",
+   "name": "Grasparkiet",
+   "title": "Hoeveel weegt een grasparkiet? Gewone en Engelse grasparkieten",
+   "h1": "Hoeveel moet een grasparkiet wegen?",
+   "description": "De meeste grasparkieten wegen 28 tot 34 g, grotere Engelse 34 tot 45 g. Waarom 3 gram telt, hoe je thuis weegt en wanneer je een vogeldierenarts belt.",
+   "answer": "De meeste grasparkieten die als huisdier leven, wegen 28 tot 34 g. Grotere types, zoals Engelse grasparkieten, wegen ongeveer 34 tot 45 g. Bij zo’n kleine vogel is 3 g afvallen al ongeveer 10% van het lichaamsgewicht.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Gewone grasparkiet",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Grotere types",
+     34,
+     45,
+     "waaronder Engelse grasparkieten"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Veren verbergen alles",
+     "p": [
+      "Een zieke grasparkiet zet zijn veren op en ziet er dus juist rond uit als hij mager wordt. Daarom zegt een blik door de tralies niet veel, en een weegschaal die grammen aangeeft wel.",
+      "Je kunt ook het borstbeen voelen, de richel midden op de borst. Aan beide kanten hoort zacht spierweefsel te zitten. Steekt het uit als de rand van een liniaal, dan is je vogel te mager."
+     ]
+    },
+    {
+     "h": "Kan een grasparkiet te zwaar zijn?",
+     "p": [
+      "Ja, vooral als hij alleen zaad eet en weinig vliegt. Komt een gewone grasparkiet maand na maand verder boven zijn normale gewicht, praat dan met een vogeldierenarts over het voer. Stap langzaam over op ander voer en weeg in die periode elke dag. Sommige vogels hebben liever honger dan dat ze iets nieuws proberen. Merck raadt aan om de dierenarts te bellen als een vogel tijdens de overstap meer dan 10% afvalt."
+     ]
+    }
+   ],
+   "steps": [
+    "Gebruik een weegschaal die op de gram nauwkeurig is, of nog preciezer. Zet er een kleine zitstok of een doosje op en druk op tarra.",
+    "Oefen met gierst: je grasparkiet stapt erop, krijgt iets lekkers en stapt er weer af.",
+    "Weeg meteen ’s ochtends, vóór het ontbijt en na de eerste poepjes.",
+    "Schrijf het gewicht één keer per week op, of elke dag als je vogel ziek is of ander voer krijgt."
+   ],
+   "vet": [
+    "Je grasparkiet zit met opgezette veren op de bodem van de kooi, of zijn staart wipt mee met elke ademhaling. Vogels kunnen binnen een paar uur achteruitgaan.",
+    "Hij eet niet meer, of er liggen bijna geen poepjes.",
+    "Het gewicht is met 10% gedaald, bijvoorbeeld van 30 g naar 27 g.",
+    "Het borstbeen voelt scherper aan dan eerst."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

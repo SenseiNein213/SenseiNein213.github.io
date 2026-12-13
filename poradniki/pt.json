@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Guias",
+  "homeNote": "Pesos saudáveis, como pesar em casa e uma calculadora que diz se uma mudança é importante.",
+  "all": "Ver todos os guias",
+  "indexTitle": "Quanto seu pet deve pesar?",
+  "indexLead": "Guias curtos e com fontes sobre o peso saudável de pets pequenos: faixas de peso, como pesar em casa e uma calculadora que diz se uma mudança é importante.",
+  "indexDescription": "Guias de peso saudável para coelhos, porquinhos-da-índia, hamsters, ratos e periquitos: faixas em gramas, como pesar em casa e quando ligar para o veterinário.",
+  "short": "Resposta rápida",
+  "andUp": "{x} ou mais",
+  "ranges": "Peso saudável de um adulto",
+  "calc": "O peso mudou demais?",
+  "calcNote": "Digite dois pesos. A comparação é a mesma que o app Tiny Paws faz: uma queda de 5% é um primeiro alerta, e 10% quer dizer que é hora de ligar para o veterinário.",
+  "before": "Peso anterior",
+  "now": "Peso atual",
+  "rBad": "Caiu {p}%. É uma queda grande. Ligue hoje mesmo para um veterinário que atenda pets pequenos, mesmo que o seu pareça bem.",
+  "rWarn": "Caiu {p}%. Pese de novo amanhã no mesmo horário e fique de olho na comida e nas fezes. Se continuar caindo, ligue para o veterinário.",
+  "rOk": "Mudou {p}%. Está dentro da variação normal de um dia para o outro. Continue pesando.",
+  "rUp": "Subiu {p}%. Tudo bem se for um filhote em crescimento. Em um adulto, se o peso sobe sem parar, vale comentar com o veterinário.",
+  "rEmpty": "Digite os dois pesos para ver o resultado.",
+  "weigh": "Como pesar em casa",
+  "vet": "Quando ligar para o veterinário",
+  "app": "Deixe o app acompanhar os números",
+  "appText": "O Tiny Paws desenha o gráfico de peso, lembra quando é hora de pesar de novo e avisa quando o número cai. O básico é grátis e funciona sem conta.",
+  "sources": "Fontes",
+  "checked": "Dados conferidos em {date}. Este guia ajuda você a perceber uma mudança cedo. Ele não substitui a consulta com um veterinário.",
+  "more": "Mais guias de peso",
+  "dir": "guias",
+  "over": "mais de {x}",
+  "rOdd": "Algo não bate. Confira os dois números, eles devem estar em gramas."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "quanto-pesa-um-coelho",
+   "animal": "rabbit",
+   "name": "Coelho",
+   "title": "Quanto deve pesar um coelho? Tabela de peso por raça",
+   "h1": "Quanto deve pesar um coelho?",
+   "description": "Peso saudável do coelho por porte, dos anões de 0,9 kg aos gigantes com mais de 5 kg, com tabela por raça, calculadora e sinais de que é hora do veterinário.",
+   "answer": "Depende da raça. Coelhos pequenos pesam de 0,9 a 2,7 kg, os médios de 2,7 a 4,1 kg, os grandes de 4,1 a 5 kg e os gigantes mais de 5 kg. Para o seu coelho, manter o peso estável importa mais do que bater com uma tabela.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Raças pequenas",
+     900,
+     2700,
+     "Netherland Dwarf (anão holandês), Holland Lop, Mini Rex, holandês"
+    ],
+    [
+     "Raças médias",
+     2700,
+     4100,
+     "Rex, arlequim, English Spot"
+    ],
+    [
+     "Raças grandes",
+     4100,
+     5000,
+     "Nova Zelândia, English Lop, Califórnia"
+    ],
+    [
+     "Raças gigantes",
+     5000,
+     null,
+     "Gigante de Flandres, Checkered Giant"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Peso máximo em exposições, por raça",
+     "p": [
+      "A associação americana de criadores de coelhos (ARBA) define um limite máximo para a maioria das raças. São limites para exposições, não limites de saúde, e muitos coelhos de estimação ficam um pouco fora deles. Mesmo assim, são uma boa referência se você sabe a raça do seu coelho."
+     ],
+     "table": [
+      [
+       "Raça",
+       "Máximo em exposição"
+      ],
+      [
+       "Netherland Dwarf (anão holandês)",
+       2.5
+      ],
+      [
+       "Hotot anão",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Cabeça de leão (Lionhead)",
+       3.75
+      ],
+      [
+       "Holland Lop",
+       4
+      ],
+      [
+       "Mini Rex",
+       4.5
+      ],
+      [
+       "Himalaio",
+       4.5
+      ],
+      [
+       "Holandês (Dutch)",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Nova Zelândia",
+       12
+      ],
+      [
+       "French Lop",
+       "sem máximo"
+      ],
+      [
+       "Gigante de Flandres",
+       "sem máximo, muitas vezes mais de 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "Sem raça definida? Use as mãos",
+     "p": [
+      "A maioria dos coelhos de estimação não vem com documentos, então uma tabela por raça só ajuda até certo ponto. Passe os dedos com cuidado pelas costelas e pela coluna. Você deve senti-las debaixo de uma camada fina e macia. Se parecerem pontudas, seu coelho pode estar magro demais. Se você não conseguir encontrá-las, pode haver peso sobrando.",
+      "Pelo comprido esconde muita coisa, então confie mais no toque do que nos olhos."
+     ]
+    }
+   ],
+   "steps": [
+    "Coloque uma caixa de transporte ou uma caixa comum em uma balança de cozinha ou de bebê e zere a balança.",
+    "Deixe o coelho entrar sozinho, ou coloque-o lá dentro com uma mão embaixo do peito e a outra embaixo do traseiro.",
+    "Espere ele ficar quieto e leia o peso em gramas.",
+    "Anote com a data. Pese sempre no mesmo horário, a cada uma ou duas semanas."
+   ],
+   "vet": [
+    "Seu coelho não come ou não faz cocô. Ligue na hora e não espere até amanhã: mais de 6 horas sem comer já é perigoso, não importa o que a balança diga.",
+    "O peso caiu 10%, por exemplo de 2 kg para 1,8 kg.",
+    "O peso continua caindo semana após semana, mesmo que pouco.",
+    "Você sente a coluna ou o quadril mais saltados do que antes."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-um-porquinho-da-india",
+   "animal": "guinea",
+   "name": "Porquinho-da-índia",
+   "title": "Quanto pesa um porquinho-da-índia? Machos e fêmeas",
+   "h1": "Quanto deve pesar um porquinho-da-índia?",
+   "description": "O porquinho-da-índia adulto pesa de 700 a 1200 g: fêmeas de 700 a 900 g, machos de 900 a 1200 g. Veja como pesar toda semana e que queda pede veterinário.",
+   "answer": "A maioria dos porquinhos-da-índia adultos pesa de 700 a 1200 g. As fêmeas costumam ter de 700 a 900 g e os machos de 900 a 1200 g. Pese o seu uma vez por semana: nos porquinhos-da-índia, perder peso aos poucos pode ser o único sinal de que algo está errado.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Fêmeas",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Machos",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Filhotes recém-nascidos",
+     45,
+     120,
+     "geralmente de 100 a 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Alguns porquinhos saudáveis pesam mais",
+     "p": [
+      "As tabelas não concordam totalmente. Uma mais recente, usada por veterinários de animais exóticos, vai até 1300 g para fêmeas e 1600 g para machos. Então um macho grande de 1300 g não está necessariamente acima do peso, e uma fêmea pequena de 700 g não está necessariamente magra.",
+      "O que você quer descobrir é o normal do seu porquinho. Quando você sabe isso, qualquer mudança chama a atenção."
+     ]
+    },
+    {
+     "h": "Por que uma vez por semana",
+     "p": [
+      "Porquinhos-da-índia escondem a doença até estarem muito mal. Você não vai sentir a falta de 50 g ao pegar o seu no colo, mas uma balança de cozinha vai mostrar. Problemas nos dentes muitas vezes aparecem primeiro assim: o porquinho ainda vai até o comedouro, mas come cada vez menos.",
+      "A Metropolitan Guinea Pig Rescue, que encontra novos lares para porquinhos-da-índia na região de Washington DC, recomenda a mesma rotina: pesar toda semana, no mesmo horário e em gramas."
+     ]
+    }
+   ],
+   "steps": [
+    "Coloque uma caixinha aberta ou uma tigela na balança de cozinha e aperte o botão de tara.",
+    "Ponha o porquinho lá dentro. Um pedacinho de pepino ou pimentão ajuda ele a ficar quieto.",
+    "Leia o peso em gramas e anote.",
+    "Repita no mesmo dia toda semana, antes dos legumes e verduras da manhã. Barriga cheia aumenta o peso."
+   ],
+   "vet": [
+    "Seu porquinho está comendo bem menos ou parou de comer. Não espere a próxima pesagem, ligue no mesmo dia.",
+    "O peso caiu 10%, por exemplo de 1000 g para 900 g, em uma semana ou ao longo de várias.",
+    "Você nota baba, pelo molhado embaixo do queixo ou comida caindo da boca.",
+    "O peso cai em três pesagens seguidas."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-um-hamster",
+   "animal": "hamster",
+   "name": "Hamster",
+   "title": "Quanto pesa um hamster? Sírio, anão russo, chinês e roborovski",
+   "h1": "Quanto deve pesar um hamster?",
+   "description": "O hamster sírio pesa de 110 a 140 g, o chinês de 40 a 60 g, o anão russo de 35 a 50 g e o roborovski de 20 a 30 g. Como pesar o seu e quando se preocupar.",
+   "answer": "Depende do tipo. Um hamster sírio costuma pesar de 110 a 140 g, um chinês de 40 a 60 g, um anão russo de 35 a 50 g e um roborovski só de 20 a 30 g. Então, antes de se preocupar, veja se você está olhando o número certo para o seu.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Sírio (dourado)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Chinês",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Anão russo",
+     35,
+     50,
+     "Campbell e winter white"
+    ],
+    [
+     "Roborovski",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Não sabe qual hamster você tem?",
+     "p": [
+      "O tamanho é a pista mais rápida. O sírio tem cerca de 15 a 20 cm de comprimento e vive sozinho. Os anões têm mais ou menos metade disso, ou menos. Os roborovskis são os menores e mais rápidos, com sobrancelhas claras e sem listra nas costas.",
+      "Se a dúvida continuar, um veterinário de animais exóticos responde em um minuto."
+     ]
+    },
+    {
+     "h": "Um sírio saudável pode pesar menos ou mais",
+     "p": [
+      "Outra tabela usada por veterinários traz sírios adultos a partir de 85 g. Alguns sírios grandes passam de 140 g e estão muito bem. As bolsas das bochechas cheias de comida também podem somar alguns gramas, então pese em um momento tranquilo."
+     ]
+    },
+    {
+     "h": "Bicho minúsculo, números minúsculos",
+     "p": [
+      "Para um roborovski de 25 g, perder 10% é perder só 2,5 g. Não dá para ver nem sentir isso. Use uma balança que mostre pelo menos de 1 em 1 grama. Para os anões, é ainda melhor uma que mostre décimos de grama."
+     ]
+    }
+   ],
+   "steps": [
+    "Coloque um copo alto ou uma caixinha na balança e aperte o botão de tara.",
+    "Deixe o hamster entrar sozinho ou pegue-o com o copo. À noite, quando ele está acordado, é mais fácil.",
+    "Leia o peso em gramas antes que ele saia de novo.",
+    "Anote. Uma vez por semana é um bom ritmo."
+   ],
+   "vet": [
+    "Diarreia líquida ou bumbum molhado e sujo, principalmente se ele estiver sem energia. Ligue na hora: a doença da cauda molhada (wet tail) pode matar em poucos dias.",
+    "O peso caiu 10%, por exemplo de 120 g para 108 g.",
+    "Seu hamster come menos, baba ou não consegue comer alimentos duros. Dentes que cresceram demais são um motivo comum.",
+    "O hamster bebe muita água e mesmo assim está emagrecendo."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-um-rato-de-estimacao",
+   "animal": "rat",
+   "name": "Rato",
+   "title": "Quanto pesa um rato de estimação? Machos e fêmeas",
+   "h1": "Quanto deve pesar um rato de estimação?",
+   "description": "A fêmea adulta pesa cerca de 200 a 450 g e o macho de 300 a 650 g, dependendo da fonte. Descubra o peso normal do seu rato e quando uma queda importa.",
+   "answer": "As fêmeas adultas costumam pesar entre 200 e 450 g, e os machos entre 300 e 650 g. A faixa é larga porque nem as tabelas veterinárias concordam. O peso do seu próprio rato (ou twister, como muita gente chama) ao longo do tempo diz muito mais do que qualquer número isolado.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Fêmeas, tabela de referência",
+     200,
+     325,
+     "Merck, dados de roedores de estimação"
+    ],
+    [
+     "Fêmeas, guia para tutores",
+     350,
+     450,
+     "Merck, versão para tutores"
+    ],
+    [
+     "Machos, tabela de referência",
+     300,
+     500,
+     "Merck, dados de roedores de estimação"
+    ],
+    [
+     "Machos, guia para tutores",
+     450,
+     650,
+     "Merck, versão para tutores"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Por que as tabelas não batem",
+     "p": [
+      "Colocamos os dois conjuntos de números de propósito. Eles vêm do mesmo manual veterinário e mesmo assim têm mais de 100 g de diferença. Os ratos variam muito conforme a linhagem, o sexo, a idade e a alimentação.",
+      "Então, se a sua fêmea pesa 280 g e está esperta, ativa e comendo, não há motivo para engordá-la até 400 g."
+     ]
+    },
+    {
+     "h": "Ratos anões são mais leves",
+     "p": [
+      "Essas tabelas falam de ratos de tamanho padrão. Os ratos anões (dwarf) ficam bem menores e não estão abaixo do peso só porque uma tabela padrão diz isso. Compare cada um com os próprios pesos anteriores."
+     ]
+    },
+    {
+     "h": "Fique de olho nos mais velhos",
+     "p": [
+      "Os ratos vivem cerca de dois a três anos, e problemas respiratórios, tumores e problemas nos dentes são comuns pelo caminho. Muitas vezes o peso muda antes de você notar qualquer outra coisa. Um caroço que cresce pode até esconder a perda de peso, porque o total continua igual enquanto o rato emagrece. Além de ler a balança, sinta as costas e o quadril com a mão."
+     ]
+    }
+   ],
+   "steps": [
+    "Coloque uma tigela funda ou uma caixinha na balança de cozinha e aperte o botão de tara.",
+    "Ponha um petisco dentro e deixe o rato entrar.",
+    "Leia o peso em gramas quando ele parar de se mexer.",
+    "Anote o peso de cada rato separadamente. Para um adulto saudável, uma vez por semana basta."
+   ],
+   "vet": [
+    "Respiração barulhenta ou com esforço, seja qual for o peso.",
+    "O peso caiu 10%, por exemplo de 400 g para 360 g.",
+    "Seu rato parou de comer, fica encolhido ou está com o pelo arrepiado.",
+    "Os dentes da frente parecem compridos demais ou tortos, ou ele deixa a comida mastigada pela metade."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "quanto-pesa-um-periquito-australiano",
+   "animal": "budgie",
+   "name": "Periquito-australiano",
+   "title": "Quanto pesa um periquito-australiano? Comum e inglês",
+   "h1": "Quanto deve pesar um periquito-australiano?",
+   "description": "A maioria dos periquitos-australianos pesa de 28 a 34 g, e os ingleses de 34 a 45 g. Por que 3 gramas importam, como pesar e quando ligar para o veterinário.",
+   "answer": "A maioria dos periquitos-australianos de estimação pesa de 28 a 34 g. Variedades maiores, como o periquito inglês, pesam cerca de 34 a 45 g. Em uma ave tão pequena, perder 3 g já é cerca de 10% do corpo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Periquito comum",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Variedades maiores",
+     34,
+     45,
+     "incluindo o periquito inglês"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "As penas escondem tudo",
+     "p": [
+      "Um periquito doente arrepia as penas, então ele parece redondinho justamente quando está emagrecendo. Por isso, uma olhada pela grade não diz muito, mas uma balança que mostra gramas diz.",
+      "Você também pode sentir a quilha, o osso que desce pelo meio do peito. Deve haver músculo macio dos dois lados. Se ela estiver saltada como a borda de uma régua, sua ave está magra demais."
+     ]
+    },
+    {
+     "h": "Um periquito pode pesar demais?",
+     "p": [
+      "Pode, principalmente se come só sementes e voa pouco. Se um periquito comum vai passando do peso habitual mês após mês, converse com um veterinário de aves sobre a alimentação. Mude a dieta devagar e pese todos os dias enquanto isso. Algumas aves preferem passar fome a experimentar algo novo, e a orientação do manual Merck é ligar para o veterinário se a ave perder mais de 10% durante a troca."
+     ]
+    }
+   ],
+   "steps": [
+    "Use uma balança que mostre de 1 em 1 grama ou mais precisa. Coloque nela um poleiro pequeno ou uma caixa e aperte o botão de tara.",
+    "Treine com painço: ele sobe, ganha o petisco e desce.",
+    "Pese logo de manhã, antes da primeira refeição e depois do primeiro cocô.",
+    "Anote uma vez por semana, ou todo dia se a ave estiver doente ou trocando de alimentação."
+   ],
+   "vet": [
+    "Seu periquito fica arrepiado no chão da gaiola, ou a cauda balança a cada respiração. Aves podem piorar em questão de horas.",
+    "Ele parou de comer ou quase não há fezes.",
+    "O peso caiu 10%, por exemplo de 30 g para 27 g.",
+    "Você sente a quilha mais pontuda do que antes."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

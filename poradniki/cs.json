@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Průvodce",
+  "homeNote": "Zdravé rozmezí hmotnosti, vážení doma a kalkulačka, která napoví, jestli změna něco znamená.",
+  "all": "Zobrazit všechny průvodce",
+  "indexTitle": "Kolik má vážit tvoje zvířátko?",
+  "indexLead": "Krátké průvodce zdravou váhou malých zvířat, vždy s uvedenými zdroji. V každém najdeš rozmezí hmotnosti, postup, jak vážit doma, a kalkulačku, která napoví, jestli změna něco znamená.",
+  "indexDescription": "Kolik má vážit králík, morče, křeček, potkan a andulka? Rozmezí hmotnosti v gramech, vážení doma a příznaky, se kterými je potřeba volat veterináře.",
+  "short": "Stručná odpověď",
+  "andUp": "od {x}",
+  "ranges": "Zdravá hmotnost v dospělosti",
+  "calc": "Nezměnila se váha moc?",
+  "calcNote": "Zadej dvě vážení. Porovnáme je stejně jako aplikace Tiny Paws: pokles o 5 % je včasné varování, 10 % znamená, že je čas zavolat veterináři.",
+  "before": "Dřívější hmotnost",
+  "now": "Hmotnost teď",
+  "rBad": "Pokles o {p} %. To je hodně. Zavolej ještě dnes veterináři, který léčí malá zvířata, i když zvířátko vypadá v pořádku.",
+  "rWarn": "Pokles o {p} %. Zítra ve stejnou dobu važ znovu a pečlivě sleduj, kolik zvířátko žere a jaký má trus. Když bude váha klesat dál, zavolej veterináři.",
+  "rOk": "Změna o {p} %. To je běžné kolísání ze dne na den. Važ dál.",
+  "rUp": "Nárůst o {p} %. U mláděte, které ještě roste, je to v pořádku. Když dospělé zvíře přibírá pořád, stojí za to říct o tom veterináři.",
+  "rEmpty": "Zadej obě hmotnosti a uvidíš výsledek.",
+  "weigh": "Jak vážit doma",
+  "vet": "Kdy volat veterináře",
+  "app": "Ať čísla hlídá aplikace",
+  "appText": "Tiny Paws kreslí graf hmotnosti, pamatuje si, kdy je čas na další vážení, a upozorní tě, když váha klesne. Základní funkce jsou zdarma a fungují bez účtu.",
+  "sources": "Zdroje",
+  "checked": "Údaje ověřeny: {date}. Tenhle průvodce ti pomůže všimnout si změny včas. Vyšetření u veterináře nenahrazuje.",
+  "more": "Další průvodce hmotností",
+  "dir": "pruvodce",
+  "over": "přes {x}",
+  "rOdd": "Něco tu nesedí. Zkontroluj obě čísla, mají být v gramech."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "kolik-vazi-kralik",
+   "animal": "rabbit",
+   "name": "Králík",
+   "title": "Kolik má vážit králík? Tabulka hmotnosti podle plemene",
+   "h1": "Kolik má vážit králík?",
+   "description": "Kolik váží zdravý králík: od 0,9 kg u malých plemen po víc než 5 kg u obrů. Tabulka plemen, kalkulačka a příznaky, se kterými patří k veterináři.",
+   "answer": "Záleží na plemeni. Malí králíci váží 0,9 až 2,7 kg, střední 2,7 až 4,1 kg, velcí 4,1 až 5 kg a obři přes 5 kg. U konkrétního králíka je stálá váha důležitější než to, jestli sedí do tabulky.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Malá plemena",
+     900,
+     2700,
+     "zakrslý barevný (Netherland Dwarf), zakrslý beran (Holland Lop), mini rex, holandský"
+    ],
+    [
+     "Střední plemena",
+     2700,
+     4100,
+     "rex, japonský (Harlequin), anglický strakáč"
+    ],
+    [
+     "Velká plemena",
+     4100,
+     5000,
+     "novozélandský, anglický beran, kalifornský"
+    ],
+    [
+     "Obří plemena",
+     5000,
+     null,
+     "belgický obr, obrovitý strakáč"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Maximální výstavní hmotnost podle plemene",
+     "p": [
+      "Americké sdružení chovatelů králíků (ARBA) stanovuje pro většinu plemen horní hranici hmotnosti. Jsou to limity pro výstavy, ne zdravotní limity, a spousta domácích králíků se do nich o kousek nevejde. Když ale znáš plemeno svého králíka, dobře poslouží pro orientaci."
+     ],
+     "table": [
+      [
+       "Plemeno",
+       "Výstavní maximum"
+      ],
+      [
+       "Zakrslý barevný (Netherland Dwarf)",
+       2.5
+      ],
+      [
+       "Zakrslý hotot",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Lví hlavička (Lionhead)",
+       3.75
+      ],
+      [
+       "Zakrslý beran (Holland Lop)",
+       4
+      ],
+      [
+       "Mini rex",
+       4.5
+      ],
+      [
+       "Ruský (Himalayan)",
+       4.5
+      ],
+      [
+       "Holandský",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Novozélandský",
+       12
+      ],
+      [
+       "Francouzský beran",
+       "bez limitu"
+      ],
+      [
+       "Belgický obr",
+       "bez limitu, často přes 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "Kříženec? Spolehni se na ruce",
+     "p": [
+      "Většina domácích králíků nemá průkaz původu, takže tabulka plemen ti nepoví všechno. Přejeď prsty jemně po žebrech a páteři. Měly by jít nahmatat pod tenkou, měkkou vrstvou. Když jsou ostré, může být králík moc hubený. Když je nenahmatáš vůbec, možná váží moc.",
+      "Dlouhá srst toho hodně schová, takže neodhaduj od oka a radši hmatej."
+     ]
+    }
+   ],
+   "steps": [
+    "Postav přepravku nebo krabici na kuchyňskou či kojeneckou váhu a vynuluj ji.",
+    "Nech králíka naskočit dovnitř, nebo ho tam dej s jednou rukou pod hrudníkem a druhou pod zadečkem.",
+    "Počkej, až bude sedět v klidu, a přečti hmotnost v gramech.",
+    "Zapiš si ji i s datem. Važ ve stejnou denní dobu, každý týden nebo jednou za dva týdny."
+   ],
+   "vet": [
+    "Králík nežere nebo nebobkuje. Volej hned a nečekej do zítřka: víc než 6 hodin bez jídla už je nebezpečné, ať váha ukazuje cokoli.",
+    "Hmotnost klesla o 10 %, například ze 2 kg na 1,8 kg.",
+    "Hmotnost týden po týdnu klesá, i když jen po troškách.",
+    "Páteř nebo kyčle jsou na dotek ostřejší než dřív."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "kolik-vazi-morce",
+   "animal": "guinea",
+   "name": "Morče",
+   "title": "Kolik má vážit morče? Hmotnost samce a samice",
+   "h1": "Kolik má vážit morče?",
+   "description": "Dospělé morče váží 700 až 1200 g: samice 700 až 900 g, samec 900 až 1200 g. Jak vážit každý týden a jaký úbytek už znamená návštěvu veterináře.",
+   "answer": "Většina dospělých morčat váží 700 až 1200 g. Samice mívají 700 až 900 g, samci 900 až 1200 g. Važ svoje morče jednou týdně. Pomalé hubnutí totiž u morčat může být jediná známka, že něco není v pořádku.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Samice",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Samci",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Novorozená mláďata",
+     45,
+     120,
+     "obvykle 100 až 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Některá zdravá morčata váží víc",
+     "p": [
+      "Tabulky se úplně neshodnou. Novější přehled, který používají veterináři pro exotická zvířata, jde až do 1300 g u samic a 1600 g u samců. Velký samec s 1300 g tedy nemusí mít nadváhu a drobná samice se 700 g nemusí být hubená.",
+      "Jde o to zjistit, co je normální pro tvoje morče. Jakmile to víš, každé změny si hned všimneš."
+     ]
+    },
+    {
+     "h": "Proč jednou týdně",
+     "p": [
+      "Morčata skrývají nemoc, dokud jim není hodně zle. Když morče zvedneš, nepoznáš, že mu chybí 50 g, ale kuchyňská váha to ukáže. Často se takhle nejdřív projeví potíže se zuby: morče pořád chodí k misce, jen žere čím dál míň.",
+      "Metropolitan Guinea Pig Rescue, organizace, která hledá morčatům nové domovy v okolí Washingtonu, doporučuje totéž: vážit každý týden, ve stejnou denní dobu a v gramech."
+     ]
+    }
+   ],
+   "steps": [
+    "Postav na kuchyňskou váhu malou otevřenou krabičku nebo misku a zmáčkni tlačítko tara.",
+    "Dej morče dovnitř. S kouskem okurky nebo papriky vydrží líp v klidu.",
+    "Přečti hmotnost v gramech a zapiš si ji.",
+    "Opakuj každý týden ve stejný den, před ranní zeleninou. Plné břicho přidá na váze."
+   ],
+   "vet": [
+    "Morče žere mnohem míň nebo přestalo žrát. Nečekej na další vážení a zavolej ještě ten den.",
+    "Hmotnost klesla o 10 %, například z 1000 g na 900 g, během týdne nebo několika týdnů.",
+    "Morče slintá, má mokrou srst pod bradou nebo mu jídlo vypadává z tlamičky.",
+    "Hmotnost klesá při třech váženích po sobě."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "kolik-vazi-krecek",
+   "animal": "hamster",
+   "name": "Křeček",
+   "title": "Kolik váží křeček? Syrský, džungarský, čínský a Roborovského",
+   "h1": "Kolik má vážit křeček?",
+   "description": "Syrský křeček váží 110 až 140 g, čínský 40 až 60 g, džungarský 35 až 50 g a Roborovského 20 až 30 g. Zjisti, jak křečka zvážit a kdy zpozornět.",
+   "answer": "Záleží na druhu. Syrský křeček váží obvykle 110 až 140 g, čínský 40 až 60 g, džungarský a Campbellův 35 až 50 g a křečík Roborovského jen 20 až 30 g. Než si začneš dělat starosti, ověř si, že se díváš na ten správný druh.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Syrský (zlatý)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Čínský",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Zakrslý",
+     35,
+     50,
+     "džungarský a Campbellův"
+    ],
+    [
+     "Roborovského",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Nevíš, jakého křečka máš?",
+     "p": [
+      "Nejrychleji napoví velikost. Syrský křeček měří asi 15 až 20 cm a žije sám. Zakrslí křečci jsou zhruba poloviční nebo ještě menší. Křečíci Roborovského jsou nejmenší a nejrychlejší, mají světlé obočí a žádný pruh na zádech.",
+      "Pokud pořád jen hádáš, veterinář pro exotická zvířata to pozná za minutu."
+     ]
+    },
+    {
+     "h": "Zdravý syrský křeček může být lehčí i těžší",
+     "p": [
+      "Jiná tabulka, kterou veterináři používají, uvádí dospělé syrské křečky už od 85 g. Někteří velcí domácí syrští křečci váží přes 140 g a jsou úplně v pořádku. Pár gramů přidají i lícní torby nacpané jídlem, takže važ v klidné chvíli."
+     ]
+    },
+    {
+     "h": "Malé zvíře, malá čísla",
+     "p": [
+      "Když křečík Roborovského váží 25 g, úbytek 10 % je pouhých 2,5 g. To okem ani v ruce nepoznáš. Používej váhu s přesností aspoň na celé gramy, pro zakrslé křečky je ještě lepší taková, která ukazuje desetiny gramu."
+     ]
+    }
+   ],
+   "steps": [
+    "Postav na váhu vyšší hrnek nebo malou krabičku a zmáčkni tlačítko tara.",
+    "Nech křečka vlézt dovnitř, nebo ho do hrnku naber. Nejsnáz to jde večer, když je vzhůru.",
+    "Přečti hmotnost v gramech, než zase vyleze.",
+    "Zapiš si ji. Jednou týdně je dobrý rytmus."
+   ],
+   "vet": [
+    "Vodnatý průjem nebo mokrý, špinavý zadeček, hlavně když je křeček bez energie. Volej hned: takzvaný mokrý ocásek může křečka zabít během pár dnů.",
+    "Hmotnost klesla o 10 %, například ze 120 g na 108 g.",
+    "Křeček míň žere, slintá nebo si neporadí s tvrdým jídlem. Častou příčinou jsou přerostlé zuby.",
+    "Křeček hodně pije, a přesto hubne."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "kolik-vazi-potkan",
+   "animal": "rat",
+   "name": "Potkan",
+   "title": "Kolik váží potkan? Normální hmotnost samce a samice",
+   "h1": "Kolik má vážit domácí potkan?",
+   "description": "Dospělá samice potkana váží zhruba 200 až 450 g a samec 300 až 650 g, podle zdroje. Zjisti, co je normální u tvého potkana a kdy úbytek něco znamená.",
+   "answer": "Dospělé samice potkana váží obvykle 200 až 450 g, samci 300 až 650 g. Rozmezí je široké, protože se neshodnou ani veterinární tabulky. Vývoj váhy tvého potkana ti řekne mnohem víc než jakékoli jedno číslo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Samice, veterinární tabulka",
+     200,
+     325,
+     "Merck, údaje o domácích hlodavcích"
+    ],
+    [
+     "Samice, příručka",
+     350,
+     450,
+     "Merck, verze pro chovatele"
+    ],
+    [
+     "Samci, veterinární tabulka",
+     300,
+     500,
+     "Merck, údaje o domácích hlodavcích"
+    ],
+    [
+     "Samci, příručka",
+     450,
+     650,
+     "Merck, verze pro chovatele"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Proč se tabulky neshodují",
+     "p": [
+      "Obě sady čísel výše uvádíme schválně. Pocházejí ze stejné veterinární příručky, a přesto se liší o víc než 100 g. Váha potkanů se hodně různí podle linie, pohlaví, věku a krmení.",
+      "Takže pokud tvoje potkanice váží 280 g, je čilá, aktivní a žere, není důvod ji vykrmovat na 400 g."
+     ]
+    },
+    {
+     "h": "Zakrslí potkani jsou lehčí",
+     "p": [
+      "Tyhle tabulky popisují standardní potkany. Zakrslí potkani (dwarf) zůstávají mnohem menší a nemají podváhu jen proto, že to tak vychází podle tabulky pro standardní. Porovnávej je radši s jejich vlastními dřívějšími váženími."
+     ]
+    },
+    {
+     "h": "U starších potkanů dávej pozor",
+     "p": [
+      "Potkani žijí zhruba dva až tři roky a dýchací potíže, nádory i problémy se zuby jsou u nich během života časté. Váha se často změní dřív, než si všimneš čehokoli jiného. Rostoucí nádor může hubnutí dokonce zakrýt, protože celková váha zůstává stejná, i když je potkan čím dál hubenější. Kromě vážení mu proto prohmatej i záda a kyčle."
+     ]
+    }
+   ],
+   "steps": [
+    "Postav na kuchyňskou váhu hlubokou misku nebo malou krabici a zmáčkni tlačítko tara.",
+    "Přidej pamlsek a nech potkana vlézt dovnitř.",
+    "Přečti hmotnost v gramech, až se přestane vrtět.",
+    "Zapisuj si každého potkana zvlášť. Zdravému dospělému stačí vážení jednou týdně."
+   ],
+   "vet": [
+    "Hlasité nebo namáhavé dýchání, při jakékoli váze.",
+    "Hmotnost klesla o 10 %, například ze 400 g na 360 g.",
+    "Potkan přestal žrát, sedí nahrbený nebo má naježenou srst.",
+    "Přední zuby vypadají moc dlouhé nebo křivé, případně zůstává nedokousané jídlo."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "kolik-vazi-andulka",
+   "animal": "budgie",
+   "name": "Andulka",
+   "title": "Kolik váží andulka? Běžná i anglická (výstavní)",
+   "h1": "Kolik má vážit andulka?",
+   "description": "Většina andulek váží 28 až 34 g, větší anglické 34 až 45 g. Proč jsou 3 gramy hodně, jak andulku zvážit doma a kdy volat veterináře pro ptáky.",
+   "answer": "Většina domácích andulek váží 28 až 34 g. Větší typy, například anglické andulky, váží asi 34 až 45 g. U takhle malého ptáka jsou 3 g dolů už zhruba 10 % tělesné hmotnosti.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Běžná andulka",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Větší typy",
+     34,
+     45,
+     "včetně anglických andulek"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Peří schová všechno",
+     "p": [
+      "Nemocná andulka načepýří peří, takže vypadá kulatá právě ve chvíli, kdy hubne. Proto ti pohled přes mříže moc nepoví, zato váha s přesností na gramy ano.",
+      "Můžeš taky nahmatat hrudní kost, hřeben uprostřed hrudi. Po obou stranách by měly být měkké svaly. Když vystupuje jako hrana pravítka, je pták moc hubený."
+     ]
+    },
+    {
+     "h": "Může být andulka moc těžká?",
+     "p": [
+      "Může, hlavně když žere jen semínka a málo létá. Pokud se běžná andulka měsíc po měsíci dostává čím dál víc nad svou obvyklou váhu, promluv si o krmení s veterinářem pro ptáky. Jídelníček měň pomalu a po celou dobu ji važ každý den. Někteří ptáci radši hladoví, než aby zkusili něco nového, a příručka Merck radí zavolat veterináři, když pták během přechodu ztratí víc než 10 % hmotnosti."
+     ]
+    }
+   ],
+   "steps": [
+    "Použij váhu s přesností na gram nebo lepší. Postav na ni malé bidýlko nebo krabičku a zmáčkni tlačítko tara.",
+    "Trénujte s prosem: andulka vyleze nahoru, dostane pamlsek a zase sleze.",
+    "Važ hned ráno, před snídaní a po prvním trusu.",
+    "Hmotnost si zapisuj jednou týdně, a když je pták nemocný nebo mění krmení, tak denně."
+   ],
+   "vet": [
+    "Andulka sedí načepýřená na dně klece nebo se jí s každým nádechem pohupuje ocas. Ptákům se může přitížit během hodin.",
+    "Přestala žrát nebo skoro netrusí.",
+    "Hmotnost klesla o 10 %, například ze 30 g na 27 g.",
+    "Hrudní kost je na dotek ostřejší než dřív."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

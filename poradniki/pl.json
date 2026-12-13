@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Poradniki",
+  "homeNote": "Zdrowe zakresy wagi, ważenie w domu i kalkulator, który podpowie, czy zmiana ma znaczenie.",
+  "all": "Zobacz wszystkie poradniki",
+  "indexTitle": "Ile powinien ważyć Twój zwierzak?",
+  "indexLead": "Krótkie poradniki o zdrowej wadze małych zwierząt, zawsze z podanymi źródłami. W każdym znajdziesz zakresy wagi, sposób na ważenie w domu i kalkulator, który podpowie, czy zmiana ma znaczenie.",
+  "indexDescription": "Ile powinien ważyć królik, świnka morska, chomik, szczur i papużka falista? Zakresy wagi w gramach, ważenie w domu i sygnały, że pora do weterynarza.",
+  "short": "Krótka odpowiedź",
+  "andUp": "od {x}",
+  "ranges": "Zdrowa waga dorosłego zwierzaka",
+  "calc": "Czy waga zmieniła się za bardzo?",
+  "calcNote": "Wpisz dwa pomiary. Porównamy je tak samo, jak robi to aplikacja Małe Łapki: spadek o 5% to wczesne ostrzeżenie, a 10% oznacza, że pora dzwonić do weterynarza.",
+  "before": "Poprzednia waga",
+  "now": "Waga teraz",
+  "rBad": "Spadek o {p}%. To dużo. Zadzwoń jeszcze dziś do weterynarza, który leczy małe zwierzęta, nawet jeśli zwierzak wygląda na zdrowego.",
+  "rWarn": "Spadek o {p}%. Zważ zwierzaka jutro o tej samej porze i uważnie obserwuj, ile je i jakie ma odchody. Jeśli waga dalej spada, zadzwoń do weterynarza.",
+  "rOk": "Zmiana o {p}%. To zwykłe wahania z dnia na dzień. Waż dalej.",
+  "rUp": "Wzrost o {p}%. U malucha, który jeszcze rośnie, to nic złego. Jeśli dorosły zwierzak stale przybiera na wadze, warto wspomnieć o tym weterynarzowi.",
+  "rEmpty": "Wpisz obie wagi, żeby zobaczyć wynik.",
+  "weigh": "Jak zważyć zwierzaka w domu",
+  "vet": "Kiedy dzwonić do weterynarza",
+  "app": "Niech aplikacja pilnuje liczb",
+  "appText": "Aplikacja Małe Łapki rysuje wykres wagi, pamięta o kolejnym ważeniu i ostrzega, gdy waga spada. Podstawowe funkcje są darmowe i działają bez konta.",
+  "sources": "Źródła",
+  "checked": "Dane sprawdzone: {date}. Ten poradnik pomaga wcześnie zauważyć zmianę. Nie zastępuje badania u weterynarza.",
+  "more": "Więcej poradników o wadze",
+  "dir": "poradniki",
+  "over": "ponad {x}",
+  "rOdd": "Coś się tu nie zgadza. Sprawdź obie liczby, wagę podaj w gramach."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "ile-wazy-krolik",
+   "animal": "rabbit",
+   "name": "Królik",
+   "title": "Ile powinien ważyć królik? Tabela wagi według rasy",
+   "h1": "Ile powinien ważyć królik?",
+   "description": "Ile waży zdrowy królik: od 0,9 kg u małych ras do ponad 5 kg u olbrzymów. Tabela ras, kalkulator i objawy, z którymi trzeba iść do weterynarza.",
+   "answer": "To zależy od rasy. Małe króliki ważą od 0,9 do 2,7 kg, średnie od 2,7 do 4,1 kg, duże od 4,1 do 5 kg, a olbrzymy ponad 5 kg. U konkretnego królika stała waga jest ważniejsza niż zgodność z tabelą.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Małe rasy",
+     900,
+     2700,
+     "karzełek (Netherland Dwarf), baranek miniaturka (Holland Lop), mini rex, holenderski"
+    ],
+    [
+     "Średnie rasy",
+     2700,
+     4100,
+     "rex, arlekin, srokacz angielski"
+    ],
+    [
+     "Duże rasy",
+     4100,
+     5000,
+     "nowozelandzki, baran angielski, kalifornijski"
+    ],
+    [
+     "Rasy olbrzymie",
+     5000,
+     null,
+     "olbrzym belgijski, olbrzym srokacz"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Maksymalna waga wystawowa według rasy",
+     "p": [
+      "Amerykańskie stowarzyszenie hodowców królików (ARBA) ustala górną granicę wagi dla większości ras. To limity wystawowe, a nie zdrowotne, i wiele domowych królików trochę poza nie wykracza. Jeśli znasz rasę swojego królika, i tak są przydatnym punktem odniesienia."
+     ],
+     "table": [
+      [
+       "Rasa",
+       "Maksimum na wystawie"
+      ],
+      [
+       "Karzełek (Netherland Dwarf)",
+       2.5
+      ],
+      [
+       "Hotot karzełkowaty",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Lwia główka (Lionhead)",
+       3.75
+      ],
+      [
+       "Baranek miniaturka (Holland Lop)",
+       4
+      ],
+      [
+       "Mini rex",
+       4.5
+      ],
+      [
+       "Himalajski",
+       4.5
+      ],
+      [
+       "Holenderski",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Nowozelandzki",
+       12
+      ],
+      [
+       "Baran francuski",
+       "bez limitu"
+      ],
+      [
+       "Olbrzym belgijski",
+       "bez limitu, często ponad 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "Królik bez rasy? Zaufaj dłoniom",
+     "p": [
+      "Większość domowych królików nie ma rodowodu, więc tabela ras nie powie Ci wszystkiego. Przesuń delikatnie palcami po żebrach i kręgosłupie. Powinny być wyczuwalne pod cienką, miękką warstwą. Jeśli są ostre, królik może być za chudy. Jeśli w ogóle nie możesz ich znaleźć, być może waży za dużo.",
+      "Długa sierść sporo ukrywa, więc lepiej sprawdzać dłonią niż na oko."
+     ]
+    }
+   ],
+   "steps": [
+    "Postaw transporter albo pudełko na wadze kuchennej lub niemowlęcej i ją wyzeruj.",
+    "Pozwól królikowi wskoczyć do środka albo włóż go, trzymając jedną rękę pod klatką piersiową, a drugą pod zadem.",
+    "Poczekaj, aż usiedzi spokojnie, i odczytaj wagę w gramach.",
+    "Zapisz wynik z datą. Waż o tej samej porze dnia, co tydzień lub dwa."
+   ],
+   "vet": [
+    "Królik nie je albo nie robi bobków. Dzwoń od razu i nie czekaj do jutra: ponad 6 godzin bez jedzenia jest już niebezpieczne, bez względu na to, co pokazuje waga.",
+    "Waga spadła o 10%, na przykład z 2 kg do 1,8 kg.",
+    "Waga spada tydzień po tygodniu, nawet po trochu.",
+    "Kręgosłup lub biodra są pod palcami ostrzejsze niż wcześniej."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "ile-wazy-swinka-morska",
+   "animal": "guinea",
+   "name": "Świnka morska",
+   "title": "Ile powinna ważyć świnka morska? Waga samca i samicy",
+   "h1": "Ile powinna ważyć świnka morska?",
+   "description": "Dorosła świnka morska waży od 700 do 1200 g: samica 700 do 900 g, samiec 900 do 1200 g. Jak ważyć co tydzień i jaki spadek oznacza wizytę u weterynarza.",
+   "answer": "Większość dorosłych świnek morskich waży od 700 do 1200 g. Samice zwykle od 700 do 900 g, a samce od 900 do 1200 g. Waż swoją świnkę raz w tygodniu, bo u tych zwierząt powolna utrata wagi może być jedynym znakiem, że coś jest nie tak.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Samice",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Samce",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Noworodki",
+     45,
+     120,
+     "zwykle od 100 do 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Niektóre zdrowe świnki ważą więcej",
+     "p": [
+      "Tabele nie są ze sobą w pełni zgodne. Nowsze zestawienie, z którego korzystają weterynarze od zwierząt egzotycznych, sięga 1300 g u samic i 1600 g u samców. Duży samiec o wadze 1300 g nie musi więc mieć nadwagi, a drobna samica o wadze 700 g nie musi być za chuda.",
+      "Chodzi o to, żeby poznać normę swojej świnki. Gdy już ją znasz, każda zmiana rzuca się w oczy."
+     ]
+    },
+    {
+     "h": "Dlaczego raz w tygodniu",
+     "p": [
+      "Świnki morskie ukrywają chorobę, dopóki nie jest z nimi bardzo źle. Biorąc świnkę na ręce, nie poczujesz, że ubyło jej 50 g, ale waga kuchenna to pokaże. Często właśnie tak najpierw widać problemy z zębami: świnka dalej przychodzi do miski, tylko je coraz mniej.",
+      "Metropolitan Guinea Pig Rescue, organizacja szukająca świnkom nowych domów w okolicach Waszyngtonu, zaleca to samo: ważyć co tydzień, o tej samej porze dnia, w gramach."
+     ]
+    }
+   ],
+   "steps": [
+    "Postaw na wadze kuchennej małe otwarte pudełko albo miskę i naciśnij przycisk tary.",
+    "Włóż świnkę do środka. Kawałek ogórka lub papryki pomoże jej usiedzieć spokojnie.",
+    "Odczytaj wagę w gramach i ją zapisz.",
+    "Powtarzaj co tydzień tego samego dnia, przed poranną porcją warzyw. Pełny brzuch dodaje gramów."
+   ],
+   "vet": [
+    "Świnka je dużo mniej albo przestała jeść. Nie czekaj do następnego ważenia, zadzwoń tego samego dnia.",
+    "Waga spadła o 10%, na przykład z 1000 g do 900 g, w ciągu tygodnia albo kilku tygodni.",
+    "Widzisz ślinienie, mokrą sierść pod brodą albo jedzenie wypadające z pyszczka.",
+    "Waga spada przy trzech ważeniach z rzędu."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "ile-wazy-chomik",
+   "animal": "hamster",
+   "name": "Chomik",
+   "title": "Ile waży chomik? Syryjski, dżungarski, chiński i Roborowskiego",
+   "h1": "Ile powinien ważyć chomik?",
+   "description": "Chomik syryjski waży od 110 do 140 g, chiński 40 do 60 g, dżungarski 35 do 50 g, a Roborowskiego 20 do 30 g. Zobacz, jak go zważyć i kiedy się martwić.",
+   "answer": "To zależy od gatunku. Chomik syryjski waży zwykle od 110 do 140 g, chiński od 40 do 60 g, dżungarski i Campbella od 35 do 50 g, a Roborowskiego tylko od 20 do 30 g. Zanim zaczniesz się martwić, upewnij się, że patrzysz na właściwy gatunek.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Syryjski (złoty)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Chiński",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Karłowaty",
+     35,
+     50,
+     "dżungarski i Campbella"
+    ],
+    [
+     "Roborowskiego",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Nie wiesz, jakiego masz chomika?",
+     "p": [
+      "Najszybciej podpowie Ci rozmiar. Chomik syryjski ma około 15 do 20 cm długości i mieszka sam. Chomiki karłowate są mniej więcej o połowę mniejsze albo jeszcze drobniejsze. Chomiki Roborowskiego są najmniejsze i najszybsze, mają jasne brwi i nie mają pręgi na grzbiecie.",
+      "Jeśli dalej nie masz pewności, weterynarz od zwierząt egzotycznych rozpozna gatunek w minutę."
+     ]
+    },
+    {
+     "h": "Zdrowy chomik syryjski może ważyć mniej lub więcej",
+     "p": [
+      "Inna tabela używana przez weterynarzy podaje dla dorosłych chomików syryjskich wagę już od 85 g. Niektóre duże domowe chomiki syryjskie ważą ponad 140 g i są zupełnie zdrowe. Kilka gramów mogą też dodać policzki wypchane jedzeniem, więc waż w spokojnej chwili."
+     ]
+    },
+    {
+     "h": "Małe zwierzę, małe liczby",
+     "p": [
+      "Dla chomika Roborowskiego o wadze 25 g utrata 10% to zaledwie 2,5 g. Tego nie zobaczysz ani nie poczujesz w dłoni. Używaj wagi z dokładnością co najmniej do 1 g, a dla chomików karłowatych jeszcze lepsza będzie taka, która pokazuje dziesiąte części grama."
+     ]
+    }
+   ],
+   "steps": [
+    "Postaw na wadze wysoki kubek albo małe pudełko i naciśnij przycisk tary.",
+    "Pozwól chomikowi wejść do środka albo nabierz go kubkiem. Najłatwiej wieczorem, kiedy nie śpi.",
+    "Odczytaj wagę w gramach, zanim chomik wyjdzie.",
+    "Zapisz wynik. Raz w tygodniu to dobry rytm."
+   ],
+   "vet": [
+    "Wodnista biegunka albo mokra, brudna pupa, zwłaszcza gdy chomik jest osowiały. Dzwoń od razu: tak zwany mokry ogon może zabić w ciągu kilku dni.",
+    "Waga spadła o 10%, na przykład ze 120 g do 108 g.",
+    "Chomik je mniej, ślini się albo nie radzi sobie z twardym jedzeniem. Częstą przyczyną są przerośnięte zęby.",
+    "Chomik dużo pije, a mimo to chudnie."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "ile-wazy-szczur",
+   "animal": "rat",
+   "name": "Szczur",
+   "title": "Ile waży szczur domowy? Norma wagi samca i samicy",
+   "h1": "Ile powinien ważyć szczur domowy?",
+   "description": "Dorosła samica szczura waży mniej więcej 200 do 450 g, a samiec 300 do 650 g, zależnie od źródła. Poznaj normę swojego szczura i sprawdź, jaki spadek niepokoi.",
+   "answer": "Dorosłe samice szczura ważą zwykle od 200 do 450 g, a samce od 300 do 650 g. Zakres jest szeroki, bo nawet tabele weterynaryjne się różnią. To, jak waga Twojego szczura zmienia się w czasie, mówi znacznie więcej niż pojedyncza liczba.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Samice, tabela weterynaryjna",
+     200,
+     325,
+     "Merck, dane o domowych gryzoniach"
+    ],
+    [
+     "Samice, poradnik",
+     350,
+     450,
+     "Merck, wersja dla opiekunów"
+    ],
+    [
+     "Samce, tabela weterynaryjna",
+     300,
+     500,
+     "Merck, dane o domowych gryzoniach"
+    ],
+    [
+     "Samce, poradnik",
+     450,
+     650,
+     "Merck, wersja dla opiekunów"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Dlaczego tabele się nie zgadzają",
+     "p": [
+      "Celowo podajemy wyżej oba zestawy liczb. Pochodzą z tego samego podręcznika weterynaryjnego, a i tak różnią się o ponad 100 g. Waga szczurów mocno zależy od linii, płci, wieku i diety.",
+      "Jeśli więc Twoja szczurzyca waży 280 g, jest żywa, aktywna i je, nie ma powodu tuczyć jej do 400 g."
+     ]
+    },
+    {
+     "h": "Szczury karłowate są lżejsze",
+     "p": [
+      "Te tabele opisują szczury standardowe. Szczury karłowate (dwarf) są dużo mniejsze i nie mają niedowagi tylko dlatego, że tak wychodzi z tabeli dla standardowych. Porównuj je raczej z ich własnymi wcześniejszymi pomiarami."
+     ]
+    },
+    {
+     "h": "Uważaj na starsze szczury",
+     "p": [
+      "Szczury żyją około dwóch do trzech lat, a po drodze często zdarzają się kłopoty z oddychaniem, guzy i problemy z zębami. Waga często zmienia się, zanim zauważysz cokolwiek innego. Rosnący guz może nawet ukryć chudnięcie, bo łączna waga stoi w miejscu, a szczur robi się coraz chudszy. Dlatego oprócz ważenia sprawdzaj też palcami grzbiet i biodra."
+     ]
+    }
+   ],
+   "steps": [
+    "Postaw na wadze kuchennej głęboką miskę albo małe pudełko i naciśnij przycisk tary.",
+    "Wrzuć smakołyk i pozwól szczurowi wejść do środka.",
+    "Odczytaj wagę w gramach, gdy przestanie się kręcić.",
+    "Zapisuj wynik każdego szczura osobno. Zdrowemu dorosłemu wystarczy ważenie raz w tygodniu."
+   ],
+   "vet": [
+    "Głośny lub ciężki oddech, bez względu na wagę.",
+    "Waga spadła o 10%, na przykład z 400 g do 360 g.",
+    "Szczur przestał jeść, siedzi skulony albo ma nastroszoną sierść.",
+    "Przednie zęby wyglądają na za długie lub krzywe albo szczur zostawia niedogryzione jedzenie."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "ile-wazy-papuzka-falista",
+   "animal": "budgie",
+   "name": "Papużka falista",
+   "title": "Ile waży papużka falista? Zwykła i angielska (wystawowa)",
+   "h1": "Ile powinna ważyć papużka falista?",
+   "description": "Większość papużek falistych waży od 28 do 34 g, a angielskie od 34 do 45 g. Dlaczego 3 gramy to dużo, jak ważyć w domu i kiedy dzwonić do weterynarza.",
+   "answer": "Większość domowych papużek falistych waży od 28 do 34 g. Większe odmiany, na przykład papużki angielskie, ważą około 34 do 45 g. U tak małego ptaka utrata 3 g to już mniej więcej 10% masy ciała.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Zwykła papużka falista",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Większe odmiany",
+     34,
+     45,
+     "w tym papużki angielskie"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Pióra ukrywają wszystko",
+     "p": [
+      "Chora papużka stroszy pióra, więc wygląda na okrągłą właśnie wtedy, kiedy chudnie. Dlatego rzut oka przez pręty niewiele Ci powie, a waga z dokładnością do grama już tak.",
+      "Możesz też wyczuć mostek, czyli grzebień biegnący środkiem piersi. Po obu stronach powinny być miękkie mięśnie. Jeśli sterczy jak krawędź linijki, ptak jest za chudy."
+     ]
+    },
+    {
+     "h": "Czy papużka może ważyć za dużo?",
+     "p": [
+      "Tak, zwłaszcza gdy je same ziarna i mało lata. Jeśli zwykła papużka miesiąc po miesiącu coraz bardziej przekracza swoją typową wagę, porozmawiaj o jedzeniu z weterynarzem od ptaków. Dietę zmieniaj powoli i w tym czasie waż ptaka codziennie. Niektóre ptaki wolą głodować, niż spróbować czegoś nowego, a podręcznik Merck radzi zadzwonić do weterynarza, jeśli podczas zmiany karmy ptak straci ponad 10% wagi."
+     ]
+    }
+   ],
+   "steps": [
+    "Użyj wagi z dokładnością do 1 g lub lepszą. Postaw na niej małą żerdkę albo pudełko i naciśnij przycisk tary.",
+    "Poćwiczcie z prosem: papużka wchodzi, dostaje smakołyk, schodzi.",
+    "Waż z samego rana, przed śniadaniem i po pierwszej kupce.",
+    "Zapisuj wagę raz w tygodniu, a codziennie, jeśli ptak choruje albo zmienia karmę."
+   ],
+   "vet": [
+    "Papużka siedzi nastroszona na dnie klatki albo jej ogon kiwa się przy każdym oddechu. Stan ptaka może się pogorszyć w ciągu kilku godzin.",
+    "Przestała jeść albo prawie nie robi kupek.",
+    "Waga spadła o 10%, na przykład z 30 g do 27 g.",
+    "Mostek jest pod palcami ostrzejszy niż dawniej."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

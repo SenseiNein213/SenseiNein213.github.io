@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Guías",
+  "homeNote": "Pesos saludables, cómo pesar a tu mascota en casa y una calculadora que te dice si un cambio importa.",
+  "all": "Ver todas las guías",
+  "indexTitle": "¿Cuánto debería pesar tu mascota?",
+  "indexLead": "Guías cortas y con fuentes sobre el peso saludable de las mascotas pequeñas: rangos de peso, cómo pesarlas en casa y una calculadora que te dice si un cambio importa.",
+  "indexDescription": "Guías de peso saludable para conejos, cobayas, hámsters, ratas y periquitos: rangos en gramos, cómo pesar en casa y cuándo llamar al veterinario.",
+  "short": "La respuesta corta",
+  "andUp": "{x} o más",
+  "ranges": "Peso saludable en adultos",
+  "calc": "¿Ha cambiado demasiado el peso?",
+  "calcNote": "Escribe dos pesos. Los comparamos igual que la app Tiny Paws: una bajada del 5 % es un primer aviso y una del 10 % significa que toca llamar al veterinario.",
+  "before": "Peso anterior",
+  "now": "Peso actual",
+  "rBad": "Ha bajado un {p} %. Es una bajada grande. Llama hoy mismo a un veterinario que atienda animales pequeños, aunque tu mascota parezca estar bien.",
+  "rWarn": "Ha bajado un {p} %. Vuelve a pesar mañana a la misma hora y fíjate bien en cuánto come y en sus heces. Si sigue bajando, llama al veterinario.",
+  "rOk": "Ha cambiado un {p} %. Entra en la variación normal de un día a otro. Sigue pesando.",
+  "rUp": "Ha subido un {p} %. Es normal en una cría que aún está creciendo. En un adulto, si sube de forma continua, coméntaselo al veterinario.",
+  "rEmpty": "Escribe los dos pesos para ver el resultado.",
+  "weigh": "Cómo pesar en casa",
+  "vet": "Cuándo llamar al veterinario",
+  "app": "Deja que la app vigile los números",
+  "appText": "Tiny Paws dibuja la gráfica de peso, recuerda cuándo toca volver a pesar y te avisa si el número baja. Lo básico es gratis y funciona sin cuenta.",
+  "sources": "Fuentes",
+  "checked": "Datos revisados el {date}. Esta guía te ayuda a notar un cambio a tiempo. No sustituye la revisión de un veterinario.",
+  "more": "Más guías de peso",
+  "dir": "guias",
+  "over": "más de {x}",
+  "rOdd": "Algo no cuadra. Revisa los dos números, deben estar en gramos."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "cuanto-pesa-un-conejo",
+   "animal": "rabbit",
+   "name": "Conejo",
+   "title": "¿Cuánto debe pesar un conejo? Tabla de peso por raza",
+   "h1": "¿Cuánto debe pesar un conejo?",
+   "description": "Peso saludable de un conejo según su tamaño, de enanos de 0,9 kg a gigantes de más de 5 kg, con tabla por raza, calculadora y señales para ir al veterinario.",
+   "answer": "Depende de la raza. Los conejos pequeños pesan de 0,9 a 2,7 kg, los medianos de 2,7 a 4,1 kg, los grandes de 4,1 a 5 kg y los gigantes más de 5 kg. En un conejo concreto, que el peso se mantenga estable importa más que coincidir con una tabla.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Razas pequeñas",
+     900,
+     2700,
+     "Netherland Dwarf (enano holandés), Holland Lop, Mini Rex, holandés"
+    ],
+    [
+     "Razas medianas",
+     2700,
+     4100,
+     "Rex, arlequín, English Spot"
+    ],
+    [
+     "Razas grandes",
+     4100,
+     5000,
+     "Nueva Zelanda, belier inglés, californiano"
+    ],
+    [
+     "Razas gigantes",
+     5000,
+     null,
+     "Gigante de Flandes, Checkered Giant"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Peso máximo de exposición por raza",
+     "p": [
+      "La asociación estadounidense de criadores de conejos (ARBA) fija un límite máximo para la mayoría de las razas. Son límites para exposiciones, no de salud, y muchos conejos de compañía se salen un poco de ellos. Aun así, sirven de referencia si conoces la raza de tu conejo."
+     ],
+     "table": [
+      [
+       "Raza",
+       "Máximo de exposición"
+      ],
+      [
+       "Netherland Dwarf (enano holandés)",
+       2.5
+      ],
+      [
+       "Hotot enano",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Cabeza de león (Lionhead)",
+       3.75
+      ],
+      [
+       "Holland Lop",
+       4
+      ],
+      [
+       "Mini Rex",
+       4.5
+      ],
+      [
+       "Himalayo",
+       4.5
+      ],
+      [
+       "Holandés (Dutch)",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Nueva Zelanda",
+       12
+      ],
+      [
+       "Belier francés",
+       "sin máximo"
+      ],
+      [
+       "Gigante de Flandes",
+       "sin máximo, a menudo más de 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "¿Es mestizo? Usa las manos",
+     "p": [
+      "La mayoría de los conejos de compañía no vienen con papeles, así que una tabla por razas ayuda solo hasta cierto punto. Pasa los dedos con suavidad por las costillas y la columna. Deberías notarlas bajo una capa fina y blanda. Si las notas afiladas, puede que tu conejo esté demasiado delgado. Si no las encuentras, puede que le sobre peso.",
+      "El pelo largo esconde mucho, así que mejor toca en vez de fiarte de la vista."
+     ]
+    }
+   ],
+   "steps": [
+    "Pon un transportín o una caja sobre una báscula de cocina o para bebés y ponla a cero.",
+    "Deja que tu conejo entre solo, o mételo con una mano bajo el pecho y la otra bajo los cuartos traseros.",
+    "Espera a que se quede quieto y lee el peso en gramos.",
+    "Anótalo con la fecha. Pésalo a la misma hora del día, cada semana o cada dos."
+   ],
+   "vet": [
+    "Tu conejo no come o no hace heces. Llama ya y no esperes a mañana: más de 6 horas sin comer ya es peligroso, diga lo que diga la báscula.",
+    "Ha bajado un 10 % de peso, por ejemplo de 2 kg a 1,8 kg.",
+    "El peso sigue bajando semana tras semana, aunque sea poco.",
+    "Le notas la columna o las caderas más marcadas que antes."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "cuanto-pesa-una-cobaya",
+   "animal": "guinea",
+   "name": "Cobaya",
+   "title": "¿Cuánto debe pesar una cobaya? Peso de machos y hembras",
+   "h1": "¿Cuánto debe pesar una cobaya?",
+   "description": "Una cobaya adulta pesa de 700 a 1200 g: las hembras de 700 a 900 g y los machos de 900 a 1200 g. Cómo pesarla cada semana y qué bajada es motivo de consulta.",
+   "answer": "La mayoría de las cobayas (o cuyes) adultas pesan de 700 a 1200 g. Las hembras suelen pesar de 700 a 900 g y los machos de 900 a 1200 g. Pesa a la tuya una vez por semana: en las cobayas, perder peso poco a poco puede ser la única señal de que algo va mal.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Hembras",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Machos",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Crías recién nacidas",
+     45,
+     120,
+     "normalmente de 100 a 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Algunas cobayas sanas pesan más",
+     "p": [
+      "Las tablas no coinciden del todo. Una más reciente, que usan los veterinarios de animales exóticos, llega hasta 1300 g en hembras y 1600 g en machos. Así que un macho grande de 1300 g no tiene por qué tener sobrepeso, y una hembra pequeña de 700 g no tiene por qué estar delgada.",
+      "Lo que buscas es saber qué es lo normal en tu cobaya. Cuando lo sabes, cualquier cambio salta a la vista."
+     ]
+    },
+    {
+     "h": "Por qué una vez por semana",
+     "p": [
+      "Las cobayas esconden la enfermedad hasta que están muy mal. Al levantarla no notarás que le faltan 50 g, pero una báscula de cocina sí. Los problemas dentales muchas veces se ven primero así: la cobaya sigue acercándose al comedero, pero come cada vez menos.",
+      "Metropolitan Guinea Pig Rescue, una organización que busca hogar a cobayas en la zona de Washington DC, recomienda la misma rutina: pesarlas cada semana, a la misma hora del día y en gramos."
+     ]
+    }
+   ],
+   "steps": [
+    "Pon una caja abierta pequeña o un bol sobre una báscula de cocina y pulsa el botón de tara.",
+    "Mete a tu cobaya dentro. Un trocito de pepino o de pimiento ayuda a que se quede quieta.",
+    "Lee el peso en gramos y anótalo.",
+    "Repite el mismo día cada semana, antes de darle la verdura de la mañana. Con la barriga llena pesa más."
+   ],
+   "vet": [
+    "Tu cobaya come mucho menos o ha dejado de comer. No esperes a pesarla otra vez, llama ese mismo día.",
+    "Ha bajado un 10 % de peso, por ejemplo de 1000 g a 900 g, en una semana o a lo largo de varias.",
+    "Babea, tiene el pelo mojado bajo la barbilla o se le cae la comida de la boca.",
+    "El peso baja tres veces seguidas."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "cuanto-pesa-un-hamster",
+   "animal": "hamster",
+   "name": "Hámster",
+   "title": "¿Cuánto pesa un hámster? Sirio, ruso, chino y roborovski",
+   "h1": "¿Cuánto debe pesar un hámster?",
+   "description": "Un hámster sirio pesa de 110 a 140 g, un chino de 40 a 60 g, un ruso de 35 a 50 g y un roborovski de 20 a 30 g. Cómo pesarlo y cuándo preocuparse.",
+   "answer": "Depende del tipo. Un hámster sirio suele pesar de 110 a 140 g, un hámster chino de 40 a 60 g, un enano ruso de 35 a 50 g y un roborovski solo de 20 a 30 g. Así que, antes de preocuparte, comprueba que estás mirando el dato del tuyo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Sirio (dorado)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Chino",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Enano ruso",
+     35,
+     50,
+     "Campbell y blanco de invierno"
+    ],
+    [
+     "Roborovski",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "¿No sabes qué hámster tienes?",
+     "p": [
+      "El tamaño es la pista más rápida. Un sirio mide unos 15 a 20 cm de largo y vive solo. Los enanos miden más o menos la mitad, o menos. Los roborovski son los más pequeños y rápidos, con las cejas claras y sin raya en el lomo.",
+      "Si sigues con la duda, un veterinario de animales exóticos te lo dice en un minuto."
+     ]
+    },
+    {
+     "h": "Un sirio sano puede pesar menos o más",
+     "p": [
+      "Otra tabla que usan los veterinarios da pesos desde 85 g para sirios adultos. Algunos sirios grandes pesan más de 140 g y están perfectamente. Los abazones (las bolsas de las mejillas) llenos de comida también pueden sumar unos gramos, así que pésalo en un momento tranquilo."
+     ]
+    },
+    {
+     "h": "Animal diminuto, números diminutos",
+     "p": [
+      "Para un roborovski de 25 g, perder un 10 % es perder solo 2,5 g. Eso no se ve ni se nota en la mano. Usa una báscula que marque al menos gramo a gramo. Para los enanos es aún mejor una que marque décimas de gramo."
+     ]
+    }
+   ],
+   "steps": [
+    "Pon un vaso alto o una caja pequeña sobre la báscula y pulsa el botón de tara.",
+    "Deja que tu hámster entre solo o recógelo con el vaso. Lo más fácil es por la noche, cuando está despierto.",
+    "Lee el peso en gramos antes de que vuelva a salir.",
+    "Anótalo. Una vez por semana es un buen ritmo."
+   ],
+   "vet": [
+    "Diarrea líquida o el trasero mojado y sucio, sobre todo si está decaído. Llama enseguida: la enfermedad de la cola mojada (wet tail) puede ser mortal en pocos días.",
+    "Ha bajado un 10 % de peso, por ejemplo de 120 g a 108 g.",
+    "Come menos, babea o no puede con la comida dura. Los dientes demasiado largos son una causa frecuente.",
+    "Bebe mucho y aun así está cada vez más delgado."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "cuanto-pesa-una-rata",
+   "animal": "rat",
+   "name": "Rata",
+   "title": "¿Cuánto debe pesar una rata doméstica? Machos y hembras",
+   "h1": "¿Cuánto debe pesar una rata doméstica?",
+   "description": "Una rata hembra adulta pesa unos 200 a 450 g y un macho de 300 a 650 g, según la fuente. Aprende cuál es el peso normal de la tuya y cuándo importa una bajada.",
+   "answer": "Las ratas hembra adultas suelen pesar entre 200 y 450 g, y los machos entre 300 y 650 g. El rango es tan amplio porque ni las tablas veterinarias se ponen de acuerdo. El peso de tu propia rata a lo largo del tiempo te dice mucho más que cualquier número suelto.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Hembras, tabla de referencia",
+     200,
+     325,
+     "Merck, datos de roedores de compañía"
+    ],
+    [
+     "Hembras, guía para dueños",
+     350,
+     450,
+     "Merck, versión para dueños"
+    ],
+    [
+     "Machos, tabla de referencia",
+     300,
+     500,
+     "Merck, datos de roedores de compañía"
+    ],
+    [
+     "Machos, guía para dueños",
+     450,
+     650,
+     "Merck, versión para dueños"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Por qué las tablas no coinciden",
+     "p": [
+      "Hemos puesto las dos series de números a propósito. Vienen del mismo manual veterinario y aun así se llevan más de 100 g. Las ratas varían mucho según su línea, sexo, edad y alimentación.",
+      "Así que, si tu hembra pesa 280 g y está despierta, activa y come bien, no hay motivo para engordarla hasta los 400 g."
+     ]
+    },
+    {
+     "h": "Las ratas enanas pesan menos",
+     "p": [
+      "Estas tablas hablan de ratas de tamaño estándar. Las ratas enanas (dwarf) se quedan mucho más pequeñas, y no están bajas de peso solo porque lo diga una tabla estándar. Compáralas con sus propios pesos anteriores."
+     ]
+    },
+    {
+     "h": "Vigila a las mayores",
+     "p": [
+      "Las ratas viven unos dos o tres años, y por el camino son frecuentes los problemas respiratorios, los tumores y los problemas de dientes. Muchas veces el peso cambia antes de que notes otra cosa. Un bulto que crece puede incluso tapar una pérdida de peso, porque el total sigue igual mientras la rata adelgaza. Además de mirar la báscula, tócale la espalda y las caderas."
+     ]
+    }
+   ],
+   "steps": [
+    "Pon un bol hondo o una caja pequeña sobre una báscula de cocina y pulsa el botón de tara.",
+    "Pon un premio dentro y deja que tu rata entre sola.",
+    "Lee el peso en gramos cuando deje de moverse.",
+    "Anótalo para cada rata por separado. En un adulto sano basta con una vez por semana."
+   ],
+   "vet": [
+    "Respira con ruido o con esfuerzo, pese lo que pese.",
+    "Ha bajado un 10 % de peso, por ejemplo de 400 g a 360 g.",
+    "Ha dejado de comer, está encorvada o tiene el pelo erizado.",
+    "Los dientes delanteros se ven demasiado largos o torcidos, o deja la comida a medio masticar."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "cuanto-pesa-un-periquito",
+   "animal": "budgie",
+   "name": "Periquito",
+   "title": "¿Cuánto pesa un periquito? Periquito común e inglés",
+   "h1": "¿Cuánto debe pesar un periquito?",
+   "description": "La mayoría de los periquitos pesan de 28 a 34 g, y los ingleses de 34 a 45 g. Por qué importan 3 gramos, cómo pesarlo en casa y cuándo llamar al veterinario.",
+   "answer": "La mayoría de los periquitos de compañía pesan de 28 a 34 g. Las variedades más grandes, como los periquitos ingleses, pesan unos 34 a 45 g. En un pájaro tan pequeño, perder 3 g ya es cerca del 10 % de su cuerpo.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Periquito común",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Variedades más grandes",
+     34,
+     45,
+     "incluidos los periquitos ingleses"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Las plumas lo esconden todo",
+     "p": [
+      "Un periquito enfermo ahueca las plumas, así que se ve redondo justo cuando está adelgazando. Por eso una mirada entre los barrotes te dirá poco, y una báscula que marque gramos sí te lo dirá.",
+      "También puedes tocarle la quilla, el hueso que recorre el centro del pecho. Debería tener músculo blando a los dos lados. Si sobresale como el canto de una regla, tu pájaro está demasiado delgado."
+     ]
+    },
+    {
+     "h": "¿Puede un periquito pesar demasiado?",
+     "p": [
+      "Sí, sobre todo si solo come semillas y vuela poco. Si un periquito común sigue subiendo mes tras mes por encima de su peso habitual, habla de su alimentación con un veterinario de aves. Cambia la dieta poco a poco y pésalo todos los días mientras lo haces. Algunos pájaros prefieren pasar hambre antes que probar algo nuevo, y el manual Merck aconseja llamar al veterinario si un ave pierde más del 10 % durante el cambio."
+     ]
+    }
+   ],
+   "steps": [
+    "Usa una báscula que marque gramo a gramo, o más precisa. Pon encima una percha pequeña o una caja y pulsa el botón de tara.",
+    "Entrénalo con mijo: que se suba, reciba su premio y se baje.",
+    "Pésalo a primera hora de la mañana, antes del desayuno y después de las primeras heces.",
+    "Anótalo una vez por semana, o a diario si está enfermo o cambiando de alimentación."
+   ],
+   "vet": [
+    "Está con las plumas ahuecadas en el suelo de la jaula, o mueve la cola arriba y abajo cada vez que respira. Las aves pueden empeorar en cuestión de horas.",
+    "Ha dejado de comer o casi no hay heces.",
+    "Ha bajado un 10 % de peso, por ejemplo de 30 g a 27 g.",
+    "Le notas la quilla más afilada que antes."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

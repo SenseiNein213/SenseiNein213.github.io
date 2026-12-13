@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Ratgeber",
+  "homeNote": "Gesunde Gewichtsbereiche, Wiegen zu Hause und ein Rechner, der dir zeigt, ob eine Veränderung wichtig ist.",
+  "all": "Alle Ratgeber ansehen",
+  "indexTitle": "Wie viel sollte dein Tier wiegen?",
+  "indexLead": "Kurze Ratgeber mit Quellenangaben zum gesunden Gewicht von Kleintieren: mit Richtwerten, einer Anleitung zum Wiegen zu Hause und einem Rechner, der dir zeigt, ob eine Veränderung wichtig ist.",
+  "indexDescription": "Gesundes Gewicht bei Kaninchen, Meerschweinchen, Hamster, Ratte und Wellensittich: Richtwerte in Gramm, Wiegen zu Hause und wann du zum Tierarzt solltest.",
+  "short": "Kurz gesagt",
+  "andUp": "ab {x}",
+  "ranges": "Gesundes Gewicht ausgewachsener Tiere",
+  "calc": "Hat sich das Gewicht zu stark verändert?",
+  "calcNote": "Gib zwei Messungen ein. Wir vergleichen sie genauso wie die App Tiny Paws: 5 % weniger sind eine frühe Warnung, bei 10 % weniger ist es Zeit, beim Tierarzt anzurufen.",
+  "before": "Früheres Gewicht",
+  "now": "Gewicht jetzt",
+  "rBad": "{p} % weniger. Das ist ein starker Verlust. Ruf noch heute bei einem Tierarzt an, der Kleintiere behandelt, auch wenn dein Tier fit wirkt.",
+  "rWarn": "{p} % weniger. Wieg morgen um dieselbe Zeit noch einmal und achte genau auf Futter und Kot. Sinkt das Gewicht weiter, ruf beim Tierarzt an.",
+  "rOk": "{p} % Unterschied. Das liegt im Rahmen der normalen täglichen Schwankungen. Wieg einfach weiter.",
+  "rUp": "{p} % mehr. Bei einem Jungtier, das noch wächst, ist das in Ordnung. Nimmt ein ausgewachsenes Tier stetig zu, sprich deinen Tierarzt darauf an.",
+  "rEmpty": "Gib beide Gewichte ein, um das Ergebnis zu sehen.",
+  "weigh": "So wiegst du zu Hause",
+  "vet": "Wann du beim Tierarzt anrufen solltest",
+  "app": "Lass die App die Zahlen im Blick behalten",
+  "appText": "Tiny Paws zeichnet die Gewichtskurve, denkt an das nächste Wiegen und warnt dich, wenn das Gewicht sinkt. Die Grundfunktionen sind kostenlos und brauchen kein Konto.",
+  "sources": "Quellen",
+  "checked": "Zahlen geprüft am {date}. Dieser Ratgeber hilft dir, Veränderungen früh zu bemerken. Er ersetzt keine Untersuchung beim Tierarzt.",
+  "more": "Weitere Ratgeber zum Gewicht",
+  "dir": "ratgeber",
+  "over": "über {x}",
+  "rOdd": "Das kann nicht stimmen. Prüf beide Zahlen, gemeint sind Gramm."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "gewicht-kaninchen",
+   "animal": "rabbit",
+   "name": "Kaninchen",
+   "title": "Wie viel sollte ein Kaninchen wiegen? Gewichtstabelle nach Rasse",
+   "h1": "Wie viel sollte ein Kaninchen wiegen?",
+   "description": "Gesundes Gewicht beim Kaninchen, von Zwergrassen ab 0,9 kg bis zu Riesen über 5 kg. Mit Rassetabelle, Rechner und den Anzeichen für einen Tierarztbesuch.",
+   "answer": "Das hängt von der Rasse ab. Kleine Kaninchen wiegen 0,9 bis 2,7 kg, mittelgroße 2,7 bis 4,1 kg, große 4,1 bis 5 kg und Riesen mehr als 5 kg. Für dein eigenes Kaninchen ist ein stabiles Gewicht wichtiger als der passende Wert in einer Tabelle.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Kleine Rassen",
+     900,
+     2700,
+     "Farbenzwerg, Holland Lop (Zwergwidder), Zwerg-Rex, Holländer"
+    ],
+    [
+     "Mittelgroße Rassen",
+     2700,
+     4100,
+     "Rex, Japaner, Englische Schecke"
+    ],
+    [
+     "Große Rassen",
+     4100,
+     5000,
+     "Neuseeländer, Englischer Widder, Kalifornier"
+    ],
+    [
+     "Riesenrassen",
+     5000,
+     null,
+     "Flämischer Riese, Riesenschecke"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Höchstgewicht auf Ausstellungen nach Rasse",
+     "p": [
+      "Der amerikanische Kaninchenzuchtverband ARBA legt für die meisten Rassen eine Obergrenze fest. Sie gilt für Ausstellungen und ist keine Gesundheitsgrenze. Viele Kaninchen, die als Haustier leben, liegen etwas außerhalb dieser Werte. Wenn du die Rasse deines Kaninchens kennst, sind sie trotzdem ein guter Anhaltspunkt."
+     ],
+     "table": [
+      [
+       "Rasse",
+       "Höchstgewicht (Ausstellung)"
+      ],
+      [
+       "Farbenzwerg (Netherland Dwarf)",
+       2.5
+      ],
+      [
+       "Zwerg-Hotot",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Löwenkopfkaninchen",
+       3.75
+      ],
+      [
+       "Holland Lop (Zwergwidder)",
+       4
+      ],
+      [
+       "Zwerg-Rex (Mini Rex)",
+       4.5
+      ],
+      [
+       "Russenkaninchen (Himalayan)",
+       4.5
+      ],
+      [
+       "Holländer",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Neuseeländer",
+       12
+      ],
+      [
+       "Französischer Widder",
+       "keine Obergrenze"
+      ],
+      [
+       "Flämischer Riese",
+       "keine Obergrenze, oft über 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "Mischling? Verlass dich auf deine Hände",
+     "p": [
+      "Die meisten Kaninchen kommen ohne Papiere ins Haus, da hilft eine Rassetabelle nur begrenzt. Streich mit den Fingern sanft über Rippen und Wirbelsäule. Du solltest sie unter einer dünnen, weichen Schicht spüren können. Fühlen sie sich spitz an, ist dein Kaninchen vielleicht zu dünn. Findest du sie gar nicht, ist es vielleicht zu schwer.",
+      "Langes Fell verdeckt viel. Verlass dich also lieber aufs Fühlen als aufs Hinsehen."
+     ]
+    }
+   ],
+   "steps": [
+    "Stell eine Transportbox oder einen Karton auf eine Küchen- oder Babywaage und stell die Anzeige auf null.",
+    "Lass dein Kaninchen hineinhoppeln oder heb es hinein, eine Hand unter der Brust, die andere unter dem Hinterteil.",
+    "Warte, bis es ruhig sitzt, und lies das Gewicht in Gramm ab.",
+    "Schreib es mit Datum auf. Wieg alle ein bis zwei Wochen, immer zur gleichen Tageszeit."
+   ],
+   "vet": [
+    "Dein Kaninchen frisst nicht oder setzt keinen Kot ab. Ruf sofort an und warte nicht bis morgen: Mehr als 6 Stunden ohne Futter sind schon gefährlich, egal was die Waage sagt.",
+    "Das Gewicht ist um 10 % gesunken, zum Beispiel von 2 kg auf 1,8 kg.",
+    "Das Gewicht sinkt Woche für Woche, auch wenn es jedes Mal nur wenig ist.",
+    "Wirbelsäule oder Hüftknochen fühlen sich spitzer an als früher."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-meerschweinchen",
+   "animal": "guinea",
+   "name": "Meerschweinchen",
+   "title": "Wie viel wiegt ein Meerschweinchen? Gewicht von Bock und Weibchen",
+   "h1": "Wie viel sollte ein Meerschweinchen wiegen?",
+   "description": "Ausgewachsene Meerschweinchen wiegen 700 bis 1.200 g: Weibchen 700 bis 900 g, Böcke 900 bis 1.200 g. So wiegst du jede Woche und erkennst einen Verlust.",
+   "answer": "Die meisten ausgewachsenen Meerschweinchen wiegen 700 bis 1.200 g. Weibchen liegen meist bei 700 bis 900 g, Böcke bei 900 bis 1.200 g. Wieg deine Tiere einmal pro Woche: Bei Meerschweinchen kann langsamer Gewichtsverlust das einzige Zeichen sein, dass etwas nicht stimmt.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Weibchen",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Böcke (Männchen)",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Neugeborene",
+     45,
+     120,
+     "meist 100 bis 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Manche gesunden Meerschweinchen wiegen mehr",
+     "p": [
+      "Die Tabellen sind sich nicht ganz einig. Eine neuere Referenztabelle, die Tierärzte für Heimtiere und Exoten nutzen, reicht bei Weibchen bis 1.300 g und bei Böcken bis 1.600 g. Ein großer Bock mit 1.300 g ist also nicht automatisch zu dick und ein kleines Weibchen mit 700 g nicht automatisch zu dünn.",
+      "Wichtig ist, was für dein eigenes Meerschweinchen normal ist. Wenn du das weißt, fällt dir jede Veränderung auf."
+     ]
+    },
+    {
+     "h": "Warum einmal pro Woche",
+     "p": [
+      "Meerschweinchen verbergen Krankheiten, bis es ihnen sehr schlecht geht. Dass 50 g fehlen, merkst du beim Hochheben nicht, auf der Küchenwaage siehst du es. Zahnprobleme zeigen sich oft zuerst so: Das Tier kommt noch zum Napf, frisst aber immer weniger.",
+      "Metropolitan Guinea Pig Rescue, eine Organisation, die im Raum Washington DC Meerschweinchen vermittelt, empfiehlt dasselbe: jede Woche wiegen, immer zur gleichen Tageszeit, in Gramm."
+     ]
+    }
+   ],
+   "steps": [
+    "Stell eine kleine offene Kiste oder Schüssel auf eine Küchenwaage und drück auf Tara.",
+    "Setz dein Meerschweinchen hinein. Mit einem Stück Gurke oder Paprika bleibt es leichter still sitzen.",
+    "Lies das Gewicht in Gramm ab und schreib es auf.",
+    "Wiederhole das jede Woche am selben Tag, bevor es morgens Gemüse gibt. Ein voller Bauch wiegt mit."
+   ],
+   "vet": [
+    "Dein Meerschweinchen frisst viel weniger oder gar nicht mehr. Warte nicht bis zum nächsten Wiegen, ruf noch am selben Tag an.",
+    "Das Gewicht ist um 10 % gesunken, zum Beispiel von 1.000 g auf 900 g, innerhalb einer Woche oder über mehrere Wochen.",
+    "Dein Meerschweinchen sabbert, hat nasses Fell unter dem Kinn oder ihm fällt Futter aus dem Maul.",
+    "Das Gewicht ist beim Wiegen dreimal hintereinander gesunken."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-hamster",
+   "animal": "hamster",
+   "name": "Hamster",
+   "title": "Wie viel wiegt ein Hamster? Goldhamster, Zwerghamster, Roborowski",
+   "h1": "Wie viel sollte ein Hamster wiegen?",
+   "description": "Goldhamster wiegen 110 bis 140 g, Chinesische Streifenhamster 40 bis 60 g, Russische Zwerghamster 35 bis 50 g, Roborowskis 20 bis 30 g. So wiegst du richtig.",
+   "answer": "Das hängt von der Art ab. Ein Goldhamster wiegt meist 110 bis 140 g, ein Chinesischer Streifenhamster 40 bis 60 g, ein Russischer Zwerghamster 35 bis 50 g und ein Roborowski nur 20 bis 30 g. Schau also erst, welche Art du hast, bevor du dir Sorgen machst.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Goldhamster (Syrischer Hamster)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Chinesischer Streifenhamster",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Russischer Zwerghamster",
+     35,
+     50,
+     "Campbell-Zwerghamster und Dsungare"
+    ],
+    [
+     "Roborowski-Zwerghamster",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Du weißt nicht, welchen Hamster du hast?",
+     "p": [
+      "Am schnellsten hilft die Größe. Ein Goldhamster ist etwa 15 bis 20 cm lang und lebt allein. Zwerghamster sind ungefähr halb so groß oder kleiner. Roborowskis sind die kleinsten und schnellsten, mit hellen Augenbrauen und ohne Streifen auf dem Rücken.",
+      "Wenn du trotzdem unsicher bist, kann es dir ein Tierarzt für Heimtiere und Exoten in einer Minute sagen."
+     ]
+    },
+    {
+     "h": "Auch gesunde Goldhamster können leichter oder schwerer sein",
+     "p": [
+      "In einer anderen Tabelle, die Tierärzte nutzen, beginnt das Gewicht ausgewachsener Goldhamster bei 85 g. Manche großen Goldhamster wiegen mehr als 140 g und sind völlig gesund. Auch volle Backentaschen können ein paar Gramm ausmachen, also wieg lieber in einem ruhigen Moment."
+     ]
+    },
+    {
+     "h": "Kleines Tier, kleine Zahlen",
+     "p": [
+      "Wenn ein Roborowski mit 25 g Gewicht 10 % verliert, sind das gerade einmal 2,5 g. Das würdest du nie sehen oder fühlen. Nimm eine Waage, die mindestens einzelne Gramm anzeigt. Für Zwerghamster ist eine mit Zehntelgramm noch besser."
+     ]
+    }
+   ],
+   "steps": [
+    "Stell einen hohen Becher oder eine kleine Schachtel auf die Waage und drück auf Tara.",
+    "Lass deinen Hamster hineinklettern oder nimm ihn mit dem Becher auf. Am einfachsten geht es abends, wenn er wach ist.",
+    "Lies das Gewicht in Gramm ab, bevor er wieder herausklettert.",
+    "Schreib es auf. Einmal pro Woche ist ein guter Rhythmus."
+   ],
+   "vet": [
+    "Wässriger Durchfall oder ein nasser, verschmutzter Po, vor allem wenn dein Hamster schlapp ist. Ruf sofort an: Die Nassschwanzkrankheit (Wet Tail) kann innerhalb weniger Tage tödlich sein.",
+    "Das Gewicht ist um 10 % gesunken, zum Beispiel von 120 g auf 108 g.",
+    "Dein Hamster frisst weniger, sabbert oder kommt mit hartem Futter nicht zurecht. Zu lange Zähne sind ein häufiger Grund.",
+    "Dein Hamster trinkt viel und wird trotzdem immer dünner."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-ratte",
+   "animal": "rat",
+   "name": "Ratte",
+   "title": "Wie viel wiegt eine Farbratte? Gewicht von Weibchen und Männchen",
+   "h1": "Wie viel sollte eine Farbratte wiegen?",
+   "description": "Ausgewachsene Rattenweibchen wiegen je nach Quelle etwa 200 bis 450 g, Männchen 300 bis 650 g. So findest du heraus, was für deine Ratte normal ist.",
+   "answer": "Ausgewachsene Rattenweibchen wiegen meist zwischen 200 und 450 g, Männchen zwischen 300 und 650 g. Die Spanne ist so groß, weil sich selbst tierärztliche Tabellen nicht einig sind. Wie sich das Gewicht deiner eigenen Ratte entwickelt, sagt dir viel mehr als jede einzelne Zahl.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Weibchen, Referenztabelle",
+     200,
+     325,
+     "Merck, Daten zu Nagern als Heimtiere"
+    ],
+    [
+     "Weibchen, Ratgeber für Halter",
+     350,
+     450,
+     "Merck, Ausgabe für Tierhalter"
+    ],
+    [
+     "Männchen, Referenztabelle",
+     300,
+     500,
+     "Merck, Daten zu Nagern als Heimtiere"
+    ],
+    [
+     "Männchen, Ratgeber für Halter",
+     450,
+     650,
+     "Merck, Ausgabe für Tierhalter"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Warum die Tabellen nicht zusammenpassen",
+     "p": [
+      "Wir zeigen oben absichtlich beide Angaben. Sie stammen aus demselben tiermedizinischen Handbuch und liegen trotzdem mehr als 100 g auseinander. Ratten unterscheiden sich stark, je nach Zuchtlinie, Geschlecht, Alter und Futter.",
+      "Wenn dein Weibchen also 280 g wiegt, munter und aktiv ist und frisst, gibt es keinen Grund, es auf 400 g hochzufüttern."
+     ]
+    },
+    {
+     "h": "Dwarf-Ratten sind leichter",
+     "p": [
+      "Diese Tabellen gelten für normal große Ratten. Dwarf-Ratten (Zwergratten) bleiben viel kleiner und sind nicht untergewichtig, nur weil eine Tabelle für normale Ratten das nahelegt. Vergleich sie lieber mit ihrem eigenen früheren Gewicht."
+     ]
+    },
+    {
+     "h": "Ältere Ratten gut im Blick behalten",
+     "p": [
+      "Ratten werden etwa zwei bis drei Jahre alt, und Atemprobleme, Tumoren und Zahnprobleme kommen in dieser Zeit häufig vor. Oft verändert sich das Gewicht, bevor dir etwas anderes auffällt. Ein wachsender Knoten kann Gewichtsverlust sogar verdecken, weil die Zahl auf der Waage gleich bleibt, während die Ratte dünner wird. Lies also nicht nur die Waage ab, sondern fühl auch Rücken und Hüften."
+     ]
+    }
+   ],
+   "steps": [
+    "Stell eine tiefe Schüssel oder eine kleine Schachtel auf eine Küchenwaage und drück auf Tara.",
+    "Leg ein Leckerli hinein und lass deine Ratte hineinklettern.",
+    "Lies das Gewicht in Gramm ab, sobald sie stillhält.",
+    "Schreib es für jede Ratte einzeln auf. Bei gesunden erwachsenen Tieren reicht einmal pro Woche."
+   ],
+   "vet": [
+    "Atemgeräusche oder schweres Atmen, egal bei welchem Gewicht.",
+    "Das Gewicht ist um 10 % gesunken, zum Beispiel von 400 g auf 360 g.",
+    "Deine Ratte frisst nicht mehr, sitzt mit krummem Rücken da oder hat gesträubtes Fell.",
+    "Die Schneidezähne wirken zu lang oder schief, oder Futter bleibt halb zerkaut liegen."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "gewicht-wellensittich",
+   "animal": "budgie",
+   "name": "Wellensittich",
+   "title": "Wie viel wiegt ein Wellensittich? Normales Gewicht in Gramm",
+   "h1": "Wie viel sollte ein Wellensittich wiegen?",
+   "description": "Die meisten Wellensittiche wiegen 28 bis 34 g, Schauwellensittiche 34 bis 45 g. Warum 3 g viel sind, wie du zu Hause wiegst und wann du zum Tierarzt solltest.",
+   "answer": "Die meisten als Haustier gehaltenen Wellensittiche wiegen 28 bis 34 g. Größere Formen wie Schauwellensittiche (englische Wellensittiche) wiegen etwa 34 bis 45 g. Bei einem so kleinen Vogel sind 3 g weniger schon etwa 10 % des Körpergewichts.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Normaler Wellensittich",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Größere Formen",
+     34,
+     45,
+     "auch Schauwellensittiche"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Federn verstecken alles",
+     "p": [
+      "Ein kranker Wellensittich plustert sich auf und sieht dadurch gerade dann rund aus, wenn er dünn wird. Deshalb verrät dir ein Blick durchs Gitter wenig, eine Grammwaage dagegen schon.",
+      "Du kannst auch das Brustbein ertasten, den Grat in der Mitte der Brust. Auf beiden Seiten sollten weiche Muskeln liegen. Steht es hervor wie die Kante eines Lineals, ist dein Vogel zu dünn."
+     ]
+    },
+    {
+     "h": "Kann ein Wellensittich zu schwer sein?",
+     "p": [
+      "Ja, vor allem wenn er nur Körner frisst und wenig fliegt. Klettert das Gewicht eines normalen Wellensittichs Monat für Monat weiter über den gewohnten Wert, sprich mit einem vogelkundigen Tierarzt über das Futter. Stell die Ernährung langsam um und wieg in dieser Zeit jeden Tag. Manche Vögel hungern lieber, als etwas Neues zu probieren. Merck rät, beim Tierarzt anzurufen, wenn ein Vogel während der Umstellung mehr als 10 % verliert."
+     ]
+    }
+   ],
+   "steps": [
+    "Nimm eine Waage, die einzelne Gramm oder noch genauer anzeigt. Stell eine kleine Sitzstange oder Schachtel darauf und drück auf Tara.",
+    "Üb mit Hirse: Dein Wellensittich steigt auf, bekommt etwas Hirse und steigt wieder ab.",
+    "Wieg gleich morgens, vor dem Frühstück und nach dem ersten Kot.",
+    "Schreib das Gewicht einmal pro Woche auf, oder täglich, wenn dein Vogel krank ist oder das Futter umgestellt wird."
+   ],
+   "vet": [
+    "Dein Wellensittich sitzt aufgeplustert auf dem Käfigboden, oder sein Schwanz wippt bei jedem Atemzug. Bei Vögeln kann sich der Zustand innerhalb von Stunden verschlechtern.",
+    "Er frisst nicht mehr, oder es gibt kaum noch Kot.",
+    "Das Gewicht ist um 10 % gesunken, zum Beispiel von 30 g auf 27 g.",
+    "Das Brustbein fühlt sich spitzer an als früher."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}

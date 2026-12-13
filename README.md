@@ -43,6 +43,7 @@ teksty funkcji trzyma komentarz `dane:` w HTML, naglowki sa w skrypcie.
 - Privacy Policy URL: `https://<adres>/en/<slug>/privacy/` (PL: `https://<adres>/<slug>/polityka-prywatnosci/`)
 
 ## Publikacja
+**Od 2026-12-13:** strona studia = `python scripts/strona-studio.py <klon>` + push w klonie; strona Tiny Paws (tinypawsapp.com, VPS) = `.\scripts\strona-wdroz.ps1`.
 Strona dziala pod **https://mysticapp.pl/** (domena w pliku `CNAME`; stary adres senseinein213.github.io przekierowuje; publiczne repozytorium `SenseiNein213/SenseiNein213.github.io`,
 GitHub Pages z galezi `main`). Zrodlem prawdy jest katalog `strona/` w repozytorium studia; po zmianach uruchom `python scripts/strona-wersja.py strona <klon>` (wersje CSS i JS) i skopiuj
 jego zawartosc do klona repozytorium strony, zrob commit i push — Pages przebuduje strone w ok. minute.

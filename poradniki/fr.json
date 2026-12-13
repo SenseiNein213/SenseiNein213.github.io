@@ -1,0 +1,495 @@
+{
+ "ui": {
+  "guides": "Guides",
+  "homeNote": "Les poids de référence, la pesée à la maison et un calculateur qui vous dit si un changement compte.",
+  "all": "Voir tous les guides",
+  "indexTitle": "Combien doit peser votre animal ?",
+  "indexLead": "Des guides courts, avec leurs sources, sur le poids de forme des petits animaux : des repères, une méthode pour peser à la maison et un calculateur qui vous dit si un changement compte.",
+  "indexDescription": "Poids idéal du lapin, du cochon d’Inde, du hamster, du rat et de la perruche ondulée : repères en grammes, pesée à la maison et quand appeler le vétérinaire.",
+  "short": "En bref",
+  "andUp": "à partir de {x}",
+  "ranges": "Poids de forme à l’âge adulte",
+  "calc": "Le poids a-t-il trop changé ?",
+  "calcNote": "Entrez deux pesées. Nous les comparons de la même façon que l’application Tiny Paws : une baisse de 5 % est une première alerte, à 10 % il est temps d’appeler le vétérinaire.",
+  "before": "Poids précédent",
+  "now": "Poids actuel",
+  "rBad": "{p} % de moins. C’est une forte baisse. Appelez dès aujourd’hui un vétérinaire qui soigne les petits animaux, même si le vôtre a l’air d’aller bien.",
+  "rWarn": "{p} % de moins. Pesez de nouveau demain à la même heure et surveillez de près l’appétit et les crottes. Si le poids continue de baisser, appelez le vétérinaire.",
+  "rOk": "{p} % d’écart. Cela reste dans les variations normales d’un jour à l’autre. Continuez à peser.",
+  "rUp": "{p} % de plus. Rien d’inquiétant chez un jeune qui grandit encore. Chez un adulte, une hausse régulière mérite d’être signalée à votre vétérinaire.",
+  "rEmpty": "Entrez les deux poids pour voir le résultat.",
+  "weigh": "Comment peser à la maison",
+  "vet": "Quand appeler le vétérinaire",
+  "app": "Laissez l’application surveiller les chiffres",
+  "appText": "Tiny Paws trace la courbe de poids, vous rappelle la prochaine pesée et vous prévient quand le poids baisse. L’essentiel est gratuit et fonctionne sans compte.",
+  "sources": "Sources",
+  "checked": "Chiffres vérifiés le {date}. Ce guide vous aide à repérer tôt un changement. Il ne remplace pas un examen chez le vétérinaire.",
+  "more": "D’autres guides sur le poids",
+  "dir": "guides",
+  "over": "plus de {x}",
+  "rOdd": "Il y a une erreur. Vérifiez les deux nombres, ils doivent être en grammes."
+ },
+ "checked": "2026-12-13",
+ "guides": [
+  {
+   "slug": "poids-lapin",
+   "animal": "rabbit",
+   "name": "Lapin",
+   "title": "Combien doit peser un lapin ? Tableau de poids par race",
+   "h1": "Combien doit peser un lapin ?",
+   "description": "Poids de forme du lapin selon la race, des nains dès 0,9 kg aux géants de plus de 5 kg, avec un tableau, un calculateur et les signes qui doivent alerter.",
+   "answer": "Cela dépend de la race. Les petits lapins pèsent de 0,9 à 2,7 kg, les moyens de 2,7 à 4,1 kg, les grands de 4,1 à 5 kg et les géants plus de 5 kg. Pour votre lapin à vous, un poids stable compte plus que le chiffre d’un tableau.",
+   "unitG": "kg",
+   "bars": [
+    [
+     "Petites races",
+     900,
+     2700,
+     "Nain de couleur, Holland Lop (bélier nain), Rex nain, Hollandais"
+    ],
+    [
+     "Races moyennes",
+     2700,
+     4100,
+     "Rex, Japonais, Papillon anglais"
+    ],
+    [
+     "Grandes races",
+     4100,
+     5000,
+     "Néo-Zélandais, Bélier anglais, Californien"
+    ],
+    [
+     "Races géantes",
+     5000,
+     null,
+     "Géant des Flandres, Géant papillon"
+    ]
+   ],
+   "barsMax": 7000,
+   "sections": [
+    {
+     "h": "Poids maximal en exposition, par race",
+     "p": [
+      "L’association américaine des éleveurs de lapins (ARBA) fixe une limite haute pour la plupart des races. Ces limites servent aux expositions, ce ne sont pas des limites de santé, et beaucoup de lapins de compagnie s’en écartent un peu. Elles restent un repère pratique si vous connaissez la race de votre lapin."
+     ],
+     "table": [
+      [
+       "Race",
+       "Maximum en exposition"
+      ],
+      [
+       "Nain de couleur (Netherland Dwarf)",
+       2.5
+      ],
+      [
+       "Nain de Hotot",
+       3
+      ],
+      [
+       "Polish",
+       3.5
+      ],
+      [
+       "Jersey Wooly",
+       3.5
+      ],
+      [
+       "Tête de lion",
+       3.75
+      ],
+      [
+       "Holland Lop (bélier nain)",
+       4
+      ],
+      [
+       "Rex nain (Mini Rex)",
+       4.5
+      ],
+      [
+       "Russe (Himalayan)",
+       4.5
+      ],
+      [
+       "Hollandais",
+       5.5
+      ],
+      [
+       "Mini Lop",
+       6.5
+      ],
+      [
+       "Rex",
+       10.5
+      ],
+      [
+       "Néo-Zélandais",
+       12
+      ],
+      [
+       "Bélier français",
+       "pas de maximum"
+      ],
+      [
+       "Géant des Flandres",
+       "pas de maximum, souvent plus de 9 kg"
+      ]
+     ]
+    },
+    {
+     "h": "Lapin croisé ? Fiez-vous à vos mains",
+     "p": [
+      "La plupart des lapins de compagnie arrivent sans papiers, et un tableau par race a donc ses limites. Passez doucement les doigts le long des côtes et de la colonne. Vous devriez les sentir sous une couche fine et souple. Si les os semblent pointus, votre lapin est peut-être trop maigre. Si vous ne les trouvez pas du tout, il a peut-être du poids en trop.",
+      "Un poil long cache beaucoup de choses : mieux vaut toucher que regarder."
+     ]
+    }
+   ],
+   "steps": [
+    "Posez une caisse de transport ou un carton sur une balance de cuisine ou un pèse-bébé, puis remettez l’affichage à zéro.",
+    "Laissez votre lapin y entrer tout seul, ou soulevez-le avec une main sous la poitrine et l’autre sous l’arrière-train.",
+    "Attendez qu’il ne bouge plus et lisez le poids en grammes.",
+    "Notez-le avec la date. Pesez à la même heure de la journée, toutes les semaines ou toutes les deux semaines."
+   ],
+   "vet": [
+    "Votre lapin ne mange pas ou ne fait plus de crottes. Appelez tout de suite, n’attendez pas demain : plus de 6 heures sans manger, c’est déjà dangereux, quoi que dise la balance.",
+    "Le poids a baissé de 10 %, par exemple de 2 kg à 1,8 kg.",
+    "Le poids baisse semaine après semaine, même un tout petit peu.",
+    "La colonne ou les hanches sont plus saillantes sous vos doigts qu’avant."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/description-and-physical-characteristics-of-rabbits"
+    ],
+    [
+     "American Rabbit Breeders Association: Recognized breeds",
+     "https://arba.net/recognized-breeds/"
+    ],
+    [
+     "House Rabbit Society: When your rabbit stops eating",
+     "https://houserabbit.org/updates/2026-june-when-your-rabbit-stops-eating"
+    ],
+    [
+     "PDSA: My rabbit isn’t eating properly",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ]
+   ]
+  },
+  {
+   "slug": "poids-cochon-d-inde",
+   "animal": "guinea",
+   "name": "Cochon d’Inde",
+   "title": "Quel poids pour un cochon d’Inde ? Mâle, femelle et pesée",
+   "h1": "Combien doit peser un cochon d’Inde ?",
+   "description": "Un cochon d’Inde adulte pèse de 700 à 1 200 g : 700 à 900 g pour une femelle, 900 à 1 200 g pour un mâle. Comment le peser et quand une baisse doit alerter.",
+   "answer": "La plupart des cochons d’Inde adultes pèsent de 700 à 1 200 g. Les femelles font en général 700 à 900 g et les mâles 900 à 1 200 g. Pesez le vôtre une fois par semaine : chez le cochon d’Inde, une lente perte de poids peut être le seul signe que quelque chose ne va pas.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Femelles",
+     700,
+     900,
+     ""
+    ],
+    [
+     "Mâles",
+     900,
+     1200,
+     ""
+    ],
+    [
+     "Nouveau-nés",
+     45,
+     120,
+     "en général 100 à 120 g"
+    ]
+   ],
+   "barsMax": 1400,
+   "sections": [
+    {
+     "h": "Certains cochons d’Inde en bonne santé pèsent plus",
+     "p": [
+      "Les tableaux ne sont pas tout à fait d’accord entre eux. Un tableau de référence plus récent, utilisé par les vétérinaires NAC, va jusqu’à 1 300 g pour les femelles et 1 600 g pour les mâles. Un grand mâle de 1 300 g n’est donc pas forcément en surpoids, et une petite femelle de 700 g n’est pas forcément maigre.",
+      "Ce qu’il faut connaître, c’est le poids normal de votre cochon d’Inde à vous. Ensuite, le moindre changement se remarque."
+     ]
+    },
+    {
+     "h": "Pourquoi une fois par semaine",
+     "p": [
+      "Les cochons d’Inde cachent leur maladie jusqu’à ce qu’ils aillent très mal. En prenant le vôtre dans les bras, vous ne sentirez pas qu’il manque 50 g, mais une balance de cuisine le montrera. Les problèmes de dents se voient souvent d’abord ainsi : l’animal vient encore à la gamelle, mais mange de moins en moins.",
+      "Metropolitan Guinea Pig Rescue, une association qui fait adopter des cochons d’Inde dans la région de Washington, recommande la même routine : peser chaque semaine, à la même heure, en grammes."
+     ]
+    }
+   ],
+   "steps": [
+    "Posez une petite boîte ouverte ou un saladier sur une balance de cuisine et appuyez sur la touche tare.",
+    "Installez votre cochon d’Inde dedans. Un bout de concombre ou de poivron l’aide à rester tranquille.",
+    "Lisez le poids en grammes et notez-le.",
+    "Recommencez le même jour chaque semaine, avant les légumes du matin. Un ventre plein fait monter le poids."
+   ],
+   "vet": [
+    "Votre cochon d’Inde mange beaucoup moins ou ne mange plus. N’attendez pas la prochaine pesée, appelez le jour même.",
+    "Le poids a baissé de 10 %, par exemple de 1 000 g à 900 g, en une semaine ou sur plusieurs semaines.",
+    "Il bave, il a le poil mouillé sous le menton ou la nourriture lui tombe de la bouche.",
+    "Le poids baisse à trois pesées de suite."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Physiological data for guinea pigs",
+     "https://www.merckvetmanual.com/multimedia/table/physiological-data-for-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Metropolitan Guinea Pig Rescue: Guinea pig health",
+     "https://mgpr.org/newsite/GP_Info/Guinea%20Pig%20Health.html"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/routine-health-care-of-guinea-pigs"
+    ]
+   ]
+  },
+  {
+   "slug": "poids-hamster",
+   "animal": "hamster",
+   "name": "Hamster",
+   "title": "Quel est le poids d’un hamster ? Syrien, russe, chinois, Roborovski",
+   "h1": "Combien doit peser un hamster ?",
+   "description": "Un hamster syrien pèse 110 à 140 g, un chinois 40 à 60 g, un nain russe 35 à 50 g et un Roborovski 20 à 30 g. Comment le peser et quand s’inquiéter.",
+   "answer": "Cela dépend de l’espèce. Un hamster syrien pèse en général 110 à 140 g, un hamster chinois 40 à 60 g, un hamster nain russe 35 à 50 g et un Roborovski seulement 20 à 30 g. Vérifiez donc que vous regardez la bonne espèce avant de vous inquiéter.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Hamster syrien (doré)",
+     110,
+     140,
+     ""
+    ],
+    [
+     "Hamster chinois",
+     40,
+     60,
+     ""
+    ],
+    [
+     "Hamster nain russe",
+     35,
+     50,
+     "Campbell et hamster de Sibérie"
+    ],
+    [
+     "Roborovski",
+     20,
+     30,
+     ""
+    ]
+   ],
+   "barsMax": 160,
+   "sections": [
+    {
+     "h": "Vous ne savez pas quel hamster vous avez ?",
+     "p": [
+      "La taille est l’indice le plus rapide. Un syrien mesure environ 15 à 20 cm et vit seul. Les nains font à peu près la moitié, ou moins. Les Roborovski sont les plus petits et les plus rapides, avec des sourcils clairs et pas de raie sur le dos.",
+      "Si vous hésitez encore, un vétérinaire NAC vous le dira en une minute."
+     ]
+    },
+    {
+     "h": "Un syrien en bonne santé peut être plus léger ou plus lourd",
+     "p": [
+      "Dans un autre tableau utilisé par les vétérinaires, le poids des syriens adultes commence à 85 g. Certains grands syriens de compagnie dépassent 140 g et vont parfaitement bien. Des abajoues pleines de nourriture peuvent aussi ajouter quelques grammes, alors pesez à un moment calme."
+     ]
+    },
+    {
+     "h": "Petit animal, petits chiffres",
+     "p": [
+      "Pour un Roborovski de 25 g, perdre 10 %, c’est perdre à peine 2,5 g. Vous ne pourriez ni le voir ni le sentir. Prenez une balance précise au moins au gramme près. Pour les nains, une balance qui affiche les dixièmes de gramme est encore mieux."
+     ]
+    }
+   ],
+   "steps": [
+    "Posez un gobelet haut ou une petite boîte sur la balance et appuyez sur la touche tare.",
+    "Laissez votre hamster y grimper, ou ramassez-le avec le gobelet. Le plus simple, c’est le soir, quand il est réveillé.",
+    "Lisez le poids en grammes avant qu’il ne ressorte.",
+    "Notez-le. Une fois par semaine, c’est un bon rythme."
+   ],
+   "vet": [
+    "Une diarrhée liquide ou un derrière mouillé et sale, surtout s’il est abattu. Appelez tout de suite : la maladie de la queue mouillée (wet tail) peut être mortelle en quelques jours.",
+    "Le poids a baissé de 10 %, par exemple de 120 g à 108 g.",
+    "Votre hamster mange moins, bave ou n’arrive plus à manger les aliments durs. Des dents trop longues en sont souvent la cause.",
+    "Votre hamster boit beaucoup et maigrit quand même."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/routine-health-care-of-hamsters"
+    ],
+    [
+     "Woodgreen: Your hamster’s health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for"
+    ]
+   ]
+  },
+  {
+   "slug": "poids-rat",
+   "animal": "rat",
+   "name": "Rat",
+   "title": "Quel est le poids d’un rat domestique ? Mâle et femelle adultes",
+   "h1": "Combien doit peser un rat domestique ?",
+   "description": "Une rate adulte pèse environ 200 à 450 g et un mâle 300 à 650 g, selon les sources. Apprenez à connaître le poids normal du vôtre et à repérer une baisse.",
+   "answer": "Une rate adulte pèse en général entre 200 et 450 g, un mâle entre 300 et 650 g. La fourchette est large, car même les tableaux vétérinaires ne sont pas d’accord. L’évolution du poids de votre rat vous en dit bien plus que n’importe quel chiffre isolé.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Femelles, tableau de référence",
+     200,
+     325,
+     "Merck, données sur les rongeurs de compagnie"
+    ],
+    [
+     "Femelles, guide grand public",
+     350,
+     450,
+     "Merck, version pour les propriétaires"
+    ],
+    [
+     "Mâles, tableau de référence",
+     300,
+     500,
+     "Merck, données sur les rongeurs de compagnie"
+    ],
+    [
+     "Mâles, guide grand public",
+     450,
+     650,
+     "Merck, version pour les propriétaires"
+    ]
+   ],
+   "barsMax": 750,
+   "sections": [
+    {
+     "h": "Pourquoi les tableaux ne concordent pas",
+     "p": [
+      "Si nous donnons les deux séries de chiffres ci-dessus, c’est exprès. Elles viennent du même manuel vétérinaire et diffèrent pourtant de plus de 100 g. Le poids des rats varie beaucoup selon la lignée, le sexe, l’âge et l’alimentation.",
+      "Si votre rate pèse 280 g, qu’elle est vive, active et qu’elle mange, il n’y a donc aucune raison de l’engraisser jusqu’à 400 g."
+     ]
+    },
+    {
+     "h": "Les rats nains sont plus légers",
+     "p": [
+      "Ces tableaux décrivent des rats de taille standard. Les rats nains (dwarf) restent bien plus petits, et ils ne sont pas trop maigres simplement parce qu’un tableau standard le dit. Comparez-les plutôt à leurs propres pesées précédentes."
+     ]
+    },
+    {
+     "h": "Surveillez les plus âgés",
+     "p": [
+      "Les rats vivent environ deux à trois ans, et les problèmes respiratoires, les tumeurs et les soucis de dents sont tous fréquents au cours de leur vie. Le poids change souvent avant que vous ne remarquiez autre chose. Une grosseur qui se développe peut même masquer une perte de poids : le total reste le même alors que le rat maigrit. En plus de lire la balance, palpez donc le dos et les hanches."
+     ]
+    }
+   ],
+   "steps": [
+    "Posez un saladier profond ou une petite boîte sur une balance de cuisine et appuyez sur la touche tare.",
+    "Ajoutez une friandise et laissez votre rat y grimper.",
+    "Lisez le poids en grammes dès qu’il arrête de bouger.",
+    "Notez-le pour chaque rat séparément. Une fois par semaine suffit pour un adulte en bonne santé."
+   ],
+   "vet": [
+    "Une respiration bruyante ou difficile, quel que soit le poids.",
+    "Le poids a baissé de 10 %, par exemple de 400 g à 360 g.",
+    "Votre rat ne mange plus, se tient le dos voûté ou a le poil hérissé.",
+    "Les dents de devant semblent trop longues ou de travers, ou il laisse de la nourriture à moitié mâchée."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "Merck Veterinary Manual: Description and physical characteristics of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/description-and-physical-characteristics-of-rats"
+    ],
+    [
+     "Merck Veterinary Manual: Routine health care of rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/routine-health-care-of-rats"
+    ]
+   ]
+  },
+  {
+   "slug": "poids-perruche-ondulee",
+   "animal": "budgie",
+   "name": "Perruche ondulée",
+   "title": "Quel est le poids d’une perruche ondulée ? Classique et anglaise",
+   "h1": "Combien doit peser une perruche ondulée ?",
+   "description": "Une perruche ondulée pèse en général 28 à 34 g, une perruche anglaise 34 à 45 g. Pourquoi 3 g comptent, comment la peser et quand appeler le vétérinaire.",
+   "answer": "La plupart des perruches ondulées de compagnie pèsent 28 à 34 g. Les variétés plus grandes, comme les perruches anglaises, pèsent environ 34 à 45 g. Chez un oiseau aussi petit, perdre 3 g représente déjà environ 10 % de son poids.",
+   "unitG": "g",
+   "bars": [
+    [
+     "Perruche ondulée classique",
+     28,
+     34,
+     ""
+    ],
+    [
+     "Variétés plus grandes",
+     34,
+     45,
+     "dont les perruches anglaises"
+    ]
+   ],
+   "barsMax": 55,
+   "sections": [
+    {
+     "h": "Les plumes cachent tout",
+     "p": [
+      "Une perruche malade gonfle ses plumes : elle paraît donc ronde justement quand elle maigrit. Un coup d’œil à travers les barreaux ne vous apprendra pas grand-chose, une balance au gramme près, si.",
+      "Vous pouvez aussi palper le bréchet, l’arête au milieu de la poitrine. Il devrait y avoir du muscle souple de chaque côté. S’il ressort comme le bord d’une règle, votre oiseau est trop maigre."
+     ]
+    },
+    {
+     "h": "Une perruche peut-elle être trop lourde ?",
+     "p": [
+      "Oui, surtout si elle ne mange que des graines et vole peu. Si une perruche classique dépasse son poids habituel un peu plus chaque mois, parlez de son alimentation avec un vétérinaire aviaire. Changez l’alimentation lentement et pesez-la tous les jours pendant cette période. Certains oiseaux préfèrent avoir faim plutôt que de goûter quelque chose de nouveau, et Merck conseille d’appeler le vétérinaire si un oiseau perd plus de 10 % pendant la transition."
+     ]
+    }
+   ],
+   "steps": [
+    "Prenez une balance précise au gramme près ou mieux. Posez dessus un petit perchoir ou une boîte et appuyez sur la touche tare.",
+    "Entraînez-la avec du millet : elle monte, reçoit sa friandise, redescend.",
+    "Pesez-la dès le matin, avant le petit déjeuner et après les premières fientes.",
+    "Notez le poids une fois par semaine, ou tous les jours si votre oiseau est malade ou change d’alimentation."
+   ],
+   "vet": [
+    "Votre perruche reste les plumes gonflées au fond de la cage, ou sa queue bouge à chaque respiration. L’état d’un oiseau peut s’aggraver en quelques heures.",
+    "Elle ne mange plus, ou il n’y a presque plus de fientes.",
+    "Le poids a baissé de 10 %, par exemple de 30 g à 27 g.",
+    "Le bréchet est plus saillant sous les doigts qu’avant."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Budgies, general information",
+     "https://vcahospitals.com/know-your-pet/budgies---general"
+    ],
+    [
+     "Merck Veterinary Manual: Management of pet birds",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/pet-birds/management-of-pet-birds"
+    ]
+   ]
+  }
+ ],
+ "note": "Wagi w bars/table i adresy zrodel bierzemy zawsze z en.json; tlumaczenia podaja tylko teksty."
+}
