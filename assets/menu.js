@@ -26,3 +26,21 @@
   phone.addEventListener("change", function () { panel(false); list(false); });
   panel(false);
 })();
+
+// Licznik wejść i kliknięć w sklepy (tinypawsapp.com, bez ciasteczek): działa tylko ze znacznikiem <meta name="tp-stats">.
+(function () {
+  if (!document.querySelector('meta[name="tp-stats"]') || location.hostname !== "tinypawsapp.com") return;
+  function send(kind) {
+    var body = JSON.stringify({ p: location.pathname, k: kind, r: kind === "view" ? document.referrer : "" });
+    if (navigator.sendBeacon) navigator.sendBeacon("/hit", body);
+    else { try { fetch("/hit", { method: "POST", body: body, keepalive: true }); } catch (e) {} }
+  }
+  send("view");
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var h = a.getAttribute("href");
+    if (/apps\.apple\.com/.test(h)) send("appstore");
+    else if (/play\.google\.com/.test(h) || /\/beta\/?$/.test(h)) send("play");
+  }, true);
+})();

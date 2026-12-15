@@ -150,6 +150,7 @@
       loadActions();
       loadHealth();
       loadAnalytics();
+      loadSite();
       loadVets();
       loadBadges();
       loadReports();
@@ -971,6 +972,37 @@
       })));
     box.appendChild(el("p", { class: "empty", text: "Start = pobranie konfiguracji przy otwarciu aplikacji (najwyżej raz na 5–15 minut). Urządzenie rozpoznajemy po skrócie adresu IP i opisu telefonu; samego adresu nie zapisujemy. " +
       "Liczby są przybliżone: zmiana sieci (Wi-Fi / komórkowa) daje nowy wiersz, a dwa takie same telefony w jednej sieci — jeden. iPhone nie podaje modelu, a Android podaje wersję aplikacji dopiero od 1.1. Dokładne instalacje pokazują sklepy." }));
+  }
+
+  // ---------- strona tinypawsapp.com: wejścia i kliknięcia w sklepy (2026-12-15) ----------
+
+  function loadSite() {
+    api("site").then(renderSite)
+      .catch(function () { var box = $("tab-site"); box.textContent = ""; box.appendChild(el("p", { class: "empty", text: "Serwer jeszcze nie ma tej funkcji (wdróż nową wersję)." })); });
+  }
+
+  function renderSite(d) {
+    var box = $("tab-site");
+    box.textContent = "";
+    var days = d.days || [], today = days[0] || {}, week = days.slice(0, 7);
+    function sum(list, k) { return list.reduce(function (a, x) { return a + (x[k] || 0); }, 0); }
+    function rate(clicks, people) { return people ? " (" + Math.round(100 * clicks / people) + "% odwiedzających)" : ""; }
+    box.appendChild(el("article", { class: "item" }, [
+      el("b", { text: "tinypawsapp.com" }),
+      el("p", { class: "content", text: "Dziś: " + (today.views || 0) + " wejść · " + (today.visitors || 0) + " unikalnych · App Store " + (today.appStore || 0) + " · Android " + (today.play || 0) }),
+      el("p", { class: "content", text: "7 dni: " + sum(week, "views") + " wejść · " + sum(week, "visitors") + " unikalnych · App Store " + sum(week, "appStore") + rate(sum(week, "appStoreVisitors"), sum(week, "visitors")) + " · Android " + sum(week, "play") + rate(sum(week, "playVisitors"), sum(week, "visitors")) }),
+      el("p", { class: "content", text: "30 dni: " + d.views30 + " wejść · " + d.visitors30 + " unikalnych · App Store " + d.appStore30 + " · Android " + d.play30 })
+    ]));
+    box.appendChild(el("h3", { text: "Dzień po dniu (30 dni)" }));
+    var active = days.filter(function (x) { return x.views || x.appStore || x.play; });
+    if (!active.length) box.appendChild(el("p", { class: "empty", text: "Brak danych — liczenie zaczyna się od włączenia licznika na stronie." }));
+    else box.appendChild(statTable(["Dzień", "Wejścia", "Unikalne", "App Store (kliknięcia / osoby)", "Android (kliknięcia / osoby)"],
+      active.map(function (x) { return [x.day, x.views, x.visitors, x.appStore + " / " + x.appStoreVisitors, x.play + " / " + x.playVisitors]; })));
+    if ((d.pages || []).length) { box.appendChild(el("h3", { text: "Najczęściej oglądane podstrony (30 dni)" })); box.appendChild(statTable(["Adres", "Wejścia"], d.pages.map(function (x) { return [x.name, x.count]; }))); }
+    if ((d.referrers || []).length) { box.appendChild(el("h3", { text: "Skąd przychodzą (30 dni)" })); box.appendChild(statTable(["Strona", "Wejścia"], d.referrers.map(function (x) { return [x.name, x.count]; }))); }
+    if ((d.languages || []).length) { box.appendChild(el("h3", { text: "Języki strony (30 dni)" })); box.appendChild(statTable(["Język", "Wejścia"], d.languages.map(function (x) { return [x.name, x.count]; }))); }
+    box.appendChild(el("p", { class: "empty", text: "Bez ciasteczek i bez zapisu adresu IP. Unikalny odwiedzający = skrót adresu i przeglądarki z solą zmienianą co dzień, więc „unikalne” liczymy na dzień (suma z kilku dni może liczyć tę samą osobę kilka razy). " +
+      "Roboty wyszukiwarek pomijamy. Kliknięcie „Android” = przycisk zapisu do testów albo link do Google Play. Instalacje z App Store pokazuje App Store Connect." }));
   }
 
   // ---------- zdarzenia ----------

@@ -231,12 +231,15 @@
       </section>
       <section class="view" data-view="statystyki" hidden>
         <h1>Statystyki</h1>
-        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="analytics" aria-selected="true">Użytkownicy</button><button type="button" role="tab" data-sub="health" aria-selected="false">Awarie i powroty</button></div>
+        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="analytics" aria-selected="true">Użytkownicy</button><button type="button" role="tab" data-sub="health" aria-selected="false">Awarie i powroty</button><button type="button" role="tab" data-sub="site" aria-selected="false">Strona WWW</button></div>
         <div class="pane" data-pane="analytics">
           <div id="tab-analytics"></div>
         </div>
         <div class="pane" data-pane="health" hidden>
           <div id="tab-health"></div>
+        </div>
+        <div class="pane" data-pane="site" hidden>
+          <div id="tab-site"></div>
         </div>
       </section>
     </div>
@@ -251,6 +254,6 @@
 
   <dialog id="account" aria-labelledby="account-title"></dialog>
   <p class="toast" id="panel-msg" role="status"></p>
-  <script src="../assets/admin.js?v=11047ffe"></script>
+  <script src="../assets/admin.js?v=475fd087"></script>
 </body>
 </html>

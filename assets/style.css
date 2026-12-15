@@ -664,3 +664,10 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
 .home-guides h2.next { margin-top: 56px; }
 .guide .list > h2 { margin-top: 44px; } .guide .list > h2:first-child { margin-top: 0; } .guide .list > p { margin: 0 0 22px; }
 @media (max-width: 700px) { .foods { padding: 20px; border-radius: 22px; } .answer.small p { font-size: 17px; } .get-phone.today img { margin-top: 10px; } }
+
+/* tinypawsapp.com: galeria ekranow z App Store (2026-12-15) */
+.tp .gallery { padding: 56px 0 24px; }
+.tp .gal { list-style: none; margin: 24px 0 0; padding: 0 0 12px; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.tp .gal li { flex: 0 0 auto; width: min(62vw, 220px); scroll-snap-align: start; }
+.tp .gal img { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 10px 28px rgba(23, 63, 42, 0.16); }
+@media (min-width: 1000px) { .tp .gal { overflow: visible; } .tp .gal li { width: calc((100% - 64px) / 5); } }
