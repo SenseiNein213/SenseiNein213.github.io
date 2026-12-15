@@ -671,3 +671,21 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
 .tp .gal li { flex: 0 0 auto; width: min(62vw, 220px); scroll-snap-align: start; }
 .tp .gal img { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 10px 28px rgba(23, 63, 42, 0.16); }
 @media (min-width: 1000px) { .tp .gal { overflow: visible; } .tp .gal li { width: calc((100% - 64px) / 5); } }
+
+/* tinypawsapp.com: zachety do pobrania (2026-12-15, scripts/strona_zachety.py) */
+.tp .free-note { margin: 16px 0 0; font-weight: 700; color: var(--ink); }
+.tp .free-note + .store-note { margin-top: 4px; }
+.tp .new-species { margin: 34px 0 16px; font-size: 24px; }
+.tp .again { background: #e2f1e0; padding: 56px 0; text-align: center; }
+.tp .again h2 { margin-bottom: 0; }
+.tp .again .stores { justify-content: center; }
+.stick { display: none; }
+@media (max-width: 900px) {
+  .stick:not([hidden]) { display: block; position: fixed; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 30; }
+  .stick .btn { display: block; text-align: center; padding: 16px 20px; border-radius: 999px; background: #2e6b48; color: #fff; text-decoration: none; font-weight: 800; box-shadow: 0 8px 24px rgba(23, 63, 42, 0.32); }
+}
+@media (max-width: 640px) {
+  .tp .home-guides .cards { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 44%; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 12px; }
+  .tp .home-guides .cards:not(.big) { grid-auto-columns: 74%; }
+  .tp .home-guides .cards > li { scroll-snap-align: start; }
+}

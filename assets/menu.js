@@ -44,3 +44,20 @@
     else if (/play\.google\.com/.test(h) || /\/beta\/?$/.test(h)) send("play");
   }, true);
 })();
+
+// Przycisk pobierania na dole ekranu telefonu: tylko gdy zadnego innego przycisku sklepu nie widac. Na Androidzie prowadzi do zapisu na testy.
+(function () {
+  var bar = document.querySelector(".stick");
+  if (!bar || !window.IntersectionObserver) return;
+  var a = bar.querySelector("a");
+  if (/Android/i.test(navigator.userAgent)) { a.href = bar.dataset.beta; a.textContent = bar.dataset.android; a.removeAttribute("rel"); }
+  var all = Array.prototype.filter.call(document.querySelectorAll('main a[href*="apps.apple.com"], main a[href$="/beta/"], .contact, footer'), function (n) { return !bar.contains(n); });
+  var seen = new Set();
+  var io = new IntersectionObserver(function (list) {
+    list.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+    show();
+  });
+  function show() { bar.hidden = seen.size > 0 || window.scrollY < 350; }
+  window.addEventListener("scroll", show, { passive: true });
+  all.forEach(function (n) { io.observe(n); });
+})();

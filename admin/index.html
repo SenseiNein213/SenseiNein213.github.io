@@ -4,256 +4,273 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <title>Łąka: panel Małych Łapek</title>
-  <meta name="theme-color" content="#eef3eb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101613" media="(prefers-color-scheme: dark)">
-  <meta name="apple-mobile-web-app-title" content="Panel Łapek">
+  <meta name="referrer" content="no-referrer">
+  <!-- Skrypty i style tylko z własnych plików; łączymy się wyłącznie z serwerem studia i logowaniem Firebase. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https: data:; connect-src 'self' https://api.mysticapp.pl https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; manifest-src 'self'; worker-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>Łąka, panel Małych Łapek</title>
+  <meta name="theme-color" content="#f6f0df" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1a14" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Łąka">
+  <meta name="format-detection" content="telephone=no">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="../assets/tinypaws-ikona.png">
-  <link rel="apple-touch-icon" href="../assets/tinypaws-ikona.png">
-  <link rel="stylesheet" href="../assets/admin.css?v=1fd3fc53">
+  <link rel="icon" href="../assets/panel-192.png">
+  <link rel="apple-touch-icon" href="../assets/panel-192.png">
+  <link rel="preload" href="../assets/nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../assets/admin.css?v=b1813b20">
+  <link rel="modulepreload" href="../assets/admin-core.js">
+  <link rel="modulepreload" href="../assets/admin-charts.js">
+  <link rel="modulepreload" href="../assets/admin-people.js">
+  <link rel="modulepreload" href="../assets/admin-content.js">
+  <link rel="modulepreload" href="../assets/admin-analytics.js">
 </head>
 <body>
+  <svg hidden aria-hidden="true">
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M3 18h18M6.500 18a5.500 5.500 0 0 1 11 0M12 5v3M4.800 9.300l2 1.700M19.200 9.300l-2 1.700"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-6M12 20V5M19 20v-9"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.500" r="3.500"/><path d="M3 19.500c.5-3.600 2.900-5.500 6-5.500s5.500 1.900 6 5.500M15.500 5.300a3.500 3.500 0 0 1 0 6.400M18 14.700c1.700.8 2.700 2.400 3 4.800"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3.500h8.500L18.500 8v12.500H6zM9.500 12h5.500M9.500 16h5.500"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M6 21V4M6 4.500h11.500L15 8.750 17.500 13H6"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M8.500 5 4 9.500 8.500 14M4.500 9.500H14a5.500 5.500 0 0 1 0 11h-3"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><path d="M6 4v5a4.500 4.500 0 0 0 9 0V4M10.500 13.500V16a4 4 0 0 0 8 0v-2"/><circle cx="18.500" cy="12" r="2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.800 19.500h18.400zM12 10v4.500M12 17v.1"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 17.500h6M10 20.500h4M12 3.500a6 6 0 0 0-3.500 10.900c.4.3.5.700.5 1.100h6c0-.4.100-.8.500-1.100A6 6 0 0 0 12 3.500z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 17 17 6M9 6h8v8"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 7l11 11M17 10v8H9"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 11v5M12 8v.1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M4 4l16 16M9.500 5.900A9.700 9.700 0 0 1 12 5.500c5 0 8.300 4 9.300 6.500a11 11 0 0 1-2.700 3.700M6.300 7.700A11.700 11.700 0 0 0 2.700 12c1 2.500 4.300 6.500 9.300 6.500 1.500 0 2.800-.3 4-.9"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.500 7h15M9.500 7V4.500h5V7M6.500 7l1 13h9l1-13M10.500 11v5M13.500 11v5"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.500 6 6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 1 1-2.200-5.300L19.500 9M19.500 4.500V9H15"/></symbol>
+    <symbol id="i-csv" viewBox="0 0 24 24"><path d="M12 4v11M7.500 11 12 15.500 16.500 11M4.500 19.500h15"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4M8 7.500 12 3.500l4 4M6 11.500H5v9h14v-9h-1"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8.500 8.500h11v11h-11zM15.500 8.500v-4h-11v11h4"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V4h10v4M7 17H4V8.500h16V17h-3M7 14h10v6H7z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M4 4l16 16M9 7.200A5.500 5.500 0 0 1 17 10.500a4 4 0 0 1 3 6.500M6.300 10.600A4 4 0 0 0 7 18.500h9.500"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4.500H5v15h5M14.500 8l4 4-4 4M18 12H9.500"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="M3.500 6.500h17v11h-17zM7 10v.1M10.500 10v.1M14 10v.1M17.500 10v.1M8 14h8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3.500h10v17H7zM11 17.500h2"/></symbol>
+  </svg>
+
   <a class="skip" href="#tresc" id="skip">Przejdź do treści</a>
-  <main class="gates">
-    <p class="lead gate" id="loading" hidden>Wczytuję panel…</p>
-    <!-- Logowanie -->
-    <section id="login" class="card gate" hidden>
-      <p class="lead">Zaloguj się kontem moderatora (tym samym adresem e-mail co w aplikacji).</p>
+  <p class="demo-mark" id="demo-mark" hidden>DEMO: dane zmyślone, nic nie trafia na serwer</p>
+
+  <main class="gates" id="gates">
+    <div class="gate loading" id="loading" hidden><img src="../assets/panel-192.png" alt="" width="72" height="72"><p>Wczytuję panel…</p></div>
+    <section id="login" class="gate" hidden>
+      <img src="../assets/panel-192.png" alt="" width="72" height="72">
+      <h1>Łąka</h1>
+      <p class="lead">Panel Małych Łapek. Zaloguj się kontem moderatora, tym samym adresem co w aplikacji.</p>
       <form id="login-form">
         <label>Adres e-mail <input type="email" id="email" autocomplete="username" required></label>
         <label>Hasło <input type="password" id="password" autocomplete="current-password" required></label>
-        <button type="submit" class="primary">Zaloguj</button>
+        <button type="submit" class="btn primary big">Zaloguj</button>
       </form>
-      <p class="hint"><button type="button" class="link" id="email-link">Wyślij link do logowania bez hasła</button> na adres wpisany wyżej (link działa raz, na tym urządzeniu).</p>
-      <p class="hint">Logujesz się w aplikacji przez Google i nie masz hasła?
-        <button type="button" class="link" id="reset">Wyślij link do ustawienia hasła</button> na adres wpisany wyżej.</p>
       <p class="msg" id="login-msg" role="status"></p>
+      <div class="gate-more">
+        <button type="button" class="btn" id="email-link">Wyślij link do logowania</button>
+        <p class="hint">Bez hasła. Link działa raz, na tym urządzeniu.</p>
+        <button type="button" class="btn" id="reset">Ustaw nowe hasło</button>
+        <p class="hint">Gdy w aplikacji logujesz się przez Google i nie masz hasła. Link przyjdzie na adres wpisany wyżej.</p>
+      </div>
     </section>
-
-    <!-- Brak uprawnień -->
-    <section id="denied" class="card gate" hidden>
-      <p class="lead">To konto nie jest moderatorem.</p>
+    <section id="denied" class="gate" hidden>
+      <h1>To konto nie jest moderatorem</h1>
       <p>Identyfikator konta: <code id="denied-uid"></code></p>
       <p class="hint">Moderatorów dopisuje się na serwerze (zmienna <code>ADMIN_UIDS</code>).</p>
-      <button type="button" class="act ghost" id="denied-logout">Wyloguj i użyj innego konta</button>
+      <button type="button" class="btn big" id="denied-logout">Wyloguj i użyj innego konta</button>
     </section>
-
   </main>
 
   <div id="panel" class="shell" hidden>
-    <nav class="side" id="side" aria-label="Sekcje panelu">
-      <div class="brand"><img src="../assets/tinypaws-ikona.png" alt="" width="40" height="40"><span>Małe Łapki<small>panel</small></span></div>
-      <div class="links">
-        <a href="#start" data-nav="start"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/></svg><span>Start</span></a>
-        <a href="#moderacja" data-nav="moderacja"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4"/><path d="M6 5h11l-2.5 4L17 13H6"/></svg><span>Zgłoszenia</span><b class="count" data-count="nav-mod"></b></a>
-        <a href="#konta" data-nav="konta"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3.5"/><path d="M3 19c.6-3.3 3-5 6-5s5.400 1.700 6 5"/><path d="M16 6.200a3 3 0 0 1 0 5.600M18 14.500c1.700.7 2.700 2.200 3 4.500"/></svg><span>Konta</span></a>
-        <a href="#weterynarze" data-nav="weterynarze"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v5a4 4 0 0 0 8 0V4"/><path d="M10 13v2.500a4 4 0 0 0 8 0V13"/><circle cx="18" cy="11" r="2"/></svg><span>Weterynarze</span><b class="count" data-count="nav-wet"></b></a>
-        <a href="#tresci" data-nav="tresci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.500 12h6M9.500 15.500h6"/></svg><span>Treści</span><b class="count" data-count="nav-tresci"></b></a>
-        <a href="#aplikacja" data-nav="aplikacja"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h8M17 7h2M5 12h2M11 12h8M5 17h8M17 17h2"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="17" r="2"/></svg><span>Aplikacja</span></a>
-        <a href="#statystyki" data-nav="statystyki"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg><span>Statystyki</span></a>
-      </div>
-      <div class="who" id="who" hidden><span id="who-email"></span><button type="button" class="link" id="logout">Wyloguj</button></div>
-      <button type="button" class="link" id="install" hidden>Zainstaluj jako aplikację</button>
+    <nav class="rail" aria-label="Sekcje panelu">
+      <div class="brand"><img src="../assets/panel-192.png" alt="" width="40" height="40"><span>Łąka<small>Małe Łapki</small></span></div>
+      <button type="button" class="rail-search" id="search"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><span>Szukaj</span><kbd>Ctrl K</kbd></button>
+      <div class="rail-links" id="rail-links"></div>
+      <div class="rail-foot"><span id="who-email"></span><button type="button" id="logout"><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg>Wyloguj</button></div>
     </nav>
-    <div class="stage" id="tresc" tabindex="-1">
-      <button type="button" class="refresh" id="refresh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2-5"/><path d="M19 4v4h-4"/></svg><span>Odśwież</span></button>
-      <section class="view" data-view="start" hidden>
-        <h1>Dzień dobry</h1>
-        <div class="sky" id="sky"><p id="sky-text">Wczytuję…</p></div>
-        <div class="todo" id="todo"></div>
-        <h2>Społeczność w liczbach</h2>
-        <ul class="stats" id="stats"></ul>
-      </section>
-      <section class="view" data-view="moderacja" hidden>
-        <h1>Zgłoszenia</h1>
-        <p class="lead">Każda decyzja trafia do autora z uzasadnieniem, a zgłaszający dostaje wynik. Sprawdzaj w ciągu 24 godzin.</p>
-        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="queue" aria-selected="true">Do sprawdzenia <b class="count" id="count-queue"></b></button><button type="button" role="tab" data-sub="appeals" aria-selected="false">Odwołania <b class="count" id="count-appeals"></b></button><button type="button" role="tab" data-sub="bans" aria-selected="false">Zablokowani <b class="count" id="count-bans"></b></button><button type="button" role="tab" data-sub="log" aria-selected="false">Dziennik</button></div>
-        <div class="pane" data-pane="queue">
-          <div id="tab-queue"></div>
-        </div>
-        <div class="pane" data-pane="appeals" hidden>
-          <div id="tab-appeals"></div>
-        </div>
-        <div class="pane" data-pane="bans" hidden>
-          <div id="tab-bans"></div>
-        </div>
-        <div class="pane" data-pane="log" hidden>
-          <div id="tab-log"></div>
-        </div>
-      </section>
-      <section class="view" data-view="konta" hidden>
-        <h1>Konta</h1>
-        <p class="lead">Osoby z profilem w społeczności. Dotknij konta, żeby nadać rangę albo zablokować.</p>
-        <form class="find" id="accounts-form" role="search">
-          <input type="search" id="accounts-query" placeholder="Szukaj po nicku albo identyfikatorze" aria-label="Szukaj konta" autocomplete="off">
-          <select id="accounts-filter" aria-label="Które konta"><option value="all">Wszystkie</option><option value="ranked">Z rangą</option><option value="banned">Zablokowane</option><option value="noprofile">Bez profilu</option></select>
-        </form>
-        <p class="hint" id="accounts-now"></p>
-        <div class="accounts" id="accounts-list"></div>
-        <button type="button" class="act ghost wide" id="accounts-more" hidden>Pokaż więcej</button>
-      </section>
-      <section class="view" data-view="weterynarze" hidden>
-        <h1>Weterynarze</h1>
-        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="badges" aria-selected="true">Wnioski o odznakę <b class="count" id="count-badges"></b></button><button type="button" role="tab" data-sub="vets" aria-selected="false">Zgłoszone przychodnie i opinie <b class="count" id="count-vets"></b></button></div>
-        <div class="pane" data-pane="badges">
-          <div id="tab-badges"></div>
-        </div>
-        <div class="pane" data-pane="vets" hidden>
-          <div id="tab-vets"></div>
-        </div>
-      </section>
-      <section class="view" data-view="tresci" hidden>
-        <h1>Treści zdrowotne</h1>
-        <p class="lead">Poprawki docierają do telefonów bez nowej wersji aplikacji.</p>
-        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="reports" aria-selected="true">Błędy od użytkowników <b class="count" id="count-reports"></b></button><button type="button" role="tab" data-sub="texts" aria-selected="false">Poprawki tekstów</button><button type="button" role="tab" data-sub="data" aria-selected="false">Normy i pokarmy</button></div>
-        <div class="pane" data-pane="reports">
-          <div id="tab-reports"></div>
-        </div>
-        <div class="pane" data-pane="texts" hidden>
-      <form class="card" id="content-form">
-        <h2>Poprawki treści zdrowotnych</h2>
-        <p class="hint">Gdy weterynarz wskaże błąd w objawie alarmowym, alercie albo wskazówce żywieniowej: wpisz klucz z pliku audytu (np. <code>emergency_breathing_text</code>) i poprawiony tekst. Telefony pobiorą go bez nowej wersji aplikacji. Zachowaj miejsca na wartości (np. <code>%1$s</code>). Pusty tekst przywraca tekst z aplikacji.</p>
-        <label>Język <select id="content-lang">
-          <option value="pl">polski</option><option value="en">angielski</option><option value="de">niemiecki</option><option value="es">hiszpański</option>
-          <option value="fr">francuski</option><option value="it">włoski</option><option value="pt">portugalski</option><option value="nl">niderlandzki</option>
-          <option value="cs">czeski</option><option value="tr">turecki</option><option value="uk">ukraiński</option><option value="ja">japoński</option>
-        </select></label>
-        <label>Klucz <input type="text" id="content-key" maxlength="80" pattern="(emergency_|alert_|diet_tip_|stasis_)[a-z0-9_]+" placeholder="emergency_breathing_text" autocomplete="off"></label>
-        <label>Poprawiony tekst <textarea id="content-text" maxlength="600" rows="3"></textarea></label>
-        <div class="actions">
-          <button type="submit" class="primary">Zapisz poprawkę</button>
-        </div>
-        <p class="msg" id="content-msg" role="status"></p>
-        <p class="hint" id="content-now">Wczytuję…</p>
-        <ul class="content-list" id="content-list"></ul>
-      </form>
-        </div>
-        <div class="pane" data-pane="data" hidden>
-      <form class="card" id="data-form">
-        <h2>Normy, pokarmy i ukrywanie treści</h2>
-        <p class="hint">Działa we wszystkich językach od wersji 1.1. Pusta wartość przywraca to, co jest w aplikacji. Nazwy gatunków, pól i pokarmów są w pliku audytu (kolumna id).</p>
-        <label>Co zmieniasz <select id="data-kind"><option value="norm">norma gatunku</option><option value="food">ocena pokarmu</option><option value="hide">ukrycie treści</option></select></label>
-        <label>Klucz <input type="text" id="data-key" maxlength="90" autocomplete="off" placeholder="budgie.weight_g"></label>
-        <label>Wartość <input type="text" id="data-value" maxlength="20" autocomplete="off" placeholder="25-45"></label>
-        <p class="hint" id="data-help"></p>
-        <div class="actions"><button type="submit" class="primary">Zapisz</button></div>
-        <p class="msg" id="data-msg" role="status"></p>
-        <ul class="content-list" id="data-list"></ul>
-      </form>
-        </div>
-      </section>
-      <section class="view" data-view="aplikacja" hidden>
-        <h1>Aplikacja</h1>
-        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="config" aria-selected="true">Ustawienia</button><button type="button" role="tab" data-sub="weekly" aria-selected="false">Temat tygodnia</button><button type="button" role="tab" data-sub="campaign" aria-selected="false">Linki kampanii</button><button type="button" role="tab" data-sub="history" aria-selected="false">Historia zmian</button></div>
-        <div class="pane" data-pane="config">
-      <form class="card" id="config-form">
-        <h2>Ustawienia aplikacji</h2>
-        <p class="hint" id="config-now">Wczytuję…</p>
-        <label class="check"><input type="checkbox" id="config-paused"> Wstrzymaj społeczność (wyłącznik awaryjny: bez nowych postów, komentarzy i reakcji; czytanie działa)</label>
-        <label>Komunikat dla wszystkich — po polsku <input type="text" id="config-pl" maxlength="300" placeholder="np. Dziś wieczorem krótka przerwa techniczna."></label>
-        <label>Komunikat — po angielsku (pozostałe języki) <input type="text" id="config-en" maxlength="300"></label>
-        <label>Minimalna wersja Android (versionCode, 0 = bez wymuszenia) <input type="number" id="config-min-android" min="0" step="1"></label>
-        <label>Minimalna wersja iOS (numer buildu, 0 = bez wymuszenia) <input type="number" id="config-min-ios" min="0" step="1"></label>
-        <label>Darmowe zwierzaki (limit bez Plus, 1–50; działa od wersji 1.1) <input type="number" id="config-free-pets" min="1" max="50" step="1"></label>
-        <label class="check"><input type="checkbox" id="config-video-tab"> Zakładka „Filmiki” (pionowe filmy) włączona</label>
-        <label>Zakładka „Filmiki” od tylu postów z filmem (0 = od razu) <input type="number" id="config-video-threshold" min="0" step="1"></label>
-        <p class="hint" id="config-video-now"></p>
-        <label class="check"><input type="checkbox" id="config-guest"> Społeczność można czytać bez konta (włącz dopiero razem z nową polityką prywatności)</label>
 
-        <h3>Od wersji 1.1</h3>
-        <details><summary>Komunikat na ekranie Dziś w 12 językach</summary>
-          <p class="hint">Brak tekstu w danym języku = angielski. Starsze wersje pokazują dwa pola wyżej.</p>
-          <div id="config-messages"></div>
-          <label>Tylko kraje (kody po przecinku, np. PL, DE; puste = wszystkie) <input type="text" id="config-regions" maxlength="200" autocomplete="off"></label>
-          <label>System <select id="config-platform"><option value="">Android i iOS</option><option value="android">tylko Android</option><option value="ios">tylko iOS</option></select></label>
-        </details>
-        <details><summary>Baner promocji na ekranie Dziś</summary>
-          <div id="config-promo"></div>
-          <label>Dokąd prowadzi <select id="config-promo-target"><option value="">nigdzie (sam tekst)</option><option value="plus">Plus</option><option value="referral">Poleć znajomym</option><option value="community">Społeczność</option><option value="pets">Zwierzaki</option><option value="more">Więcej</option><option value="checklist">Checklisty</option></select></label>
-          <label>Pokazuj do (włącznie; puste = bez końca) <input type="date" id="config-promo-until"></label>
-        </details>
-        <details><summary>Dopisek do „Co nowego”</summary><div id="config-whatsnew"></div></details>
-        <details><summary>Funkcje i Plus</summary>
-          <p class="hint">Odznacz, żeby wyłączyć funkcję w aplikacji (awaryjnie, bez nowej wersji).</p>
-          <div id="config-flags"></div>
-          <p class="hint">Zaznacz, żeby udostępnić funkcję Plus wszystkim za darmo.</p>
-          <div id="config-free"></div>
-          <label>Prośba o ocenę: od ilu dni serii przeglądów (1–60) <input type="number" id="config-review" min="1" max="60" step="1"></label>
-        </details>
-        <details><summary>Prawo w krajach</summary>
-          <p class="hint">Jedna zasada w wierszu: <code>AU corn_snake banned</code>. Wartości: banned (zakaz), restricted (sprawdź przepisy), ok (usuń ostrzeżenie z aplikacji).</p>
-          <label>Zasady <textarea id="config-legal" rows="4" spellcheck="false"></textarea></label>
-        </details>
-        <div class="actions">
-          <button type="submit" class="primary">Zapisz ustawienia</button>
+    <div class="pull" id="pull" aria-hidden="true"><svg class="ic"><use href="#i-refresh"/></svg></div>
+
+    <main class="stage" id="tresc" tabindex="-1">
+      <header class="top">
+        <div><h1 id="title">Dzień dobry</h1><p id="subtitle"></p></div>
+        <button type="button" class="icon-btn phone-only" id="search-2" aria-label="Szukaj i polecenia"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <button type="button" class="icon-btn" id="refresh" aria-label="Odśwież" title="Odśwież (R)"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg></button>
+      </header>
+      <div class="notice warn" id="offline" role="status" hidden><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg><span id="offline-text"></span><button type="button" class="link" id="offline-retry">Spróbuj ponownie</button></div>
+
+      <section id="view-dzis" data-view="dzis" hidden>
+        <div class="hero">
+          <p class="hero-state" id="today-state">Sprawdzam, co czeka…</p>
+          <div id="today-field" hidden></div>
         </div>
-        <p class="msg" id="config-msg" role="status"></p>
-      </form>
-        </div>
-        <div class="pane" data-pane="weekly" hidden>
-      <form class="card" id="weekly-form">
-        <h2>Temat tygodnia</h2>
-        <p class="hint" id="weekly-now">Brak tematu.</p>
-        <label>Po polsku <input type="text" id="weekly-pl" maxlength="120" placeholder="np. Gdzie śpi Twój zwierzak?"></label>
-        <label>Po angielsku (pozostałe języki) <input type="text" id="weekly-en" maxlength="120" placeholder="e.g. Where does your pet sleep?"></label>
-        <label>Ile dni <select id="weekly-days"><option value="3">3</option><option value="7" selected>7</option><option value="14">14</option></select></label>
-        <div class="actions">
-          <button type="submit" class="primary">Ustaw temat</button>
-          <button type="button" class="link" id="weekly-clear">Usuń temat</button>
-        </div>
-        <p class="msg" id="weekly-msg" role="status"></p>
-      </form>
-        </div>
-        <div class="pane" data-pane="campaign" hidden>
-      <form class="card" id="campaign-form">
-        <h2>Linki kampanii</h2>
-        <p class="hint">Link do posta na Instagramie, plakatu czy wydarzenia w sklepie. Z aplikacją otwiera wybrany ekran, bez niej stronę ze sklepami. Liczymy tylko kliknięcia (bez danych osób).</p>
-        <label>Nazwa kampanii <input type="text" id="campaign-name" maxlength="40" pattern="[a-z0-9][a-z0-9\-]{0,39}" placeholder="np. wiosna-2027" autocomplete="off"></label>
-        <label>Co otworzyć w aplikacji <select id="campaign-target">
-          <option value="today">Dziś</option><option value="pets">Zwierzaki</option><option value="community">Społeczność</option>
-          <option value="more">Więcej</option><option value="referral">Poleć znajomym</option><option value="plus">Plus</option><option value="checklist">Checklisty</option>
-        </select></label>
-        <div class="actions">
-          <output id="campaign-link" class="link-out" aria-live="polite"></output>
-          <button type="button" class="primary" id="campaign-copy" disabled>Kopiuj link</button>
-        </div>
-        <p class="msg" id="campaign-msg" role="status"></p>
-        <table class="campaigns" id="campaign-stats" hidden>
-          <thead><tr><th scope="col">Kampania</th><th scope="col">Dziś</th><th scope="col">7 dni</th><th scope="col">90 dni</th><th scope="col">Ostatnio</th></tr></thead>
-          <tbody></tbody>
-        </table>
-      </form>
-        </div>
-        <div class="pane" data-pane="history" hidden>
-          <div id="tab-history"></div>
+        <p class="notice warn" id="paused-note" hidden><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><span>Społeczność jest wstrzymana. Nikt nie doda posta ani komentarza.</span> <a href="#tresci/ustawienia">Zmień w ustawieniach</a></p>
+        <div class="today">
+          <div class="today-main">
+            <div class="todo" id="todo"></div>
+            <h2>Dziś w aplikacji</h2>
+            <div id="today-numbers"><div class="skel"><i></i><i></i></div></div>
+            <section id="today-insights" hidden></section>
+          </div>
+          <section class="panel today-side"><div class="panel-head"><h2>Społeczność</h2></div><dl class="facts" id="today-community"></dl><div class="side-actions"><a class="btn" href="#spolecznosc/temat">Ustaw temat tygodnia</a><a class="btn" href="#wiecej/kampanie">Zrób link kampanii</a></div></section>
         </div>
       </section>
-      <section class="view" data-view="statystyki" hidden>
-        <h1>Statystyki</h1>
-        <div class="subs" role="tablist" aria-label="Części sekcji"><button type="button" role="tab" data-sub="analytics" aria-selected="true">Użytkownicy</button><button type="button" role="tab" data-sub="health" aria-selected="false">Awarie i powroty</button><button type="button" role="tab" data-sub="site" aria-selected="false">Strona WWW</button></div>
-        <div class="pane" data-pane="analytics">
-          <div id="tab-analytics"></div>
+
+      <section id="view-analityka" data-view="analityka" hidden>
+        <nav class="tabs" id="tabs-analityka" aria-label="Części analityki"></nav>
+        <div class="filters" id="an-filters"></div>
+        <div id="an-main"></div>
+        <div id="old-starts" hidden></div><div id="old-usage" hidden></div><div id="old-crashes" hidden></div><div id="old-site" hidden></div>
+      </section>
+
+      <section id="view-spolecznosc" data-view="spolecznosc" hidden>
+        <nav class="tabs" id="tabs-spolecznosc" aria-label="Części społeczności"></nav>
+        <div data-pane="zgloszenia" class="narrow"><div id="list-zgloszenia"></div></div>
+        <div data-pane="odwolania" class="narrow" hidden><div id="list-odwolania"></div></div>
+        <div data-pane="konta" class="narrow" hidden>
+          <form class="find" id="accounts-form" role="search">
+            <input type="search" id="accounts-query" placeholder="Nick albo identyfikator" aria-label="Szukaj konta" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+            <select id="accounts-filter" aria-label="Które konta"><option value="all">Wszystkie</option><option value="ranked">Z rangą</option><option value="banned">Zablokowane</option><option value="noprofile">Bez profilu</option></select>
+          </form>
+          <p class="hint" id="accounts-now" role="status"></p>
+          <div class="accounts" id="list-konta"></div>
+          <button type="button" class="btn big" id="accounts-more" hidden>Pokaż więcej</button>
         </div>
-        <div class="pane" data-pane="health" hidden>
-          <div id="tab-health"></div>
+        <div data-pane="zablokowani" class="narrow" hidden><div id="list-zablokowani"></div></div>
+        <div data-pane="odznaki" class="narrow" hidden><div id="list-odznaki"></div></div>
+        <div data-pane="przychodnie" class="narrow" hidden><div id="list-przychodnie"></div></div>
+        <div data-pane="temat" class="narrow" hidden>
+          <form class="panel form" id="weekly-form">
+            <div class="now-topic" id="weekly-now"><b>Wczytuję…</b></div>
+            <label>Po polsku <input type="text" id="weekly-pl" maxlength="120" placeholder="np. Gdzie śpi Twój zwierzak?"></label>
+            <label>Po angielsku (pozostałe języki) <input type="text" id="weekly-en" maxlength="120" placeholder="e.g. Where does your pet sleep?"></label>
+            <label>Ile dni <select id="weekly-days"><option value="3">3</option><option value="7" selected>7</option><option value="14">14</option></select></label>
+            <div class="row"><button type="submit" class="btn primary">Ustaw temat</button><button type="button" class="btn" id="weekly-clear" hidden>Usuń temat</button></div>
+            <p class="msg" id="weekly-msg" role="status"></p>
+          </form>
         </div>
-        <div class="pane" data-pane="site" hidden>
-          <div id="tab-site"></div>
+        <div data-pane="dziennik" class="narrow" hidden><div id="list-dziennik"></div></div>
+      </section>
+
+      <section id="view-tresci" data-view="tresci" hidden>
+        <nav class="tabs" id="tabs-tresci" aria-label="Części treści"></nav>
+        <div data-pane="bledy" class="narrow"><div id="list-bledy"></div></div>
+        <div data-pane="teksty" class="narrow" hidden>
+          <form class="panel form" id="content-form">
+            <p class="hint">Gdy weterynarz wskaże błąd w objawie alarmowym, alercie albo wskazówce żywieniowej: wpisz klucz z pliku audytu (np. <code>emergency_breathing_text</code>) i poprawiony tekst. Zachowaj miejsca na wartości (np. <code>%1$s</code>).</p>
+            <label>Język <select id="content-lang"></select></label>
+            <label>Klucz <input type="text" id="content-key" maxlength="80" placeholder="emergency_breathing_text" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+            <label>Poprawiony tekst <textarea id="content-text" maxlength="600" rows="4"></textarea></label>
+            <div class="row"><button type="submit" class="btn primary">Zapisz poprawkę</button></div>
+            <p class="msg" id="content-msg" role="status"></p>
+          </form>
+          <h2>Wydane poprawki</h2>
+          <p class="hint" id="content-now">Wczytuję…</p>
+          <ul class="content-list" id="content-list"></ul>
+        </div>
+        <div data-pane="normy" class="narrow" hidden>
+          <form class="panel form" id="data-form">
+            <p class="hint">Działa we wszystkich językach od wersji 1.1. Nazwy gatunków, pól i pokarmów są w pliku audytu (kolumna id).</p>
+            <label>Co zmieniasz <select id="data-kind"><option value="norm">norma gatunku</option><option value="food">ocena pokarmu</option><option value="hide">ukrycie treści</option></select></label>
+            <label>Klucz <input type="text" id="data-key" maxlength="90" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="budgie.weight_g"></label>
+            <label>Wartość <input type="text" id="data-value" maxlength="20" autocomplete="off" autocapitalize="none" placeholder="25-45"></label>
+            <p class="hint" id="data-help"></p>
+            <div class="row"><button type="submit" class="btn primary">Zapisz zmianę</button></div>
+            <p class="msg" id="data-msg" role="status"></p>
+          </form>
+          <h2>Obowiązujące zmiany</h2>
+          <ul class="content-list" id="data-list"></ul>
+        </div>
+        <div data-pane="ustawienia" class="narrow" hidden>
+          <form class="form" id="config-form">
+            <p class="hint" id="config-now">Wczytuję…</p>
+            <section class="panel"><h2>Społeczność</h2>
+              <label class="check"><input type="checkbox" id="config-paused"><span>Wstrzymaj społeczność<small>Wyłącznik awaryjny: bez nowych postów, komentarzy i reakcji. Czytanie działa.</small></span></label>
+              <label class="check"><input type="checkbox" id="config-guest"><span>Czytanie bez konta<small>Włącz dopiero razem z nową polityką prywatności.</small></span></label>
+              <label class="check"><input type="checkbox" id="config-video-tab"><span>Zakładka „Filmiki” (pionowe filmy)</span></label>
+              <label>Zakładka „Filmiki” od tylu postów z filmem (0 = od razu) <input type="number" inputmode="numeric" id="config-video-threshold" min="0" step="1"></label>
+              <p class="hint" id="config-video-now"></p>
+            </section>
+            <section class="panel"><h2>Komunikat dla wszystkich</h2>
+              <label>Po polsku <input type="text" id="config-pl" maxlength="300" placeholder="np. Dziś wieczorem krótka przerwa techniczna."></label>
+              <label>Po angielsku (pozostałe języki) <input type="text" id="config-en" maxlength="300"></label>
+              <details><summary>W 12 językach, dla wybranych krajów (od wersji 1.1)</summary>
+                <p class="hint">Brak tekstu w danym języku = angielski. Starsze wersje pokazują dwa pola wyżej.</p>
+                <div class="langs" id="config-messages"></div>
+                <label>Tylko kraje (kody po przecinku, np. PL, DE; puste = wszystkie) <input type="text" id="config-regions" maxlength="200" autocomplete="off"></label>
+                <label>System <select id="config-platform"><option value="">Android i iOS</option><option value="android">tylko Android</option><option value="ios">tylko iOS</option></select></label>
+              </details>
+              <details><summary>Baner promocji na ekranie Dziś</summary>
+                <div class="langs" id="config-promo"></div>
+                <label>Dokąd prowadzi <select id="config-promo-target"><option value="">nigdzie (sam tekst)</option><option value="plus">Plus</option><option value="referral">Poleć znajomym</option><option value="community">Społeczność</option><option value="pets">Zwierzaki</option><option value="more">Więcej</option><option value="checklist">Checklisty</option></select></label>
+                <label>Pokazuj do (włącznie; puste = bez końca) <input type="date" id="config-promo-until"></label>
+              </details>
+              <details><summary>Dopisek do „Co nowego”</summary><div class="langs" id="config-whatsnew"></div></details>
+            </section>
+            <section class="panel"><h2>Wersje i limity</h2>
+              <label>Minimalna wersja Android (versionCode, 0 = bez wymuszenia) <input type="number" inputmode="numeric" id="config-min-android" min="0" step="1"></label>
+              <label>Minimalna wersja iOS (numer buildu, 0 = bez wymuszenia) <input type="number" inputmode="numeric" id="config-min-ios" min="0" step="1"></label>
+              <label>Darmowe zwierzaki (limit bez Plus, 1–50; działa od wersji 1.1) <input type="number" inputmode="numeric" id="config-free-pets" min="1" max="50" step="1"></label>
+              <label>Prośba o ocenę: od ilu dni serii przeglądów (1–60) <input type="number" inputmode="numeric" id="config-review" min="1" max="60" step="1"></label>
+            </section>
+            <section class="panel"><h2>Funkcje i prawo</h2>
+              <details><summary>Włączone funkcje</summary><p class="hint">Odznacz, żeby wyłączyć funkcję w aplikacji (awaryjnie, bez nowej wersji).</p><div class="checks" id="config-flags"></div></details>
+              <details><summary>Plus za darmo dla wszystkich</summary><p class="hint">Zaznacz, żeby udostępnić funkcję Plus wszystkim.</p><div class="checks" id="config-free"></div></details>
+              <details><summary>Prawo w krajach</summary><p class="hint">Jedna zasada w wierszu: <code>AU corn_snake banned</code>. Wartości: banned (zakaz), restricted (sprawdź przepisy), ok (usuń ostrzeżenie z aplikacji).</p>
+                <label>Zasady <textarea id="config-legal" rows="5" spellcheck="false" autocapitalize="none"></textarea></label></details>
+            </section>
+            <div class="save-bar"><button type="submit" class="btn primary big">Zapisz ustawienia</button><p class="msg" id="config-msg" role="status"></p></div>
+          </form>
+        </div>
+        <div data-pane="historia" class="narrow" hidden><div id="list-historia"></div></div>
+      </section>
+
+      <section id="view-wiecej" data-view="wiecej" hidden>
+        <nav class="tabs" id="tabs-wiecej" aria-label="Więcej"></nav>
+        <div data-pane="panel" class="narrow">
+          <div class="menu">
+            <a href="#wiecej/kampanie"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg><span>Linki kampanii<small>Link do posta albo plakatu i liczba kliknięć</small></span></a>
+            <a href="#spolecznosc/temat"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>Temat tygodnia<small>Pytanie nad postami w aplikacji</small></span></a>
+            <a href="#tresci/ustawienia"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><span>Ustawienia aplikacji<small>Komunikaty, wersje, funkcje, wyłącznik awaryjny</small></span></a>
+            <button type="button" id="show-keys"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span>Skróty klawiszowe<small>Na komputerze: moderacja bez myszy</small></span></button>
+            <button type="button" id="refresh-2"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg><span>Odśwież wszystko<small>Na telefonie wystarczy pociągnąć ekran w dół</small></span></button>
+            <div><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>Aplikacja na tym urządzeniu<small id="install-state"></small></span><button type="button" class="btn" id="install" hidden>Zainstaluj</button></div>
+            <div><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg><span>Liczby zapamiętane do pracy bez internetu<small>Tylko zbiorcza analityka, bez danych osób</small></span><button type="button" class="btn" id="clear-kept">Usuń</button></div>
+            <button type="button" id="logout-2"><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg><span>Wyloguj</span></button>
+          </div>
+        </div>
+        <div data-pane="kampanie" class="narrow" hidden>
+          <form class="panel form" id="campaign-form">
+            <p class="hint">Z aplikacją link otwiera wybrany ekran, bez niej stronę ze sklepami. Liczymy tylko kliknięcia, bez danych osób.</p>
+            <label>Nazwa kampanii <input type="text" id="campaign-name" maxlength="40" placeholder="np. wiosna-2027" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+            <label>Co otworzyć w aplikacji <select id="campaign-target">
+              <option value="today">Dziś</option><option value="pets">Zwierzaki</option><option value="community">Społeczność</option>
+              <option value="more">Więcej</option><option value="referral">Poleć znajomym</option><option value="plus">Plus</option><option value="checklist">Checklisty</option>
+            </select></label>
+            <output id="campaign-link" class="link-out" aria-live="polite"></output>
+            <div class="row"><button type="submit" class="btn primary" id="campaign-copy" disabled>Kopiuj link</button></div>
+            <p class="msg" id="campaign-msg" role="status"></p>
+          </form>
+          <h2>Kliknięcia</h2>
+          <div id="campaign-stats"></div>
         </div>
       </section>
-    </div>
-    <nav class="bottom" aria-label="Najważniejsze sekcje">
-      <a href="#start" data-nav="start"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/></svg><span>Start</span></a>
-      <a href="#moderacja" data-nav="moderacja"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4"/><path d="M6 5h11l-2.5 4L17 13H6"/></svg><span>Zgłoszenia</span><b class="count" data-count="nav-mod"></b></a>
-      <a href="#konta" data-nav="konta"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3.5"/><path d="M3 19c.6-3.3 3-5 6-5s5.400 1.700 6 5"/><path d="M16 6.200a3 3 0 0 1 0 5.600M18 14.500c1.700.7 2.700 2.200 3 4.500"/></svg><span>Konta</span></a>
-      <a href="#tresci" data-nav="tresci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.500 12h6M9.500 15.500h6"/></svg><span>Treści</span><b class="count" data-count="nav-tresci"></b></a>
-      <button type="button" id="more" aria-expanded="false" aria-controls="side"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.400"/><circle cx="12" cy="12" r="1.400"/><circle cx="18" cy="12" r="1.400"/></svg><span>Więcej</span></button>
-    </nav>
+    </main>
+
+    <nav class="bar" id="bar" aria-label="Najważniejsze sekcje"></nav>
   </div>
 
-  <dialog id="account" aria-labelledby="account-title"></dialog>
-  <p class="toast" id="panel-msg" role="status"></p>
-  <script src="../assets/admin.js?v=475fd087"></script>
+  <div class="update" id="update" role="status" hidden><span>Jest nowa wersja panelu.</span><button type="button" class="btn primary" id="update-now">Odśwież</button><button type="button" class="btn" id="update-later">Później</button></div>
+  <div class="toast" id="toast" role="status" popover="manual" hidden></div>
+  <noscript>Panel potrzebuje JavaScriptu.</noscript>
+  <script type="module" src="../assets/admin.js?v=2becbf52"></script>
 </body>
 </html>
