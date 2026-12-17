@@ -659,6 +659,22 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
 .foods li strong { font-weight: 700; } .foods li small { display: block; font-size: 14px; color: #5a4a2c; }
 .foods.ok { background: #d6ecd2; } .foods.sometimes { background: #fdecc8; } .foods.avoid { background: #e9ebe6; } .foods.toxic { background: #f9cfcb; }
 .foods[hidden], .foods li[hidden], .food-none[hidden] { display: none; }
+.foods li a { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: rgba(23, 64, 43, 0.35); } .foods li a:hover { text-decoration-color: currentColor; }
+/* Krotkie odpowiedzi "Czy X moze jesc Y?" */
+.guide .col > .qa > h2 { margin: 0 0 14px; font-size: 26px; }
+.guide .col > .qa { padding: 0; margin: 36px 0; } .guide .col > .qa > p { margin: 0 0 16px; max-width: 62ch; }
+.qa details { background: #fff; border-radius: 18px; margin-top: 8px; }
+.qa summary { display: grid; grid-template-columns: minmax(0, 1fr) auto 12px; gap: 14px; align-items: center; padding: 14px 20px; cursor: pointer; list-style: none; border-radius: 18px; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after { content: ""; width: 8px; height: 8px; margin-top: -5px; border-right: 2px solid var(--leaf); border-bottom: 2px solid var(--leaf); transform: rotate(45deg); }
+.qa details[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.qa summary:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } .qa summary:focus-visible { outline: 3px solid var(--leaf); outline-offset: 2px; }
+.qa h3 { margin: 0; font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: 0; }
+.verdict { border-radius: 999px; padding: 4px 14px; font-weight: 800; font-size: 15px; line-height: 1.4; white-space: nowrap; }
+.verdict.ok { background: #d6ecd2; } .verdict.sometimes { background: #fdecc8; } .verdict.avoid { background: #e1e4dd; } .verdict.toxic { background: #f9cfcb; }
+.qa details > div { padding: 0 20px 18px; } .qa details p { margin: 0; font-size: 18px; max-width: 62ch; } .qa details .by { margin-top: 10px; font-size: 14px; color: var(--muted); } .qa .by a { color: inherit; }
+.qa[hidden], .qa details[hidden] { display: none; }
+@media (max-width: 700px) { .qa summary { padding: 13px 16px; gap: 10px; } .qa h3, .qa details p { font-size: 17px; } .qa details > div { padding: 0 16px 16px; } .verdict { padding: 3px 11px; font-size: 14px; } }
 .guide .col > .food-tip { margin-top: 28px; font-weight: 700; }
 .get-phone.today img { margin-top: 24px; }
 .home-guides h2.next { margin-top: 56px; }
@@ -689,3 +705,54 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
   .tp .home-guides .cards:not(.big) { grid-auto-columns: 74%; }
   .tp .home-guides .cards > li { scroll-snap-align: start; }
 }
+
+/* poradniki: co to za aplikacja, zaraz pod krotka odpowiedzia (2026-12-16) */
+.guide .app-strip { display: flex; align-items: center; gap: 16px; margin-top: 18px; padding: 14px 4px; color: var(--ink); text-decoration: none; font-size: 17px; line-height: 1.4; }
+.app-strip img { flex: none; width: 52px; height: 52px; border-radius: 13px; }
+.app-strip b { display: block; margin-top: 2px; color: #2e6b48; text-decoration: underline; text-underline-offset: 3px; }
+.app-strip:focus-visible { outline: 3px solid #2e6b48; outline-offset: 2px; border-radius: 14px; }
+
+/* "Daj znac, gdy ruszy" (2026-12-16) */
+.notify { margin-top: 12px; max-width: 34em; }
+.notify summary { cursor: pointer; padding: 10px 0; font-size: 16px; font-weight: 800; line-height: 1.35; text-decoration: underline; text-underline-offset: 3px; list-style: none; }
+.notify summary::-webkit-details-marker { display: none; }
+.notify form { display: grid; gap: 12px; padding: 6px 0 4px; }
+.notify form[hidden] { display: none; }
+.notify .which { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.notify .which label { display: flex; align-items: center; gap: 8px; min-height: 40px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.notify .which input { width: 20px; height: 20px; margin: 0; accent-color: #17402b; }
+.notify .send { display: flex; flex-wrap: wrap; gap: 10px; }
+.notify .send input { flex: 1 1 200px; min-width: 0; min-height: 52px; padding: 0 20px; border: 2px solid #7fa58d; border-radius: 999px; background: #fff; color: var(--ink); font: 600 17px var(--round); }
+.notify .send .btn { flex: 0 0 auto; min-height: 52px; padding: 0 24px; border: 0; border-radius: 999px; background: #17402b; color: #fff; font: 800 17px var(--round); cursor: pointer; }
+.notify .send .btn:disabled { opacity: .6; }
+.notify .www { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.notify .small { margin: 0; font-size: 15px; line-height: 1.4; } .notify .small a { color: inherit; }
+.notify .said { margin: 0; font-weight: 800; } .notify .said:empty { display: none; }
+.notify summary:focus-visible, .notify input:focus-visible, .notify button:focus-visible { outline: 3px solid #2e6b48; outline-offset: 2px; border-radius: 14px; }
+.nowa .last .notify { color: #fff; } .nowa .last .notify .which input { accent-color: #fff; } .nowa .last .notify .send .btn { background: #17402b; color: #fff; }
+
+/* iPhone w UE: najpierw zapis e-mail, App Store jako zwykly link (menu.js) */
+.eu-ios .notify { margin: 0 0 6px; } .eu-ios .notify .which, .eu-ios.eu-ios .stores .btn.alt, .eu-ios.eu-ios .stores .switch { display: none; }
+.eu-ios .notify summary { font-size: 19px; text-decoration: none; padding-top: 0; pointer-events: none; }
+.eu-ios.eu-ios .stores .btn:not(.alt) { display: inline-block; min-height: 0; padding: 8px 0; background: none; box-shadow: none; color: inherit; font-size: 16px; text-decoration: underline; text-underline-offset: 3px; }
+
+/* pytania: temperatura i dlugosc zycia */
+.bar i.good { background: #3c9e52; } .bar i.warm { background: #e9a23b; } .bar i.hot { background: #c8372d; } .bar i.cold { background: #4f93cf; }
+.calc select { display: block; width: 100%; margin-top: 6px; padding: 12px 14px; border: 2px solid #e3c58b; border-radius: 14px; background: #fff; font: 800 22px var(--round); color: var(--ink); }
+
+.guide-top h1 { hyphens: auto; -webkit-hyphens: auto; }
+
+/* poradniki wedlug zwierzaka i zakladki tematow (2026-12-17) */
+.topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.topics a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 800; font-size: 16px; text-decoration: none; box-shadow: 0 2px 0 #cfdccb; }
+.topics a:hover { background: #dff0dc; } .topics a:focus-visible { outline: 3px solid #2e6b48; outline-offset: 2px; }
+.topics a[aria-current] { background: #2e6b48; color: #fff; box-shadow: none; }
+.guide-top .topics { grid-column: 1 / -1; }
+.by-pet { list-style: none; margin: 0; padding: 0; }
+.by-pet li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 20px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.by-pet li:last-child { border-bottom: 0; }
+.by-pet img { width: 92px; height: 92px; border-radius: 50%; }
+.guide .by-pet h2 { margin: 0 0 10px; font-size: 22px; }
+.by-pet .topics a { background: #e3efdf; box-shadow: none; } .by-pet .topics a:hover { background: #cfe6c8; }
+@media (min-width: 800px) { .by-pet { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; } .by-pet li:nth-last-child(2):nth-child(odd) { border-bottom: 0; } }
+@media (max-width: 700px) { .by-pet li { grid-template-columns: 72px minmax(0, 1fr); gap: 16px; } .by-pet img { width: 72px; height: 72px; } .topics a { padding: 0 15px; font-size: 15.5px; } .guide-top.index .wrap { padding-bottom: 28px; } }

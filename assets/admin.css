@@ -172,7 +172,7 @@ summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
 #an-main[aria-busy=true] > .skel { opacity: 1; }
 #an-main > *, .grid > * { min-width: 0; }
 .part { margin: 18px 0 0; font-size: 20px; }
-#old-starts > .part, #old-usage > .part, #old-crashes > .part, #old-site > .part { margin: 34px 0 14px; }
+#old-starts > .part, #old-usage > .part, #old-crashes > .part, #old-site > .part, #old-notify > .part { margin: 34px 0 14px; }
 .notice { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; padding: 12px 16px; border-radius: 12px; background: var(--leaf-soft); font-weight: 600; }
 .notice span { flex: 1 1 220px; }
 .notice.warn { background: var(--hay-soft); color: var(--hay); }
@@ -537,7 +537,7 @@ dialog::backdrop { background: rgb(8 20 13 / .5); animation: fade .18s; }
 /* ---------- druk podsumowania ---------- */
 @media print {
   :root { color-scheme: light; --bg: #fff; --surface: #fff; --ink: #000; }
-  .rail, .bar, .tabs, .filters, .top button, .toast, .update, .pull, .icon-btn, .as-table, .panel-head select, .insights a, #old-starts, #old-usage, #old-crashes, #old-site { display: none !important; }
+  .rail, .bar, .tabs, .filters, .top button, .toast, .update, .pull, .icon-btn, .as-table, .panel-head select, .insights a, #old-starts, #old-usage, #old-crashes, #old-site, #old-notify { display: none !important; }
   .stage { margin: 0; padding: 0; max-width: none; }
   .panel, .kpis { break-inside: avoid; }
   * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }

@@ -281,9 +281,11 @@ const OLD = { uzytkownicy: ["starts", drawStarts], powroty: ["usage", drawUsage]
 let oldTab = "", oldAt = 0;
 function old() {
   Object.keys(OLD).forEach((t) => { $("old-" + OLD[t][0]).hidden = t !== tab; });
+  $("old-notify").hidden = tab !== "strona";
   if (!OLD[tab] || (oldTab === tab && Date.now() - oldAt < 15000)) return;
   oldTab = tab; oldAt = Date.now();
   loadInto("old-" + OLD[tab][0], OLD[tab][0], null, OLD[tab][1], 4);
+  if (tab === "strona") loadInto("old-notify", "notify", null, drawNotify, 2);
 }
 const system = (x) => (x === "ios" ? "iPhone / iPad" : x === "android" ? "Android" : x);
 const mapText = (m) => Object.keys(m || {}).map((x) => system(x) + " " + m[x]).join(", ") || "0";
@@ -334,6 +336,21 @@ function drawSite(d) {
     active.length ? panel("Dzień po dniu", { wide: true }, table(["Dzień", "Wejścia", "Unikalne", "App Store, kliknięcia / osoby", "Android, kliknięcia / osoby"], active.map((x) => [day(x.day), x.views, x.visitors, x.appStore + " / " + x.appStoreVisitors, x.play + " / " + x.playVisitors])))
       : empty("Brak danych", "Liczenie zaczyna się od włączenia licznika na stronie."),
     list("Najczęściej oglądane podstrony", d.pages), list("Skąd przychodzą", d.referrers), list("Języki strony", d.languages)]));
+}
+
+// „Daj znać, gdy ruszy”: kto czeka na e-mail o premierze. Adresy są tylko tutaj, po zalogowaniu na konto moderatora.
+const WAITS = { ios_eu: "iPhone w Unii", android: "Android" };
+function drawNotify(d) {
+  const people = d.people || [], langs = {};
+  people.forEach((p) => { langs[p.lang] = (langs[p.lang] || 0) + 1; });
+  const mails = (kind) => [...new Set(people.filter((p) => p.kind === kind).map((p) => p.email))];
+  const copyBtn = (kind) => { const l = mails(kind); return l.length ? button([icon("copy"), "Kopiuj adresy: " + WAITS[kind] + " (" + l.length + ")"], "btn", () => copy(l.join("\n")).then(() => toast("Skopiowano adresy.")).catch(() => toast("Zaznacz adresy i skopiuj je ręcznie.", { error: true }))) : null; };
+  $("old-notify").replaceChildren(el("h2", { class: "part", text: "Czekają na e-mail o premierze" }), grid([
+    panel("Zapisani na stronie (" + people.length + ")", { wide: true, note: "Zapis z okienka „Daj znać, gdy ruszy” na tinypawsapp.com. Obiecaliśmy jedną wiadomość po premierze, potem kasujemy adres (najpóźniej po 12 miesiącach). Wysyłaj pojedynczo albo w UDW, żeby nikt nie zobaczył cudzych adresów." },
+      people.length ? [facts([["iPhone w Unii", num(d.iosEu)], ["Android", num(d.android)], ["Języki", Object.keys(langs).sort((a, b) => langs[b] - langs[a]).map((l) => l + " " + langs[l]).join(", ")]]),
+        table(["Adres", "Czeka na", "Język", "Zapis"], people.map((p) => [p.email, WAITS[p.kind] || p.kind, p.lang, day(p.at.slice(0, 10), true)])),
+        el("div", { class: "row" }, [copyBtn("ios_eu"), copyBtn("android")])]
+        : empty("Nikt się jeszcze nie zapisał", "Okienko jest na stronie głównej i w poradnikach."))]));
 }
 
 // ---------- Dziś ----------

@@ -45,13 +45,72 @@
   }, true);
 })();
 
+// Pasek z aplikacja w poradniku: na Androidzie prowadzi do zapisu na testy.
+(function () {
+  var a = document.querySelector(".app-strip");
+  if (a && /Android/i.test(navigator.userAgent)) { a.href = a.dataset.beta; a.querySelector("b").textContent = a.dataset.android; a.removeAttribute("rel"); }
+})();
+
+// "Daj znac, gdy ruszy": zapis adresu e-mail (serwer: SiteNotify.kt).
+(function () {
+  document.querySelectorAll(".notify").forEach(function (box) {
+    var f = box.querySelector("form"), said = box.querySelector(".said"), b = f.querySelector("button");
+    if (/Android/i.test(navigator.userAgent)) f.querySelector('[value="android"]').checked = true;
+    box.hidden = false;
+    f.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      b.disabled = true; said.textContent = "";
+      var d = new FormData(f);
+      fetch("/notify", { method: "POST", body: JSON.stringify({ e: d.get("e"), k: d.get("k"), w: d.get("w"), l: f.dataset.lang }) }).then(function (r) {
+        if (!r.ok) throw 0;
+        f.hidden = true; said.textContent = f.dataset.ok;
+      }).catch(function () { said.textContent = f.dataset.bad; }).then(function () { b.disabled = false; });
+    });
+  });
+})();
+
+// iPhone w UE: aplikacji nie ma tam jeszcze w App Store, wiec zamiast martwego przycisku na pierwszym miejscu jest zapis e-mail.
+// Region z samej strefy czasowej telefonu (nic nie wysylamy). Link do App Store zostaje mniejszy: ktos moze miec konto z innego kraju.
+// PO STARCIE W UE ustawic EU_READY = true i wdrozyc strone.
+var EU_READY = false;
+var EU_IPHONE = (function () {
+  var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), z = "";
+  try { z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  return !EU_READY && ios && /^(Europe\/(Amsterdam|Athens|Berlin|Bratislava|Brussels|Bucharest|Budapest|Busingen|Copenhagen|Dublin|Helsinki|Lisbon|Ljubljana|Luxembourg|Madrid|Malta|Mariehamn|Nicosia|Paris|Prague|Riga|Rome|Sofia|Stockholm|Tallinn|Vienna|Vilnius|Warsaw|Zagreb)|Atlantic\/(Azores|Canary|Madeira)|Africa\/Ceuta|Asia\/(Nicosia|Famagusta)|America\/(Cayenne|Guadeloupe|Marigot|Martinique)|Indian\/(Mayotte|Reunion))$/.test(z);
+})();
+(function () {
+  if (!EU_IPHONE) return;
+  document.documentElement.classList.add("eu-ios");
+  var boxes = document.querySelectorAll(".notify"), label = boxes[0] && boxes[0].querySelector("button").textContent;
+  boxes.forEach(function (box) {
+    var stores = box.parentNode.querySelector(".stores");
+    box.open = true;
+    if (stores) stores.parentNode.insertBefore(box, stores);
+  });
+  function retarget(a, text) {
+    if (!a) return;
+    a.removeAttribute("rel");
+    if (!boxes.length) { (a.closest(".stick") || a).remove(); return; } // strona bez okienka: lepiej bez przycisku niz z martwym
+    a.href = "#"; text.textContent = label;
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      var f = boxes[0].querySelector("input[type=email]");
+      boxes[0].open = true; f.focus({ preventScroll: true }); boxes[0].scrollIntoView({ block: "center" });
+    });
+  }
+  var strip = document.querySelector(".app-strip"), bar = document.querySelector(".stick a"), nav = document.querySelector(".nav-cta");
+  retarget(strip, strip && strip.querySelector("b")); retarget(bar, bar);
+  retarget(nav, nav);
+  if (nav) nav.addEventListener("click", function () { document.querySelector(".nav-close").click(); boxes[0] && boxes[0].querySelector("input[type=email]").focus({ preventScroll: true }); });
+})();
+
 // Przycisk pobierania na dole ekranu telefonu: tylko gdy zadnego innego przycisku sklepu nie widac. Na Androidzie prowadzi do zapisu na testy.
 (function () {
   var bar = document.querySelector(".stick");
   if (!bar || !window.IntersectionObserver) return;
   var a = bar.querySelector("a");
   if (/Android/i.test(navigator.userAgent)) { a.href = bar.dataset.beta; a.textContent = bar.dataset.android; a.removeAttribute("rel"); }
-  var all = Array.prototype.filter.call(document.querySelectorAll('main a[href*="apps.apple.com"], main a[href$="/beta/"], .contact, footer'), function (n) { return !bar.contains(n); });
+  var all = Array.prototype.filter.call(document.querySelectorAll('main a[href*="apps.apple.com"], main a[href$="/beta/"], .app-strip, .eu-ios .notify, .contact, footer'), function (n) { return !bar.contains(n); });
   var seen = new Set();
   var io = new IntersectionObserver(function (list) {
     list.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
