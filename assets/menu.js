@@ -1,4 +1,9 @@
 // Menu tinypawsapp.com: wysuwany panel na telefonie i lista jezykow na komputerze.
+// Klasa platformy na <html> (jak w nowa.js), zeby poradniki spoza .nowa tez chowaly to, co nie dotyczy danego telefonu.
+(function () {
+  var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  document.documentElement.classList.add(ios ? "ios" : /Android/i.test(ua) ? "android" : "desk");
+})();
 (function () {
   var root = document.documentElement, burger = document.querySelector(".burger"), nav = document.getElementById("nav");
   if (!burger || !nav) return;
@@ -63,7 +68,7 @@
   document.querySelectorAll(".notify").forEach(function (box) {
     var f = box.querySelector("form"), said = box.querySelector(".said"), b = f.querySelector("button");
     if (/Android/i.test(navigator.userAgent)) f.querySelector('[value="android"]').checked = true;
-    box.hidden = false;
+    box.hidden = !/Android/i.test(navigator.userAgent);
     f.addEventListener("submit", function (ev) {
       ev.preventDefault();
       b.disabled = true; said.textContent = "";

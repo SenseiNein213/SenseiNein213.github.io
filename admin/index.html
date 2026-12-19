@@ -19,7 +19,7 @@
   <link rel="icon" href="../assets/panel-192.png">
   <link rel="apple-touch-icon" href="../assets/panel-192.png">
   <link rel="preload" href="../assets/nunito.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/admin.css?v=c57407cb">
+  <link rel="stylesheet" href="../assets/admin.css?v=2ddddd91">
   <link rel="modulepreload" href="../assets/admin-core.js">
   <link rel="modulepreload" href="../assets/admin-charts.js">
   <link rel="modulepreload" href="../assets/admin-people.js">
@@ -156,8 +156,9 @@
             <label>Rodzaj <select id="weekly-kind"><option value="week">Temat tygodnia (3, 7 albo 14 dni)</option><option value="month">Temat miesiąca</option><option value="event">Wydarzenie (od–do, najwyżej 62 dni)</option></select></label>
             <label>Tytuł po polsku <input type="text" id="weekly-pl" maxlength="120" placeholder="np. Gdzie śpi Twój zwierzak?"></label>
             <label>Tytuł po angielsku (pozostałe języki) <input type="text" id="weekly-en" maxlength="120" placeholder="e.g. Where does your pet sleep?"></label>
+            <label>Emoji (opcjonalne, jeden znak) <input type="text" id="weekly-emoji" maxlength="16" autocomplete="off" placeholder="np. 🥕"><small class="hint" id="weekly-emoji-hint">Zapisuje się przy temacie i trafia do aplikacji; wersje, które go jeszcze nie pokazują, pomijają je. Bez liter i cyfr.</small></label>
             <div class="row topic-when">
-              <label>Start <select id="weekly-start"><option value="now">Dziś, od razu</option><option value="date">Od wybranego dnia (zaplanuj)</option></select></label>
+              <label>Start <select id="weekly-start"><option value="now">Dziś (teraz)</option><option value="date">Od wybranego dnia (zaplanuj)</option></select></label>
               <label id="weekly-from-wrap" hidden>Od dnia <input type="date" id="weekly-from"></label>
               <label id="weekly-days-wrap">Ile dni <select id="weekly-days"><option value="3">3</option><option value="7" selected>7</option><option value="14">14</option></select></label>
               <label id="weekly-to-wrap" hidden>Do dnia (włącznie) <input type="date" id="weekly-to"></label>
@@ -167,12 +168,12 @@
             <p class="hint">Bez cen, procentów, terminów typu „tylko do”, nagród i próśb o ocenę: serwer odrzuci taki tekst. Bez zdania aplikacja pokaże liczbę zdjęć innych opiekunów.</p>
             <fieldset class="topic-image"><legend>Obraz (opcjonalny)</legend><div id="weekly-image"></div><div id="weekly-alt"></div></fieldset>
             <details id="weekly-second"><summary>Drugi przycisk (opcjonalny)</summary>
-              <p class="hint">Np. wydarzenie „Tydzień królika” → „Sprawdź pokarmy”. Pierwszy przycisk zawsze otwiera zdjęcia tematu.</p>
+              <p class="hint">Np. wydarzenie „Tydzień królika” → „Sprawdź pokarmy”. Karta ma zawsze przycisk „Dodaj swoje zdjęcie” (u gościa: „Zobacz zdjęcia”). Gdy temat ma już zdjęcia, drugi przycisk to „Zobacz zdjęcia”, a ten stąd pokazuje się tylko, dopóki zdjęć nie ma.</p>
               <div id="weekly-button"></div>
               <label>Prowadzi do <select id="weekly-target"></select></label>
             </details>
             <div class="row"><button type="button" class="btn" id="weekly-translate">Przetłumacz zdanie i przyciski na pozostałe 10 języków</button></div>
-            <div class="row between"><h3>Podgląd karty</h3><label class="inline">Język <select id="weekly-preview-lang"><option value="pl">polski</option><option value="en">angielski</option></select></label></div>
+            <div class="row between"><h3>Podgląd karty</h3><div class="row"><label class="inline">Stan <select id="weekly-preview-state"><option value="0">Bez zdjęć (pyszczki)</option><option value="n">Ze zdjęciami (miniatury)</option></select></label><label class="inline">Język <select id="weekly-preview-lang"><option value="pl">polski</option><option value="en">angielski</option></select></label></div></div>
             <div class="spot-pair" id="weekly-preview"></div>
             <p class="hint" id="weekly-preview-note"></p>
             <div class="row"><button type="submit" class="btn primary" id="weekly-save">Ustaw temat</button><button type="button" class="btn" id="weekly-clear" hidden>Usuń bieżący temat</button></div>
@@ -354,6 +355,6 @@
   <div class="update" id="update" role="status" hidden><span>Jest nowa wersja panelu.</span><button type="button" class="btn primary" id="update-now">Odśwież</button><button type="button" class="btn" id="update-later">Później</button></div>
   <div class="toast" id="toast" role="status" popover="manual" hidden></div>
   <noscript>Panel potrzebuje JavaScriptu.</noscript>
-  <script type="module" src="../assets/admin.js?v=276110d0"></script>
+  <script type="module" src="../assets/admin.js?v=cf407aa8"></script>
 </body>
 </html>

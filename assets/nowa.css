@@ -84,13 +84,15 @@ html:not(.js) .slide, html:not(.js) .pets, html:not(.js) .paper { display: none;
 .nowa .stores { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 .nowa .stores .btn { min-height: 58px; display: inline-flex; align-items: center; justify-content: center; text-align: center; font-size: 19px; line-height: 1.2; padding: 13px 28px; }
 .nowa .stores .btn:active { transform: scale(.98); }
-.switch { font-weight: 800; color: var(--forest); padding: 8px 0; }
+.switch { display: inline-block; font-weight: 800; color: var(--forest); padding: 12px 0; }
 .ios .nowa .stores .for-android, .android .nowa .stores .for-ios, .android .switch, .desk .switch, html:not(.js) .switch { display: none; }
 .nowa.nowa .steps { margin: 10px 0 0; font-size: 16px; display: none; }
 .android .nowa.nowa .steps { display: block; }
 .android .nowa .stores .btn.alt { background: var(--forest); color: #fff; }
 .nowa .free-note { margin: 10px 0 0; font-size: 17px; font-weight: 800; }
 .nowa .store-note { margin: 4px 0 0; font-size: 15px; color: #2f4f3c; }
+.ios .stores .for-android, .android .stores .for-ios, .ios .notify, .desk .notify, .ios .store-note, .desk .store-note, .android .store-note { display: none; }
+.android .notify summary { font-size: 14px; font-weight: 600; opacity: .85; }
 .scan { display: none; }
 .pets { grid-column: 1; grid-row: 4; position: relative; z-index: 1; padding: 28px 0 34px; min-width: 0; }
 .nowa .ask { font-size: 21px; font-weight: 800; letter-spacing: -.01em; margin: 0 0 12px; }

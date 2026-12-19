@@ -444,9 +444,28 @@ const TOPIC_ERRORS = {
   bad_topic_from: "Dzień startu nie może być w przeszłości.", bad_topic_target: "Drugi przycisk prowadzi do nieznanego miejsca.",
   bad_topic_image: "Obraz trzeba wgrać przyciskiem „Wybierz obraz”.", topic_text_too_long: "Za długi tekst: zdanie do 90, przycisk do 24, opis obrazu do 120 znaków.",
   topic_button_target: "Drugi przycisk potrzebuje etykiety i celu (albo żadnego z nich).",
+  bad_topic_emoji: "Emoji tematu: jeden znak-obrazek (bez liter, cyfr i spacji) albo puste pole.",
 };
+
+/** Jeden grafem (flaga czy rodzina z łącznikami to też jeden); gdy przeglądarka nie ma Intl.Segmenter, liczymy znaki Unicode. */
+export function graphemes(text) {
+  const t = String(text);
+  return typeof Intl !== "undefined" && Intl.Segmenter ? [...new Intl.Segmenter(undefined, { granularity: "grapheme" }).segment(t)].map((x) => x.segment) : [...t];
+}
+/** Jak na serwerze (FeedRules.topicEmoji): puste albo jeden znak-obrazek, nie litera ani cyfra. Zwraca zdanie błędu albo "". */
+export function emojiProblem(text) {
+  const t = String(text).trim();
+  if (!t) return "";
+  if (t.length > 32 || graphemes(t).length !== 1) return "Wpisz jeden znak (jedno emoji), nie kilka.";
+  const first = t.codePointAt(0);
+  if (first < 0x203c || /^[\p{L}\p{N}\s]/u.test(t)) return "To nie wygląda na emoji. Litery i cyfry nie są dozwolone.";
+  return "";
+}
 const topicError = (e) => TOPIC_ERRORS[e.message] || apiError(e);
 
+const EMOJI_HINT = "Zapisuje się przy temacie i trafia do aplikacji; wersje, które go jeszcze nie pokazują, pomijają je. Bez liter i cyfr.";
+/** Liczba zdjęć w podglądzie „ze zdjęciami”, gdy temat jeszcze żadnego nie ma (przykład, nie dane). */
+const SAMPLE_PHOTOS = 12;
 let topicSub = null, topicBtn = null, topicAlt = null, topicImg = { path: "", w: 0, h: 0 };
 let topicActive = null, topicPlanned = [], topicEditing = "", topicEditStart = "", topicsAt = 0;
 
@@ -511,6 +530,7 @@ function readTopic() {
   return {
     body: { pl: $("weekly-pl").value.trim(), en: $("weekly-en").value.trim(), kind, from: planned ? start : "", days: span.days,
       sub: topicSub.read(), image: topicImg.path, imageAlt: topicImg.path ? topicAlt.read() : {}, button: topicBtn.read(), target: $("weekly-target").value,
+      emoji: $("weekly-emoji").value.trim(),
       ...(topicEditing ? { id: topicEditing } : {}) },
     span, start, planned,
   };
@@ -525,40 +545,56 @@ function syncTopicForm() {
   $("weekly-from").min = isoDay(1);
   const t = readTopic();
   if (kind === "event") $("weekly-to").min = t.start;
-  $("weekly-span").textContent = !t.start ? "Wybierz dzień startu." : t.span.error || (planned ? "Wystartuje " + longDay(t.start) : topicEditStart ? "Trwa od " + longDay(t.start) : "Startuje od razu") + ", ostatni dzień: " + longDay(t.span.end) + " (" + t.span.days + " " + plural(t.span.days, ["dzień", "dni", "dni"]) + ").";
+  $("weekly-span").textContent = !t.start ? "Wybierz dzień startu." : t.span.error || (planned ? "Wystartuje " + longDay(t.start) : topicEditStart ? "Trwa od " + longDay(t.start) : "Startuje teraz") + ", ostatni dzień: " + longDay(t.span.end) + " (" + t.span.days + " " + plural(t.span.days, ["dzień", "dni", "dni"]) + ").";
   $("weekly-span").classList.toggle("error", !!t.span.error);
   $("weekly-save").textContent = topicEditing ? "Zapisz zmiany" : planned ? "Zaplanuj temat" : "Ustaw temat";
+  const emoji = emojiProblem(t.body.emoji);
+  $("weekly-emoji-hint").classList.toggle("error", !!emoji);
+  $("weekly-emoji-hint").textContent = emoji || EMOJI_HINT;
   drawTopicPreview(t.body, t.span);
 }
 
-/** Podgląd karty Spotlight tematu: jasny i nocny obok siebie (paleta nocna jak w aplikacji, bez zmian). */
+/**
+ * Podgląd karty Spotlight tematu: jasny i nocny obok siebie (paleta nocna jak w aplikacji, bez zmian), w dwóch stanach:
+ * bez zdjęć (pyszczki zwierząt, przycisk „Dodaj swoje zdjęcie”, drugi przycisk z panelu) i ze zdjęciami (miniatury,
+ * „Zobacz zdjęcia”). Data końca zamiast liczby dni, nigdy odliczanie.
+ */
 function drawTopicPreview(b, span) {
   const lang = $("weekly-preview-lang").value, en = lang === "en";
+  const withPhotos = $("weekly-preview-state").value === "n";
   const pick = (m) => (m || {})[lang] || (m || {}).en || "";
-  const photos = topicEditing && topicActive && topicEditing === topicActive.id ? topicActive.photos || 0 : 0;
-  const thumbs = topicEditing && topicActive && topicEditing === topicActive.id ? (topicActive.thumbs || []).slice(0, 3) : [];
+  const real = !!(topicEditing && topicActive && topicEditing === topicActive.id);
+  const realPhotos = real ? topicActive.photos || 0 : 0;
+  const photos = withPhotos ? realPhotos || SAMPLE_PHOTOS : 0;
+  const sample = withPhotos && !realPhotos;
+  const thumbs = withPhotos && real ? (topicActive.thumbs || []).slice(0, 3) : [];
+  const tiles = thumbs.length || Math.min(photos, 3);
+  const noun = en ? (photos === 1 ? "photo" : "photos") : plural(photos, ["zdjęcie", "zdjęcia", "zdjęć"]);
   const endText = span.end ? (en ? "Until " : "Do ") + at12(span.end).toLocaleDateString(en ? "en-US" : "pl-PL", { day: "numeric", month: "long" }) : "";
-  const photoText = photos ? photos + " " + (en ? (photos === 1 ? "photo" : "photos") : plural(photos, ["zdjęcie", "zdjęcia", "zdjęć"])) : "";
-  const fallback = en ? (photos ? photos + " " + (photos === 1 ? "photo" : "photos") + " from other keepers" : "Photos from other keepers") : (photos ? photos + " " + plural(photos, ["zdjęcie", "zdjęcia", "zdjęć"]) + " innych opiekunów" : "Zdjęcia innych opiekunów");
-  const card = (night) => el("div", { class: "spot" + (night ? " night" : ""), "aria-label": "Podgląd karty tematu, " + (night ? "noc" : "dzień") }, [
+  const photoText = photos ? photos + " " + noun : "";
+  // zdanie zastępcze jak w aplikacji (meadow_card_text0 / meadow_card_text_n), gdy w panelu nie ma zdania
+  const fallback = !photos ? (en ? "Add the first photo to this topic." : "Dodaj pierwsze zdjęcie do tematu.")
+    : en ? photos + " " + noun + " so far. Add yours." : "Już " + photos + " " + noun + ". Dodaj swoje.";
+  const second = withPhotos ? (en ? "See photos" : "Zobacz zdjęcia") : b.target ? pick(b.button) : "";
+  const card = (night) => el("div", { class: "spot" + (night ? " night" : ""), "aria-label": "Podgląd karty tematu, " + (withPhotos ? "ze zdjęciami" : "bez zdjęć") + ", " + (night ? "noc" : "dzień") }, [
     el("div", { class: "spot-top" }, [
       b.image ? el("img", { src: media(b.image), alt: "" })
-        : thumbs.length >= 3 ? el("div", { class: "spot-mosaic" }, thumbs.map((t) => el("img", { src: media(t), alt: "" })))
+        : withPhotos ? el("div", { class: "spot-mosaic n" + tiles }, thumbs.length ? thumbs.map((t) => el("img", { src: media(t), alt: "" })) : Array.from({ length: tiles }, () => el("span", { class: "spot-tile", "aria-hidden": "true", text: "🐾" })))
         : el("span", { class: "spot-faces", text: "🐰 🦜 🦎" }),
       el("span", { class: "spot-eyebrow", text: (TOPIC_KIND[b.kind] || TOPIC_KIND.week)[en ? 1 : 0] }),
       el("span", { class: "spot-x", "aria-hidden": "true", text: "×" }),
     ]),
     el("div", { class: "spot-body" }, [
-      el("b", { class: "spot-title", text: (en ? b.en || b.pl : b.pl || b.en) || (en ? "Topic" : "Temat") }),
+      el("b", { class: "spot-title" }, [b.emoji ? el("span", { class: "spot-emoji", text: b.emoji }) : null, (en ? b.en || b.pl : b.pl || b.en) || (en ? "Topic" : "Temat")]),
       el("p", { class: "spot-text", text: pick(b.sub) || fallback }),
       el("p", { class: "spot-meta", text: [endText, photoText].filter(Boolean).join(" · ") }),
-      el("span", { class: "spot-btn", text: en ? "See photos" : "Zobacz zdjęcia" }),
-      b.target && pick(b.button) ? el("span", { class: "spot-close", text: pick(b.button) }) : null,
+      el("span", { class: "spot-btn", text: en ? "Add your photo" : "Dodaj swoje zdjęcie" }),
+      second ? el("span", { class: "spot-close", text: second }) : null,
     ]),
   ]);
   $("weekly-preview").replaceChildren(card(false), card(true));
-  $("weekly-preview-note").textContent = b.image || photos >= 3 ? "Karta jest na Dziś (najwyżej 2 dni u każdej osoby) i na górze Społeczności. Nigdy w trybie dziecka ani po stracie zwierzaka."
-    : "Bez obrazu karta pojawi się dopiero, gdy w temacie będą co najmniej 3 zdjęcia. Do tego czasu temat jest tylko nad postami.";
+  $("weekly-preview-note").textContent = "Karta jest na Dziś (najwyżej 2 dni u każdej osoby) i na górze Społeczności, od pierwszego dnia, także bez obrazu i bez zdjęć. Nigdy w trybie dziecka, seniora ani po stracie zwierzaka. Pyszczki i miniatury w podglądzie to przykład"
+    + (sample ? " (liczba zdjęć też: " + SAMPLE_PHOTOS + ")" : "") + ". Gość widzi „Zobacz zdjęcia” zamiast „Dodaj swoje zdjęcie”.";
 }
 
 /** Pola zdania, przycisku i obrazu od nowa (np. „Zmień” albo „Nowy temat”). */
@@ -574,6 +610,8 @@ function topicFields(t) {
   $("weekly-image").replaceChildren(imagePicker(v.image, 0, 0, (s) => { topicImg = s; $("weekly-alt").hidden = !s.path; if (topicSub) syncTopicForm(); }));
   $("weekly-target").value = v.target || "";
   $("weekly-second").open = !!v.target;
+  $("weekly-emoji").value = v.emoji || "";
+  $("weekly-preview-state").value = v.photos > 0 ? "n" : "0";
 }
 function editTopic(t) {
   topicEditing = t.id || "";
@@ -605,12 +643,32 @@ function freshTopic() {
   syncTopicForm();
 }
 
+/**
+ * Pytanie przed zapisem (usterka 9: temat „TEST” poszedł do wszystkich jednym kliknięciem). Temat, który rusza teraz, widzą
+ * wszyscy do podanej daty; zaplanowany rusza w swoim dniu; zmiana trwającego widać przy następnym odświeżeniu. Bez „od razu”.
+ */
+function confirmTopic(t) {
+  const until = longDay(t.span.end);
+  if (t.planned) {
+    return ask({ title: "Na pewno?", text: "Temat ruszy " + longDay(t.start) + " i potrwa do " + until + " włącznie. Do tego dnia nikt go nie zobaczy; do startu możesz go zmienić albo usunąć z listy „Zaplanowane”.", ok: "Zaplanuj temat" });
+  }
+  if (topicEditing) {
+    return ask({ title: "Zapisać zmiany?", text: "Zmiany w bieżącym temacie zobaczą wszyscy przy następnym odświeżeniu aplikacji (zwykle po powrocie do niej albo pociągnięciu listy). Nikt nie dostanie drugiego powiadomienia.", ok: "Zapisz zmiany" });
+  }
+  return ask({
+    title: "Na pewno?",
+    text: (topicActive ? "Bieżący temat „" + topicActive.pl + "” zostanie zastąpiony. " : "") + "Temat zobaczą wszyscy do " + until + " włącznie: na Dziś i w Społeczności (poza trybem dziecka i po stracie zwierzaka). "
+      + "Osoby z włączonym powiadomieniem o temacie dostaną jedno ciche powiadomienie, w ich czasie między 10:00 a 20:00. Usunięty temat znika z telefonów dopiero przy następnym odświeżeniu.",
+    ok: "Włącz temat",
+  });
+}
+
 async function saveWeekly(days) {
   if (days === 0) {
-    if (!(await ask({ title: "Usunąć bieżący temat?", text: "Zniknie z aplikacji od razu (karta na Dziś, karta w Społeczności i pytanie nad postami). Zaplanowany temat zostaje.", ok: "Usuń temat", danger: true }))) return;
+    if (!(await ask({ title: "Usunąć bieżący temat?", text: "Zniknie z aplikacji przy następnym odświeżeniu (zwykle po powrocie do aplikacji albo pociągnięciu listy): karta na Dziś, karta w Społeczności i pytanie nad postami. Zaplanowany temat zostaje.", ok: "Usuń temat", danger: true }))) return;
     say("weekly-msg", "Zapisuję…");
     return api("topic", { pl: "", en: "", days: 0 }).then(() => {
-      say("weekly-msg", "Temat usunięty.");
+      say("weekly-msg", "Temat usunięty. Telefony go schowają przy następnym odświeżeniu.");
       topicActive = null; topicNow();
       if (topicEditing && !topicPlanned.some((t) => t.id === topicEditing)) freshTopic();
       return Promise.all([api("stats").then(hooks.stats), loadTopics(true)]);
@@ -618,15 +676,17 @@ async function saveWeekly(days) {
   }
   const t = readTopic(), b = t.body;
   if (!b.pl) { say("weekly-msg", "Wpisz temat po polsku.", true); $("weekly-pl").focus(); return; }
-  if (t.planned && (!t.start || t.start <= isoDay(0))) { say("weekly-msg", "Zaplanowany temat startuje najwcześniej jutro. Na dziś wybierz „Dziś, od razu”.", true); return; }
+  if (t.planned && (!t.start || t.start <= isoDay(0))) { say("weekly-msg", "Zaplanowany temat startuje najwcześniej jutro. Na dziś wybierz „Dziś (teraz)”.", true); return; }
   if (t.span.error) { say("weekly-msg", t.span.error, true); return; }
   const label = Object.keys(b.button).length > 0;
   if (label !== !!b.target) { say("weekly-msg", TOPIC_ERRORS.topic_button_target, true); $("weekly-second").open = true; return; }
   if (label && (!b.button.en || !b.button.pl)) { say("weekly-msg", "Etykieta drugiego przycisku: wpisz ją co najmniej po polsku i po angielsku.", true); return; }
-  if (!topicEditing && !t.planned && topicActive && !(await ask({ title: "Zastąpić bieżący temat?", text: "„" + topicActive.pl + "” zniknie, a nowy temat wystartuje od razu. Osoby z włączonym powiadomieniem o temacie dostaną jedno powiadomienie.", ok: "Ustaw nowy temat" }))) return;
+  const emoji = emojiProblem(b.emoji);
+  if (emoji) { say("weekly-msg", emoji, true); $("weekly-emoji").focus(); return; }
+  if (!(await confirmTopic(t))) return;
   say("weekly-msg", "Zapisuję…");
   api("topic", b).then(() => {
-    say("weekly-msg", topicEditing ? "Zmiany zapisane." : t.planned ? "Zaplanowane na " + longDay(t.start) + "." : "Temat ustawiony. Aplikacja pokaże go na Dziś i w Społeczności.");
+    say("weekly-msg", topicEditing ? "Zmiany zapisane." : t.planned ? "Zaplanowane na " + longDay(t.start) + "." : "Temat ustawiony. Telefony pokażą go na Dziś i w Społeczności przy następnym odświeżeniu (zwykle po powrocie do aplikacji albo pociągnięciu listy).");
     freshTopic();
     return Promise.all([api("stats").then(hooks.stats), loadTopics(true)]);
   }).catch((e) => say("weekly-msg", topicError(e), true));
@@ -680,7 +740,7 @@ export function setup(h) {
   $("weekly-target").append(el("option", { value: "", text: "bez drugiego przycisku" }), ...TOPIC_TARGETS().map((t) => el("option", { value: t[0], text: targetName(t[0]) })));
   topicFields(null);
   $("weekly-alt").hidden = true;
-  ["weekly-kind", "weekly-start", "weekly-from", "weekly-to", "weekly-days", "weekly-target", "weekly-preview-lang"].forEach((id) => $(id).addEventListener("change", syncTopicForm));
+  ["weekly-kind", "weekly-start", "weekly-from", "weekly-to", "weekly-days", "weekly-target", "weekly-preview-lang", "weekly-preview-state"].forEach((id) => $(id).addEventListener("change", syncTopicForm));
   $("weekly-form").addEventListener("input", syncTopicForm);
   $("weekly-fresh").addEventListener("click", freshTopic);
   $("weekly-translate").addEventListener("click", () => translateBlocks([topicSub, topicBtn, topicAlt], "weekly-msg"));

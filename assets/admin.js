@@ -11,7 +11,7 @@ import { hideTip } from "./admin-charts.js";
 const NAV = [
   { id: "dzis", name: "Dziś", icon: "sun", tabs: [] },
   { id: "analityka", name: "Analityka", icon: "chart", tabs: [["przeglad", "Przegląd"], ["uzytkownicy", "Użytkownicy"], ["powroty", "Powroty"], ["ruch", "Społeczność"], ["awarie", "Awarie"], ["strona", "Strona WWW"], ["wzrost", "Wzrost"]] },
-  { id: "spolecznosc", name: "Społeczność", icon: "people", tabs: [["zgloszenia", "Zgłoszenia"], ["odwolania", "Odwołania"], ["konta", "Konta"], ["zablokowani", "Zablokowani"], ["odznaki", "Odznaki"], ["przychodnie", "Przychodnie"], ["temat", "Temat (tydzień, miesiąc, wydarzenie)"], ["galeria", "Galeria"], ["dziennik", "Dziennik"]] },
+  { id: "spolecznosc", name: "Społeczność", icon: "people", tabs: [["zgloszenia", "Zgłoszenia"], ["odwolania", "Odwołania"], ["konta", "Konta"], ["zablokowani", "Zablokowani"], ["odznaki", "Odznaki"], ["przychodnie", "Przychodnie"], ["temat", "Temat"], ["galeria", "Galeria"], ["dziennik", "Dziennik"]] },
   { id: "tresci", name: "Treści", icon: "doc", tabs: [["bledy", "Błędy od użytkowników"], ["teksty", "Poprawki tekstów"], ["normy", "Normy i pokarmy"], ["ustawienia", "Ustawienia aplikacji"], ["ogloszenia", "Ogłoszenia"], ["historia", "Historia zmian"]] },
   { id: "wiecej", name: "Więcej", icon: "more", tabs: [["panel", "Panel"], ["kampanie", "Linki kampanii"]] },
 ];

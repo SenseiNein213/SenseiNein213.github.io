@@ -1,7 +1,10 @@
 /* Panel Łąka jako aplikacja. W pamięci trzymamy tylko wygląd (HTML, CSS, JS, czcionka, ikony): komplet plików jednej wersji,
-   więc nigdy nie mieszają się stare z nowymi. Wersja = skrót treści, niczego nie trzeba podbijać ręcznie.
+   więc nigdy nie mieszają się stare z nowymi. Wersja = skrót treści plus REV; zwykle niczego nie trzeba podbijać, REV podbijamy przy zmianie samego
+   pliku sw.js albo gdy chcemy wymusić pobranie kompletu od nowa.
    Odpowiedzi serwera, logowania Firebase i zdjęć użytkowników NIE przechodzą przez tę pamięć. */
 "use strict";
+/** Podbita 19 gru 2026 (B135): pytanie przed włączeniem tematu, podgląd karty w dwóch stanach, emoji tematu, podzakładki. */
+const REV = "2026-12-19-b135";
 const A = "../assets/";
 const SHELL = ["./", "manifest.webmanifest", A + "admin.css", A + "admin.js", A + "admin-core.js", A + "admin-charts.js", A + "admin-people.js", A + "admin-content.js", A + "admin-analytics.js", A + "admin-demo.js", A + "admin-notices.js", A + "admin-gallery.js",
   A + "nunito.ttf", A + "panel-192.png", A + "tinypaws-192.png"];
@@ -19,7 +22,7 @@ async function build() {
     if (!r.ok || r.redirected) throw new Error(p);
     return [p, r.headers.get("Content-Type") || "", await r.arrayBuffer()];
   }));
-  const bytes = new Uint8Array(await new Blob(files.map((f) => f[2])).arrayBuffer());
+  const bytes = new Uint8Array(await new Blob([REV, ...files.map((f) => f[2])]).arrayBuffer());
   const hash = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", bytes)).slice(0, 5), (b) => b.toString(16).padStart(2, "0")).join("");
   const name = "lapki-" + hash;
   if (!(await caches.has(name))) {

@@ -6,7 +6,7 @@
   root.classList.add(ios ? "ios" : /Android/i.test(ua) ? "android" : "desk");
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
   var ALIAS = { rats: "rat", rabbits: "rabbit", bunny: "rabbit", ferrets: "ferret", guineapig: "guinea", "guinea-pig": "guinea", "guinea_pig": "guinea", hamsters: "hamster", budgies: "budgie", reptile: "dragon", reptiles: "dragon", "bearded-dragon": "dragon" };
-  var D, hero, stage, range, pet, grams, level0 = "", chartReady = false, playing = 0, food = "carrot";
+  var D, hero, stage, range, pet, grams, level0 = "", chartReady = false, playing = 0, food = "f1";
 
   function $(q, r) { return (r || document).querySelector(q); }
   function all(q, r) { return Array.prototype.slice.call((r || document).querySelectorAll(q)); }
