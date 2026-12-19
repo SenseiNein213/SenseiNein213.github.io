@@ -1,0 +1,487 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Conejo",
+   "guinea": "Cobaya",
+   "rat": "Rata",
+   "budgie": "Periquito",
+   "python": "Pitón bola"
+  },
+  "check": "Marca lo que ves",
+  "checkText": "El consejo cambia según lo que marques. Te ayuda a decidir con qué prisa llamar. No sustituye al veterinario.",
+  "now": "Llama ya al veterinario, también de noche",
+  "today": "Llama hoy al veterinario",
+  "watch": "Vigílalo de cerca",
+  "steps": "Qué hacer ahora mismo",
+  "causes": "Qué puede ser",
+  "more": "Más guías",
+  "app": "Las pequeñas señales, todas en un mismo lugar",
+  "appText": "Tiny Paws te recuerda la revisión diaria y guarda juntos el peso, las notas y la medicación, para que notes antes cualquier cambio. Lo básico es gratis y funciona sin cuenta."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "por-que-mi-conejo-no-quiere-comer",
+   "short": "No come",
+   "title": "¿Por qué mi conejo no quiere comer? Cuándo es urgencia",
+   "h1": "¿Por qué mi conejo no quiere comer?",
+   "description": "Un conejo que deja de comer puede tener dolor o el intestino parado. Mira cuántas horas son demasiadas, qué señales piden llamar ya y qué hacer en casa.",
+   "answer": "Un conejo que deja de comer suele tener dolor en la boca, estrés o el intestino demasiado lento. Cualquiera de estas cosas puede ponerse grave en horas. Si rechaza toda la comida, lleva seis horas sin comer nada o ha dejado de hacer popó, llama ya al veterinario, también de noche. Si come menos de lo normal, llama hoy, aunque lo veas animado.",
+   "signs": [
+    "Lleva seis horas o más sin comer nada",
+    "No hay cacas nuevas, o rechaza hasta su comida favorita",
+    "Encorvado, escondido o sin querer moverse",
+    "Rechina los dientes con fuerza",
+    "Barriga hinchada o dolorida, orejas frías, debilidad o diarrea",
+    "Come menos de lo normal, pero todavía come",
+    "Acepta premios, pero deja el heno o el pienso (pellets)",
+    "Cacas más pequeñas, más escasas o deformes",
+    "Barbilla mojada, babea o se le cae la comida",
+    "Comida nueva esta semana, pero come y hace caca como siempre",
+    "Mudanza reciente o mascota nueva, pero come como siempre"
+   ],
+   "results": {
+    "now": "Llama ahora, a cualquier hora, a un veterinario o a una clínica de urgencias que atienda conejos. No esperes a mañana para ver si mejora.",
+    "today": "Llama hoy a tu veterinario, lo antes posible, y no lo dejes para mañana. Si deja de comer o de hacer caca, trátalo como una urgencia.",
+    "watch": "Sigue mirando la comida y las cacas durante el día y apunta las horas. Llama al veterinario en cuanto coma menos de lo normal.",
+    "none": "Marca todo lo que veas ahora mismo. Si tu conejo ha dejado de comer, llama ya al veterinario aunque nada más de la lista encaje."
+   },
+   "causes": [
+    [
+     "Problemas en los dientes",
+     "Barbilla mojada, se le cae la comida, adelgaza, elige lo blando",
+     "El veterinario revisa la boca, a menudo con sedación. Puede necesitar que le recorten los dientes con regularidad."
+    ],
+    [
+     "Estrés",
+     "Menos apetito tras una mudanza, ruido fuerte o una mascota nueva",
+     "El veterinario busca otras causas y ayuda a que vuelva a comer."
+    ],
+    [
+     "Estasis intestinal (el intestino va lento o se para)",
+     "Poco o ningún apetito, pocas cacas o ninguna, postura encorvada, rechina los dientes",
+     "Atención de urgencia, a menudo con líquidos, analgésicos y alimentación asistida. Muchos se quedan hospitalizados."
+    ],
+    [
+     "Dolor o enfermedad en otra parte",
+     "Callado, escondido, incómodo, come menos",
+     "Revisión y pruebas para encontrar el origen, como artritis, una infección o problemas de orina."
+    ],
+    [
+     "Poca fibra o un cambio brusco de comida",
+     "Vive sobre todo de pellets o premios, o acaba de cambiar de comida",
+     "El veterinario trata el intestino y te ayuda a planear una dieta basada en heno."
+    ],
+    [
+     "Obstrucción en el intestino",
+     "Deja de comer de golpe y empeora muy rápido",
+     "Atención de urgencia inmediata, a veces con cirugía."
+    ]
+   ],
+   "steps": [
+    "Calcula cuándo comió y cuándo hizo caca por última vez. Apunta las dos horas, porque el veterinario te las preguntará.",
+    "Llama a un veterinario que atienda conejos. Di primero cuántas horas lleva sin comer y luego describe las cacas, la postura y si lo han operado hace poco.",
+    "Deja heno fresco, agua y hojas que ya conoce a su alcance. Que elija él, y no retrases la llamada por esto.",
+    "No lo obligues a comer ni le des comida con jeringa, salvo que un veterinario lo haya revisado y te lo haya indicado.",
+    "No le des ninguna medicina, ni de personas ni de animales, sin permiso del veterinario. La equivocada puede ponerlo muy grave.",
+    "Mantén la habitación tranquila y tócalo lo menos posible. Deja a su compañero con él si están tranquilos juntos."
+   ],
+   "sections": [
+    {
+     "h": "¿Cuánto puede estar un conejo sin comer?",
+     "p": [
+      "No hay un número de horas seguro, y nuestras fuentes ponen el límite en sitios distintos. La PDSA avisa de que más de seis horas sin comer pueden llevar a una estasis intestinal, que puede ser mortal. PetMD dice que más de ocho horas ya necesitan veterinario. House Rabbit Society considera urgencia 12 horas o más. Nosotros usamos el límite más corto, seis horas. No esperes a que pasen si rechaza toda la comida o tiene mal aspecto. PetMD también avisa de que tras 24 horas o más puede fallar el hígado."
+     ]
+    },
+    {
+     "h": "¿Por qué mi conejo no come ni hace popó, o solo está echado?",
+     "p": [
+      "No comer y no hacer caca a la vez es una urgencia. Cuando el intestino va lento o se para, se acumula gas y el dolor le quita aún más las ganas de comer. Se llama estasis intestinal. El veterinario puede necesitar radiografías para distinguirla de una obstrucción, así que no des por hecho que son solo gases. Que esté echado es más difícil de valorar. Si se queda quieto, encorvado, escondido o no encuentra postura, puede tener dolor. Si además no come, llama ya."
+     ]
+    },
+    {
+     "h": "¿Por qué mi conejo come premios pero no heno ni pellets, y parece normal?",
+     "p": [
+      "Piensa primero en los dientes. Blue Cross incluye preferir lo blando entre las señales de problemas dentales. Las muelas no se ven, así que unos dientes delanteros normales no lo descartan. Un conejo que corre y juega preocupa menos a los veterinarios que uno encorvado en un rincón. Aun así necesita una llamada el mismo día, porque comer menos ya es un aviso. Si deja de comer del todo, llama ya al veterinario, por animado que parezca. No esperes a que pasen seis horas."
+     ]
+    },
+    {
+     "h": "¿Y si mi conejo no come después de la castración o esterilización?",
+     "p": [
+      "El dolor puede quitarle el apetito, así que pregunta a la clínica por los analgésicos (medicina para el dolor). Blue Cross dice que las hembras pueden no querer comer la primera noche. Blue Cross y House Rabbit Society dicen que llames si sigue sin comer a las 24 horas. Nosotros seríamos más prudentes y llamaríamos a la clínica esa misma noche. Llama enseguida si hace menos caca o ninguna, o si está débil, decaído o no quiere moverse."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "por-que-mi-cobaya-pierde-peso",
+   "short": "Pierde peso",
+   "title": "¿Por qué mi cobaya o cuyo pierde peso? Causas y urgencias",
+   "h1": "¿Por qué mi cobaya (cuyo) está perdiendo peso?",
+   "description": "Una cobaya que adelgaza suele tener dolor de dientes, problemas de intestino o de tiroides. Mira cuándo es urgente, cuándo llamar hoy y cómo pesarla.",
+   "answer": "Las cobayas suelen perder peso por dientes doloridos o demasiado largos, problemas de intestino, infecciones o, en las mayores, una tiroides demasiado activa. Cualquier pérdida de peso sin explicación necesita un veterinario, aunque siga comiendo. Si ha dejado de comer, o hace pocas cacas o ninguna, no esperes: llama ya al veterinario, también de noche.",
+   "signs": [
+    "Ha dejado de comer, come mucho menos o solo huele la comida",
+    "Muchas menos cacas de lo habitual, ninguna, o diarrea",
+    "Respira con la boca abierta o le cuesta respirar",
+    "Tiene la barriga hinchada o convulsiones, o está sin fuerzas, fría o tumbada sin reaccionar",
+    "Tiene sangre en la orina, se esfuerza o llora al orinar, o no orina",
+    "El peso ha vuelto a bajar en la segunda pesada",
+    "Adelgaza aunque come como siempre o más",
+    "Barbilla mojada, babea o se le cae la comida al masticar",
+    "Pierde pelo, tiene costras o se rasca todo el tiempo",
+    "Un solo peso algo más bajo, pero come y hace caca normal",
+    "La parte de atrás parece más delgada, pero el peso no cambia"
+   ],
+   "results": {
+    "now": "Llama ahora a un veterinario o a una clínica de urgencias, también de noche. Una cobaya que no come o no hace caca puede empeorar muy rápido, así que no esperes a pesarla otra vez.",
+    "today": "Llama hoy a un veterinario que atienda cobayas y pide la primera cita disponible. Lleva apuntados los pesos. Si antes de la cita come menos o hace menos cacas, trátalo como una urgencia.",
+    "watch": "Pésala otra vez mañana, a la misma hora y en la misma báscula. Si el peso sigue más bajo, llama al veterinario ese mismo día. Sigue vigilando la comida y las cacas.",
+    "none": "Marca todo lo que encaje. Si no estás seguro, pesa primero a tu cobaya y mira sus cacas."
+   },
+   "causes": [
+    [
+     "Problemas en los dientes",
+     "Se le cae la comida, barbilla mojada, elige lo blando, muestra interés pero no come",
+     "El veterinario revisa las muelas, a menudo con sedación y radiografías. Puede haber que limarlas más de una vez."
+    ],
+    [
+     "Problemas de intestino",
+     "Come menos, cacas pequeñas o escasas, diarrea, postura encorvada",
+     "Puede volverse grave muy rápido. El veterinario puede darle líquidos, ayuda para alimentarse y otros cuidados."
+    ],
+    [
+     "Infección",
+     "Ojos o nariz con secreción, ruidos al respirar, cabeza ladeada, come poco",
+     "El veterinario busca el origen y elige un antibiótico seguro para cobayas."
+    ],
+    [
+     "Piedras en la vejiga o los riñones",
+     "Sangre en la orina, esfuerzo, llanto, postura encorvada, poco apetito",
+     "Una obstrucción pone en peligro su vida. Se usan radiografías o ecografía (ultrasonido), y algunas piedras se operan."
+    ],
+    [
+     "Tiroides demasiado activa",
+     "Más delgada aunque tiene buen apetito, bebe más, inquieta, cacas blandas; casi siempre con más de tres años",
+     "El veterinario mide las hormonas y palpa el cuello. El tratamiento puede controlarla."
+    ],
+    [
+     "Ácaros",
+     "Picor intenso, costras, pérdida de pelo, poca energía",
+     "El picor fuerte puede provocar convulsiones. El veterinario confirma los ácaros y receta un tratamiento seguro."
+    ]
+   ],
+   "steps": [
+    "Si ves alguna señal urgente, llama al veterinario antes de hacer nada más. Después ofrécele heno fresco, agua y su verdura favorita, y mira si de verdad mastica y traga.",
+    "Cuenta las cacas en una zona limpia durante las próximas horas y compara el tamaño con las de su compañera.",
+    "Pésala en una báscula de cocina dentro de una caja o un bol. Apunta los gramos, la fecha y la hora.",
+    "Mira la barbilla, los dientes de delante, la piel y la parte de atrás. No le metas nada en la boca ni le recortes los dientes.",
+    "Llama al veterinario antes de darle comida con jeringa. Pregunta si la necesita, qué usar y cómo.",
+    "No le des medicinas de personas ni antibióticos sobrantes. Algunos antibióticos comunes pueden matar a una cobaya."
+   ],
+   "sections": [
+    {
+     "h": "¿Por qué mi cobaya adelgaza pero sigue comiendo?",
+     "p": [
+      "Fíjate bien en lo que pasa en el comedero. Una cobaya con dolor de dientes puede tener interés por la comida, pero se le cae o traga muy poco. Muchos de estos problemas están en las muelas, así que unos dientes delanteros normales no los descartan. Si de verdad come bien o más que antes, puede ser la tiroides, sobre todo a partir de los tres años. Una infección de oído también puede notarse solo en el peso. Llama hoy al veterinario."
+     ]
+    },
+    {
+     "h": "¿Cuánto peso perdido es demasiado y cada cuánto hay que pesarla?",
+     "p": [
+      "Pésala cada semana, a la misma hora. En un estudio grande del Reino Unido, la mitad de las adultas pesaba entre 900 y 1190 g, pero el tamaño sano varía. Compárala con sus propios pesos anteriores. Las fuentes que usamos no dan un número de gramos seguro. Perder 50 g es un 5 % para una cobaya de 1000 g, pero un 7 % para una de 700 g. La RSPCA de Australia dice que cualquier pérdida sin explicación necesita un veterinario de inmediato."
+     ]
+    },
+    {
+     "h": "¿Por qué mi cobaya pierde peso y pelo?",
+     "p": [
+      "Los ácaros son una causa frecuente. Dan mucho picor, costras y pérdida de pelo, y una cobaya muy afectada puede adelgazar. La falta de vitamina C también puede hacer que pierda pelo, además de hincharle las articulaciones y aflojarle los dientes. En las hembras, los quistes de ovario pueden clarear el pelo, a menudo en los dos lados y sin picor, y quitar el apetito. En casa se parecen mucho, así que pide que le revisen la piel, los dientes y la barriga."
+     ]
+    },
+    {
+     "h": "¿Es normal que una cobaya mayor adelgace?",
+     "p": [
+      "No lo achaques a la edad. Las cobayas se consideran mayores a partir de unos tres años. Algunas pierden músculo en la cadera porque se mueven menos, y la parte de atrás puede verse huesuda. Que baje el peso es otra cosa: en las mayores puede venir de los dientes, el intestino, los riñones o la tiroides. Wood Green aconseja ir primero al veterinario, antes de cambiar la dieta. Pésala cada semana para notarlo pronto."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "por-que-mi-rata-estornuda",
+   "short": "Estornudos",
+   "title": "¿Por qué mi rata estornuda? Cuándo preocuparse",
+   "h1": "¿Por qué mi rata estornuda?",
+   "description": "Una rata puede estornudar por polvo, amoníaco o una infección respiratoria. Mira qué señales piden un veterinario ya, cuáles hoy y qué cambiar en casa.",
+   "answer": "Las ratas estornudan cuando el polvo o el amoníaco les irrita las vías respiratorias, o cuando tienen una infección respiratoria, algo muy común en ellas. Más de unos pocos estornudos en una o dos horas merecen una revisión, aunque tu rata parezca normal. Si respira con la boca abierta, se le hunden los costados o silba al respirar, es una urgencia: llama ya al veterinario, también de noche.",
+   "signs": [
+    "Respira con la boca abierta o jadea",
+    "Los costados o la barriga se mueven mucho en cada respiración",
+    "Tos, o silbidos o crujidos al respirar",
+    "Cabeza ladeada o pierde el equilibrio",
+    "Está encorvada y casi no se mueve, o rechaza toda la comida",
+    "Más de unos pocos estornudos en una o dos horas",
+    "Chasquidos o ruidos nasales, pero respira sin esfuerzo",
+    "Costras rojas u oxidadas alrededor de la nariz o los ojos",
+    "Come menos, adelgaza o tiene el pelo áspero y erizado",
+    "Uno o dos estornudos y luego ninguno durante horas",
+    "Un estornudo breve después de cambiar el sustrato (lecho) de la jaula"
+   ],
+   "results": {
+    "now": "Llama ahora a un veterinario o a una clínica de urgencias, también de noche, y di que tu rata respira mal o está muy enferma. Llévala tranquila en un transportín (transportadora) pequeño y ventilado.",
+    "today": "Llama hoy a un veterinario que atienda ratas y pide la primera cita disponible. Las infecciones respiratorias pueden empeorar en pocos días, así que vuelve a llamar enseguida si cambia la respiración.",
+    "watch": "Quita el polvo y los olores, cuenta los estornudos por la mañana y por la noche y pesa a tu rata. Llama al veterinario si los estornudos vuelven a menudo o aparece otra señal.",
+    "none": "Marca todo lo que veas u oigas ahora mismo. Antes siéntate unos minutos en silencio junto a la jaula, porque las ratas esconden que están enfermas."
+   },
+   "causes": [
+    [
+     "Infección bacteriana, a menudo por Mycoplasma",
+     "Estornudos, mocos, manchas rojizas, pelo áspero y, más tarde, pérdida de peso y respiración difícil",
+     "El veterinario puede recetar antibióticos. Alivian las señales, pero el Mycoplasma no se cura y suele volver."
+    ],
+    [
+     "Polvo, amoníaco u olores fuertes",
+     "Estornuda cerca del lecho nuevo, con la jaula sucia, humo, velas o productos de limpieza",
+     "Se quita lo que irrita. Unas vías irritadas dejan entrar infecciones, así que si sigue estornudando necesita un veterinario."
+    ],
+    [
+     "Infección vírica",
+     "Estornudos, evita la luz fuerte, cuello hinchado, secreción rojiza en los ojos",
+     "Suele durar dos o tres semanas y se contagia con facilidad. El veterinario comprueba si hay además una infección bacteriana."
+    ],
+    [
+     "Estrés sumado a una infección",
+     "Estornudos o manchas rojas tras una mudanza, una pelea o unos días de mucho ruido",
+     "El estrés puede debilitar las defensas. El veterinario busca la enfermedad mientras tú calmas el entorno."
+    ],
+    [
+     "Infección que ha llegado a los pulmones",
+     "Silbidos, costados que se hunden, boca abierta, cuerpo encorvado, pérdida de peso",
+     "Es una urgencia. La clínica puede darle oxígeno, líquidos y varios medicamentos."
+    ]
+   ],
+   "steps": [
+    "Si ves alguna señal urgente, llama al veterinario antes de hacer nada más. Si no, observa a tu rata desde lejos unos minutos. Mira los costados y la boca, y escucha si hay silbidos, crujidos o chasquidos.",
+    "Graba los estornudos o el ruido con el celular (móvil) y apunta cuántos oyes en una hora.",
+    "Quita el lecho sucio y cualquier sustrato con polvo, de pino o de cedro. Pon uno de papel sin perfume.",
+    "Saca de la habitación el humo, el vapeo, las velas, los aerosoles y los limpiadores perfumados. Que entre aire fresco sin corriente.",
+    "Pesa a tu rata en una báscula de cocina y apunta lo que come, para que el veterinario vea si ha bajado.",
+    "No acerques ratas nuevas o de visita. Pregunta al veterinario antes de separar a las compañeras y no le des medicinas sobrantes ni de personas."
+   ],
+   "sections": [
+    {
+     "h": "¿Por qué mi rata estornuda mucho pero está normal?",
+     "p": [
+      "Las ratas esconden la enfermedad, así que un comportamiento normal no descarta una infección. Las primeras señales pueden ser algún estornudo y un poco de costra roja en la nariz. En unos días o una semana, algunas ratas enferman de gravedad. La RSPCA de Australia aconseja una revisión si hay más de unos pocos estornudos en una o dos horas. PetMD es más estricto: cualquier rata con señales de infección respiratoria debe verse de inmediato."
+     ]
+    },
+    {
+     "h": "¿Es normal que una rata nueva estornude los primeros días?",
+     "p": [
+      "Pasa, pero no pienses que solo se está adaptando. La mayoría de las ratas tienen Mycoplasma, y el estrés del cambio puede debilitar sus defensas. El polvo del lecho nuevo puede sumar. Mantén a la rata nueva separada de las demás al menos dos semanas. Llama hoy al veterinario si estornuda a menudo o si notas costras rojas, chasquidos o poco apetito. Llama ya si tiene silbidos al respirar o le cuesta respirar."
+     ]
+    },
+    {
+     "h": "¿Lo rojo alrededor de la nariz es sangre?",
+     "p": [
+      "Normalmente es porfirina, un pigmento rojo de las lágrimas que produce una glándula detrás del ojo. Sale por la nariz y al secarse forma costras que parecen sangre. También puede estar en las patas delanteras después de acicalarse. La glándula produce más cuando la rata está estresada o enferma, así que es motivo para llamar al veterinario, sobre todo si también estornuda. Si parece sangre fresca que fluye, llama ya."
+     ]
+    },
+    {
+     "h": "Mi rata estornuda cuando se emociona o hace chasquidos. ¿Qué significa?",
+     "p": [
+      "No encontramos ninguna fuente veterinaria que dé la emoción como explicación segura de los estornudos. Cuéntalos también cuando esté tranquila. Los chasquidos son una señal conocida de enfermedad respiratoria crónica en ratas: llama hoy al veterinario aunque vayan y vengan. Los silbidos o crujidos son señales avanzadas, igual que respirar con la barriga o con la boca abierta. Esas necesitan un veterinario ya."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "por-que-mi-periquito-esta-esponjado",
+   "short": "Esponjado",
+   "title": "¿Por qué mi periquito está esponjado? Frío o enfermo",
+   "h1": "¿Por qué mi periquito está esponjado?",
+   "description": "Los periquitos se esponjan para guardar calor, pero estar así mucho rato puede ser enfermedad. Mira qué señales son urgentes y cómo darle calor.",
+   "answer": "Los periquitos se esponjan (se ven como bolitas) para guardar aire caliente, así que un rato en una habitación fresca puede ser normal. Si pasa mucho tiempo esponjado puede tener frío o estar enfermo, y las aves esconden bien la enfermedad. Llama ya al veterinario, también de noche, si además está en el suelo de la jaula, débil, o mueve la cola en cada respiración.",
+   "signs": [
+    "La cola sube y baja en cada respiración mientras está quieto",
+    "Respira con el pico abierto o hace silbidos al respirar",
+    "Está echado o acurrucado en el suelo de la jaula",
+    "Débil, se cae, tiene sacudidas constantes o no reacciona",
+    "No come nada, hace fuerza sin parar o tiene sangre en las cacas",
+    "Pasa mucho tiempo esponjado, incluso en una habitación cálida",
+    "Duerme más de lo normal o cierra los ojos de día",
+    "Come menos o se nota más delgado",
+    "Cacas más escasas, líquidas o de otro color",
+    "Se esponja si hace fresco y luego se alisa y se activa",
+    "Descansa en una pata y luego usa las dos con normalidad"
+   ],
+   "results": {
+    "now": "Llama ahora, a cualquier hora, a un veterinario de aves o a una clínica de urgencias que las atienda. Mantenlo caliente, a oscuras y en silencio mientras te preparas.",
+    "today": "Llama hoy, lo antes posible, a un veterinario que atienda aves, aunque se anime cuando entras. Si no se sostiene en la percha, está débil, se queda en el suelo de la jaula o respira mal, ve ya.",
+    "watch": "Comprueba que la habitación no esté fría y vuelve a mirar pronto. Apunta lo que come y sus cacas, y llama al veterinario si sigue esponjado o cambia algo más.",
+    "none": "Marca todo lo que veas ahora mismo. Antes obsérvalo unos minutos desde lejos, porque las aves suelen esconder que están débiles."
+   },
+   "causes": [
+    [
+     "Habitación fresca o descanso",
+     "Se esponja, luego se alisa, se mueve y come como siempre",
+     "Calienta la habitación y observa. Si no se le pasa, llama al veterinario."
+    ],
+    [
+     "Infección o irritación respiratoria",
+     "Plumas erizadas, ojos cerrados, mueve la cola al respirar, estornuda, hace silbidos al respirar o le cambia la voz",
+     "Necesita veterinario pronto. Algunas aves necesitan oxígeno antes de la revisión."
+    ],
+    [
+     "Enfermedad general",
+     "Esponjado, callado, duerme más, come menos, cacas distintas",
+     "El veterinario lo revisa y puede proponer pruebas para encontrar la causa."
+    ],
+    [
+     "Huevo atascado en una hembra",
+     "En el suelo de la jaula, débil, hace fuerza, barriga hinchada, mueve la cola",
+     "Veterinario urgente, a menudo con radiografía. Algunas necesitan ayuda para expulsar el huevo."
+    ],
+    [
+     "Gases de sartenes antiadherentes sobrecalentadas",
+     "Respira mal de repente o se desploma después de cocinar",
+     "Urgencia. Esos gases pueden matar a las aves de golpe."
+    ]
+   ],
+   "steps": [
+    "Obsérvalo en silencio desde el otro lado de la habitación. Mira si mueve la cola, si cierra los ojos y si se sostiene en la percha.",
+    "Si ves alguna señal urgente, llama a un veterinario de aves antes de hacer nada más.",
+    "Calienta la habitación a una temperatura de entre 27 y 32 °C hasta que lo vea un veterinario. Pon un termómetro cerca de la jaula.",
+    "Cubre la jaula o el transportín por todos los lados menos uno para evitar corrientes. Que haya silencio y entre aire.",
+    "Vigila que no pase calor. Si jadea o abre las alas, seguramente tiene demasiado calor: bájalo.",
+    "No le des medicinas de tienda. Pueden hacerte perder un tiempo que no tiene, y el veterinario debe encontrar la causa."
+   ],
+   "sections": [
+    {
+     "h": "¿Cuándo es normal que esté esponjado o en una pata?",
+     "p": [
+      "Al esponjarse guardan aire caliente, y muchas aves descansan con una pata metida entre las plumas para perder menos calor. Lo que importa es cuánto dura y qué más ves. Un periquito que pronto se alisa, se mueve y come como siempre preocupa menos. Uno que está siempre esponjado, o agachado sobre las patas, puede tener frío o estar enfermo. Llama hoy al veterinario si calentar la habitación no cambia nada. También si cojea o nunca apoya una pata."
+     ]
+    },
+    {
+     "h": "¿Por qué está esponjado y dormido, o en el suelo de la jaula?",
+     "p": [
+      "Dormir más de lo normal es una señal de enfermedad en las aves. Estar en el suelo de la jaula es más grave. El Manual Merck trata como urgencia a un ave acurrucada, débil o echada en el fondo de la jaula. En una hembra puede ser un huevo atascado. No esperes a ver cómo pasa la noche. VCA recuerda que, cuando un ave muestra señales, probablemente lleva enferma días o semanas."
+     ]
+    },
+    {
+     "h": "¿Y si está esponjado y tiembla, o mueve la cola?",
+     "p": [
+      "El temblor por sí solo no dice si tiene frío o está enfermo. Calienta la habitación y llama hoy al veterinario. Si tiene sacudidas constantes, pierde el equilibrio o se cae, llama ya. Mover la cola en cada respiración significa que le cuesta mucho respirar. VCA dice que un ave así debe verla un veterinario de inmediato. Mantenlo tranquilo y no lo agarres más de lo necesario."
+     ]
+    },
+    {
+     "h": "¿Cuánto calor necesita un periquito enfermo?",
+     "p": [
+      "El Manual Merck aconseja una habitación de entre 27 y 32 °C hasta que lo vea un veterinario. Si no puedes calentar la habitación, propone una almohadilla térmica eléctrica al mínimo debajo y alrededor de la jaula, con toallas entre la almohadilla y la jaula. Con ese montaje busca de 24 a 29 °C. Si jadea o abre las alas, seguramente hace demasiado calor. El calor le ahorra energía, pero no cura la enfermedad, así que nunca sustituye al veterinario."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "por-que-mi-piton-bola-no-come",
+   "short": "No come",
+   "title": "¿Por qué mi pitón bola no come? Cuándo ir al veterinario",
+   "h1": "¿Por qué mi pitón bola no come?",
+   "description": "El frío, el estrés, la muda o el invierno suelen quitar el apetito a una pitón bola, pero también una enfermedad. Mira qué señales son urgentes.",
+   "answer": "Las pitones bola rechazan a menudo la comida por estrés, un terrario frío, una muda próxima o el invierno. Una enfermedad puede parecer igual. Una adulta sana con peso estable puede ayunar semanas. Una cría, o cualquier serpiente que adelgace, necesita un veterinario mucho antes. Si respira con la boca abierta, hace burbujas o está floja, llama ya al veterinario.",
+   "signs": [
+    "Respira con la boca abierta, hace silbidos o gorgoteos al respirar, o tiene burbujas en la nariz o la boca",
+    "Está floja y no se enrosca ni se aparta",
+    "Escamas rojas en la barriga, o la serpiente parece débil, por ejemplo una hembra con huevos",
+    "Herida por mordisco de un ratón o rata vivos, aunque sea pequeña",
+    "Tuerce el cuello mirando hacia arriba, o no puede enderezarse si queda boca arriba",
+    "Moco turbio o como queso en la boca, o encías rojas e hinchadas",
+    "Ha perdido un 10 % del peso o más, o se le marca la columna",
+    "Una cría o serpiente joven ha rechazado dos comidas seguidas",
+    "Puntitos negros o rojos que se mueven cerca de los ojos o la barbilla",
+    "Una adulta se salta una o dos comidas, con peso estable y conducta normal",
+    "Ojos azulados y turbios y piel apagada antes de la muda"
+   ],
+   "results": {
+    "now": "Llama ahora a un veterinario de reptiles o a una clínica de urgencias, también de noche. Cuenta lo que ves y pregunta cómo mantenerla caliente por el camino.",
+    "today": "Llama hoy a un veterinario de reptiles y pide la primera cita disponible. Ten a mano el peso, la fecha de la última comida y las temperaturas del terrario.",
+    "watch": "Revisa el terrario, pésala cada semana y apunta cada comida rechazada. Si se salta más de dos comidas fuera de la muda, pide cita aunque el peso no cambie.",
+    "none": "Todavía no has marcado nada. Mira la respiración, la boca, la piel y la columna, y marca lo que coincida."
+   },
+   "causes": [
+    [
+     "Estrés o casa nueva",
+     "Se esconde, ha cambiado de sitio hace poco o no tiene dónde sentirse cubierta",
+     "Suele empezar a comer cuando se adapta, a veces semanas después. Veterinario si se alarga o baja el peso."
+    ],
+    [
+     "Terrario frío o humedad incorrecta",
+     "Los termómetros marcan fuera del rango, o la piel vieja sale a trozos",
+     "El apetito puede volver cuando el terrario está bien. Con frío también enferma con más facilidad."
+    ],
+    [
+     "Muda, invierno o época de cría",
+     "Ojos turbios, meses fríos o una hembra con huevos",
+     "Suele pasar solo. Una hembra débil que pueda llevar huevos necesita un veterinario de inmediato."
+    ],
+    [
+     "Infección respiratoria",
+     "Moco, silbidos, gorgoteo, burbujas o boca abierta",
+     "El veterinario busca la causa y puede hacer radiografías o tomar muestras. Los casos graves se tratan en la clínica."
+    ],
+    [
+     "Estomatitis (boca podrida)",
+     "Encías rojas o que sangran, moco espeso o como queso, mal olor",
+     "Necesita tratamiento veterinario, a menudo durante semanas. Puede aparecer junto con una infección pulmonar."
+    ],
+    [
+     "Ácaros o parásitos internos",
+     "Puntos que se mueven, baños largos, puntos en el agua o pérdida de peso",
+     "El veterinario identifica el parásito y lo trata. Con ácaros hay que limpiar a fondo todo el terrario."
+    ]
+   ],
+   "steps": [
+    "Mira la respiración, los labios, la barriga y la columna con buena luz. Si algo coincide con una señal de «ya», para aquí y llama.",
+    "Mide la zona caliente y la fría con dos termómetros. Corrige el calor con un termostato y pon protección en las lámparas.",
+    "Pésala en una báscula de cocina digital y apunta el peso y la fecha. Repite una vez por semana, siempre igual.",
+    "Comprueba que hay un escondite ajustado en cada lado y agua limpia. Después déjala tranquila, sobre todo durante la muda.",
+    "En la próxima comida ofrece de noche, con pinzas, un solo roedor descongelado y templado, no más ancho que ella.",
+    "No le metas comida en la boca a la fuerza ni dejes nunca un roedor vivo en el terrario. Forzar la comida es cosa del veterinario."
+   ],
+   "sections": [
+    {
+     "h": "¿Puede una pitón bola pasar 2 semanas, 2 meses, 6 meses o un año sin comer?",
+     "p": [
+      "Las adultas sanas suelen comer cada una o dos semanas, así que dos semanas pueden ser solo una comida perdida. Algunas rechazan la comida durante semanas o meses tras un cambio de casa o en invierno.",
+      "Ninguna de nuestras fuentes da un número de meses seguro. Una aconseja ir al veterinario tras más de un par de comidas perdidas fuera de la muda. Si la tuya lleva dos meses, seis meses o un año, pide una revisión aunque tenga buen aspecto."
+     ]
+    },
+    {
+     "h": "¿Cuánto peso perdido es demasiado? ¿Y en las crías?",
+     "p": [
+      "Llama al veterinario si pierde un 10 %. En una adulta de 1500 g son 150 g. Es una regla orientativa, no un margen seguro. Si baja de forma constante o se le marca más la columna, llama antes.",
+      "No compares a una cría con el ayuno de una adulta. Las pitones jóvenes están creciendo y necesitan comer al menos una vez por semana. Llama tras dos comidas rechazadas, o antes si baja el peso."
+     ]
+    },
+    {
+     "h": "¿Por qué no come después de la muda, en invierno o en una casa nueva?",
+     "p": [
+      "Muchas serpientes no comen durante la muda, que puede durar de 7 a 14 días. Si sigue sin comer cuando ya ha soltado la piel, mira si quedan restos de piel o en los ojos. No le quites tú la piel de los ojos. Llama al veterinario si no se cae, porque puede dañar el ojo.",
+      "En invierno comprueba si el terrario se ha enfriado con la habitación. Las adultas también pueden bajar el ritmo en esa época. Una serpiente nueva puede rechazar la comida unas semanas. Es buena idea una revisión veterinaria en la primera semana en casa."
+     ]
+    },
+    {
+     "h": "¿Es la temperatura, la humedad o el ratón congelado?",
+     "p": [
+      "La RSPCA propone de 27 a 30 °C de día, con un punto caliente de 30 a 32 °C. De noche puede bajar a entre 24 y 27 °C. Da una humedad de alrededor del 75 %. PetMD dice del 40 al 60 % para pitones, así que pregunta a tu veterinario.",
+      "Puede que el ratón descongelado esté simplemente frío. Caliéntalo dentro de una bolsa cerrada en agua caliente hasta unos 37 °C. Nunca en el microondas."
+     ]
+    }
+   ]
+  }
+ ]
+}

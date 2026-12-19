@@ -19,12 +19,14 @@
   <link rel="icon" href="../assets/panel-192.png">
   <link rel="apple-touch-icon" href="../assets/panel-192.png">
   <link rel="preload" href="../assets/nunito.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/admin.css?v=57bd8e79">
+  <link rel="stylesheet" href="../assets/admin.css?v=c57407cb">
   <link rel="modulepreload" href="../assets/admin-core.js">
   <link rel="modulepreload" href="../assets/admin-charts.js">
   <link rel="modulepreload" href="../assets/admin-people.js">
   <link rel="modulepreload" href="../assets/admin-content.js">
   <link rel="modulepreload" href="../assets/admin-analytics.js">
+  <link rel="modulepreload" href="../assets/admin-notices.js">
+  <link rel="modulepreload" href="../assets/admin-gallery.js">
 </head>
 <body>
   <svg hidden aria-hidden="true">
@@ -120,7 +122,7 @@
             <div id="today-numbers"><div class="skel"><i></i><i></i></div></div>
             <section id="today-insights" hidden></section>
           </div>
-          <section class="panel today-side"><div class="panel-head"><h2>Społeczność</h2></div><dl class="facts" id="today-community"></dl><div class="side-actions"><a class="btn" href="#spolecznosc/temat">Ustaw temat tygodnia</a><a class="btn" href="#wiecej/kampanie">Zrób link kampanii</a></div></section>
+          <section class="panel today-side"><div class="panel-head"><h2>Społeczność</h2><a class="pill" id="gallery-wait" href="#spolecznosc/galeria" title="Zdjęcia do przejrzenia w Galerii (raz w tygodniu)" hidden></a></div><dl class="facts" id="today-community"></dl><div class="side-actions"><a class="btn" href="#spolecznosc/temat">Ustaw temat</a><a class="btn" href="#wiecej/kampanie">Zrób link kampanii</a></div></section>
         </div>
       </section>
 
@@ -150,12 +152,52 @@
         <div data-pane="temat" class="narrow" hidden>
           <form class="panel form" id="weekly-form">
             <div class="now-topic" id="weekly-now"><b>Wczytuję…</b></div>
-            <label>Po polsku <input type="text" id="weekly-pl" maxlength="120" placeholder="np. Gdzie śpi Twój zwierzak?"></label>
-            <label>Po angielsku (pozostałe języki) <input type="text" id="weekly-en" maxlength="120" placeholder="e.g. Where does your pet sleep?"></label>
-            <label>Ile dni <select id="weekly-days"><option value="3">3</option><option value="7" selected>7</option><option value="14">14</option></select></label>
-            <div class="row"><button type="submit" class="btn primary">Ustaw temat</button><button type="button" class="btn" id="weekly-clear" hidden>Usuń temat</button></div>
+            <p class="notice" id="weekly-editing" hidden><span id="weekly-editing-text"></span><button type="button" class="link" id="weekly-fresh">Nowy temat zamiast tego</button></p>
+            <label>Rodzaj <select id="weekly-kind"><option value="week">Temat tygodnia (3, 7 albo 14 dni)</option><option value="month">Temat miesiąca</option><option value="event">Wydarzenie (od–do, najwyżej 62 dni)</option></select></label>
+            <label>Tytuł po polsku <input type="text" id="weekly-pl" maxlength="120" placeholder="np. Gdzie śpi Twój zwierzak?"></label>
+            <label>Tytuł po angielsku (pozostałe języki) <input type="text" id="weekly-en" maxlength="120" placeholder="e.g. Where does your pet sleep?"></label>
+            <div class="row topic-when">
+              <label>Start <select id="weekly-start"><option value="now">Dziś, od razu</option><option value="date">Od wybranego dnia (zaplanuj)</option></select></label>
+              <label id="weekly-from-wrap" hidden>Od dnia <input type="date" id="weekly-from"></label>
+              <label id="weekly-days-wrap">Ile dni <select id="weekly-days"><option value="3">3</option><option value="7" selected>7</option><option value="14">14</option></select></label>
+              <label id="weekly-to-wrap" hidden>Do dnia (włącznie) <input type="date" id="weekly-to"></label>
+            </div>
+            <p class="hint" id="weekly-span"></p>
+            <div id="weekly-sub"></div>
+            <p class="hint">Bez cen, procentów, terminów typu „tylko do”, nagród i próśb o ocenę: serwer odrzuci taki tekst. Bez zdania aplikacja pokaże liczbę zdjęć innych opiekunów.</p>
+            <fieldset class="topic-image"><legend>Obraz (opcjonalny)</legend><div id="weekly-image"></div><div id="weekly-alt"></div></fieldset>
+            <details id="weekly-second"><summary>Drugi przycisk (opcjonalny)</summary>
+              <p class="hint">Np. wydarzenie „Tydzień królika” → „Sprawdź pokarmy”. Pierwszy przycisk zawsze otwiera zdjęcia tematu.</p>
+              <div id="weekly-button"></div>
+              <label>Prowadzi do <select id="weekly-target"></select></label>
+            </details>
+            <div class="row"><button type="button" class="btn" id="weekly-translate">Przetłumacz zdanie i przyciski na pozostałe 10 języków</button></div>
+            <div class="row between"><h3>Podgląd karty</h3><label class="inline">Język <select id="weekly-preview-lang"><option value="pl">polski</option><option value="en">angielski</option></select></label></div>
+            <div class="spot-pair" id="weekly-preview"></div>
+            <p class="hint" id="weekly-preview-note"></p>
+            <div class="row"><button type="submit" class="btn primary" id="weekly-save">Ustaw temat</button><button type="button" class="btn" id="weekly-clear" hidden>Usuń bieżący temat</button></div>
             <p class="msg" id="weekly-msg" role="status"></p>
           </form>
+          <section class="panel topic-list"><h2>Zaplanowane</h2>
+            <p class="hint">Jeden temat naraz i najwyżej jeden zaplanowany. Zaplanowany startuje sam w wybranym dniu (czas polski).</p>
+            <ul class="content-list" id="weekly-planned"></ul>
+          </section>
+          <section class="panel topic-list"><h2>Zgoda na pokazanie zdjęć poza aplikacją</h2>
+            <p class="hint" id="invite-note"></p>
+            <div class="row"><button type="button" class="btn" id="invite-send" disabled>Wyślij zaproszenie do zgody</button></div>
+          </section>
+        </div>
+        <div data-pane="galeria" class="narrow" hidden>
+          <p class="notice"><span>Bez ludzi i dzieci w kadrze. Bez krwi i chorób. Tylko zdjęcia.</span></p>
+          <h2 id="gallery-review-head">Do przejrzenia</h2>
+          <p class="hint">Zdjęcia z tematu, których autorzy pozwolili pokazać je na tinypawsapp.com. Wystarczy przegląd raz w tygodniu.</p>
+          <div id="gallery-review"></div>
+          <h2>Do FB</h2>
+          <p class="hint">Zgoda na fanpage, ostatnie 30 dni. Link prowadzi do zdjęcia w pełnej rozdzielczości, podpis jest po angielsku (nick tylko za zgodą).</p>
+          <div id="gallery-fb"></div>
+          <h2>Wycofane</h2>
+          <p class="hint">Autor wycofał zgodę na fanpage: usuń jego zdjęcia z Facebooka w ciągu 7 dni.</p>
+          <div id="gallery-withdrawn"></div>
         </div>
         <div data-pane="dziennik" class="narrow" hidden><div id="list-dziennik"></div></div>
       </section>
@@ -199,7 +241,8 @@
               <label>Zakładka „Filmiki” od tylu postów z filmem (0 = od razu) <input type="number" inputmode="numeric" id="config-video-threshold" min="0" step="1"></label>
               <p class="hint" id="config-video-now"></p>
             </section>
-            <section class="panel"><h2>Komunikat dla wszystkich</h2>
+            <section class="panel"><h2>Komunikat stały (wszystkie wersje, aż go usuniesz)</h2>
+              <p class="hint">Jedyna droga do osób z wersją 1.2 i na awarie. Jednorazowe ogłoszenia z obrazem (od 1.3) są w zakładce „Ogłoszenia”.</p>
               <label>Po polsku <input type="text" id="config-pl" maxlength="300" placeholder="np. Dziś wieczorem krótka przerwa techniczna."></label>
               <label>Po angielsku (pozostałe języki) <input type="text" id="config-en" maxlength="300"></label>
               <details><summary>W 12 językach, dla wybranych krajów (od wersji 1.1)</summary>
@@ -208,18 +251,50 @@
                 <label>Tylko kraje (kody po przecinku, np. PL, DE; puste = wszystkie) <input type="text" id="config-regions" maxlength="200" autocomplete="off"></label>
                 <label>System <select id="config-platform"><option value="">Android i iOS</option><option value="android">tylko Android</option><option value="ios">tylko iOS</option></select></label>
               </details>
-              <details><summary>Baner promocji na ekranie Dziś</summary>
+              <details><summary>Baner tylko dla wersji 1.2 (bez bramki ofert)</summary>
+                <p class="hint">Widzą go wszyscy z 1.2, także w trybie dziecka i przy chorobie zwierzaka. Bez Plusa, poleceń i cen. Po wydaniu 1.3 zostaw pusty; w 1.3 używaj kart kampanii.</p>
                 <div class="langs" id="config-promo"></div>
-                <label>Dokąd prowadzi <select id="config-promo-target"><option value="">nigdzie (sam tekst)</option><option value="plus">Plus</option><option value="referral">Poleć znajomym</option><option value="community">Społeczność</option><option value="pets">Zwierzaki</option><option value="more">Więcej</option><option value="checklist">Checklisty</option></select></label>
+                <label>Dokąd prowadzi <select id="config-promo-target"><option value="">nigdzie (sam tekst)</option><option value="community">Społeczność</option><option value="pets">Zwierzaki</option><option value="more">Więcej</option><option value="checklist">Checklisty</option></select></label>
                 <label>Pokazuj do (włącznie; puste = bez końca) <input type="date" id="config-promo-until"></label>
               </details>
               <details><summary>Dopisek do „Co nowego”</summary><div class="langs" id="config-whatsnew"></div></details>
             </section>
+            <section class="panel"><h2>Karty kampanii (od 1.3)</h2>
+              <p class="hint">Karta nigdy nie pokazuje się dziecku, seniorowi, w 30 dni po stracie (chyba że zaznaczysz) i osobom z Plusem, gdy prowadzi do Plusa. Bez cen, procentów, terminów typu „tylko do” i nagród: serwer odrzuci taki tekst. Aplikacja pokazuje najwyżej jedną kartę, zawsze z „X”; zamknięta nie wraca.</p>
+              <p class="hint" id="cards-empty">Brak kart.</p>
+              <div class="cards" id="config-cards"></div>
+              <div class="row"><button type="button" class="btn" id="card-add">Dodaj kartę</button></div>
+            </section>
             <section class="panel"><h2>Wersje i limity</h2>
               <label>Minimalna wersja Android (versionCode, 0 = bez wymuszenia) <input type="number" inputmode="numeric" id="config-min-android" min="0" step="1"></label>
               <label>Minimalna wersja iOS (numer buildu, 0 = bez wymuszenia) <input type="number" inputmode="numeric" id="config-min-ios" min="0" step="1"></label>
-              <label>Darmowe zwierzaki (limit bez Plus, 1–50; działa od wersji 1.1) <input type="number" inputmode="numeric" id="config-free-pets" min="1" max="50" step="1"></label>
+              <p class="hint" id="config-free-pets">Darmowe zwierzaki (limit bez Plus): 3, stałe.</p>
               <label>Prośba o ocenę: od ilu dni serii przeglądów (1–60) <input type="number" inputmode="numeric" id="config-review" min="1" max="60" step="1"></label>
+              <details><summary>„Jest nowa wersja” (okno w aplikacji, od 1.3)</summary>
+                <p class="hint">Okno „Nowa wersja Tiny Paws” pierwszy raz przy 3. uruchomieniu (dzień po wydaniu), potem co tyle uruchomień, ile wpiszesz, i najwyżej co 3 dni. Nigdy dziecku, przy pilnym alarmie, spóźnionym leku ani razem z oceną, ofertą czy ogłoszeniem.</p>
+                <p class="hint" id="config-ios-now"></p>
+                <label class="check"><input type="checkbox" id="config-latest-ios-auto"><span>iPhone: wersję bierze sam serwer z App Store (co 6 godzin)<small>Odznacz tylko na czas testu (np. 9.9) albo gdy App Store podaje coś złego.</small></span></label>
+                <label>iPhone: wersja w App Store <input type="text" id="config-latest-ios" maxlength="20" placeholder="np. 1.4" inputmode="decimal"></label>
+                <label>iPhone: najniższy iOS tej wersji <input type="text" id="config-latest-ios-min" maxlength="20" placeholder="np. 17.0" inputmode="decimal"></label>
+                <label>iPhone: w sklepie od <input type="date" id="config-latest-ios-since"></label>
+                <p class="hint">Android: wpisz dopiero, gdy wydanie w Google Play ma 100% (przy wydaniu etapowym część osób nie dostałaby jeszcze aktualizacji).</p>
+                <label>Android: wersja w Google Play <input type="text" id="config-latest-android" maxlength="20" placeholder="np. 1.4" inputmode="decimal"></label>
+                <label>Android: jej versionCode <input type="number" inputmode="numeric" id="config-latest-android-code" min="0" step="1"></label>
+                <label>Android: w sklepie na 100% od <input type="date" id="config-latest-android-since"></label>
+                <label>Co które uruchomienie (5–10) <input type="number" inputmode="numeric" id="config-update-every" min="5" max="10" step="1"></label>
+                <p class="hint">Jedno zdanie „co nowego” pod oknem (opcjonalne, do 140 znaków; brak języka = angielski).</p>
+                <div class="langs" id="config-update-notes"></div>
+              </details>
+            </section>
+            <section class="panel"><h2>Polecenia</h2>
+              <p class="hint">Nagroda za polecenie (RevenueCat). Polecający, który już płaci („Na zawsze”, subskrypcja) albo wykorzystał 6 nagród w roku, dostaje zamiast dni podziękowanie. Teksty w aplikacji 1.3 mówią „miesiąc Plus dla Ciebie” i „3 dni dla znajomego”: zmieniaj tylko razem z tekstami.</p>
+              <label>Polecający dostaje <select id="config-referral-days"><option value="3">3 dni</option><option value="7">7 dni</option><option value="30">30 dni (miesiąc)</option><option value="60">60 dni</option><option value="90">90 dni</option></select></label>
+              <label>Znajomy dostaje <select id="config-referral-friend"><option value="1">1 dzień</option><option value="3">3 dni</option><option value="7">7 dni</option><option value="30">30 dni</option></select></label>
+            </section>
+            <section class="panel"><h2>Momenty Plusa</h2>
+              <p class="hint">Jak rzadko aplikacja 1.3 wspomina o Plusie i poleceniach. Aplikacja ma twarde minimum (podane przy polu), więc panel może tylko ograniczyć częstość, nigdy zwiększyć: wpisz mniej, a zadziała minimum. Puste pole = wartość domyślna. Plusa nigdy nie pokazujemy przy alarmach, chorobie, stracie zwierzaka ani w trybie dziecka, niezależnie od tych ustawień.</p>
+              <div id="config-numbers"></div>
+              <details><summary>Wyłączniki funkcji 1.3</summary><p class="hint">Odznacz, żeby awaryjnie wyłączyć nową funkcję w aplikacji 1.3 bez nowej wersji. Domyślnie wszystko włączone.</p><div class="checks" id="config-gold-flags"></div></details>
             </section>
             <section class="panel"><h2>Funkcje i prawo</h2>
               <details><summary>Włączone funkcje</summary><p class="hint">Odznacz, żeby wyłączyć funkcję w aplikacji (awaryjnie, bez nowej wersji).</p><div class="checks" id="config-flags"></div></details>
@@ -230,6 +305,11 @@
             <div class="save-bar"><button type="submit" class="btn primary big">Zapisz ustawienia</button><p class="msg" id="config-msg" role="status"></p></div>
           </form>
         </div>
+        <div data-pane="ogloszenia" class="narrow" hidden>
+          <p class="hint">Ogłoszenie zobaczy każdy telefon z wersją 1.3 lub nowszą raz (okno od dołu na ekranie Dziś, najwyżej jedno dziennie). Nigdy dziecko, nigdy przy chorobie zwierzaka (poczeka), nigdy 30 dni po stracie (chyba że zaznaczysz). Do osób z 1.2 dotrze tylko Komunikat stały.</p>
+          <div class="row"><button type="button" class="btn primary" id="notice-new">Nowe ogłoszenie</button></div>
+          <div id="list-ogloszenia"></div>
+        </div>
         <div data-pane="historia" class="narrow" hidden><div id="list-historia"></div></div>
       </section>
 
@@ -238,7 +318,7 @@
         <div data-pane="panel" class="narrow">
           <div class="menu">
             <a href="#wiecej/kampanie"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg><span>Linki kampanii<small>Link do posta albo plakatu i liczba kliknięć</small></span></a>
-            <a href="#spolecznosc/temat"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>Temat tygodnia<small>Pytanie nad postami w aplikacji</small></span></a>
+            <a href="#spolecznosc/temat"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>Temat (tydzień, miesiąc, wydarzenie)<small>Karta na Dziś i na górze Społeczności</small></span></a>
             <a href="#tresci/ustawienia"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><span>Ustawienia aplikacji<small>Komunikaty, wersje, funkcje, wyłącznik awaryjny</small></span></a>
             <button type="button" id="show-keys"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><span>Skróty klawiszowe<small>Na komputerze: moderacja bez myszy</small></span></button>
             <button type="button" id="refresh-2"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg><span>Odśwież wszystko<small>Na telefonie wystarczy pociągnąć ekran w dół</small></span></button>
@@ -249,12 +329,15 @@
         </div>
         <div data-pane="kampanie" class="narrow" hidden>
           <form class="panel form" id="campaign-form">
-            <p class="hint">Z aplikacją link otwiera wybrany ekran, bez niej stronę ze sklepami. Liczymy tylko kliknięcia, bez danych osób.</p>
+            <p class="hint">Z aplikacją link otwiera wybrany ekran, bez niej stronę ze sklepami. Liczymy tylko kliknięcia, bez danych osób. Od 1.3 linki mają adres tinypawsapp.com; stare linki api.mysticapp.pl działają dalej.</p>
             <label>Nazwa kampanii <input type="text" id="campaign-name" maxlength="40" placeholder="np. wiosna-2027" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
             <label>Co otworzyć w aplikacji <select id="campaign-target">
               <option value="today">Dziś</option><option value="pets">Zwierzaki</option><option value="community">Społeczność</option>
               <option value="more">Więcej</option><option value="referral">Poleć znajomym</option><option value="plus">Plus</option><option value="checklist">Checklisty</option>
+              <option value="food">Co może jeść (od 1.3; starsze wersje otworzą Dziś)</option><option value="weigh">Ważenie wszystkich (od 1.3; starsze wersje otworzą Dziś)</option><option value="water">Dziennik wody (od 1.3; starsze wersje otworzą Dziś)</option>
+              <option value="add_pet">Dodaj zwierzaka (od 1.3; starsze wersje otworzą Dziś)</option><option value="firstdays">Pierwsze 30 dni (od 1.3; starsze wersje otworzą Dziś)</option><option value="guide">Czy to pilne? (od 1.3; starsze wersje otworzą Dziś)</option>
             </select></label>
+            <p class="hint" id="campaign-since" hidden>Działa od 1.3; starsze wersje otworzą Dziś.</p>
             <output id="campaign-link" class="link-out" aria-live="polite"></output>
             <div class="row"><button type="submit" class="btn primary" id="campaign-copy" disabled>Kopiuj link</button></div>
             <p class="msg" id="campaign-msg" role="status"></p>
@@ -271,6 +354,6 @@
   <div class="update" id="update" role="status" hidden><span>Jest nowa wersja panelu.</span><button type="button" class="btn primary" id="update-now">Odśwież</button><button type="button" class="btn" id="update-later">Później</button></div>
   <div class="toast" id="toast" role="status" popover="manual" hidden></div>
   <noscript>Panel potrzebuje JavaScriptu.</noscript>
-  <script type="module" src="../assets/admin.js?v=2becbf52"></script>
+  <script type="module" src="../assets/admin.js?v=276110d0"></script>
 </body>
 </html>

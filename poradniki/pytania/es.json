@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "¿Qué temperatura necesitan?",
+  "tempLead": "¿Demasiado frío, demasiado calor o está bien? Rangos seguros según fuentes veterinarias y de bienestar animal, con una comprobación rápida para tu habitación o tu acuario.",
+  "lifeTitle": "¿Cuánto viven?",
+  "lifeLead": "Cuánto viven de verdad según fuentes veterinarias, y qué ayuda a tu mascota a llegar a la parte alta del rango.",
+  "unit": "Unidad",
+  "empty": "Escribe la temperatura para ver el resultado.",
+  "more": "Más sobre tu mascota",
+  "app": "Las pequeñas señales, todas en un mismo lugar",
+  "appText": "Tiny Paws te recuerda la revisión diaria y guarda juntos el peso, las notas y la medicación, para que notes antes cualquier cambio. Lo básico es gratis y funciona sin cuenta.",
+  "names": {
+   "guinea": "Cobaya",
+   "hamster": "Hámster",
+   "axolotl": "Ajolote",
+   "rat": "Rata",
+   "cockatiel": "Ninfa (carolina)"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "temperatura-ideal-para-cobayas",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Temperatura ideal para cobayas (cuyos): frío y calor",
+   "h1": "¿Cuál es la temperatura ideal para una cobaya?",
+   "description": "Una cobaya puede enfriarse por debajo de 15 °C y sufrir un golpe de calor por encima de 26 °C. Temperatura ideal, comprobación rápida y consejos para el invierno.",
+   "answer": "Por debajo de 15 °C, una cobaya (también llamada cuyo, cuy o conejillo de Indias) puede enfriarse demasiado, y si vive fuera hay que meterla en casa. Una habitación normal, de 17 a 24 °C, le va bien. El calor es igual de peligroso: por encima de 26 °C puede sufrir un golpe de calor.",
+   "barsTitle": "Temperaturas para cobayas",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Demasiado frío",
+     "menos de 15 °C",
+     "métela en casa",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Cómoda",
+     "17–24 °C",
+     "estable y sin corrientes de aire",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Demasiado calor",
+     "más de 26 °C",
+     "riesgo de golpe de calor",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "¿Está bien tu habitación?",
+    "p": "Escribe la temperatura que hace donde está la jaula, medida a la altura de tus cobayas.",
+    "label": "Temperatura actual",
+    "cold": "Demasiado frío. Lleva a tus cobayas a un lugar más cálido, sin corrientes de aire, y dales mucho heno seco para que se metan dentro.",
+    "cool": "Hace un poco de fresco. Pon más heno y más sustrato, corta las corrientes de aire y vuelve a medir esta noche.",
+    "ok": "Están a gusto. Mantén la temperatura estable, porque los cambios bruscos les sientan mal.",
+    "warm": "Empieza a hacer calor. Pon la jaula a la sombra, haz que circule el aire en la habitación y comprueba que tengan agua fresca.",
+    "hot": "Demasiado calor. A esta temperatura una cobaya puede sufrir un golpe de calor. Llévalas ya a una habitación más fresca y fíjate en cómo respiran."
+   },
+   "sections": [
+    {
+     "h": "Por qué cada fuente da números algo distintos",
+     "p": [
+      "La RSPCA considera ideal de 17 a 20 °C y advierte del riesgo por debajo de 15 °C y por encima de 26 °C. La guía de Merck para dueños da de 18 a 24 °C como rango cómodo y dice que el golpe de calor es posible a partir de unos 29 °C. En lo importante coinciden: el margen en el que están a gusto es estrecho."
+     ]
+    },
+    {
+     "h": "¿Pueden vivir fuera las cobayas en invierno?",
+     "p": [
+      "La RSPCA aconseja meterlas en casa cuando hay menos de 15 °C, y en la mayoría de los sitios eso significa todo el invierno. Las cobayas también llevan mal los cambios grandes, así que en primavera espera a que el tiempo sea suave antes de volver a sacarlas."
+     ]
+    },
+    {
+     "h": "El rincón más cálido no siempre es el mejor",
+     "p": [
+      "Pon la jaula lejos de radiadores, ventanas con sol y corrientes de aire. Deja al lado un termómetro barato que guarde la mínima y la máxima. Así sabrás qué pasa a las cuatro de la mañana, cuando nadie está mirando."
+     ]
+    }
+   ],
+   "vet": [
+    "Tu cobaya está fría al tacto, floja o no reacciona. Dale calor poco a poco y llama al veterinario enseguida.",
+    "Con el calor jadea, babea, está débil o no quiere moverse. Puede ser un golpe de calor: empieza a refrescarla y llama al veterinario de inmediato.",
+    "Ha dejado de comer o hace menos heces."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "temperatura-ideal-para-un-hamster",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Temperatura ideal para un hámster y cuándo tiene frío",
+   "h1": "¿Cuál es la temperatura ideal para un hámster?",
+   "description": "Un hámster está bien entre 18 y 26 °C. Por qué el frío puede hacer que entre en letargo, cómo saber si sigue vivo y cómo ayudarlo a entrar en calor.",
+   "answer": "Mantén la habitación de tu hámster entre unos 18 y 26 °C, con los mínimos cambios posibles. PDSA, una organización benéfica británica que atiende a animales, recomienda de 18 a 21 °C. Si hace más frío, el hámster puede entrar en letargo (torpor), un estado peligroso que se parece mucho a la muerte.",
+   "barsTitle": "Temperaturas para hámsters",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Demasiado frío",
+     "menos de 18 °C",
+     "riesgo de letargo",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Cómodo",
+     "18–26 °C",
+     "lo mejor, 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Demasiado calor",
+     "más de 27 °C",
+     "riesgo de golpe de calor",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "¿Está bien tu habitación?",
+    "p": "Escribe la temperatura que hace donde está la jaula. De madrugada puede haber varios grados menos que al anochecer.",
+    "label": "Temperatura actual",
+    "cold": "Demasiado frío para un hámster. Calienta la habitación poco a poco, añade material para el nido y comprueba que tu hámster reacciona.",
+    "cool": "Hace un poco de fresco. Añade material para el nido y vuelve a medir esta noche.",
+    "ok": "Bien para un hámster. Mantén la temperatura estable, también de noche.",
+    "warm": "Empieza a hacer calor. Aparta la jaula del sol y del radiador.",
+    "hot": "Demasiado calor. Un hámster en una jaula no puede escapar del calor. Llévalo ya a un lugar más fresco."
+   },
+   "sections": [
+    {
+     "h": "Letargo: frío, quieto, pero vivo",
+     "p": [
+      "Los hámsters sirios pueden entrar en letargo cuando baja la temperatura. Según PDSA, suele durar desde unas horas hasta unos días. Si tu hámster está frío y no se mueve, no des por hecho lo peor. Mira si respira, aunque sea muy despacio, busca el latido en el pecho con suavidad y acarícialo para ver si mueve los bigotes."
+     ]
+    },
+    {
+     "h": "Cómo dar calor a un hámster en letargo",
+     "p": [
+      "PDSA aconseja comprobar que la habitación no haya bajado de 20 °C y, si ha bajado, subir la temperatura poco a poco. No uses agua caliente ni lo pongas sobre un radiador. Llama al veterinario mientras va entrando en calor, porque un hámster en este estado también puede estar gravemente enfermo.",
+      "Para un hámster sano, 18 °C siguen estando bien. El límite de 20 °C es para uno que ya está frío y no se mueve."
+     ]
+    },
+    {
+     "h": "No dejes que tu hámster hiberne",
+     "p": [
+      "No es un sueño de invierno saludable. Merck señala que los hámsters sirios no acumulan grasa antes y mueren de hambre si no se despiertan de vez en cuando para comer."
+     ]
+    }
+   ],
+   "vet": [
+    "Tu hámster está frío y quieto, aunque veas que respira. Llama al veterinario mientras calientas la habitación.",
+    "No se despierta al subir la temperatura, o se despierta débil y tambaleándose.",
+    "Jadea, babea o está tumbado y estirado por el calor."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, capítulo de un libro veterinario",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "temperatura-del-agua-para-ajolotes",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Temperatura del agua para ajolotes: ideal y límite",
+   "h1": "¿Qué temperatura del agua necesita un ajolote?",
+   "description": "El ajolote necesita agua fresca, de 15 a 18 °C y nunca por encima de 22 °C. Comprueba tu acuario, mira por qué el agua caliente es peligrosa y cómo enfriarla.",
+   "answer": "Mantén el agua de 15 a 18 °C y no dejes nunca que pase de 22 °C. Para un ajolote (o axolotl), el agua caliente es más peligrosa que la fresca. En la mayoría de las casas hace más calor que eso, así que mide el acuario y no la habitación.",
+   "barsTitle": "Temperatura del agua para ajolotes",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideal",
+     "15–18 °C",
+     "todo el año",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Demasiado caliente",
+     "18–22 °C",
+     "empieza a enfriarla",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Peligrosa",
+     "más de 22 °C",
+     "enfríala ya",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "¿Está bien el agua?",
+    "p": "Escribe la temperatura del agua, medida dentro del acuario y lejos de la salida del filtro.",
+    "label": "Temperatura del agua",
+    "cool": "Más fría de lo recomendado. No la calientes de golpe. Deja que suba poco a poco y vuelve a medir mañana.",
+    "ok": "Ideal. En verano mídela todos los días, porque sube rápido.",
+    "warm": "Demasiado caliente. Bájala poco a poco: pon el acuario a la sombra, apaga las luces fuertes y apunta un ventilador hacia la superficie.",
+    "hot": "Peligrosa para un ajolote. Empieza a enfriar el agua ya, poco a poco, y vigila de cerca a tu ajolote."
+   },
+   "sections": [
+    {
+     "h": "Qué le hace el agua caliente a un ajolote",
+     "p": [
+      "Los ajolotes vienen de lagos de agua fresca cercanos a la Ciudad de México. VCA incluye el agua a más de 24 °C entre las causas de problemas de salud, junto con la mala calidad del agua. La Universidad de Kentucky, que mantiene una gran colonia de ajolotes, tiene sus acuarios de 15 a 18 °C y dice que nunca deberían pasar de unos 22 °C."
+     ]
+    },
+    {
+     "h": "Cómo enfriar el acuario",
+     "p": [
+      "Ponlo en la habitación más fresca y nunca a pleno sol. Para los días de calor, el departamento de educación de Nueva Gales del Sur (Australia) propone cubrir el acuario con una toalla húmeda. También ayuda un ventilador que sople sobre la superficie. Si en tu casa hace calor durante meses, necesitarás un enfriador de acuario."
+     ]
+    },
+    {
+     "h": "Cambia el agua sin sobresaltos",
+     "p": [
+      "Cambia más o menos una cuarta parte del agua cada semana y usa agua tratada a la misma temperatura. El pH debe estar entre 6,5 y 8. Anota los números, porque un cambio lento se ve mejor en una lista que en el acuario."
+     ]
+    }
+   ],
+   "vet": [
+    "Tu ajolote ha dejado de comer, o flota y no consigue volver al fondo.",
+    "Tiene las branquias pálidas o dañadas, o una especie de algodón blanco en la piel.",
+    "El agua ha pasado de 24 °C y tu ajolote está inquieto, débil o tumbado de lado."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "cuanto-vive-un-hamster",
+   "checked": "2026-12-17",
+   "short": "2–3 años",
+   "title": "¿Cuánto vive un hámster? Esperanza de vida en casa",
+   "h1": "¿Cuánto vive un hámster?",
+   "description": "Un hámster sirio suele vivir de 2 a 3 años, aunque algunas fuentes dicen de 1 a 2. Qué cambia cuando se hace mayor y cómo notarlo a tiempo.",
+   "answer": "La mayoría de los hámsters sirios viven de 2 a 3 años. Algunas fuentes veterinarias dan un rango más corto, de 1 a 2 años, así que un hámster que llega a los dos ya es mayor. Con ese tamaño la vida pasa rápido, y por eso importan los cambios pequeños.",
+   "barsTitle": "Cuántos años vive un hámster",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Hámster sirio",
+     "2–3 años",
+     "Merck y PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Hámsters domésticos en general",
+     "1–2 años",
+     "tabla de Merck de roedores de compañía",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Por qué los números no coinciden",
+     "p": [
+      "Ni las propias páginas de Merck se ponen de acuerdo: su tabla de roedores de compañía dice de 1 a 2 años y su capítulo sobre hámsters, de 2 a 3 años para los sirios. Un capítulo de un libro veterinario habla de 1,5 a 2,5. Depende mucho de la especie, del criador y de la suerte."
+     ]
+    },
+    {
+     "h": "Qué ayuda a un hámster a envejecer bien",
+     "p": [
+      "Una temperatura estable, una dieta completa en vez de un comedero de semillas del que elige solo lo que le gusta, un sustrato profundo para excavar y tranquilidad durante el día. Pesa a tu hámster una vez por semana. En un animal de 120 gramos, 10 gramos importan."
+     ]
+    },
+    {
+     "h": "Señales de que tu hámster es mayor",
+     "p": [
+      "Los hámsters mayores duermen más, se mueven más despacio y pueden adelgazar. No le eches la culpa de todo a la edad. Respirar rápido o tener la piel azulada puede ser señal de un problema de corazón, algo frecuente en los sirios mayores."
+     ]
+    }
+   ],
+   "vet": [
+    "Tu hámster respira rápido o con esfuerzo cuando está descansando.",
+    "Ha bajado un 10 % de peso o le notas la columna al tocarlo.",
+    "Le has encontrado un bulto, o tiene el trasero mojado y sucio.",
+    "Ha dejado de comer."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, capítulo de un libro veterinario",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "cuanto-vive-una-rata-domestica",
+   "checked": "2026-12-17",
+   "short": "2–3 años",
+   "title": "¿Cuánto vive una rata doméstica? Su edad en años humanos",
+   "h1": "¿Cuánto vive una rata doméstica?",
+   "description": "Una rata doméstica suele vivir de 2 a 3 años. Su edad en años humanos con la regla de la RSPCA, qué la ayuda a vivir más y qué señales piden veterinario.",
+   "answer": "Las ratas domésticas suelen vivir de 2 a 3 años, y algunas más. La RSPCA, una organización británica de protección animal, dice que cada mes de vida de una rata equivale a 2,5 años nuestros. Según esa regla, una rata de un año tiene unos 30.",
+   "barsTitle": "Cuántos años vive una rata",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "La mayoría de las ratas domésticas",
+     "2–3 años",
+     "RSPCA y PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Rango medio",
+     "1,5–3 años",
+     "Merck: de 18 a 36 meses",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "La edad de una rata en años humanos",
+     "p": [
+      "Esta tabla usa la regla de la RSPCA: 2,5 años humanos por cada mes. Es una forma de hacerse una idea, no ciencia, pero muestra por qué un mes sin revisarla es mucho tiempo para una rata."
+     ],
+     "table": [
+      [
+       "Rata",
+       "Persona"
+      ],
+      [
+       "6 meses",
+       "15 años"
+      ],
+      [
+       "1 año",
+       "30 años"
+      ],
+      [
+       "18 meses",
+       "45 años"
+      ],
+      [
+       "2 años",
+       "60 años"
+      ],
+      [
+       "3 años",
+       "90 años"
+      ]
+     ]
+    },
+    {
+     "h": "Qué ayuda a las ratas a vivir más",
+     "p": [
+      "La compañía, porque una rata no debería vivir sola. Y un peso sano: Merck dice que la obesidad es frecuente en las ratas domésticas y que los animales que comen menos calorías viven bastante más. Habla con el veterinario antes de reducirles la comida, y pésalas cada semana mientras lo haces."
+     ]
+    },
+    {
+     "h": "Busca bultos con la mano cada semana",
+     "p": [
+      "Los tumores de mama son frecuentes en las ratas y pueden salir en cualquier punto entre el cuello y las ingles, también en los machos. Merck describe la operación como sencilla, con buena supervivencia si el tumor es benigno. Un bulto pequeño es más fácil de quitar que uno grande."
+     ]
+    }
+   ],
+   "vet": [
+    "Le has encontrado un bulto, aunque sea pequeño y no parezca molestarle.",
+    "Estornuda mucho, respira con esfuerzo o hace una especie de chasquido.",
+    "Ha bajado un 10 % de peso.",
+    "Ha dejado de comer, o está encorvada y con el pelo erizado."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "cuanto-vive-una-ninfa",
+   "checked": "2026-12-17",
+   "short": "10–25 años",
+   "title": "¿Cuánto vive una ninfa (cockatiel)? Esperanza de vida",
+   "h1": "¿Cuánto vive una ninfa?",
+   "description": "Las ninfas o carolinas suelen vivir de 10 a 14 años, y bien cuidadas pueden pasar de 20. Qué dicen las fuentes, qué les acorta la vida y qué señales vigilar.",
+   "answer": "Cuenta con al menos 10 a 14 años, y prepárate para más. Las ninfas (también llamadas carolinas, cocotillas o cockatiels) bien cuidadas pueden vivir de 15 a 25 años, y la más longeva registrada llegó a los 36. Una ninfa que compres hoy puede seguir contigo cuando tus hijos se vayan de casa.",
+   "barsTitle": "Cuántos años vive una ninfa",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Lo habitual, según VCA",
+     "10–14 años",
+     "máximo 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "En cautiverio, según Animal Diversity Web",
+     "15–25 años",
+     "el récord es de 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Por qué el rango es tan amplio",
+     "p": [
+      "VCA, una cadena de hospitales veterinarios, da de 10 a 14 años, con un máximo de 24. El MSD Veterinary Manual dice que hasta 20. Animal Diversity Web, de la Universidad de Míchigan, habla de 15 a 25 años para las aves en cautiverio. Una mejor alimentación es una de las razones por las que viven más que las silvestres."
+     ]
+    },
+    {
+     "h": "Qué ayuda a una ninfa a llegar a mayor",
+     "p": [
+      "Pellets como alimento principal en vez de solo semillas, y además verduras. Espacio para volar todos los días. Aire sin vapores de sartenes antiadherentes recalentadas, sin humo y sin aerosoles. Y pesarla cada semana, porque las aves esconden la enfermedad hasta que está avanzada."
+     ]
+    },
+    {
+     "h": "Piensa en quién la cuidará después",
+     "p": [
+      "Un ave que vive 20 años puede durar más que un trabajo, una casa o una pareja. Anota qué come, cuánto pesa y qué le da miedo. Eso ayuda a quien la cuide unos días ahora y a un nuevo hogar más adelante."
+     ]
+    }
+   ],
+   "vet": [
+    "Tu ninfa está con las plumas ahuecadas en el suelo de la jaula, o mueve la cola arriba y abajo cada vez que respira.",
+    "Ha dejado de comer o casi no hay heces.",
+    "Ha bajado un 10 % de peso, por ejemplo de 90 g a 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

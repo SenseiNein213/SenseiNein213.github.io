@@ -29,8 +29,41 @@ let reports = [{ id: 1, key: "food:rat.nuts", text: "Walnuts are fine in tiny am
 let log = [{ action: "keep", targetKind: "post", target: who(P.ola), at: iso(D), admin: "demo1234", reason: "", reverted: false }, { action: "ban", targetKind: "user", target: { nick: "promo_pets" }, at: iso(D), admin: "demo1234", reason: "Reklama, spam lub link — zasady społeczności pkt 5.", reverted: false }, { action: "ranks", targetKind: "user", target: who(P.tom), at: iso(3 * D), admin: "demo1234", reason: "+helper -tester", reverted: false }, { action: "hide", targetKind: "comment", target: who(P.max), at: iso(4 * D), admin: "demo1234", reason: "Nękanie lub obrażanie innych — zasady pkt 5.", reverted: true }];
 const accounts = Object.values(P).map((p, i) => ({ uid: p.uid, nick: p.nick, avatar: p.avatar, ranks: p.ranks, admin: i === 0, vet: i === 5, plus: i === 4, ban: null, posts: [14, 3, 6, 9, 21, 1][i], comments: [32, 5, 0, 11, 64, 2][i], reported: [0, 1, 6, 1, 0, 0][i], since: iso((4 + i) * D), lastActive: i === 5 ? null : iso((i + 1) * 3 * H), household: i % 2 === 0 }))
   .concat(Array.from({ length: 30 }, (_, i) => ({ uid: "demo-konto-" + (100 + i), nick: i % 7 === 3 ? "" : "Demo " + (i + 1), avatar: "", ranks: [], admin: false, vet: false, plus: false, ban: null, posts: i % 5, comments: i % 9, reported: 0, since: iso(i * 9 * H), lastActive: null, household: true })));
-let weekly = { pl: "Gdzie śpi Twój zwierzak?", en: "Where does your pet sleep?", until: iso(-4 * D) };
-let config = { version: 12, updatedAt: iso(2 * D), communityPaused: false, messagePl: "", messageEn: "", minAndroid: 0, minIos: 0, freePets: 3, videoTabThreshold: 20, videoPosts: 7, flags: { video_tab: true }, messages: {}, promo: {}, whatsNew: {}, messageRegions: [], messagePlatform: "", promoTarget: "", promoUntil: "", reviewStreak: 7, freeFeatures: [], legal: { AU: { corn_snake: "banned" } } };
+let weekly = { id: "t-demo-1", kind: "week", pl: "Gdzie śpi Twój zwierzak?", en: "Where does your pet sleep?", startedAt: iso(3 * D), until: iso(-4 * D) };
+// 1.3 (PN N3, P5b): bieżący i zaplanowany temat z pełnymi danymi, galeria zdjęć ze zgodami (wszystko zmyślone)
+let topics = [
+  { id: "t-demo-1", kind: "week", pl: weekly.pl, en: weekly.en, startedAt: iso(3 * D), until: weekly.until, sub: { pl: "Pokaż ulubione miejsce na drzemkę.", en: "Show us the favourite nap spot." }, image: "", imageAlt: {}, button: {}, target: "",
+    photos: 14, thumbs: [pic("#dcead9", "#fffdf7", true), pic("#f8e5bd", "#cf8a4a"), pic("#e7dcf4", "#8f8a86")] },
+  { id: "t-demo-2", kind: "event", pl: "Tydzień królika", en: "Rabbit week", startedAt: new Date(new Date(dayOf(-10) + "T00:00:00").getTime()).toISOString(), until: new Date(new Date(dayOf(-17) + "T00:00:00").getTime()).toISOString(),
+    sub: { pl: "Co dziś chrupie Twój królik?", en: "What is your rabbit crunching today?" }, image: pic("#f9ded3", "#fffdf7", true), imageAlt: { pl: "Rysunek królika", en: "A rabbit drawing" }, button: { pl: "Sprawdź pokarmy", en: "Check foods" }, target: "food", photos: 0, thumbs: [] },
+];
+const shot = (id, a, b, ears, extra) => Object.assign({ postId: id, thumb: pic(a, b, ears), full: pic(a, b, ears), w: 1600, h: 1200, alt: "", topic: weekly.pl }, extra);
+let gallery = {
+  review: [
+    shot("p-201", "#dcead9", "#fffdf7", true, { species: "rabbit", petName: "Kluska", nick: P.ola.nick, createdAt: iso(5 * H), web: true, fb: true, nickOk: true }),
+    shot("p-202", "#f8e5bd", "#cf8a4a", false, { species: "hamster", petName: "Ziarenko", nick: P.max.nick, createdAt: iso(26 * H), web: true, fb: false, nickOk: false }),
+    shot("p-203", "#e7dcf4", "#8f8a86", false, { species: "rat", petName: "Pan Wąsik", nick: P.tom.nick, createdAt: iso(2 * D), web: true, fb: true, nickOk: false }),
+  ],
+  fb: [
+    shot("p-180", "#cfe0f4", "#fffdf7", true, { species: "guinea_pig", petName: "Mochi", nick: P.yuki.nick, createdAt: iso(4 * D), web: true, fb: true, nickOk: true }),
+    shot("p-176", "#f9ded3", "#b98a62", false, { species: "budgie", petName: "Kiwi", nick: "Demo 3", createdAt: iso(6 * D), web: false, fb: true, nickOk: false }),
+  ],
+  withdrawn: [
+    { uid: "demo-konto-106", nick: "Demo 7", purpose: "fb", ref: "", at: iso(2 * D), deadline: iso(-5 * D), overdue: false },
+    { uid: "demo-konto-111", nick: "Demo 12", purpose: "post_off", ref: "p-120", at: iso(9 * D), deadline: iso(2 * D), overdue: true },
+  ],
+};
+let invites = 5;
+let config = { version: 12, updatedAt: iso(2 * D), communityPaused: false, messagePl: "", messageEn: "", minAndroid: 0, minIos: 0, freePets: 3, videoTabThreshold: 20, videoPosts: 7, flags: { video_tab: true }, messages: {}, promo: {}, whatsNew: {}, messageRegions: [], messagePlatform: "", promoTarget: "", promoUntil: "", reviewStreak: 7, freeFeatures: [], legal: { AU: { corn_snake: "banned" } },
+  // 1.3: karty kampanii, „Jest nowa wersja”, nagroda za polecenie (przykład)
+  cards: [{ id: "pokarmy-zima", enabled: true, title: { pl: "Przewodnik po pokarmach", en: "Pet Food Guide" }, text: { pl: "Czy Twój zwierzak może to zjeść? Ponad 80 pokarmów z rysunkiem, porcją i źródłem.", en: "Can your pet eat it? 80+ foods with a drawing, a portion and a source." },
+    button: { pl: "Sprawdź pokarm", en: "Check a food" }, target: "food", meadow: false, from: dayOf(0), until: dayOf(-14), regions: [], excludeRegions: [], platform: "", minAndroid: 0, minIos: 0, species: [], lossSafe: false, priority: 50, image: "", imageAlt: {} }],
+  targets: ["today", "pets", "community", "more", "referral", "plus", "checklist", "food", "weigh", "water", "add_pet", "firstdays", "guide"],
+  latestAndroid: "", latestAndroidCode: 0, latestAndroidSince: "", latestIos: "1.3", latestIosMinOs: "17.0", latestIosSince: dayOf(3), latestIosAuto: true, updateEvery: 7, updateNotes: {},
+  referralDays: 30, referralFriendDays: 3 };
+let notices = [{ id: "a2", status: "live", title: { pl: "Przewodnik po pokarmach już jest", en: "The Pet Food Guide is here" }, text: { pl: "Sprawdź, co może jeść Twój zwierzak: rysunek, porcja i źródło.", en: "Check what your pet can eat: a drawing, a portion and a source." },
+  button: { pl: "Sprawdź", en: "Check" }, imageAlt: {}, target: "food", image: "", imageW: 0, imageH: 0, from: dayOf(2), until: dayOf(-5), regions: [], excludeRegions: [], platform: "", minAndroid: 0, minIos: 0, maxAndroid: 0, maxIos: 0, species: [], lossSafe: false, priority: 50 },
+  { id: "a1", status: "draft", title: { pl: "Święta z Łapkami", en: "Holidays with Tiny Paws" }, text: { pl: "Szkic.", en: "Draft." }, button: {}, imageAlt: {}, target: "", image: "", imageW: 0, imageH: 0, from: dayOf(-1), until: dayOf(-8), regions: ["PL"], excludeRegions: [], platform: "", minAndroid: 0, minIos: 0, maxAndroid: 0, maxIos: 0, species: [], lossSafe: false, priority: 50 }];
 const texts = { pl: { emergency_breathing_text: "Oddycha z otwartym pyszczkiem albo bokami? Jedź do weterynarza od razu." } };
 const data = { norms: { "budgie.weight_g": [25, 48] }, foods: { "rabbit.peas": "avoid" }, hidden: ["fact_canary_2"] };
 let hist = [{ id: 2, kind: "config", key: "", lang: "", before: JSON.stringify({ freePets: 2, reviewStreak: 5 }), after: JSON.stringify({ freePets: 3, reviewStreak: 7 }), at: iso(2 * D), admin: "demo1234" }, { id: 1, kind: "text", key: "emergency_breathing_text", lang: "pl", before: "", after: texts.pl.emergency_breathing_text, at: iso(5 * D), admin: "demo1234" }];
@@ -137,8 +170,29 @@ const ROUTES = {
   content: (b) => Object.assign({ version: 4, texts: texts[b.lang] || {} }, data), "content/save": (b) => { const t = (texts[b.lang] = Object.assign({}, texts[b.lang])); if (b.text) t[b.key] = b.text; else delete t[b.key]; },
   "content/data": (b) => { const [kind, ...r] = b.key.split(":"), key = r.join(":"); if (kind === "hide") data.hidden = data.hidden.filter((x) => x !== key).concat(b.value ? [key] : []); else { const m = kind === "norm" ? data.norms : data.foods; if (b.value) m[key] = kind === "norm" ? b.value.split("-") : b.value; else delete m[key]; } },
   history: () => ({ items: hist }), "history/revert": (b) => { hist = hist.filter((h) => h.id !== b.id); return { items: hist }; },
-  topic: (b) => { weekly = b.days ? { pl: b.pl, en: b.en, until: iso(-b.days * D) } : null; },
-  campaigns: () => ({ campaigns: [{ campaign: "fb-przyklad", today: 6, last7: 41, total: 74, lastDay: dayOf(0) }, { campaign: "pinterest-krolik", today: 1, last7: 12, total: 38, lastDay: dayOf(0) }] }),
+  topic: (b) => {
+    if (!b.days && b.id) { topics = topics.filter((t) => t.id !== b.id || new Date(t.startedAt).getTime() <= NOW); return; } // usunięcie zaplanowanego
+    if (!b.days) { topics = topics.filter((t) => t.id !== (weekly && weekly.id) && new Date(t.startedAt).getTime() > NOW); weekly = null; return; }
+    const start = b.from ? new Date(b.from + "T00:00:00").getTime() : Date.now(), old = topics.find((t) => t.id === b.id);
+    const t = Object.assign({ photos: 0, thumbs: [] }, old, { id: b.id || "t-demo-" + Date.now(), kind: b.kind || "week", pl: b.pl, en: b.en, sub: b.sub || {}, image: b.image || "", imageAlt: b.imageAlt || {}, button: b.button || {}, target: b.target || "" });
+    if (!old || b.from) { t.startedAt = new Date(start).toISOString(); t.until = new Date(start + b.days * D).toISOString(); }
+    else t.until = new Date(new Date(old.startedAt).getTime() + b.days * D).toISOString();
+    if (b.from && topics.some((x) => x.id !== t.id && new Date(x.startedAt).getTime() > NOW)) { const e = new Error("topic_overlap"); e.status = 400; throw e; }
+    topics = topics.filter((x) => x.id !== t.id && (b.from || new Date(x.startedAt).getTime() > NOW)).concat([t]);
+    if (!b.from) weekly = { id: t.id, kind: t.kind, pl: t.pl, en: t.en, startedAt: t.startedAt, until: t.until };
+  },
+  // kształt jak TopicListDto na serwerze: {topics} ze stanem
+  topics: () => ({ topics: topics.map((t) => Object.assign({}, t, { state: new Date(t.startedAt).getTime() > NOW ? "scheduled" : weekly && t.id === weekly.id ? "active" : "ended" })) }),
+  // kształt jak AdminGalleryDto na serwerze: wycofania w `withdrawn`, bez liczby zaproszeń (ta z feature/invite {dry})
+  gallery: (b) => (b.tab === "withdrawn" ? { tab: b.tab, withdrawn: gallery.withdrawn, waiting: gallery.review.length } : { tab: b.tab, items: gallery[b.tab] || [], waiting: gallery.review.length }),
+  "gallery/decide": (b) => { const it = gallery.review.find((x) => x.postId === b.postId); gallery.review = gallery.review.filter((x) => x !== it); if (b.ok && it && it.fb) gallery.fb.unshift(it); },
+  "feature/invite": (b) => { if (b && b.dry) return { count: invites }; const sent = invites; invites = 0; return { count: sent }; },
+  campaigns: () => ({ campaigns: [{ campaign: "fb-przyklad", today: 6, last7: 41, total: 74, lastDay: dayOf(0), ios7: 9, android7: 4 }, { campaign: "pinterest-krolik", today: 1, last7: 12, total: 38, lastDay: dayOf(0), ios7: 3, android7: 1 }],
+    channels: [{ channel: "sitterweb", ios7: 2, android7: 1, total: 5 }, { channel: "ref", ios7: 4, android7: 0, total: 7 }] }),
+  announcements: () => ({ maxLive: 5, items: notices.map((n, i) => ({ item: n, createdAt: iso((i + 2) * D), updatedAt: iso(i * H), seen: i ? 0 : 312, tap: i ? 0 : 41, closed: i ? 0 : 250, seen7: i ? 0 : 280, seenAndroid: i ? 0 : 90, seenIos: i ? 0 : 222, estimate: i ? null : 2100, reach: i ? 0 : 2400, ended: false })) }),
+  "announcements/save": (b) => { const n = Object.assign({}, b, { id: b.id || "a" + (notices.length + 1) }); notices = [n].concat(notices.filter((x) => x.id !== n.id)); return n; },
+  "announcements/status": (b) => { notices = notices.map((x) => (x.id === b.id ? Object.assign({}, x, { status: b.status }) : x)); return notices.find((x) => x.id === b.id); },
+  "announcements/image": () => ({ id: "demo", path: pic("#dcead9", "#fffdf7", true), w: 1200, h: 675 }),
   usage: () => ({ dau: 9, wau: 21, mau: 34, platforms: { ios: 22, android: 12 }, retention: { cohort: 34, d1: 16, d7: 9, d30: 0 }, features: { check: 27, weight: 21, photos: 16, food: 14 } }),
   crashes: () => ({ groups: [{ hash: "a1", count: 4, lastAt: iso(8 * H), platform: "android", version: "1.1.0", title: "java.lang.IllegalStateException: demo", sample: "java.lang.IllegalStateException: demo\n  at com.mysticapp.tinypaws.ui.care.DailyCheckScreenKt.Field(DailyCheckScreen.kt:120)\n  at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.jvm.kt:118)" }] }),
   starts: () => ({ days: days14(), devices: Array.from({ length: 12 }, (_, i) => ({ id: "demo" + (1000 + i * 37), platform: i % 3 ? "ios" : "android", version: i % 3 ? "110" : "1.1.0 (8)", model: i % 3 ? "" : "Pixel 8", os: i % 3 ? "" : "Android 16", lang: ["en-US", "pl-PL", "de-DE"][i % 3], firstDay: dayOf(9 - (i % 8)), lastDay: dayOf(i % 2), days: 1 + i % 6, starts: 2 + i * 3 })), devices7: 131, devices30: 212, consents: { usage: { ios: 22, android: 12 }, push: { ios: 31, android: 14 }, profiles: 88 } }),
@@ -150,10 +204,11 @@ const ROUTES = {
 /** ?demo=1&stan=404 (stary serwer) albo &stan=offline (bez internetu): podgląd tych stanów. */
 const STATE = new URLSearchParams(location.search).get("stan");
 export function answer(path, body) {
+  (globalThis.demoCalls = globalThis.demoCalls || []).push({ path, body }); // tylko podgląd: które trasy wywołał panel
   return new Promise((ok, no) => setTimeout(() => {
     if (STATE === "offline") { no(new TypeError("demo offline")); return; }
     if (STATE === "404" && /^analytics/.test(path)) { const e = new Error("HTTP 404"); e.status = 404; no(e); return; }
     if (!ROUTES[path]) { const e = new Error("HTTP 404"); e.status = 404; no(e); return; }
-    ok(JSON.parse(JSON.stringify(ROUTES[path](body) || {})));
+    try { ok(JSON.parse(JSON.stringify(ROUTES[path](body) || {}))); } catch (e) { no(e); }
   }, 220 + rnd(path.length) * 300));
 }

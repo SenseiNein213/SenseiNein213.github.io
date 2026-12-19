@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Jaká teplota je správná?",
+  "tempLead": "Moc zima, moc teplo, nebo akorát? Bezpečná rozmezí z veterinárních zdrojů a od organizací na ochranu zvířat a k tomu rychlá kontrola pro tvůj pokoj nebo akvárium.",
+  "lifeTitle": "Jak dlouho žijí?",
+  "lifeLead": "Kolika let se zvířata opravdu dožívají podle veterinárních zdrojů a co jim pomáhá dožít se co nejvyššího věku.",
+  "unit": "Jednotka",
+  "empty": "Zadej teplotu a uvidíš výsledek.",
+  "more": "Víc o tvém zvířátku",
+  "app": "Měj i drobné příznaky na jednom místě",
+  "appText": "Tiny Paws ti připomene každodenní kontrolu a drží pohromadě váhu, poznámky i léky, takže si změny všimneš dřív. Základní funkce jsou zdarma a fungují bez účtu.",
+  "names": {
+   "guinea": "Morče",
+   "hamster": "Křeček",
+   "axolotl": "Axolotl",
+   "rat": "Potkan",
+   "cockatiel": "Korela"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "jaka-teplota-pro-morce",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Jaká teplota je pro morče ideální a kdy je mu zima?",
+   "h1": "Při jaké teplotě je morčeti zima?",
+   "description": "Pod 15 °C může morče prochladnout, nad 26 °C se přehřívá. Ideální teplota v pokoji, rychlá kontrola pro ten tvůj a rady na zimu.",
+   "answer": "Pod 15 °C může morče prochladnout, a pokud žije venku, mělo by se přestěhovat dovnitř. Běžný pokoj se 17 až 24 °C mu vyhovuje. Horko je stejně nebezpečné: nad 26 °C morčeti hrozí úpal.",
+   "barsTitle": "Přehled teplot pro morče",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Moc zima",
+     "pod 15 °C",
+     "přenes je dovnitř",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Příjemně",
+     "17–24 °C",
+     "stálá teplota, žádný průvan",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Moc horko",
+     "nad 26 °C",
+     "hrozí úpal",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "Je u tebe v pokoji dobře?",
+    "p": "Zadej teplotu v místě, kde stojí klec. Měř ve výšce, ve které morčata jsou.",
+    "label": "Teplota teď",
+    "cold": "Moc zima. Přenes morčata někam do tepla, kde netáhne, a dej jim hodně suchého sena, ať se mají do čeho zahrabat.",
+    "cool": "Trochu chladno. Přidej seno a podestýlku, zamez průvanu a večer změř teplotu znovu.",
+    "ok": "Příjemně. Udržuj teplotu stálou, rychlé změny morčata špatně snášejí.",
+    "warm": "Začíná být teplo. Dej klec do stínu, zajisti v pokoji proudění vzduchu a čerstvou vodu.",
+    "hot": "Moc horko. Při téhle teplotě můžou morčata dostat úpal. Hned je přenes do chladnější místnosti a sleduj, jak dýchají."
+   },
+   "sections": [
+    {
+     "h": "Proč zdroje uvádějí trochu jiná čísla",
+     "p": [
+      "RSPCA považuje za ideální 17 až 20 °C a varuje před teplotami pod 15 °C a nad 26 °C. Příručka Merck pro chovatele píše, že příjemných je 18 až 24 °C a že úpal hrozí zhruba nad 29 °C. Na tom hlavním se shodnou: rozmezí, ve kterém je morčeti dobře, je úzké."
+     ]
+    },
+    {
+     "h": "Můžou být morčata v zimě venku?",
+     "p": [
+      "RSPCA radí přestěhovat je dovnitř, když je méně než 15 °C, což na většině míst znamená celou zimu. Morčata navíc špatně snášejí velké výkyvy, takže na jaře s návratem ven počkej, až se oteplí."
+     ]
+    },
+    {
+     "h": "Nejteplejší místo nebývá vždycky nejlepší",
+     "p": [
+      "Nestav klec k topení, k oknu, kam svítí slunce, ani do průvanu. Dej k ní levný teploměr, který si pamatuje minimum a maximum. Ukáže ti, co se děje ve čtyři ráno, když se nikdo nedívá."
+     ]
+    }
+   ],
+   "vet": [
+    "Morče je na dotek studené, ochablé nebo nereaguje. Opatrně ho zahřívej a hned volej veterináři.",
+    "V horku rychle a těžce dýchá, slintá, je slabé nebo se nechce hýbat. Může to být úpal, takže ho začni ochlazovat a okamžitě volej veterináři.",
+    "Přestalo žrát nebo má míň bobků."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "jaka-teplota-pro-krecka",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Jaká teplota je pro křečka nejlepší a kdy je mu zima",
+   "h1": "Jaká teplota je pro křečka nejlepší?",
+   "description": "Křečkovi je dobře při 18 až 26 °C. Proč může v chladném pokoji upadnout do strnulosti, jak poznat, že žije, a jak ho správně zahřát.",
+   "answer": "V pokoji, kde křeček žije, udržuj asi 18 až 26 °C a co nejmenší výkyvy. Britská charita PDSA, která pomáhá zvířatům, doporučuje 18 až 21 °C. Když je chladněji, může křeček upadnout do strnulosti (torporu). Je to nebezpečný stav, který hodně připomíná smrt.",
+   "barsTitle": "Přehled teplot pro křečka",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Moc zima",
+     "pod 18 °C",
+     "hrozí strnulost z chladu",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Příjemně",
+     "18–26 °C",
+     "nejlepší je 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Moc horko",
+     "nad 27 °C",
+     "hrozí úpal",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "Je u tebe v pokoji dobře?",
+    "p": "Zadej teplotu v místě, kde stojí klec. V noci tam může být o několik stupňů méně než večer.",
+    "label": "Teplota teď",
+    "cold": "Na křečka moc zima. Pomalu pokoj vytop, přidej materiál na hnízdo a zkontroluj, jestli na tebe křeček reaguje.",
+    "cool": "Trochu chladno. Přidej materiál na hnízdo a večer změř teplotu znovu.",
+    "ok": "Pro křečka v pořádku. Udržuj teplotu stálou, i v noci.",
+    "warm": "Začíná být teplo. Přesuň klec ze slunce a dál od topení.",
+    "hot": "Moc horko. Křeček v kleci nemá kam před horkem utéct. Hned ho přenes někam do chladu."
+   },
+   "sections": [
+    {
+     "h": "Strnulost z chladu: studený, nehybný, ale živý",
+     "p": [
+      "Když teplota klesne, může syrský křeček upadnout do strnulosti. Podle PDSA to obvykle trvá několik hodin až několik dní. Pokud je křeček studený a nehýbe se, nemysli hned na nejhorší. Sleduj, jestli pomalu nedýchá, zkus mu na hrudníku jemně nahmatat tep a pohlaď ho, jestli mu necuknou vousky."
+     ]
+    },
+    {
+     "h": "Jak zahřát křečka ve strnulosti",
+     "p": [
+      "PDSA radí zkontrolovat, jestli teplota v pokoji neklesla pod 20 °C, a pokud ano, postupně ji zvyšovat. Nepoužívej horkou vodu a nepokládej křečka na topení. Zavolej veterináři už během zahřívání, protože křeček v tomhle stavu může být i vážně nemocný.",
+      "Zdravému křečkovi 18 °C pořád stačí. Hranice 20 °C platí pro křečka, který už je studený a nehýbe se."
+     ]
+    },
+    {
+     "h": "Nenech křečka upadnout do zimního spánku",
+     "p": [
+      "Pro křečka to není zdravý zimní spánek. Příručka Merck upozorňuje, že si syrští křečci předem nevytvářejí tukové zásoby, a když se občas neprobudí a nenajedí se, zemřou hlady."
+     ]
+    }
+   ],
+   "vet": [
+    "Křeček je studený a nehýbe se, i když vidíš, že dýchá. Zavolej veterináři, zatímco vytápíš pokoj.",
+    "Neprobouzí se, i když se v pokoji otepluje, nebo je po probuzení slabý a vrávorá.",
+    "V horku rychle a těžce dýchá, slintá nebo leží natažený."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "teplota-vody-pro-axolotla",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Teplota vody pro axolotla: ideál a nebezpečná hranice",
+   "h1": "Jakou teplotu vody potřebuje axolotl?",
+   "description": "Axolotl potřebuje chladnou vodu: 15 až 18 °C a nikdy ne víc než 22 °C. Zkontroluj své akvárium a zjisti, proč je teplá voda nebezpečná a jak ji ochladit.",
+   "answer": "Udržuj vodu na 15 až 18 °C a nikdy ji nenech vystoupat nad 22 °C. Teplá voda je pro axolotla větší nebezpečí než chladná. Ve většině bytů je tepleji, než axolotl potřebuje, takže měř teplotu v akváriu, ne v pokoji.",
+   "barsTitle": "Přehled teplot vody pro axolotla",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideální",
+     "15–18 °C",
+     "po celý rok",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Moc teplá",
+     "18–22 °C",
+     "začni chladit",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Nebezpečná",
+     "nad 22 °C",
+     "hned ochlazuj",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "Má tvoje voda správnou teplotu?",
+    "p": "Zadej teplotu vody. Měř ji přímo v akváriu, dál od výtoku z filtru.",
+    "label": "Voda teď",
+    "cool": "Chladnější, než se doporučuje. Neohřívej ji prudce. Nech teplotu pomalu stoupat a zítra změř znovu.",
+    "ok": "Ideální. V létě měř každý den, protože teplota rychle stoupá.",
+    "warm": "Moc teplá. Ochlazuj ji pomalu: zastiň akvárium, vypni silná světla a namiř na hladinu ventilátor.",
+    "hot": "Pro axolotla nebezpečná. Začni vodu hned, ale postupně ochlazovat a axolotla pečlivě sleduj."
+   },
+   "sections": [
+    {
+     "h": "Co dělá teplá voda s axolotlem",
+     "p": [
+      "Axolotli pocházejí z chladných jezer u města Mexika. VCA řadí vodu nad 24 °C mezi příčiny zdravotních potíží, spolu se špatnou kvalitou vody. Kentucká univerzita, která chová velkou kolonii axolotlů, drží v nádržích 15 až 18 °C a uvádí, že teplota nemá nikdy přesáhnout zhruba 22 °C."
+     ]
+    },
+    {
+     "h": "Jak akvárium ochladit",
+     "p": [
+      "Postav ho do nejchladnější místnosti a nikdy ne na přímé slunce. V horkých dnech doporučuje ministerstvo školství australského státu Nový Jižní Wales přehodit přes akvárium vlhký ručník. Pomůže i ventilátor, který fouká přes hladinu. Pokud máš doma teplo celé měsíce, budeš potřebovat chladič do akvária."
+     ]
+    },
+    {
+     "h": "Výměna vody bez šoku",
+     "p": [
+      "Každý týden vyměň asi čtvrtinu vody a použij upravenou vodu o stejné teplotě. Hodnota pH by se měla držet mezi 6,5 a 8. Čísla si zapisuj, protože pomalé změny si v seznamu všimneš snáz než v akváriu."
+     ]
+    }
+   ],
+   "vet": [
+    "Axolotl přestal žrát nebo se vznáší a nemůže se dostat zpátky dolů.",
+    "Žábry jsou bledé nebo poškozené, případně je na kůži bílý povlak jako vata.",
+    "Voda měla víc než 24 °C a axolotl je neklidný, slabý nebo leží na boku."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "jak-dlouho-zije-krecek",
+   "checked": "2026-12-17",
+   "short": "2–3 roky",
+   "title": "Jak dlouho žije křeček? Kolika let se dožívá doma",
+   "h1": "Jak dlouho žije křeček?",
+   "description": "Syrský křeček žije obvykle 2 až 3 roky, některé zdroje uvádějí jen 1 až 2. Co se mění, když křeček stárne, a jak si toho všimnout včas.",
+   "answer": "Většina syrských křečků žije 2 až 3 roky. Některé veterinární zdroje uvádějí jen 1 až 2 roky, takže dvouletý křeček už je starý. Tak malému zvířeti život utíká rychle, a proto jsou důležité i malé změny.",
+   "barsTitle": "Délka života křečka v letech",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Syrský (zlatý) křeček",
+     "2–3 roky",
+     "Merck a PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Domácí křečci obecně",
+     "1–2 roky",
+     "tabulka Merck pro domácí hlodavce",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Proč se čísla neshodují",
+     "p": [
+      "Neshodnou se ani stránky příručky Merck: tabulka pro domácí hlodavce uvádí 1 až 2 roky, kapitola o křečcích 2 až 3 roky u syrského křečka. Kapitola v jedné veterinární knize píše o 1,5 až 2,5 roku. Hodně záleží na druhu, na chovateli a na štěstí."
+     ]
+    },
+    {
+     "h": "Co křečkovi pomáhá dožít se stáří ve zdraví",
+     "p": [
+      "Stálá teplota v pokoji, vyvážené krmení místo misky, ze které si vybírá jen semínka, hluboká podestýlka na hrabání a přes den klid. Važ křečka jednou týdně. Když zvíře váží 120 g, je 10 g hodně."
+     ]
+    },
+    {
+     "h": "Jak poznat starého křečka",
+     "p": [
+      "Starší křečci víc spí, pomaleji se pohybují a někdy zhubnou. Nesváděj ale všechno na věk. Zrychlené dýchání nebo namodralá kůže můžou být známkou potíží se srdcem, které jsou u starších syrských křečků časté."
+     ]
+    }
+   ],
+   "vet": [
+    "Křeček v klidu dýchá rychle nebo těžce.",
+    "Zhubl o 10 % nebo mu jde nahmatat páteř.",
+    "Má na těle bulku nebo mokrý a špinavý zadeček.",
+    "Přestal žrát."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "jak-dlouho-zije-potkan",
+   "checked": "2026-12-17",
+   "short": "2–3 roky",
+   "title": "Jak dlouho žije potkan? Věk potkana v lidských letech",
+   "h1": "Jak dlouho žije domácí potkan?",
+   "description": "Domácí potkan žije obvykle 2 až 3 roky. Přepočet věku potkana na lidské roky podle RSPCA, co mu prodlouží život a které příznaky patří k veterináři.",
+   "answer": "Domácí potkani žijí obvykle 2 až 3 roky, někteří i déle. RSPCA, britská charita na ochranu zvířat, uvádí, že jeden měsíc života potkana odpovídá 2,5 roku u člověka. Ročnímu potkanovi je tak v přepočtu asi 30.",
+   "barsTitle": "Délka života potkana v letech",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Většina domácích potkanů",
+     "2–3 roky",
+     "RSPCA a PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Průměrné rozmezí",
+     "1,5–3 roky",
+     "Merck: 18 až 36 měsíců",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Věk potkana v lidských letech",
+     "p": [
+      "Tabulka vychází z pravidla RSPCA: každý měsíc se počítá za 2,5 lidského roku. Je to přirovnání, ne věda, ale dobře ukazuje, proč je měsíc bez kontroly pro potkana dlouhá doba."
+     ],
+     "table": [
+      [
+       "Potkan",
+       "Člověk"
+      ],
+      [
+       "6 měsíců",
+       "15 let"
+      ],
+      [
+       "1 rok",
+       "30 let"
+      ],
+      [
+       "18 měsíců",
+       "45 let"
+      ],
+      [
+       "2 roky",
+       "60 let"
+      ],
+      [
+       "3 roky",
+       "90 let"
+      ]
+     ]
+    },
+    {
+     "h": "Co potkanům pomáhá žít déle",
+     "p": [
+      "Společnost, protože potkani nemají žít sami. A taky zdravá váha: podle příručky Merck je obezita u domácích potkanů častá a zvířata, která dostávají méně kalorií, žijí výrazně déle. Než začneš krmení ubírat, poraď se s veterinářem a potkany během té doby každý týden važ."
+     ]
+    },
+    {
+     "h": "Každý týden hledej bulky",
+     "p": [
+      "Nádory mléčné žlázy jsou u potkanů časté a můžou vyrůst kdekoli od krku po třísla, i u samců. Příručka Merck popisuje operaci jako jednoduchou a s dobrou šancí na přežití, pokud je nádor nezhoubný. Malá bulka se odstraňuje snáz než velká."
+     ]
+    }
+   ],
+   "vet": [
+    "Na těle je bulka, i když je malá a potkanovi zjevně nevadí.",
+    "Potkan hodně kýchá, namáhavě dýchá nebo vydává cvakavé zvuky.",
+    "Zhubl o 10 %.",
+    "Přestal žrát nebo sedí nahrbený a má naježenou srst."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "jak-dlouho-zije-korela",
+   "checked": "2026-12-17",
+   "short": "10–25 let",
+   "title": "Jak dlouho žije korela? Kolika let se dožívá v zajetí",
+   "h1": "Jak dlouho žije korela?",
+   "description": "Korely se často dožívají 10 až 14 let a při dobré péči i víc než 20. Co říkají zdroje, co korele zkracuje život a kterých příznaků si všímat.",
+   "answer": "Počítej nejméně s 10 až 14 lety a připrav se i na víc. Korela, o kterou je dobře postaráno, se může dožít 15 až 25 let a nejstarší známé bylo 36. Korela, kterou si pořídíš dnes, s tebou možná bude ještě v době, kdy se děti odstěhují z domu.",
+   "barsTitle": "Délka života korely v letech",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Obvykle, podle VCA",
+     "10–14 let",
+     "maximum 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "V zajetí, podle Animal Diversity Web",
+     "15–25 let",
+     "rekord je 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Proč je rozmezí tak široké",
+     "p": [
+      "VCA, síť veterinárních klinik, uvádí 10 až 14 let a maximum 24. MSD Veterinary Manual píše až o 20 letech. Animal Diversity Web, který spravuje Michiganská univerzita, udává u ptáků v zajetí 15 až 25 let. Lepší krmení je jeden z důvodů, proč žijí déle než ptáci ve volné přírodě."
+     ]
+    },
+    {
+     "h": "Co korele pomáhá dožít se vysokého věku",
+     "p": [
+      "Pelety jako hlavní krmení místo samotných semínek a k nim zelenina. Každý den prostor k létání. Vzduch bez výparů z přepálených nepřilnavých pánví, bez kouře a sprejů. A jednou týdně vážení, protože ptáci skrývají nemoc, dokud není pokročilá."
+     ]
+    },
+    {
+     "h": "Mysli na to, kdo se o ni postará potom",
+     "p": [
+      "Pták, který žije 20 let, může přečkat práci, byt i vztah. Zapiš si, co žere, kolik váží a čeho se bojí. Teď to usnadní život tomu, kdo ho hlídá, a později novému domovu."
+     ]
+    }
+   ],
+   "vet": [
+    "Korela sedí načepýřená na dně klece nebo se jí s každým nádechem pohupuje ocas.",
+    "Přestala žrát nebo skoro netrusí.",
+    "Zhubla o 10 %, například z 90 g na 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

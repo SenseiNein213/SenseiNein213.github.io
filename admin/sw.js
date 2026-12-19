@@ -3,7 +3,7 @@
    Odpowiedzi serwera, logowania Firebase i zdjęć użytkowników NIE przechodzą przez tę pamięć. */
 "use strict";
 const A = "../assets/";
-const SHELL = ["./", "manifest.webmanifest", A + "admin.css", A + "admin.js", A + "admin-core.js", A + "admin-charts.js", A + "admin-people.js", A + "admin-content.js", A + "admin-analytics.js", A + "admin-demo.js",
+const SHELL = ["./", "manifest.webmanifest", A + "admin.css", A + "admin.js", A + "admin-core.js", A + "admin-charts.js", A + "admin-people.js", A + "admin-content.js", A + "admin-analytics.js", A + "admin-demo.js", A + "admin-notices.js", A + "admin-gallery.js",
   A + "nunito.ttf", A + "panel-192.png", A + "tinypaws-192.png"];
 const URLS = new Set(SHELL.map((p) => new URL(p, self.location).pathname));
 const HOME = new URL("./", self.location).pathname;

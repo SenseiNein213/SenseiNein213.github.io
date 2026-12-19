@@ -51,6 +51,13 @@
   if (a && /Android/i.test(navigator.userAgent)) { a.href = a.dataset.beta; a.querySelector("b").textContent = a.dataset.android; a.removeAttribute("rel"); }
 })();
 
+// Zaczeta kartka dziennika (poradniki): na Androidzie przycisk prowadzi do zapisu na testy. Napis przyklejonego przycisku pasuje do strony.
+(function () {
+  var android = /Android/i.test(navigator.userAgent), page = document.querySelector(".page[data-stick]"), bar = document.querySelector(".stick a");
+  document.querySelectorAll(".page-go a").forEach(function (a) { if (android) { a.href = a.dataset.beta; a.textContent = a.dataset.android; a.removeAttribute("rel"); } });
+  if (page && bar && !android) bar.textContent = page.dataset.stick;
+})();
+
 // "Daj znac, gdy ruszy": zapis adresu e-mail (serwer: SiteNotify.kt).
 (function () {
   document.querySelectorAll(".notify").forEach(function (box) {
@@ -72,7 +79,7 @@
 // iPhone w UE: aplikacji nie ma tam jeszcze w App Store, wiec zamiast martwego przycisku na pierwszym miejscu jest zapis e-mail.
 // Region z samej strefy czasowej telefonu (nic nie wysylamy). Link do App Store zostaje mniejszy: ktos moze miec konto z innego kraju.
 // PO STARCIE W UE ustawic EU_READY = true i wdrozyc strone.
-var EU_READY = false;
+var EU_READY = true; // App Store w UE od 17 gru 2026
 var EU_IPHONE = (function () {
   var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), z = "";
   try { z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
@@ -98,6 +105,7 @@ var EU_IPHONE = (function () {
       boxes[0].open = true; f.focus({ preventScroll: true }); boxes[0].scrollIntoView({ block: "center" });
     });
   }
+  document.querySelectorAll(".page-go").forEach(function (g) { var t = g.querySelector("p"); t.textContent = t.dataset.eu; retarget(g.querySelector("a"), g.querySelector("a")); });
   var strip = document.querySelector(".app-strip"), bar = document.querySelector(".stick a"), nav = document.querySelector(".nav-cta");
   retarget(strip, strip && strip.querySelector("b")); retarget(bar, bar);
   retarget(nav, nav);
@@ -116,7 +124,7 @@ var EU_IPHONE = (function () {
     list.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
     show();
   });
-  function show() { bar.hidden = seen.size > 0 || window.scrollY < 350; }
+  function show() { bar.hidden = seen.size > 0 || window.scrollY < 350 || document.documentElement.classList.contains("urgent"); }
   window.addEventListener("scroll", show, { passive: true });
   all.forEach(function (n) { io.observe(n); });
 })();

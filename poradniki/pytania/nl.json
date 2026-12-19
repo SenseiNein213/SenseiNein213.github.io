@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Welke temperatuur is goed?",
+  "tempLead": "Te koud, te warm of precies goed? Veilige waarden uit diergeneeskundige bronnen en van dierenwelzijnsorganisaties, met een snelle check voor je kamer of aquarium.",
+  "lifeTitle": "Hoe oud worden ze?",
+  "lifeLead": "Eerlijke cijfers over de levensduur uit diergeneeskundige bronnen, en wat je huisdier helpt om zo oud mogelijk te worden.",
+  "unit": "Eenheid",
+  "empty": "Vul de temperatuur in om het resultaat te zien.",
+  "more": "Meer over je huisdier",
+  "app": "Houd de kleine signalen op één plek bij",
+  "appText": "Tiny Paws herinnert je aan de dagelijkse check en bewaart gewicht, notities en medicijnen bij elkaar. Zo merk je een verandering eerder op. De basis is gratis en werkt zonder account.",
+  "names": {
+   "guinea": "Cavia",
+   "hamster": "Hamster",
+   "axolotl": "Axolotl",
+   "rat": "Rat",
+   "cockatiel": "Valkparkiet"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "cavia-temperatuur",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Cavia en temperatuur: wanneer is het te koud?",
+   "h1": "Bij welke temperatuur is het te koud voor een cavia?",
+   "description": "Onder de 15 °C kan een cavia onderkoeld raken en boven de 26 °C oververhit. De ideale kamertemperatuur, een snelle check voor je kamer en tips voor de winter.",
+   "answer": "Onder de 15 °C kan een cavia onderkoeld raken. Leeft hij buiten, haal hem dan naar binnen. Een gewone kamer van 17 tot 24 °C is prima. Hitte is net zo gevaarlijk: boven de 26 °C kan een cavia een hitteberoerte krijgen.",
+   "barsTitle": "Temperatuur voor cavia’s op een rij",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Te koud",
+     "onder de 15 °C",
+     "haal ze naar binnen",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Prettig",
+     "17–24 °C",
+     "gelijkmatig en uit de tocht",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Te warm",
+     "boven de 26 °C",
+     "kans op een hitteberoerte",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "Is het goed in jouw kamer?",
+    "p": "Vul de temperatuur in op de plek waar de kooi staat, gemeten op de hoogte van je cavia’s.",
+    "label": "Temperatuur nu",
+    "cold": "Te koud. Zet je cavia’s op een warmere plek uit de tocht en geef ze veel droog hooi om in weg te kruipen.",
+    "cool": "Een beetje fris. Geef extra hooi en bodembedekking, houd tocht tegen en meet vanavond nog eens.",
+    "ok": "Prettig. Houd het zo, want snelle wisselingen zijn zwaar voor cavia’s.",
+    "warm": "Het wordt warm. Zet de kooi in de schaduw, laat de lucht in de kamer bewegen en zorg voor vers water.",
+    "hot": "Te warm. Bij deze temperatuur kunnen cavia’s een hitteberoerte krijgen. Breng ze nu naar een koelere kamer en let op hun ademhaling."
+   },
+   "sections": [
+    {
+     "h": "Waarom bronnen net andere cijfers geven",
+     "p": [
+      "De RSPCA noemt 17 tot 20 °C ideaal en waarschuwt voor temperaturen onder de 15 °C en boven de 26 °C. Volgens de gids van Merck voor baasjes is 18 tot 24 °C prettig en kan een cavia boven ongeveer 29 °C een hitteberoerte krijgen. Over het belangrijkste zijn ze het eens: de marge is klein."
+     ]
+    },
+    {
+     "h": "Kunnen cavia’s in de winter buiten blijven?",
+     "p": [
+      "De RSPCA raadt aan om ze naar binnen te halen als het kouder is dan 15 °C. Op de meeste plekken is dat de hele winter. Cavia’s kunnen ook slecht tegen grote verschillen, dus wacht in het voorjaar op zacht weer voordat je ze weer buiten zet."
+     ]
+    },
+    {
+     "h": "De warmste plek is niet altijd de beste",
+     "p": [
+      "Zet de kooi niet bij de verwarming, voor een zonnig raam of op de tocht. Leg er een goedkope thermometer naast die de laagste en hoogste temperatuur onthoudt. Zo zie je wat er om vier uur ’s nachts gebeurt, als niemand kijkt."
+     ]
+    }
+   ],
+   "vet": [
+    "Je cavia voelt koud aan, is slap of reageert niet. Warm hem voorzichtig op en bel meteen een dierenarts.",
+    "Hij hijgt, kwijlt, is zwak of wil niet bewegen in de warmte. Dat kan een hitteberoerte zijn. Begin met koelen en bel direct een dierenarts.",
+    "Hij eet niet meer, of er liggen minder keutels."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "hamster-temperatuur",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Ideale temperatuur voor een hamster en wanneer te koud",
+   "h1": "Wat is de ideale temperatuur voor een hamster?",
+   "description": "Een hamster doet het goed bij 18 tot 26 °C. Waarom hij in een koude kamer in torpor kan raken, hoe je ziet dat hij nog leeft en hoe je hem opwarmt.",
+   "answer": "Houd de kamer van je hamster op ongeveer 18 tot 26 °C, en zo gelijkmatig mogelijk. De Britse dierenorganisatie PDSA adviseert 18 tot 21 °C. Is het kouder, dan kan een hamster in torpor raken: een gevaarlijke verstarring door kou die erg op de dood lijkt.",
+   "barsTitle": "Temperatuur voor hamsters op een rij",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Te koud",
+     "onder de 18 °C",
+     "kans op torpor",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Prettig",
+     "18–26 °C",
+     "18–21 °C is het best",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Te warm",
+     "boven de 27 °C",
+     "kans op een hitteberoerte",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "Is het goed in jouw kamer?",
+    "p": "Vul de temperatuur in op de plek waar de kooi staat. ’s Nachts kan het daar een paar graden kouder zijn dan ’s avonds.",
+    "label": "Temperatuur nu",
+    "cold": "Te koud voor een hamster. Warm de kamer langzaam op, geef extra nestmateriaal en kijk of je hamster op je reageert.",
+    "cool": "Een beetje fris. Geef extra nestmateriaal en meet vanavond nog eens.",
+    "ok": "Prima voor een hamster. Houd het zo, ook ’s nachts.",
+    "warm": "Het wordt warm. Zet de kooi uit de zon en weg van de verwarming.",
+    "hot": "Te warm. Een hamster in een kooi kan niet aan de hitte ontsnappen. Zet hem nu op een koelere plek."
+   },
+   "sections": [
+    {
+     "h": "Torpor: koud en stil, maar wel in leven",
+     "p": [
+      "Syrische hamsters kunnen in torpor raken als de temperatuur daalt. Volgens PDSA duurt dat meestal een paar uur tot een paar dagen. Is je hamster koud en beweegt hij niet, ga dan niet meteen van het ergste uit. Kijk of hij langzaam ademt, voel voorzichtig op zijn borst of zijn hart klopt en aai hem om te zien of zijn snorharen trillen."
+     ]
+    },
+    {
+     "h": "Zo warm je een hamster in torpor op",
+     "p": [
+      "PDSA adviseert om te kijken of het in de kamer kouder is geworden dan 20 °C en de temperatuur dan geleidelijk te verhogen. Gebruik geen heet water en leg je hamster niet op de verwarming. Bel een dierenarts terwijl hij opwarmt, want een hamster in deze toestand kan ook ernstig ziek zijn.",
+      "Voor een gezonde hamster is 18 °C nog prima. De grens van 20 °C geldt voor een hamster die al koud is en niet beweegt."
+     ]
+    },
+    {
+     "h": "Laat een hamster geen winterslaap houden",
+     "p": [
+      "Het is geen gezonde winterslaap. Volgens Merck leggen Syrische hamsters vooraf geen vetreserve aan en verhongeren ze als ze niet af en toe wakker worden om te eten."
+     ]
+    }
+   ],
+   "vet": [
+    "Je hamster is koud en beweegt niet, ook al zie je hem ademen. Bel een dierenarts terwijl je de kamer opwarmt.",
+    "Hij wordt niet wakker als het warmer wordt in de kamer, of hij is na het wakker worden zwak en wankel.",
+    "Hij hijgt, kwijlt of ligt languit in de warmte."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "axolotl-watertemperatuur",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Watertemperatuur axolotl: wat is ideaal en wat gevaarlijk?",
+   "h1": "Welke watertemperatuur heeft een axolotl nodig?",
+   "description": "Een axolotl heeft koel water nodig: 15 tot 18 °C en nooit boven de 22 °C. Check je aquarium, lees waarom warm water gevaarlijk is en hoe je het koelt.",
+   "answer": "Houd het water op 15 tot 18 °C en laat het nooit boven de 22 °C komen. Voor een axolotl is warm water gevaarlijker dan koel water. In de meeste huizen is het warmer dan goed voor hem is, dus meet in het aquarium en niet in de kamer.",
+   "barsTitle": "Watertemperatuur voor axolotls op een rij",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideaal",
+     "15–18 °C",
+     "het hele jaar door",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Te warm",
+     "18–22 °C",
+     "begin met koelen",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Gevaarlijk",
+     "boven de 22 °C",
+     "nu koelen",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "Is jouw water goed?",
+    "p": "Vul de temperatuur van het water in, gemeten in het aquarium en niet vlak bij de uitstroom van het filter.",
+    "label": "Water nu",
+    "cool": "Kouder dan aanbevolen. Verwarm het niet ineens. Laat het langzaam warmer worden en meet morgen nog eens.",
+    "ok": "Ideaal. Meet in de zomer elke dag, want dan loopt het snel op.",
+    "warm": "Te warm. Koel het langzaam af: zet het aquarium in de schaduw, doe felle lampen uit en richt een ventilator op het wateroppervlak.",
+    "hot": "Gevaarlijk voor een axolotl. Begin nu met koelen, geleidelijk, en houd je axolotl goed in de gaten."
+   },
+   "sections": [
+    {
+     "h": "Wat warm water met een axolotl doet",
+     "p": [
+      "Axolotls komen uit koele meren bij Mexico-Stad. VCA noemt water boven de 24 °C als een van de oorzaken van gezondheidsproblemen, naast slechte waterkwaliteit. De University of Kentucky, die een grote kolonie axolotls heeft, houdt de bakken op 15 tot 18 °C en zegt dat het water nooit warmer mag worden dan ongeveer 22 °C."
+     ]
+    },
+    {
+     "h": "Zo koel je het aquarium",
+     "p": [
+      "Zet het in de koelste kamer en nooit in de volle zon. Voor warme dagen raadt het onderwijsministerie van de Australische staat New South Wales aan om een vochtige handdoek over het aquarium te hangen. Ook een ventilator die over het wateroppervlak blaast, helpt. Is het bij jou maandenlang warm, dan heb je een aquariumkoeler nodig."
+     ]
+    },
+    {
+     "h": "Water verversen zonder schok",
+     "p": [
+      "Ververs elke week ongeveer een kwart van het water en gebruik behandeld water van dezelfde temperatuur. De pH hoort tussen 6,5 en 8 te blijven. Schrijf de waarden op, want een langzame verandering zie je in een lijstje eerder dan in het aquarium."
+     ]
+    }
+   ],
+   "vet": [
+    "Je axolotl eet niet meer, of hij drijft en komt niet meer naar beneden.",
+    "De kieuwen zien er bleek of beschadigd uit, of er zit wit pluis op de huid.",
+    "Het water is warmer geweest dan 24 °C en je axolotl is onrustig, zwak of ligt op zijn zij."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "hoe-oud-wordt-een-hamster",
+   "checked": "2026-12-17",
+   "short": "2–3 jaar",
+   "title": "Hoe oud wordt een hamster? Levensduur van hamsters",
+   "h1": "Hoe oud wordt een hamster?",
+   "description": "Een Syrische hamster wordt meestal 2 tot 3 jaar oud, maar sommige bronnen noemen 1 tot 2 jaar. Wat er met de leeftijd verandert en hoe je dat op tijd merkt.",
+   "answer": "De meeste Syrische hamsters worden 2 tot 3 jaar oud. Sommige diergeneeskundige bronnen houden het op 1 tot 2 jaar, dus een hamster van twee is al oud. Bij zo’n klein dier gaat het leven snel, en daarom tellen kleine veranderingen.",
+   "barsTitle": "Levensduur van hamsters in jaren",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Syrische hamster (goudhamster)",
+     "2–3 jaar",
+     "Merck en PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Hamsters als huisdier in het algemeen",
+     "1–2 jaar",
+     "tabel van Merck voor knaagdieren als huisdier",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Waarom de cijfers niet overeenkomen",
+     "p": [
+      "Zelfs de pagina’s van Merck spreken elkaar tegen: de tabel voor knaagdieren als huisdier zegt 1 tot 2 jaar en het hoofdstuk over hamsters 2 tot 3 jaar voor Syrische hamsters. Een hoofdstuk in een diergeneeskundig boek houdt het op 1,5 tot 2,5 jaar. Veel hangt af van de soort, de fokker en geluk."
+     ]
+    },
+    {
+     "h": "Zo help je een hamster gezond oud te worden",
+     "p": [
+      "Een gelijkmatige kamertemperatuur, goed voer in plaats van een bakje waar hij alleen de lekkerste zaadjes uit pikt, een dikke laag bodembedekking om in te graven en overdag rust. Weeg je hamster één keer per week. Bij een dier van 120 g is 10 g veel."
+     ]
+    },
+    {
+     "h": "Tekenen van een oude hamster",
+     "p": [
+      "Oudere hamsters slapen meer, bewegen langzamer en worden soms magerder. Schuif niet alles op de leeftijd. Snel ademen of een blauwige huid kan wijzen op hartproblemen, en die komen bij oudere Syrische hamsters veel voor."
+     ]
+    }
+   ],
+   "vet": [
+    "Je hamster ademt snel of zwaar terwijl hij rust.",
+    "Hij is 10% van zijn gewicht kwijt, of je kunt zijn ruggengraat voelen.",
+    "Je hebt een bult gevonden, of zijn billen zijn nat en vies.",
+    "Hij eet niet meer."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "hoe-oud-wordt-een-tamme-rat",
+   "checked": "2026-12-17",
+   "short": "2–3 jaar",
+   "title": "Hoe oud wordt een tamme rat? Rattenjaren in mensenjaren",
+   "h1": "Hoe oud wordt een tamme rat?",
+   "description": "Een tamme rat wordt meestal 2 tot 3 jaar oud. De leeftijd van je rat in mensenjaren volgens de RSPCA, wat ratten langer laat leven en wanneer je de dierenarts belt.",
+   "answer": "Tamme ratten worden meestal 2 tot 3 jaar oud, en sommige worden ouder. Volgens de Britse dierenorganisatie RSPCA staat elke maand van een rat gelijk aan 2,5 jaar van ons. Zo gerekend is een rat van één jaar ongeveer 30.",
+   "barsTitle": "Levensduur van ratten in jaren",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "De meeste tamme ratten",
+     "2–3 jaar",
+     "RSPCA en PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Gemiddeld",
+     "1,5–3 jaar",
+     "Merck: 18 tot 36 maanden",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "De leeftijd van een rat in mensenjaren",
+     "p": [
+      "Deze tabel gebruikt de regel van de RSPCA: 2,5 mensenjaren per maand. Het is een vergelijking, geen wetenschap, maar je ziet wel waarom een maand zonder controle lang is voor een rat."
+     ],
+     "table": [
+      [
+       "Rat",
+       "Mens"
+      ],
+      [
+       "6 maanden",
+       "15 jaar"
+      ],
+      [
+       "1 jaar",
+       "30 jaar"
+      ],
+      [
+       "18 maanden",
+       "45 jaar"
+      ],
+      [
+       "2 jaar",
+       "60 jaar"
+      ],
+      [
+       "3 jaar",
+       "90 jaar"
+      ]
+     ]
+    },
+    {
+     "h": "Wat ratten helpt om langer te leven",
+     "p": [
+      "Gezelschap, want een rat hoort niet alleen te leven. En een gezond gewicht: volgens Merck komt overgewicht bij tamme ratten veel voor en leven dieren die minder calorieën krijgen duidelijk langer. Overleg met een dierenarts voordat je minder voer geeft, en weeg je ratten in die periode elke week."
+     ]
+    },
+    {
+     "h": "Voel elke week of er bultjes zijn",
+     "p": [
+      "Melkkliertumoren komen bij ratten veel voor en kunnen overal tussen de hals en de liezen groeien, ook bij mannetjes. Merck noemt de operatie eenvoudig, met een goede overlevingskans als de tumor goedaardig is. Een kleine bult is makkelijker weg te halen dan een grote."
+     ]
+    }
+   ],
+   "vet": [
+    "Je hebt een bultje gevonden, ook als het klein is en je rat er geen last van lijkt te hebben.",
+    "Je rat niest veel, ademt moeizaam of maakt een klikkend geluid.",
+    "Hij is 10% van zijn gewicht kwijt.",
+    "Hij eet niet meer, of zit met een bolle rug en een opgezette vacht."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "hoe-oud-wordt-een-valkparkiet",
+   "checked": "2026-12-17",
+   "short": "10–25 jaar",
+   "title": "Hoe oud wordt een valkparkiet? Levensduur als huisdier",
+   "h1": "Hoe oud wordt een valkparkiet?",
+   "description": "Valkparkieten worden vaak 10 tot 14 jaar, en bij goede verzorging soms ouder dan 20. Wat de bronnen zeggen, wat hun leven verkort en welke signalen tellen.",
+   "answer": "Reken op minstens 10 tot 14 jaar en houd rekening met meer. Goed verzorgde valkparkieten kunnen 15 tot 25 jaar oud worden, en de oudste die bekend is werd 36. Een valkparkiet die je vandaag koopt, is er misschien nog als je kinderen het huis uit gaan.",
+   "barsTitle": "Levensduur van valkparkieten in jaren",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Gebruikelijk, volgens VCA",
+     "10–14 jaar",
+     "maximaal 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "In gevangenschap, volgens Animal Diversity Web",
+     "15–25 jaar",
+     "het record is 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Waarom de cijfers zo uiteenlopen",
+     "p": [
+      "VCA, een keten van dierenklinieken, noemt 10 tot 14 jaar, met een maximum van 24. De MSD Veterinary Manual zegt tot 20 jaar. Animal Diversity Web, van de University of Michigan, vermeldt 15 tot 25 jaar voor vogels in gevangenschap. Beter voer is een van de redenen dat ze ouder worden dan vogels in het wild."
+     ]
+    },
+    {
+     "h": "Wat een valkparkiet helpt om oud te worden",
+     "p": [
+      "Pellets als hoofdvoer in plaats van alleen zaad, met groente erbij. Elke dag ruimte om te vliegen. Lucht zonder dampen van oververhitte antiaanbakpannen, rook of spuitbussen. En elke week wegen, want vogels verbergen dat ze ziek zijn tot het al ver gevorderd is."
+     ]
+    },
+    {
+     "h": "Denk na over wie er later voor zorgt",
+     "p": [
+      "Een vogel die 20 jaar wordt, kan langer meegaan dan een baan, een huis of een relatie. Schrijf op wat hij eet, wat hij weegt en waar hij bang voor is. Dat maakt het nu makkelijker voor een oppas en later voor een nieuw baasje."
+     ]
+    }
+   ],
+   "vet": [
+    "Je valkparkiet zit met opgezette veren op de bodem van de kooi, of zijn staart wipt mee met elke ademhaling.",
+    "Hij eet niet meer, of er liggen bijna geen poepjes.",
+    "Hij is 10% van zijn gewicht kwijt, bijvoorbeeld van 90 g naar 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Welche Temperatur ist richtig?",
+  "tempLead": "Zu kalt, zu warm oder genau richtig? Sichere Bereiche aus tierärztlichen Quellen und von Tierschutzorganisationen, dazu ein schneller Check für dein Zimmer oder Aquarium.",
+  "lifeTitle": "Wie alt werden sie?",
+  "lifeLead": "Ehrliche Angaben zur Lebenserwartung aus tierärztlichen Quellen und was deinem Tier hilft, möglichst alt zu werden.",
+  "unit": "Einheit",
+  "empty": "Gib die Temperatur ein, um das Ergebnis zu sehen.",
+  "more": "Mehr über dein Tier",
+  "app": "Behalte kleine Anzeichen an einem Ort im Blick",
+  "appText": "Tiny Paws erinnert dich an den täglichen Check und sammelt Gewicht, Notizen und Medikamente an einem Ort. So fällt dir eine Veränderung früher auf. Die Grundfunktionen sind kostenlos und brauchen kein Konto.",
+  "names": {
+   "guinea": "Meerschweinchen",
+   "hamster": "Hamster",
+   "axolotl": "Axolotl",
+   "rat": "Ratte",
+   "cockatiel": "Nymphensittich"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "meerschweinchen-temperatur",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Meerschweinchen: Ab welcher Temperatur ist es zu kalt?",
+   "h1": "Ab welcher Temperatur ist es für Meerschweinchen zu kalt?",
+   "description": "Unter 15 °C können Meerschweinchen auskühlen, über 26 °C überhitzen. Die ideale Zimmertemperatur, ein schneller Check für dein Zimmer und Tipps für den Winter.",
+   "answer": "Unter 15 °C kann ein Meerschweinchen auskühlen, und wenn es draußen lebt, sollte es dann ins Haus. Ein normales Zimmer mit 17 bis 24 °C passt gut. Hitze ist genauso gefährlich: Über 26 °C droht ein Hitzschlag.",
+   "barsTitle": "Temperaturen für Meerschweinchen im Überblick",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Zu kalt",
+     "unter 15 °C",
+     "hol sie ins Haus",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Angenehm",
+     "17–24 °C",
+     "gleichmäßig und ohne Zugluft",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Zu heiß",
+     "über 26 °C",
+     "Hitzschlaggefahr",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "Passt die Temperatur in deinem Zimmer?",
+    "p": "Gib die Temperatur am Standort des Käfigs ein, gemessen auf Höhe deiner Meerschweinchen.",
+    "label": "Temperatur jetzt",
+    "cold": "Zu kalt. Bring deine Meerschweinchen an einen wärmeren Ort ohne Zugluft und gib ihnen viel trockenes Heu, in das sie sich eingraben können.",
+    "cool": "Etwas kühl. Gib mehr Heu und Einstreu hinein, halte Zugluft ab und miss heute Abend noch einmal.",
+    "ok": "Angenehm. Halte die Temperatur gleichmäßig, denn schnelle Wechsel belasten Meerschweinchen.",
+    "warm": "Es wird warm. Stell den Käfig in den Schatten, sorg für Luftbewegung im Zimmer und achte auf frisches Wasser.",
+    "hot": "Zu heiß. Bei dieser Temperatur können Meerschweinchen einen Hitzschlag bekommen. Bring sie jetzt in einen kühleren Raum und achte auf ihre Atmung."
+   },
+   "sections": [
+    {
+     "h": "Warum die Quellen etwas andere Zahlen nennen",
+     "p": [
+      "Die RSPCA nennt 17 bis 20 °C ideal und warnt vor Temperaturen unter 15 °C und über 26 °C. Im Merck-Ratgeber für Tierhalter gelten 18 bis 24 °C als angenehm, und ein Hitzschlag ist demnach ab etwa 29 °C möglich. Im wichtigsten Punkt sind sich beide einig: Der Wohlfühlbereich ist schmal."
+     ]
+    },
+    {
+     "h": "Können Meerschweinchen im Winter draußen leben?",
+     "p": [
+      "Die RSPCA rät, sie ins Haus zu holen, sobald es kälter als 15 °C ist. Fast überall heißt das: den ganzen Winter. Meerschweinchen kommen auch mit großen Schwankungen schlecht zurecht. Warte also im Frühling auf mildes Wetter, bevor du sie wieder nach draußen bringst."
+     ]
+    },
+    {
+     "h": "Der wärmste Platz ist nicht immer der beste",
+     "p": [
+      "Stell den Käfig nicht neben die Heizung, an ein sonniges Fenster oder in Zugluft. Leg ein günstiges Thermometer daneben, das den niedrigsten und den höchsten Wert speichert. Es zeigt dir, was um vier Uhr morgens passiert, wenn niemand hinschaut."
+     ]
+    }
+   ],
+   "vet": [
+    "Dein Meerschweinchen fühlt sich kalt an, ist schlaff oder reagiert nicht. Wärm es behutsam und ruf sofort beim Tierarzt an.",
+    "Es hechelt, sabbert, ist schwach oder bewegt sich bei Hitze nicht mehr. Das kann ein Hitzschlag sein: Fang an, es zu kühlen, und ruf sofort beim Tierarzt an.",
+    "Es frisst nicht mehr oder setzt weniger Kot ab."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "hamster-temperatur",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Ideale Temperatur für Hamster und ab wann es zu kalt ist",
+   "h1": "Welche Temperatur ist für Hamster ideal?",
+   "description": "Hamster fühlen sich bei 18 bis 26 °C wohl. Warum Kälte eine Kältestarre auslösen kann, woran du erkennst, dass dein Hamster noch lebt, und wie du ihn aufwärmst.",
+   "answer": "Im Zimmer deines Hamsters sollten es etwa 18 bis 26 °C sein, und das möglichst gleichmäßig. Die britische Tierschutzorganisation PDSA empfiehlt 18 bis 21 °C. Ist es kälter, kann ein Hamster in Kältestarre (Torpor) fallen. Das ist gefährlich und sieht dem Tod sehr ähnlich.",
+   "barsTitle": "Temperaturen für Hamster im Überblick",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Zu kalt",
+     "unter 18 °C",
+     "Gefahr der Kältestarre",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Angenehm",
+     "18–26 °C",
+     "am besten 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Zu heiß",
+     "über 27 °C",
+     "Hitzschlaggefahr",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "Passt die Temperatur in deinem Zimmer?",
+    "p": "Gib die Temperatur am Standort des Käfigs ein. Nachts kann es dort mehrere Grad kälter sein als abends.",
+    "label": "Temperatur jetzt",
+    "cold": "Zu kalt für einen Hamster. Wärm das Zimmer langsam auf, gib mehr Nistmaterial hinein und schau, ob dein Hamster auf dich reagiert.",
+    "cool": "Etwas kühl. Gib mehr Nistmaterial hinein und miss heute Abend noch einmal.",
+    "ok": "Gut für einen Hamster. Halte die Temperatur gleichmäßig, auch nachts.",
+    "warm": "Es wird warm. Stell den Käfig aus der Sonne und weg von der Heizung.",
+    "hot": "Zu heiß. Ein Hamster im Käfig kann der Hitze nicht ausweichen. Bring ihn jetzt an einen kühleren Ort."
+   },
+   "sections": [
+    {
+     "h": "Kältestarre: kalt, regungslos, aber am Leben",
+     "p": [
+      "Goldhamster können in Kältestarre fallen, wenn die Temperatur sinkt. Laut PDSA dauert sie meist einige Stunden bis wenige Tage. Wenn dein Hamster kalt ist und sich nicht bewegt, geh nicht gleich vom Schlimmsten aus. Achte auf eine langsame Atmung, fühl vorsichtig an der Brust nach dem Herzschlag und streichle ihn, um zu sehen, ob die Schnurrhaare zucken."
+     ]
+    },
+    {
+     "h": "So wärmst du einen Hamster in Kältestarre auf",
+     "p": [
+      "Die PDSA rät zu prüfen, ob es im Zimmer kälter als 20 °C geworden ist, und die Temperatur in dem Fall nach und nach zu erhöhen. Nimm kein heißes Wasser und setz den Hamster nicht auf die Heizung. Ruf beim Tierarzt an, während er sich aufwärmt, denn ein Hamster in diesem Zustand kann auch ernsthaft krank sein.",
+      "Für einen gesunden Hamster sind 18 °C noch in Ordnung. Die Grenze von 20 °C gilt für einen Hamster, der schon kalt ist und sich nicht bewegt."
+     ]
+    },
+    {
+     "h": "Lass deinen Hamster keinen Winterschlaf halten",
+     "p": [
+      "Für Goldhamster ist das kein gesunder Winterschlaf. Laut Merck legen sie sich vorher keine Fettreserven an und verhungern, wenn sie nicht ab und zu aufwachen und fressen."
+     ]
+    }
+   ],
+   "vet": [
+    "Dein Hamster ist kalt und regungslos, auch wenn du siehst, dass er atmet. Ruf beim Tierarzt an, während du das Zimmer aufwärmst.",
+    "Er wacht nicht auf, obwohl es im Zimmer wärmer wird, oder er ist nach dem Aufwachen schwach und wackelig auf den Beinen.",
+    "Er hechelt, sabbert oder liegt bei Hitze lang ausgestreckt da."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "axolotl-wassertemperatur",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Axolotl: Wassertemperatur, Idealbereich und Gefahrengrenze",
+   "h1": "Welche Wassertemperatur braucht ein Axolotl?",
+   "description": "Axolotl brauchen kühles Wasser: 15 bis 18 °C und nie mehr als 22 °C. Prüf dein Aquarium, lies, warum warmes Wasser gefährlich ist, und wie du es kühlst.",
+   "answer": "Halte das Wasser bei 15 bis 18 °C und lass es nie über 22 °C steigen. Für einen Axolotl ist warmes Wasser gefährlicher als kühles. In den meisten Wohnungen ist es wärmer, als ihm guttut. Miss deshalb im Aquarium und nicht im Zimmer.",
+   "barsTitle": "Wassertemperaturen für Axolotl im Überblick",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideal",
+     "15–18 °C",
+     "das ganze Jahr über",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Zu warm",
+     "18–22 °C",
+     "fang an zu kühlen",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Gefährlich",
+     "über 22 °C",
+     "sofort kühlen",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "Passt deine Wassertemperatur?",
+    "p": "Gib die Wassertemperatur ein, gemessen im Aquarium und nicht direkt am Filterauslauf.",
+    "label": "Wasser jetzt",
+    "cool": "Kühler als empfohlen. Heiz das Wasser nicht plötzlich auf. Lass es langsam wärmer werden und miss morgen noch einmal.",
+    "ok": "Ideal. Miss im Sommer jeden Tag, denn die Temperatur steigt dann schnell.",
+    "warm": "Zu warm. Kühl das Wasser langsam herunter: Stell das Aquarium schattig, schalte starke Lampen aus und richte einen Ventilator auf die Wasseroberfläche.",
+    "hot": "Gefährlich für einen Axolotl. Fang jetzt an, das Wasser nach und nach zu kühlen, und beobachte deinen Axolotl genau."
+   },
+   "sections": [
+    {
+     "h": "Was warmes Wasser beim Axolotl anrichtet",
+     "p": [
+      "Axolotl stammen aus kühlen Seen bei Mexiko-Stadt. VCA nennt Wasser über 24 °C als eine der Ursachen für Gesundheitsprobleme, neben schlechter Wasserqualität. Die University of Kentucky, die eine große Axolotl-Kolonie hält, hat in ihren Becken 15 bis 18 °C und schreibt, dass es nie mehr als etwa 22 °C werden sollten."
+     ]
+    },
+    {
+     "h": "So kühlst du das Aquarium",
+     "p": [
+      "Stell es in den kühlsten Raum und nie in die direkte Sonne. Für heiße Tage empfiehlt das Bildungsministerium des australischen Bundesstaats New South Wales, ein feuchtes Handtuch über das Aquarium zu hängen. Auch ein Ventilator, der über die Wasseroberfläche bläst, hilft. Ist es bei dir monatelang warm, brauchst du einen Aquarienkühler."
+     ]
+    },
+    {
+     "h": "Wasserwechsel ohne Schock",
+     "p": [
+      "Wechsle jede Woche etwa ein Viertel des Wassers und nimm aufbereitetes Wasser mit derselben Temperatur. Der pH-Wert sollte zwischen 6,5 und 8 liegen. Schreib die Werte auf, denn eine langsame Veränderung siehst du auf einer Liste eher als im Aquarium."
+     ]
+    }
+   ],
+   "vet": [
+    "Dein Axolotl frisst nicht mehr, oder er treibt im Wasser und kommt nicht wieder nach unten.",
+    "Die Kiemen sehen blass oder beschädigt aus, oder auf der Haut ist ein weißer, watteartiger Belag.",
+    "Das Wasser war wärmer als 24 °C und dein Axolotl ist unruhig, schwach oder liegt auf der Seite."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "wie-alt-werden-hamster",
+   "checked": "2026-12-17",
+   "short": "2–3 Jahre",
+   "title": "Wie alt werden Hamster? Lebenserwartung von Goldhamstern",
+   "h1": "Wie alt werden Hamster?",
+   "description": "Goldhamster werden meist 2 bis 3 Jahre alt, manche Quellen nennen nur 1 bis 2 Jahre. Was sich im Alter verändert und wie du es rechtzeitig bemerkst.",
+   "answer": "Die meisten Goldhamster werden 2 bis 3 Jahre alt. Manche tierärztlichen Quellen nennen nur 1 bis 2 Jahre, ein zweijähriger Hamster ist also schon alt. Bei einem so kleinen Tier vergeht das Leben schnell, deshalb sind auch kleine Veränderungen wichtig.",
+   "barsTitle": "Lebenserwartung von Hamstern in Jahren",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Goldhamster (Syrischer Hamster)",
+     "2–3 Jahre",
+     "Merck und PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Hamster als Heimtiere allgemein",
+     "1–2 Jahre",
+     "Merck-Tabelle für Nager als Heimtiere",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Warum die Zahlen nicht zusammenpassen",
+     "p": [
+      "Selbst bei Merck widersprechen sich die Seiten: In der Tabelle für Nager als Heimtiere stehen 1 bis 2 Jahre, im Hamster-Kapitel 2 bis 3 Jahre für Goldhamster. Ein Kapitel in einem tiermedizinischen Fachbuch nennt 1,5 bis 2,5 Jahre. Viel hängt von der Art, der Zucht und vom Glück ab."
+     ]
+    },
+    {
+     "h": "Was einem Hamster hilft, gut alt zu werden",
+     "p": [
+      "Eine gleichmäßige Zimmertemperatur, ausgewogenes Futter statt eines Napfs, aus dem er sich nur die besten Körner pickt, tiefe Einstreu zum Graben und Ruhe am Tag. Wieg deinen Hamster einmal pro Woche. Bei einem Tier mit 120 g machen 10 g viel aus."
+     ]
+    },
+    {
+     "h": "Woran du einen alten Hamster erkennst",
+     "p": [
+      "Ältere Hamster schlafen mehr, bewegen sich langsamer und werden manchmal dünner. Schieb aber nicht alles aufs Alter. Schnelle Atmung oder bläuliche Haut können auf Herzprobleme hinweisen, die bei älteren Goldhamstern häufig sind."
+     ]
+    }
+   ],
+   "vet": [
+    "Dein Hamster atmet in Ruhe schnell oder schwer.",
+    "Er hat 10 % seines Gewichts verloren, oder du kannst seine Wirbelsäule spüren.",
+    "Du hast einen Knoten entdeckt, oder sein Po ist nass und verschmutzt.",
+    "Er frisst nicht mehr."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "wie-alt-werden-ratten",
+   "checked": "2026-12-17",
+   "short": "2–3 Jahre",
+   "title": "Wie alt werden Ratten? Rattenjahre in Menschenjahren",
+   "h1": "Wie alt werden Farbratten?",
+   "description": "Farbratten werden meist 2 bis 3 Jahre alt. Mit RSPCA-Tabelle für Rattenjahre in Menschenjahren, Tipps für ein längeres Leben und Anzeichen für den Tierarzt.",
+   "answer": "Farbratten werden meist 2 bis 3 Jahre alt, manche auch älter. Laut der britischen Tierschutzorganisation RSPCA entspricht jeder Monat im Leben einer Ratte 2,5 Jahren bei uns. Nach dieser Regel ist eine einjährige Ratte etwa 30.",
+   "barsTitle": "Lebenserwartung von Ratten in Jahren",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Die meisten Farbratten",
+     "2–3 Jahre",
+     "RSPCA und PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Durchschnittliche Spanne",
+     "1,5–3 Jahre",
+     "Merck: 18 bis 36 Monate",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Rattenalter in Menschenjahren",
+     "p": [
+      "Diese Tabelle folgt der RSPCA-Regel von 2,5 Menschenjahren pro Monat. Das ist ein anschaulicher Vergleich und keine Wissenschaft. Er zeigt aber, warum ein Monat ohne Gesundheitscheck für eine Ratte eine lange Zeit ist."
+     ],
+     "table": [
+      [
+       "Ratte",
+       "Mensch"
+      ],
+      [
+       "6 Monate",
+       "15 Jahre"
+      ],
+      [
+       "1 Jahr",
+       "30 Jahre"
+      ],
+      [
+       "18 Monate",
+       "45 Jahre"
+      ],
+      [
+       "2 Jahre",
+       "60 Jahre"
+      ],
+      [
+       "3 Jahre",
+       "90 Jahre"
+      ]
+     ]
+    },
+    {
+     "h": "Was Ratten hilft, länger zu leben",
+     "p": [
+      "Gesellschaft, denn Ratten sollten nicht allein leben. Und ein gesundes Gewicht: Laut Merck ist Übergewicht bei Farbratten häufig, und Tiere, die weniger Kalorien bekommen, leben deutlich länger. Frag einen Tierarzt, bevor du die Futtermenge kürzt, und wieg deine Ratten in dieser Zeit jede Woche."
+     ]
+    },
+    {
+     "h": "Taste jede Woche nach Knoten",
+     "p": [
+      "Tumoren der Milchdrüsen (Mammatumoren) sind bei Ratten häufig und können überall zwischen Hals und Leiste wachsen, auch bei Männchen. Merck beschreibt die Operation als unkompliziert, mit guten Überlebenschancen bei gutartigen Tumoren. Ein kleiner Knoten lässt sich leichter entfernen als ein großer."
+     ]
+    }
+   ],
+   "vet": [
+    "Du hast einen Knoten entdeckt, auch wenn er klein ist und deine Ratte nicht zu stören scheint.",
+    "Sie niest viel, atmet angestrengt oder macht klickende Geräusche.",
+    "Sie hat 10 % ihres Gewichts verloren.",
+    "Sie frisst nicht mehr oder sitzt mit krummem Rücken und gesträubtem Fell da."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "wie-alt-werden-nymphensittiche",
+   "checked": "2026-12-17",
+   "short": "10–25 Jahre",
+   "title": "Wie alt werden Nymphensittiche? Alter in Heimtierhaltung",
+   "h1": "Wie alt werden Nymphensittiche?",
+   "description": "Nymphensittiche werden oft 10 bis 14 Jahre alt, gut gehaltene auch über 20. Was die Quellen sagen, was das Leben verkürzt und welche Anzeichen ernst sind.",
+   "answer": "Rechne mit mindestens 10 bis 14 Jahren und plane für mehr. Gut gehaltene Nymphensittiche können 15 bis 25 Jahre alt werden, der älteste bekannte wurde 36. Ein Nymphensittich, den du heute kaufst, ist vielleicht noch da, wenn deine Kinder ausziehen.",
+   "barsTitle": "Lebenserwartung von Nymphensittichen in Jahren",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Typisch, laut VCA",
+     "10–14 Jahre",
+     "höchstens 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "In Menschenobhut, laut Animal Diversity Web",
+     "15–25 Jahre",
+     "der Rekord liegt bei 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Warum die Spanne so groß ist",
+     "p": [
+      "VCA, eine Kette von Tierkliniken, nennt 10 bis 14 Jahre und höchstens 24. Im MSD Veterinary Manual stehen bis zu 20 Jahre. Animal Diversity Web, ein Projekt der University of Michigan, gibt für Vögel in Menschenobhut 15 bis 25 Jahre an. Besseres Futter ist ein Grund, warum sie älter werden als ihre wilden Artgenossen."
+     ]
+    },
+    {
+     "h": "Was einem Nymphensittich hilft, alt zu werden",
+     "p": [
+      "Pellets als Hauptfutter statt nur Körner, dazu Gemüse. Jeden Tag Platz zum Fliegen. Luft ohne Dämpfe von überhitzten Antihaftpfannen, ohne Rauch und ohne Sprays. Und einmal pro Woche wiegen, denn Vögel verbergen eine Krankheit, bis sie weit fortgeschritten ist."
+     ]
+    },
+    {
+     "h": "Denk daran, wer sich später kümmert",
+     "p": [
+      "Ein Vogel, der 20 Jahre lebt, kann einen Job, eine Wohnung oder eine Beziehung überdauern. Schreib auf, was er frisst, wie viel er wiegt und wovor er Angst hat. Das hilft heute der Urlaubsbetreuung und später einem neuen Zuhause."
+     ]
+    }
+   ],
+   "vet": [
+    "Dein Nymphensittich sitzt aufgeplustert auf dem Käfigboden, oder sein Schwanz wippt bei jedem Atemzug.",
+    "Er frisst nicht mehr, oder es gibt kaum noch Kot.",
+    "Er hat 10 % seines Gewichts verloren, zum Beispiel von 90 g auf 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

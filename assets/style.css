@@ -660,6 +660,48 @@ blockquote.boiler { margin: 0; padding: 18px 22px; background: var(--white); bor
 .foods.ok { background: #d6ecd2; } .foods.sometimes { background: #fdecc8; } .foods.avoid { background: #e9ebe6; } .foods.toxic { background: #f9cfcb; }
 .foods[hidden], .foods li[hidden], .food-none[hidden] { display: none; }
 .foods li a { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: rgba(23, 64, 43, 0.35); } .foods li a:hover { text-decoration-color: currentColor; }
+/* Zaczeta kartka dziennika w poradnikach (poradniki_krok.py): papier w linie, pierwsze miejsca wypelnione, reszta czeka na nastepne dni */
+.guide .col > .page { padding: 0; margin: 56px 0; } .guide .col > .page > h2 { margin: 0 0 6px; font-size: 30px; } .page > p { margin: 0; font-size: 18px; max-width: 58ch; }
+.sheet { margin-top: 22px; background: #fffdf4 repeating-linear-gradient(transparent 0 39px, #dbe7d6 39px 40px); border-radius: 6px 26px 26px 6px; border-left: 14px solid #cfe3ca; position: relative; }
+.sheet ol { list-style: none; margin: 0; padding: 0; display: grid; }
+.sheet.line { height: 260px; } .sheet.line svg { position: absolute; inset: 0 0 40px; width: 100%; height: calc(100% - 40px); }
+.sheet.line path { fill: none; stroke: #2e6b48; stroke-width: 4px; stroke-linecap: round; vector-effect: non-scaling-stroke; } .sheet.line .open { stroke: #9dbb9f; stroke-width: 3px; stroke-dasharray: 2 10; }
+.sheet.line ol { grid-template-columns: repeat(5, 1fr); height: 100%; } .sheet.line li { position: relative; text-align: center; }
+.sheet.line li::before { content: ""; position: absolute; left: 50%; top: calc((100% - 40px) * var(--n)); width: 18px; height: 18px; margin: -9px 0 0 -9px; box-sizing: border-box; border-radius: 50%; background: #2e6b48; }
+.sheet.line li.open::before { background: #fffdf4; border: 3px solid #9dbb9f; }
+.sheet.line b { position: absolute; left: 0; right: 0; top: calc((100% - 40px) * var(--n) - 42px); font-size: 19px; font-weight: 800; } .sheet.line span { position: absolute; left: 0; right: 0; bottom: 8px; font-size: 15px; font-weight: 700; }
+.sheet.line li:nth-child(2) b { left: 42%; right: auto; top: calc((100% - 40px) * var(--n) - 40px); white-space: nowrap; }
+.sheet.line .open span { color: var(--muted); }
+.guide .col > .page > .page-next { margin-top: 16px; font-weight: 800; }
+.sheet.week { padding: 20px 18px 0; min-height: 160px; } .sheet.week ol { grid-template-columns: repeat(7, minmax(0, 1fr)); } .sheet.week li { text-align: center; font-size: 15px; font-weight: 700; color: var(--muted); line-height: 40px; }
+.sheet.week li::after { content: ""; display: block; width: 30px; height: 30px; margin: 5px auto 0; box-sizing: border-box; border-radius: 10px; border: 3px solid #9dbb9f; background: #fffdf4; }
+.sheet.week .now { color: var(--ink); } .sheet.week .now::after { border-color: #2e6b48; background: #d6ecd2; }
+.phases { display: grid; grid-template-columns: 3fr 2fr 2fr; gap: 8px; margin-top: 12px; } .phases span { text-align: center; font-weight: 800; font-size: 15px; line-height: 1.25; padding: 6px 4px 12px; border-top: 4px solid #9dbb9f; background: #fffdf4; }
+.sheet.note dl { margin: 0; padding: 6px 22px 14px; display: grid; grid-template-columns: 150px minmax(0, 1fr); column-gap: 18px; line-height: 40px; font-size: 18px; } .sheet.note dt { color: var(--muted); font-weight: 700; } .sheet.note dd { margin: 0; font-weight: 700; min-height: 40px; }
+.sheet.note dd p { margin: 0; line-height: 40px; } .sheet.note .empty { font-weight: 400; color: var(--muted); }
+.sheet.note input { width: 110px; height: 38px; padding: 0 4px; border: 0; border-bottom: 2px solid #2e6b48; background: rgba(214, 236, 210, 0.55); font: 700 18px var(--round); color: var(--ink); } .sheet.note input.wide { width: 100%; } .sheet.note input::placeholder { font-weight: 400; color: #6d7a70; } .sheet.note input:focus { outline: 3px solid #2e6b48; outline-offset: 1px; }
+.page-go { margin-top: 20px; display: flex; gap: 12px 22px; align-items: center; flex-wrap: wrap; } .page-go p { flex: 1 1 280px; margin: 0; font-size: 16px; color: var(--muted); line-height: 1.45; }
+.page .btn { border: 0; cursor: pointer; padding: 15px 24px; border-radius: 999px; background: var(--forest); color: #fff; font: 800 17px var(--round); text-decoration: none; } .page .btn:focus-visible { outline: 3px solid #9dbb9f; outline-offset: 3px; }
+.guide .col > .page > .page-copy { margin-top: 18px; } .page-copy span { margin-left: 12px; font-weight: 700; }
+.page-go .quiet { font-weight: 800; color: #2e6b48; text-underline-offset: 4px; } .urgent .page-go { display: none; }
+@media (max-width: 700px) {
+  .guide .col > .page > h2 { font-size: 26px; } .sheet.line { height: 220px; } .sheet.line b { font-size: 16px; } .sheet.line span, .sheet.week li, .phases span { font-size: 13px; }
+  .sheet.week { padding: 14px 8px 0; } .sheet.week li::after { width: 26px; height: 26px; margin-top: 7px; } .page-go .btn { width: 100%; text-align: center; text-wrap: balance; } .page-copy .btn { width: 100%; } .page-copy span { display: block; margin: 10px 0 0; }
+  .sheet.note dl { grid-template-columns: minmax(0, 1fr); padding: 4px 16px 12px; } .sheet.note dt { line-height: 40px; margin-bottom: -8px; font-size: 15px; } .sheet.note dd p, .sheet.note .empty { line-height: 1.35; padding: 8px 0; } .sheet.note { background: #fffdf4; }
+}
+/* Poradniki "Dlaczego moj...?": objawy do zaznaczenia i przyczyny */
+.guide .col > .ticks { padding: 0; margin-top: 48px; } .guide .col > .ticks > h2 { margin: 0 0 8px; } .ticks > p { margin: 0; }
+.guide .col > .ticks > .tick-out { position: sticky; top: 80px; z-index: 5; margin: 18px 0 0; padding: 16px 20px; border-radius: 18px; background: #fff; border-left: 10px solid #c9d8cb; font-weight: 700; font-size: 18px; line-height: 1.45; max-width: none; box-shadow: 0 14px 30px -20px rgba(23, 64, 43, 0.55); }
+.guide .col > .ticks > .tick-out.now { border-left-color: #c8372d; background: #fde9e7; } .guide .col > .ticks > .tick-out.today { border-left-color: #e9a23b; background: #fff5df; } .guide .col > .ticks > .tick-out.watch { border-left-color: #3c9e52; background: #eef8eb; }
+.tick { border-radius: 26px; padding: 20px 24px 14px; margin-top: 14px; } .tick.now { background: #f9cfcb; } .tick.today { background: #fdecc8; } .tick.watch { background: #d6ecd2; }
+.tick h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: 0; } .tick ul { list-style: none; margin: 0; padding: 0; }
+.tick label { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 14px; align-items: center; min-height: 48px; padding: 6px 0; font-size: 18px; line-height: 1.35; cursor: pointer; }
+.tick input { appearance: none; -webkit-appearance: none; width: 28px; height: 28px; margin: 0; border-radius: 9px; background: #fff; border: 2px solid rgba(23, 64, 43, 0.35); display: grid; place-content: center; cursor: pointer; }
+.tick input:checked { background: var(--forest); border-color: var(--forest); } .tick input:checked::after { content: ""; width: 7px; height: 13px; margin-top: -3px; border-right: 3px solid #fff; border-bottom: 3px solid #fff; transform: rotate(45deg); }
+.tick input:focus-visible { outline: 3px solid var(--forest); outline-offset: 2px; } .tick input:checked + span { font-weight: 800; }
+.causes { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.causes li { background: #fff; border-radius: 22px; padding: 20px 22px; } .causes h3 { margin: 0 0 6px; font-size: 19px; letter-spacing: 0; } .causes p { margin: 0; font-size: 17px; line-height: 1.45; } .causes .next { margin-top: 8px; color: var(--muted); }
+@media (max-width: 700px) { .causes { grid-template-columns: minmax(0, 1fr); } .tick { padding: 18px 18px 10px; border-radius: 22px; } .tick label, .guide .col > .ticks > .tick-out { font-size: 17px; } .guide .col > .ticks > .tick-out { top: 74px; } }
 /* Krotkie odpowiedzi "Czy X moze jesc Y?" */
 .guide .col > .qa > h2 { margin: 0 0 14px; font-size: 26px; }
 .guide .col > .qa { padding: 0; margin: 36px 0; } .guide .col > .qa > p { margin: 0 0 16px; max-width: 62ch; }

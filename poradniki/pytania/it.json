@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Qual è la temperatura giusta?",
+  "tempLead": "Troppo freddo, troppo caldo o va bene così? Intervalli sicuri da fonti veterinarie e di tutela degli animali, con un controllo rapido per la tua stanza o il tuo acquario.",
+  "lifeTitle": "Quanto vivono?",
+  "lifeLead": "Quanto vivono davvero secondo le fonti veterinarie, e cosa aiuta un animale ad arrivare alla parte alta dell’intervallo.",
+  "unit": "Unità",
+  "empty": "Scrivi la temperatura per vedere il risultato.",
+  "more": "Altro sul tuo animale",
+  "app": "Tieni i piccoli segnali in un posto solo",
+  "appText": "Tiny Paws ti ricorda il controllo quotidiano e tiene insieme peso, note e farmaci, così ti accorgi prima di un cambiamento. Le funzioni di base sono gratuite e non serve un account.",
+  "names": {
+   "guinea": "Cavia",
+   "hamster": "Criceto",
+   "axolotl": "Axolotl",
+   "rat": "Ratto",
+   "cockatiel": "Calopsite"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "temperatura-ideale-porcellino-d-india",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Temperatura ideale per porcellini d’India (cavie)",
+   "h1": "Qual è la temperatura ideale per un porcellino d’India?",
+   "description": "Un porcellino d’India può prendere freddo sotto i 15 °C e avere un colpo di calore sopra i 26 °C. Temperatura ideale, controllo rapido e consigli per l’inverno.",
+   "answer": "Sotto i 15 °C un porcellino d’India (o cavia) può raffreddarsi troppo, e se vive fuori va portato in casa. Una stanza normale, da 17 a 24 °C, gli va bene. Il caldo è altrettanto rischioso: sopra i 26 °C può avere un colpo di calore.",
+   "barsTitle": "Temperature per porcellini d’India",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Troppo freddo",
+     "sotto i 15 °C",
+     "portalo in casa",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Si sta bene",
+     "17–24 °C",
+     "stabile, lontano dalle correnti d’aria",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Troppo caldo",
+     "sopra i 26 °C",
+     "rischio di colpo di calore",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "La tua stanza va bene?",
+    "p": "Scrivi la temperatura del punto in cui si trova la gabbia, misurata all’altezza dei tuoi porcellini.",
+    "label": "Temperatura attuale",
+    "cold": "Troppo freddo. Sposta i tuoi porcellini in un posto più caldo, lontano dalle correnti d’aria, e dai loro tanto fieno asciutto in cui infilarsi.",
+    "cool": "Un po’ fresco. Aggiungi fieno e lettiera, blocca le correnti d’aria e ricontrolla stasera.",
+    "ok": "Stanno bene. Mantieni la temperatura stabile, perché i cambiamenti rapidi sono pesanti per loro.",
+    "warm": "Comincia a fare caldo. Metti la gabbia all’ombra, fai circolare l’aria nella stanza e controlla che ci sia acqua fresca.",
+    "hot": "Troppo caldo. A questa temperatura un porcellino d’India può avere un colpo di calore. Spostali subito in una stanza più fresca e guarda come respirano."
+   },
+   "sections": [
+    {
+     "h": "Perché le fonti danno numeri un po’ diversi",
+     "p": [
+      "La RSPCA considera ideale da 17 a 20 °C e mette in guardia sotto i 15 °C e sopra i 26 °C. La guida di Merck per i proprietari indica da 18 a 24 °C come intervallo confortevole e dice che il colpo di calore è possibile sopra i 29 °C circa. Sul punto principale sono d’accordo: l’intervallo in cui stanno bene è stretto."
+     ]
+    },
+    {
+     "h": "I porcellini d’India possono stare fuori in inverno?",
+     "p": [
+      "La RSPCA consiglia di portarli in casa quando ci sono meno di 15 °C, e quasi ovunque questo vuol dire tutto l’inverno. I porcellini d’India sopportano male anche gli sbalzi, quindi in primavera aspetta che il tempo sia mite prima di riportarli fuori."
+     ]
+    },
+    {
+     "h": "Il posto più caldo non è sempre il migliore",
+     "p": [
+      "Tieni la gabbia lontana da termosifoni, finestre al sole e correnti d’aria. Mettile accanto un termometro economico che memorizza la minima e la massima. Ti mostra cosa succede alle quattro del mattino, quando nessuno guarda."
+     ]
+    }
+   ],
+   "vet": [
+    "Il tuo porcellino è freddo al tatto, è molle o non reagisce. Scaldalo con delicatezza e chiama subito un veterinario.",
+    "Con il caldo ansima, sbava, è debole o non vuole muoversi. Può essere un colpo di calore: comincia a rinfrescarlo e chiama immediatamente un veterinario.",
+    "Ha smesso di mangiare o fa meno feci."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "temperatura-ideale-criceto",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Temperatura ideale per un criceto e quando ha freddo",
+   "h1": "Qual è la temperatura ideale per un criceto?",
+   "description": "Un criceto sta bene tra 18 e 26 °C. Perché una stanza fredda può mandarlo in torpore, come capire se è ancora vivo e come aiutarlo a scaldarsi.",
+   "answer": "Tieni la stanza del criceto tra 18 e 26 °C circa, con meno sbalzi possibile. La PDSA, un ente benefico britannico che cura gli animali, consiglia da 18 a 21 °C. In una stanza più fredda il criceto può cadere in torpore, uno stato pericoloso che somiglia molto alla morte.",
+   "barsTitle": "Temperature per criceti",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Troppo freddo",
+     "sotto i 18 °C",
+     "rischio di torpore",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Si sta bene",
+     "18–26 °C",
+     "l’ideale è 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Troppo caldo",
+     "sopra i 27 °C",
+     "rischio di colpo di calore",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "La tua stanza va bene?",
+    "p": "Scrivi la temperatura del punto in cui si trova la gabbia. Di notte possono esserci diversi gradi in meno rispetto alla sera.",
+    "label": "Temperatura attuale",
+    "cold": "Troppo freddo per un criceto. Scalda la stanza piano piano, aggiungi materiale per il nido e controlla che il criceto reagisca alla tua presenza.",
+    "cool": "Un po’ fresco. Aggiungi materiale per il nido e ricontrolla stasera.",
+    "ok": "Va bene per un criceto. Mantieni la temperatura stabile, anche di notte.",
+    "warm": "Comincia a fare caldo. Sposta la gabbia lontano dal sole e dal termosifone.",
+    "hot": "Troppo caldo. In gabbia un criceto non può sfuggire al caldo. Spostalo subito in un posto più fresco."
+   },
+   "sections": [
+    {
+     "h": "Torpore: freddo, immobile, ma vivo",
+     "p": [
+      "I criceti siriani possono andare in torpore quando la temperatura scende. Secondo la PDSA di solito dura da qualche ora a qualche giorno. Se il tuo criceto è freddo e non si muove, non pensare subito al peggio. Guarda se respira lentamente, cerca con delicatezza il battito sul petto e accarezzalo per vedere se muove i baffi."
+     ]
+    },
+    {
+     "h": "Come scaldare un criceto in torpore",
+     "p": [
+      "La PDSA consiglia di controllare che la stanza non sia scesa sotto i 20 °C e, se è successo, di alzare la temperatura poco alla volta. Non usare acqua calda e non mettere il criceto sul termosifone. Chiama un veterinario mentre si scalda, perché un criceto in questo stato può anche essere gravemente malato.",
+      "Per un criceto sano 18 °C vanno ancora bene. Il limite di 20 °C vale per un criceto già freddo e immobile."
+     ]
+    },
+    {
+     "h": "Non lasciare che il criceto vada in letargo",
+     "p": [
+      "Non è un sano sonno invernale. Merck spiega che i criceti siriani non accumulano grasso prima e muoiono di fame se non si svegliano ogni tanto per mangiare."
+     ]
+    }
+   ],
+   "vet": [
+    "Il tuo criceto è freddo e immobile, anche se vedi che respira. Chiama un veterinario mentre scaldi la stanza.",
+    "Non si sveglia quando la stanza si scalda, oppure si sveglia debole e barcollante.",
+    "Ansima, sbava o sta sdraiato tutto disteso per il caldo."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, capitolo di un libro di veterinaria",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "temperatura-acqua-axolotl",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Temperatura dell’acqua per axolotl: ideale e limite",
+   "h1": "Quale temperatura dell’acqua serve a un axolotl?",
+   "description": "L’axolotl ha bisogno di acqua fresca: da 15 a 18 °C, mai sopra i 22 °C. Controlla il tuo acquario, scopri perché l’acqua calda è pericolosa e come raffreddarla.",
+   "answer": "Tieni l’acqua da 15 a 18 °C e non farle mai superare i 22 °C. Per un axolotl (o assolotto) l’acqua calda è più pericolosa di quella fresca. In quasi tutte le case fa più caldo di così, quindi misura l’acquario e non la stanza.",
+   "barsTitle": "Temperatura dell’acqua per axolotl",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideale",
+     "15–18 °C",
+     "tutto l’anno",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Troppo calda",
+     "18–22 °C",
+     "comincia a raffreddarla",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Pericolosa",
+     "sopra i 22 °C",
+     "raffreddala subito",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "La tua acqua va bene?",
+    "p": "Scrivi la temperatura dell’acqua, misurata dentro l’acquario e lontano dall’uscita del filtro.",
+    "label": "Temperatura dell’acqua",
+    "cool": "Più fresca di quanto consigliato. Non scaldarla di colpo. Lasciala salire lentamente e misura di nuovo domani.",
+    "ok": "Ideale. D’estate misurala ogni giorno, perché sale in fretta.",
+    "warm": "Troppo calda. Abbassala lentamente: metti l’acquario all’ombra, spegni le luci forti e punta un ventilatore verso la superficie.",
+    "hot": "Pericolosa per un axolotl. Comincia subito a raffreddare l’acqua, poco alla volta, e tieni d’occhio da vicino il tuo axolotl."
+   },
+   "sections": [
+    {
+     "h": "Cosa fa l’acqua calda a un axolotl",
+     "p": [
+      "Gli axolotl vengono da laghi freschi vicino a Città del Messico. VCA mette l’acqua sopra i 24 °C tra le cause di problemi di salute, insieme alla cattiva qualità dell’acqua. L’Università del Kentucky, che alleva una grande colonia di axolotl, tiene le sue vasche da 15 a 18 °C e dice che non dovrebbero mai superare i 22 °C circa."
+     ]
+    },
+    {
+     "h": "Come raffreddare l’acquario",
+     "p": [
+      "Mettilo nella stanza più fresca e mai al sole diretto. Nei giorni caldi il dipartimento dell’istruzione del Nuovo Galles del Sud (Australia) suggerisce di stendere un asciugamano umido sull’acquario. Aiuta anche un ventilatore che soffia sulla superficie. Se in casa tua fa caldo per mesi, ti servirà un refrigeratore per acquari."
+     ]
+    },
+    {
+     "h": "Cambia l’acqua senza shock",
+     "p": [
+      "Cambia circa un quarto dell’acqua ogni settimana e usa acqua trattata alla stessa temperatura. Il pH dovrebbe restare tra 6,5 e 8. Scrivi i numeri, perché una variazione lenta si vede meglio in un elenco che nell’acquario."
+     ]
+    }
+   ],
+   "vet": [
+    "Il tuo axolotl ha smesso di mangiare, oppure galleggia e non riesce a tornare giù.",
+    "Le branchie sono pallide o rovinate, o c’è una specie di cotone bianco sulla pelle.",
+    "L’acqua ha superato i 24 °C e il tuo axolotl è agitato, debole o sdraiato su un fianco."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "quanto-vive-un-criceto",
+   "checked": "2026-12-17",
+   "short": "2–3 anni",
+   "title": "Quanto vive un criceto? Durata della vita in casa",
+   "h1": "Quanto vive un criceto?",
+   "description": "Un criceto siriano di solito vive da 2 a 3 anni, e alcune fonti dicono da 1 a 2. Cosa cambia quando un criceto invecchia e come accorgersene in tempo.",
+   "answer": "La maggior parte dei criceti siriani vive da 2 a 3 anni. Alcune fonti veterinarie danno un intervallo più breve, da 1 a 2 anni, quindi un criceto che ha compiuto due anni è già anziano. Con quella taglia la vita corre veloce, e per questo contano i piccoli cambiamenti.",
+   "barsTitle": "Quanti anni vive un criceto",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Criceto siriano",
+     "2–3 anni",
+     "Merck e PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Criceti domestici in generale",
+     "1–2 anni",
+     "tabella Merck dei roditori da compagnia",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Perché i numeri non coincidono",
+     "p": [
+      "Nemmeno le pagine di Merck sono d’accordo tra loro: la tabella dei roditori da compagnia dice da 1 a 2 anni, il capitolo sui criceti da 2 a 3 anni per i siriani. Un capitolo di un libro di veterinaria indica da 1,5 a 2,5. Molto dipende dalla specie, dall’allevatore e dalla fortuna."
+     ]
+    },
+    {
+     "h": "Cosa aiuta un criceto a invecchiare bene",
+     "p": [
+      "Una temperatura stabile, un’alimentazione completa invece di una ciotola di semi da cui sceglie solo i preferiti, una lettiera profonda in cui scavare e tranquillità durante il giorno. Pesa il criceto una volta a settimana. In un animale di 120 grammi, 10 grammi contano."
+     ]
+    },
+    {
+     "h": "I segni di un criceto anziano",
+     "p": [
+      "I criceti anziani dormono di più, si muovono più lentamente e possono dimagrire. Non dare sempre la colpa all’età. Il respiro veloce o la pelle bluastra possono essere segno di un problema al cuore, frequente nei siriani anziani."
+     ]
+    }
+   ],
+   "vet": [
+    "Il tuo criceto respira in fretta o con fatica mentre riposa.",
+    "Ha perso il 10% del peso, o gli senti la spina dorsale sotto le dita.",
+    "Hai trovato un nodulo, o il sedere è bagnato e sporco.",
+    "Ha smesso di mangiare."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, capitolo di un libro di veterinaria",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "quanto-vive-un-ratto-domestico",
+   "checked": "2026-12-17",
+   "short": "2–3 anni",
+   "title": "Quanto vive un ratto domestico? Età in anni umani",
+   "h1": "Quanto vive un ratto domestico?",
+   "description": "Un ratto domestico di solito vive da 2 a 3 anni. La sua età in anni umani con la regola della RSPCA, cosa lo aiuta a vivere di più e quando serve il veterinario.",
+   "answer": "I ratti domestici di solito vivono da 2 a 3 anni, e alcuni di più. Secondo la RSPCA, un’associazione britannica per la protezione degli animali, ogni mese di vita di un ratto equivale a 2,5 anni dei nostri. Con questa regola un ratto di un anno ne ha circa 30.",
+   "barsTitle": "Quanti anni vive un ratto",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "La maggior parte dei ratti domestici",
+     "2–3 anni",
+     "RSPCA e PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Intervallo medio",
+     "1,5–3 anni",
+     "Merck: da 18 a 36 mesi",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "L’età del ratto in anni umani",
+     "p": [
+      "Questa tabella usa la regola della RSPCA: 2,5 anni umani per ogni mese. È un paragone, non scienza, ma fa capire perché un mese senza controlli è lungo per un ratto."
+     ],
+     "table": [
+      [
+       "Ratto",
+       "Persona"
+      ],
+      [
+       "6 mesi",
+       "15 anni"
+      ],
+      [
+       "1 anno",
+       "30 anni"
+      ],
+      [
+       "18 mesi",
+       "45 anni"
+      ],
+      [
+       "2 anni",
+       "60 anni"
+      ],
+      [
+       "3 anni",
+       "90 anni"
+      ]
+     ]
+    },
+    {
+     "h": "Cosa aiuta i ratti a vivere di più",
+     "p": [
+      "La compagnia, perché un ratto non dovrebbe vivere da solo. E un peso sano: Merck dice che l’obesità è comune nei ratti domestici e che gli animali nutriti con meno calorie vivono nettamente più a lungo. Chiedi a un veterinario prima di ridurre il cibo, e intanto pesa i tuoi ratti ogni settimana."
+     ]
+    },
+    {
+     "h": "Cerca i noduli con le mani ogni settimana",
+     "p": [
+      "I tumori mammari sono comuni nei ratti e possono crescere ovunque, dal collo all’inguine, anche nei maschi. Merck descrive l’operazione come semplice, con una buona sopravvivenza se il tumore è benigno. Un nodulo piccolo è più facile da togliere di uno grande."
+     ]
+    }
+   ],
+   "vet": [
+    "Hai trovato un nodulo, anche piccolo e che non sembra dare fastidio al ratto.",
+    "Starnutisce molto, respira con fatica o fa una specie di schiocco.",
+    "Ha perso il 10% del peso.",
+    "Ha smesso di mangiare, o sta ingobbito con il pelo arruffato."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "quanto-vive-una-calopsite",
+   "checked": "2026-12-17",
+   "short": "10–25 anni",
+   "title": "Quanto vive una calopsite? Durata della vita in cattività",
+   "h1": "Quanto vive una calopsite?",
+   "description": "Le calopsiti spesso vivono da 10 a 14 anni e, curate bene, possono superare i 20. Cosa dicono le fonti, cosa accorcia la loro vita e i segnali da non ignorare.",
+   "answer": "Metti in conto almeno 10-14 anni, e considera che possono essere di più. Le calopsiti (o calopsitte) curate bene possono vivere da 15 a 25 anni, e la più longeva mai registrata è arrivata a 36. Una calopsite comprata oggi potrebbe essere ancora con te quando i tuoi figli andranno via di casa.",
+   "barsTitle": "Quanti anni vive una calopsite",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Durata tipica, secondo VCA",
+     "10–14 anni",
+     "massimo 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "In cattività, secondo Animal Diversity Web",
+     "15–25 anni",
+     "il record è 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Perché l’intervallo è così ampio",
+     "p": [
+      "VCA, una catena di ospedali veterinari, indica da 10 a 14 anni, con un massimo di 24. Il MSD Veterinary Manual dice fino a 20. Animal Diversity Web, curato dall’Università del Michigan, riporta da 15 a 25 anni per gli uccelli in cattività. Un’alimentazione migliore è uno dei motivi per cui vivono più a lungo di quelli selvatici."
+     ]
+    },
+    {
+     "h": "Cosa aiuta una calopsite a diventare vecchia",
+     "p": [
+      "Pellet come alimento principale invece dei soli semi, più le verdure. Spazio per volare ogni giorno. Aria senza esalazioni di padelle antiaderenti surriscaldate, senza fumo e senza spray. E una pesata a settimana, perché gli uccelli nascondono la malattia finché non è avanzata."
+     ]
+    },
+    {
+     "h": "Pensa a chi verrà dopo di te",
+     "p": [
+      "Un uccello che vive 20 anni può durare più di un lavoro, di un appartamento o di una relazione. Scrivi cosa mangia, quanto pesa e di cosa ha paura. Rende tutto più facile a chi lo tiene per qualche giorno adesso e a una nuova famiglia un domani."
+     ]
+    }
+   ],
+   "vet": [
+    "La tua calopsite sta con le piume gonfie sul fondo della gabbia, o la coda si muove su e giù a ogni respiro.",
+    "Ha smesso di mangiare o non ci sono quasi feci.",
+    "Ha perso il 10% del peso, per esempio da 90 g a 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

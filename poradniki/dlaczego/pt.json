@@ -1,0 +1,487 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Coelho",
+   "guinea": "Porquinho-da-índia",
+   "rat": "Rato",
+   "budgie": "Periquito",
+   "python": "Píton-bola"
+  },
+  "check": "Marque o que você vê",
+  "checkText": "O conselho muda conforme você marca. Ele ajuda a decidir com que pressa ligar. Não substitui o veterinário.",
+  "now": "Ligue para o veterinário agora, mesmo de noite",
+  "today": "Ligue hoje para o veterinário",
+  "watch": "Fique de olho",
+  "steps": "O que fazer agora",
+  "causes": "O que pode ser",
+  "more": "Mais guias",
+  "app": "Os pequenos sinais em um só lugar",
+  "appText": "O Tiny Paws lembra você da checagem diária e guarda peso, anotações e medicação juntos, para você perceber uma mudança mais cedo. O básico é grátis e funciona sem conta."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "por-que-meu-coelho-nao-quer-comer",
+   "short": "Não come",
+   "title": "Por que meu coelho não quer comer? Quando é emergência",
+   "h1": "Por que meu coelho não quer comer?",
+   "description": "Um coelho que para de comer pode ter dor ou o intestino parado. Veja quantas horas são demais, quais sinais pedem ligar agora e o que fazer em casa.",
+   "answer": "Um coelho que para de comer muitas vezes tem dor na boca, estresse ou o intestino lento demais. Qualquer um deles pode ficar grave em horas. Se ele recusa toda a comida, está há seis horas sem comer nada ou parou de fazer cocô, ligue para o veterinário agora, mesmo de noite. Se come menos que o normal, ligue hoje, mesmo que pareça animado.",
+   "signs": [
+    "Está há seis horas ou mais sem comer nada",
+    "Nenhum cocô novo, ou recusa até a comida preferida",
+    "Encolhido, escondido ou sem querer se mexer",
+    "Range os dentes com força",
+    "Barriga inchada ou dolorida, orelhas frias, fraqueza ou diarreia",
+    "Come menos que o normal, mas ainda come",
+    "Aceita petiscos, mas deixa o feno ou a ração",
+    "Cocô menor, em menos quantidade ou deformado",
+    "Queixo molhado, baba ou deixa a comida cair",
+    "Comida nova esta semana, mas come e faz cocô como sempre",
+    "Mudança recente ou pet novo, mas come como sempre"
+   ],
+   "results": {
+    "now": "Ligue agora, a qualquer hora, para um veterinário ou clínica de emergência que atenda coelhos. Não espere amanhecer para ver se melhora.",
+    "today": "Ligue hoje para o veterinário, o quanto antes, e não deixe para amanhã. Se ele parar de comer ou de fazer cocô, trate como emergência.",
+    "watch": "Continue olhando a comida e o cocô ao longo do dia e anote os horários. Ligue para o veterinário assim que ele comer menos que o normal.",
+    "none": "Marque tudo o que você vê agora. Se seu coelho parou de comer, ligue para o veterinário agora, mesmo que nada mais da lista combine."
+   },
+   "causes": [
+    [
+     "Problema nos dentes",
+     "Queixo molhado, deixa cair comida, emagrece, escolhe o que é mole",
+     "O veterinário examina a boca, muitas vezes com sedação. Os dentes podem precisar de desgaste regular."
+    ],
+    [
+     "Estresse",
+     "Menos apetite depois de mudança, barulho alto ou pet novo",
+     "O veterinário procura outras causas e ajuda o coelho a voltar a comer."
+    ],
+    [
+     "Estase intestinal (o intestino fica lento ou para)",
+     "Pouco ou nenhum apetite, pouco cocô ou nenhum, corpo encolhido, range os dentes",
+     "Atendimento de emergência, muitas vezes com líquidos, remédio para dor e alimentação assistida. Muitos ficam internados."
+    ],
+    [
+     "Dor ou doença em outro lugar",
+     "Quieto, escondido, desconfortável, come menos",
+     "Exame e testes para achar a origem, como artrite, infecção ou problema urinário."
+    ],
+    [
+     "Pouca fibra ou troca brusca de comida",
+     "Vive de ração ou petiscos, ou acabou de trocar a comida",
+     "O veterinário trata o intestino e ajuda a planejar uma dieta à base de feno."
+    ],
+    [
+     "Obstrução no intestino",
+     "Para de comer de repente e piora muito rápido",
+     "Emergência imediata, às vezes com cirurgia."
+    ]
+   ],
+   "steps": [
+    "Descubra quando ele comeu e fez cocô pela última vez. Anote os dois horários, porque o veterinário vai perguntar.",
+    "Ligue para um veterinário que atenda coelhos. Diga primeiro há quantas horas ele não come, depois descreva o cocô, a postura e se houve cirurgia recente.",
+    "Deixe feno fresco, água e folhas que ele já conhece bem perto. Deixe ele escolher e não atrase a ligação por causa disso.",
+    "Não force a comida nem alimente com seringa sem que um veterinário tenha avaliado e mandado.",
+    "Não dê nenhum remédio, de gente ou de animal, sem o veterinário aprovar. O errado pode deixar o coelho muito mal.",
+    "Deixe o ambiente quieto e mexa nele o mínimo possível. Deixe o companheiro junto se os dois estiverem calmos."
+   ],
+   "sections": [
+    {
+     "h": "Quanto tempo um coelho pode ficar sem comer?",
+     "p": [
+      "Não existe número de horas seguro, e nossas fontes colocam o limite em pontos diferentes. A PDSA avisa que mais de seis horas sem comida podem levar à estase intestinal, que pode matar. O PetMD diz que mais de oito horas já precisam de veterinário. A House Rabbit Society trata 12 horas ou mais como emergência. Nós usamos o limite mais curto, seis horas. Não espere esse tempo passar se ele recusar toda a comida ou parecer mal. O PetMD também avisa que, depois de 24 horas ou mais, o fígado pode falhar."
+     ]
+    },
+    {
+     "h": "Por que meu coelho não come nem faz cocô, ou só fica deitado?",
+     "p": [
+      "Não comer e não fazer cocô ao mesmo tempo é emergência. Quando o intestino fica lento ou para, o gás se acumula e a dor tira ainda mais a vontade de comer. Isso se chama estase intestinal. O veterinário pode precisar de raio-X para diferenciar de uma obstrução, então não pense que são só gases. Ficar deitado é mais difícil de avaliar. Se ele fica parado, encolhido, escondido ou não acha posição, pode estar com dor. Se também não come, ligue agora."
+     ]
+    },
+    {
+     "h": "Por que meu coelho come petiscos, mas não feno nem ração, e parece normal?",
+     "p": [
+      "Pense primeiro nos dentes. A Blue Cross lista a preferência por comida mole entre os sinais de problema dentário. Os dentes do fundo ficam escondidos, então dentes da frente normais não descartam nada. Um coelho que corre e brinca preocupa menos os veterinários do que um encolhido no canto. Mesmo assim precisa de uma ligação no mesmo dia, porque comer menos já é um aviso. Se ele parar de comer de vez, ligue para o veterinário agora, por mais animado que pareça. Não espere passar seis horas."
+     ]
+    },
+    {
+     "h": "E se meu coelho não come depois da castração?",
+     "p": [
+      "A dor pode tirar o apetite, então pergunte à clínica sobre o remédio para dor. A Blue Cross diz que as fêmeas podem não querer comer na primeira noite. A Blue Cross e a House Rabbit Society dizem para ligar se ele continuar sem comer depois de 24 horas. Nós seríamos mais cautelosos e ligaríamos para a clínica na mesma noite. Ligue na hora se o cocô diminuir ou parar, ou se ele estiver fraco, abatido ou sem querer se mexer."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "por-que-meu-porquinho-da-india-esta-emagrecendo",
+   "short": "Emagrecendo",
+   "title": "Por que meu porquinho-da-índia está emagrecendo?",
+   "h1": "Por que meu porquinho-da-índia está emagrecendo?",
+   "description": "Porquinho-da-índia que emagrece costuma ter dor nos dentes, problema no intestino ou na tireoide. Veja quando é urgente, quando ligar hoje e como pesar.",
+   "answer": "Porquinhos-da-índia costumam emagrecer por dentes doloridos ou compridos demais, problemas no intestino, infecção ou, nos mais velhos, tireoide acelerada. Toda perda de peso sem explicação precisa de veterinário, mesmo que ele continue comendo. Se parou de comer, ou faz pouco cocô ou nenhum, não espere: ligue para o veterinário na hora, mesmo de noite.",
+   "signs": [
+    "Parou de comer, come muito menos ou só cheira a comida",
+    "Muito menos cocô do que o normal, nenhum, ou diarreia",
+    "Respira de boca aberta ou com dificuldade",
+    "Está com a barriga inchada ou convulsões, ou está sem forças, frio ou deitado sem reagir",
+    "Tem sangue no xixi, faz força ou chora ao fazer xixi, ou não sai nada",
+    "O peso caiu de novo na segunda pesagem",
+    "Emagrece mesmo comendo como sempre ou mais",
+    "Queixo molhado, baba ou deixa a comida cair ao mastigar",
+    "Perde pelo, tem crostas na pele ou se coça sem parar",
+    "Um único peso um pouco menor, mas come e faz cocô normal",
+    "A parte de trás parece mais fina, mas o peso está igual"
+   ],
+   "results": {
+    "now": "Ligue agora para um veterinário ou clínica de emergência, mesmo de noite. Um porquinho-da-índia que não come ou não faz cocô pode piorar muito rápido, então não espere a próxima pesagem.",
+    "today": "Ligue hoje para um veterinário que atenda porquinhos-da-índia e peça o primeiro horário disponível. Leve os pesos anotados. Se ele comer menos ou fizer menos cocô antes da consulta, trate como emergência.",
+    "watch": "Pese de novo amanhã, no mesmo horário e na mesma balança. Se o peso continuar menor, ligue para o veterinário no mesmo dia. Continue de olho na comida e no cocô.",
+    "none": "Marque tudo o que combina. Se tiver dúvida, primeiro pese seu porquinho e olhe o cocô."
+   },
+   "causes": [
+    [
+     "Problema nos dentes",
+     "Deixa cair comida, queixo molhado, escolhe o que é mole, mostra interesse mas não come",
+     "O veterinário examina os dentes do fundo, muitas vezes com sedação e raio-X. O desgaste pode precisar ser repetido."
+    ],
+    [
+     "Problema no intestino",
+     "Come menos, cocô pequeno ou pouco, diarreia, corpo encolhido",
+     "Pode ficar grave muito rápido. O veterinário pode dar líquidos, apoio na alimentação e outros cuidados."
+    ],
+    [
+     "Infecção",
+     "Olhos ou nariz escorrendo, barulho ao respirar, cabeça torta, come mal",
+     "O veterinário procura a origem e escolhe um antibiótico seguro para porquinhos-da-índia."
+    ],
+    [
+     "Pedras na bexiga ou nos rins",
+     "Sangue no xixi, esforço, choro, corpo encolhido, pouco apetite",
+     "Uma obstrução coloca a vida em risco. Usam-se raio-X ou ultrassom, e algumas pedras precisam de cirurgia."
+    ],
+    [
+     "Tireoide acelerada",
+     "Mais magro apesar do bom apetite, bebe mais, agitado, cocô mole; quase sempre com mais de três anos",
+     "O veterinário mede os hormônios e examina o pescoço. O tratamento pode controlar."
+    ],
+    [
+     "Ácaros",
+     "Coceira forte, crostas na pele, queda de pelo, pouca energia",
+     "A coceira forte pode causar convulsões. O veterinário confirma os ácaros e receita um tratamento seguro."
+    ]
+   ],
+   "steps": [
+    "Se houver algum sinal urgente, ligue para o veterinário antes de fazer qualquer outra coisa. Depois ofereça feno fresco, água e o legume preferido, e veja se ele realmente mastiga e engole.",
+    "Conte o cocô em um lugar limpo nas próximas horas e compare o tamanho com o do companheiro.",
+    "Pese em uma balança de cozinha, dentro de uma caixa ou tigela. Anote os gramas, a data e a hora.",
+    "Olhe o queixo, os dentes da frente, a pele e o bumbum. Não enfie nada na boca nem corte os dentes.",
+    "Ligue para o veterinário antes de alimentar com seringa. Pergunte se ele precisa, o que usar e como.",
+    "Não dê remédio de gente nem sobra de antibiótico. Alguns antibióticos comuns podem matar um porquinho-da-índia."
+   ],
+   "sections": [
+    {
+     "h": "Por que meu porquinho-da-índia emagrece mas continua comendo?",
+     "p": [
+      "Olhe bem o que acontece no pote de comida. Um porquinho com dor nos dentes pode continuar interessado, mas deixa cair ou engole muito pouco. Muitos desses problemas estão nos dentes do fundo, então dentes da frente normais não descartam nada. Se ele come mesmo bem, ou mais do que antes, pode ser a tireoide, principalmente depois dos três anos. Infecção de ouvido também pode aparecer só no peso. Ligue hoje para o veterinário."
+     ]
+    },
+    {
+     "h": "Quanto de peso perdido é demais e de quanto em quanto tempo pesar?",
+     "p": [
+      "Pese toda semana, no mesmo horário. Em um estudo grande no Reino Unido, metade dos adultos pesava entre 900 e 1190 g, mas o tamanho saudável varia. Compare com os pesos anteriores dele. As fontes que usamos não dão um número seguro de gramas. Perder 50 g é 5% para um de 1000 g, mas 7% para um de 700 g. A RSPCA da Austrália diz que qualquer perda sem explicação precisa de veterinário imediatamente."
+     ]
+    },
+    {
+     "h": "Por que meu porquinho-da-índia está perdendo peso e pelo?",
+     "p": [
+      "Ácaros são uma causa comum. Eles dão coceira forte, crostas e queda de pelo, e um porquinho muito afetado pode emagrecer. Falta de vitamina C também pode causar queda de pelo, além de juntas inchadas e dentes moles. Nas fêmeas, cistos no ovário podem deixar o pelo ralo, muitas vezes dos dois lados e sem coceira, e tirar o apetite. Em casa tudo isso se parece, então peça para examinarem a pele, os dentes e a barriga."
+     ]
+    },
+    {
+     "h": "É normal um porquinho-da-índia idoso emagrecer?",
+     "p": [
+      "Não coloque na conta da idade. Porquinhos-da-índia são considerados mais velhos a partir de uns três anos. Alguns perdem músculo no quadril porque se mexem menos, e a parte de trás pode parecer ossuda. Peso caindo é outra coisa: nos mais velhos pode vir dos dentes, do intestino, dos rins ou da tireoide. A Wood Green aconselha ir primeiro ao veterinário, antes de mudar a dieta. Pese toda semana para perceber cedo."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "por-que-meu-rato-espirra",
+   "short": "Espirros",
+   "title": "Por que meu rato está espirrando? Quando se preocupar",
+   "h1": "Por que meu rato está espirrando?",
+   "description": "O rato pode espirrar por causa de poeira, amônia ou infecção respiratória. Veja quais sinais pedem veterinário agora, quais hoje e o que mudar em casa.",
+   "answer": "Ratos espirram quando poeira ou amônia irrita as vias respiratórias, ou quando têm uma infecção respiratória, algo muito comum neles. Mais do que alguns espirros em uma ou duas horas já merecem uma consulta, mesmo que ele pareça normal. Respirar de boca aberta, com os lados do corpo afundando ou com chiado, é emergência: ligue para o veterinário na hora, mesmo de noite.",
+   "signs": [
+    "Respira de boca aberta ou ofegante",
+    "Os lados do corpo ou a barriga mexem muito a cada respiração",
+    "Tosse, chiado ou crepitação (som de papel amassado) ao respirar",
+    "Cabeça torta para um lado ou perde o equilíbrio",
+    "Está encolhido e quase não se mexe, ou recusa toda a comida",
+    "Mais do que alguns espirros em uma ou duas horas",
+    "Estalinhos ou barulho no nariz, mas respira sem esforço",
+    "Crostas vermelhas ou cor de ferrugem no nariz ou nos olhos",
+    "Come menos, emagrece ou está com o pelo áspero e arrepiado",
+    "Um ou dois espirros e depois nenhum por horas",
+    "Um espirro rápido depois que troquei a forração"
+   ],
+   "results": {
+    "now": "Ligue agora para um veterinário ou clínica de emergência, mesmo de noite, e diga que seu rato respira mal ou está muito doente. Leve-o quieto em uma caixa pequena e arejada.",
+    "today": "Ligue hoje para um veterinário que atenda ratos e peça o primeiro horário disponível. Infecções respiratórias podem piorar em poucos dias, então ligue de novo na hora se a respiração mudar.",
+    "watch": "Tire a poeira e os cheiros, conte os espirros de manhã e à noite e pese seu rato. Ligue para o veterinário se os espirros voltarem com frequência ou surgir outro sinal.",
+    "none": "Marque tudo o que você vê ou ouve agora. Antes, fique uns minutos em silêncio perto da gaiola, porque ratos escondem que estão doentes."
+   },
+   "causes": [
+    [
+     "Infecção por bactéria, muitas vezes Mycoplasma",
+     "Espirros, nariz escorrendo, manchas cor de ferrugem, pelo áspero e, depois, perda de peso e respiração difícil",
+     "O veterinário pode receitar antibiótico. Ele alivia os sinais, mas o Mycoplasma não tem cura e costuma voltar."
+    ],
+    [
+     "Poeira, amônia ou cheiros fortes",
+     "Espirra perto da forração nova, com gaiola suja, fumaça, velas ou produtos de limpeza",
+     "Tira-se o que irrita. Vias irritadas deixam infecções entrarem, então, se continuar espirrando, precisa de veterinário."
+    ],
+    [
+     "Infecção por vírus",
+     "Espirros, evita luz forte, pescoço inchado, secreção avermelhada nos olhos",
+     "Costuma durar de duas a três semanas e passa fácil para outros ratos. O veterinário verifica se há bactéria junto."
+    ],
+    [
+     "Estresse somado a uma infecção",
+     "Espirros ou manchas vermelhas depois de uma mudança, briga ou dias barulhentos",
+     "O estresse pode enfraquecer as defesas. O veterinário procura a doença enquanto você acalma o ambiente."
+    ],
+    [
+     "Infecção que chegou aos pulmões",
+     "Chiado, lados do corpo afundando, boca aberta, corpo encolhido, perda de peso",
+     "É emergência. A clínica pode dar oxigênio, líquidos e vários remédios."
+    ]
+   ],
+   "steps": [
+    "Se houver algum sinal urgente, ligue para o veterinário antes de fazer qualquer outra coisa. Se não, observe seu rato de longe por alguns minutos. Olhe os lados do corpo e a boca e escute se há chiado, crepitação ou estalinhos.",
+    "Filme os espirros ou o barulho com o celular e anote quantos você ouve em uma hora.",
+    "Tire a forração suja e qualquer forração que solte pó ou seja de pinus ou cedro. Coloque uma de papel sem perfume.",
+    "Deixe fora do cômodo fumaça, vape, velas, sprays e produtos de limpeza perfumados. Deixe entrar ar fresco, sem corrente de vento.",
+    "Pese seu rato em uma balança de cozinha e anote o que ele come, para o veterinário ver se houve queda.",
+    "Não aproxime ratos novos ou de visita. Pergunte ao veterinário antes de separar os companheiros e não dê sobras de remédio nem remédio de gente."
+   ],
+   "sections": [
+    {
+     "h": "Por que meu rato espirra muito, mas age normal?",
+     "p": [
+      "Ratos escondem a doença, então um comportamento normal não descarta infecção. Os primeiros sinais podem ser um espirro de vez em quando e um pouco de crosta vermelha no nariz. Em alguns dias ou uma semana, alguns ratos ficam muito doentes. A RSPCA da Austrália sugere consulta se houver mais do que alguns espirros em uma ou duas horas. O PetMD é mais rígido: qualquer rato com sinais de infecção respiratória deve ser visto imediatamente."
+     ]
+    },
+    {
+     "h": "É normal um rato novo espirrar nos primeiros dias?",
+     "p": [
+      "Acontece, mas não trate como simples adaptação. A maioria dos ratos carrega Mycoplasma, e o estresse da mudança pode enfraquecer as defesas. A poeira da forração nova pode piorar. Deixe o rato novo separado dos outros por pelo menos duas semanas. Ligue hoje para o veterinário se ele espirrar com frequência ou se houver crostas vermelhas, estalinhos ou pouco apetite. Ligue agora se houver chiado ou dificuldade para respirar."
+     ]
+    },
+    {
+     "h": "O vermelho em volta do nariz é sangue?",
+     "p": [
+      "Na maioria das vezes é porfirina, um pigmento vermelho das lágrimas, feito por uma glândula atrás do olho. Ela escorre pelo nariz e seca em crostas que parecem sangue. Também pode aparecer nas patas da frente depois que ele se limpa. A glândula produz mais quando o rato está estressado ou doente, então é motivo para ligar para o veterinário, principalmente se ele também espirra. Se parecer sangue fresco escorrendo, ligue agora."
+     ]
+    },
+    {
+     "h": "Meu rato espirra quando fica animado ou faz estalinhos. O que significa?",
+     "p": [
+      "Não achamos nenhuma fonte veterinária que trate a animação como explicação segura para os espirros. Conte os espirros também quando ele estiver calmo. Estalinhos são um sinal conhecido de doença respiratória crônica em ratos: ligue hoje para o veterinário, mesmo que eles vão e voltem. Chiado e crepitação são sinais avançados, assim como respirar com a barriga ou de boca aberta. Esses precisam de veterinário agora."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "por-que-meu-periquito-esta-arrepiado",
+   "short": "Arrepiado",
+   "title": "Por que meu periquito está arrepiado? Frio ou doença",
+   "h1": "Por que meu periquito está arrepiado?",
+   "description": "Periquitos arrepiam as penas para se aquecer, mas ficar assim por muito tempo pode ser doença. Veja os sinais urgentes e como manter a ave aquecida.",
+   "answer": "Periquitos arrepiam as penas (ficam como uma bolinha) para guardar ar quente, então um tempinho assim num cômodo fresco pode ser normal. Se ele passa muito tempo arrepiado, pode estar com frio ou doente, e aves escondem bem a doença. Ligue para o veterinário agora, mesmo de noite, se ele também estiver no chão da gaiola, fraco, ou balançando a cauda a cada respiração.",
+   "signs": [
+    "A cauda sobe e desce a cada respiração, mesmo parado",
+    "Respira de bico aberto ou com chiado",
+    "Está deitado ou encolhido no chão da gaiola",
+    "Fraco, caindo, com espasmos constantes ou sem reagir",
+    "Não come nada, faz força sem parar ou tem sangue no cocô",
+    "Passa muito tempo arrepiado, mesmo em um cômodo quente",
+    "Dorme mais do que o normal ou fecha os olhos de dia",
+    "Come menos ou está visivelmente mais magro",
+    "Cocô em menor quantidade, líquido ou de outra cor",
+    "Arrepia quando está fresco, depois abaixa as penas e fica ativo",
+    "Descansa em um pé só e depois usa os dois normalmente"
+   ],
+   "results": {
+    "now": "Ligue agora, a qualquer hora, para um veterinário de aves ou clínica de emergência que atenda aves. Mantenha seu periquito aquecido, no escuro e em silêncio enquanto se prepara.",
+    "today": "Ligue hoje, o quanto antes, para um veterinário que atenda aves, mesmo que ele se anime quando você entra. Se não se segurar no poleiro, ficar fraco, ficar no chão da gaiola ou respirar com dificuldade, vá agora.",
+    "watch": "Veja se o cômodo não está frio e olhe de novo logo. Anote o que ele come e o cocô, e ligue para o veterinário se ele continuar arrepiado ou algo mais mudar.",
+    "none": "Marque tudo o que você vê agora. Antes, observe de longe por alguns minutos, porque aves costumam esconder a fraqueza."
+   },
+   "causes": [
+    [
+     "Cômodo fresco ou descanso",
+     "Arrepia, depois abaixa as penas, anda e come como sempre",
+     "Aqueça o cômodo e observe. Se não passar, ligue para o veterinário."
+    ],
+    [
+     "Infecção ou irritação respiratória",
+     "Penas eriçadas, olhos fechados, cauda balançando, espirros, chiado ou voz diferente",
+     "Precisa de veterinário logo. Algumas aves precisam de oxigênio antes do exame."
+    ],
+    [
+     "Doença geral",
+     "Arrepiado, quieto, dorme mais, come menos, cocô diferente",
+     "O veterinário examina e pode sugerir testes para achar a causa."
+    ],
+    [
+     "Ovo preso em uma fêmea",
+     "No chão da gaiola, fraca, fazendo força, barriga inchada, cauda balançando",
+     "Veterinário urgente, muitas vezes com raio-X. Algumas precisam de ajuda para botar o ovo."
+    ],
+    [
+     "Gases de panela antiaderente superaquecida",
+     "Dificuldade para respirar ou desmaio de repente depois de cozinhar",
+     "Emergência. Esses gases podem matar aves de repente."
+    ]
+   ],
+   "steps": [
+    "Observe em silêncio do outro lado do cômodo. Veja se a cauda balança, se os olhos fecham e se ele se segura no poleiro.",
+    "Se houver algum sinal urgente, ligue para um veterinário de aves antes de fazer qualquer outra coisa.",
+    "Aqueça o cômodo até ficar entre 27 e 32 °C, até um veterinário ver a ave. Use um termômetro perto da gaiola.",
+    "Cubra a gaiola ou a caixa em todos os lados menos um para evitar vento. Deixe o ambiente quieto e com passagem de ar.",
+    "Cuidado com o excesso de calor. Se ele ofegar ou abrir as asas, provavelmente está quente demais: diminua.",
+    "Não dê remédio de pet shop. Pode gastar um tempo que ele não tem, e o veterinário precisa achar a causa."
+   ],
+   "sections": [
+    {
+     "h": "Quando é normal ele ficar arrepiado ou em um pé só?",
+     "p": [
+      "Ao arrepiar, as aves guardam ar quente, e muitas descansam com um pé escondido nas penas para perder menos calor. O que importa é quanto dura e o que mais você vê. Um periquito que logo abaixa as penas, anda e come como sempre preocupa menos. Um que está sempre arrepiado, ou abaixado sobre os pés, pode estar com frio ou doente. Ligue hoje para o veterinário se aquecer o cômodo não mudar nada. Também se ele mancar ou nunca usar um dos pés."
+     ]
+    },
+    {
+     "h": "Por que ele está arrepiado e sonolento, ou no chão da gaiola?",
+     "p": [
+      "Dormir mais do que o normal é sinal de doença em aves. Ficar no chão da gaiola é mais sério. O Manual Merck trata como emergência uma ave encolhida, fraca ou deitada no fundo da gaiola. Em uma fêmea, pode ser um ovo preso. Não espere para ver como passa a noite. A VCA lembra que, quando uma ave mostra sintomas, provavelmente já está doente há dias ou semanas."
+     ]
+    },
+    {
+     "h": "E se ele está arrepiado e tremendo, ou balançando a cauda?",
+     "p": [
+      "O tremor sozinho não diz se ele está com frio ou doente. Aqueça o cômodo e ligue hoje para o veterinário. Se ele tiver espasmos constantes, perder o equilíbrio ou cair, ligue agora. Cauda balançando a cada respiração quer dizer que ele faz muito esforço para respirar. A VCA diz que uma ave assim deve ser vista por um veterinário imediatamente. Mantenha-o calmo e não pegue nele mais do que o necessário."
+     ]
+    },
+    {
+     "h": "Quanto calor um periquito doente precisa?",
+     "p": [
+      "O Manual Merck aconselha um cômodo entre 27 e 32 °C até o veterinário ver a ave. Se não der para aquecer o cômodo, sugere uma almofada térmica elétrica na potência mínima, embaixo e em volta da gaiola, com toalhas entre a almofada e a gaiola. Assim, a meta é de 24 a 29 °C. Se ele ofegar ou abrir as asas, provavelmente está quente demais. O calor poupa energia, mas não trata a doença, então nunca substitui o veterinário."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "por-que-minha-piton-bola-nao-come",
+   "short": "Não come",
+   "title": "Por que minha píton-bola não come? Quando ir ao veterinário",
+   "h1": "Por que minha píton-bola não come?",
+   "description": "Frio, estresse, troca de pele ou inverno costumam tirar o apetite da píton-bola, mas doença também. Veja quais sinais são urgentes e o que conferir.",
+   "answer": "Pítons-bola recusam comida muitas vezes por estresse, terrário frio, troca de pele chegando ou inverno. Doença pode parecer igual. Uma adulta saudável, com peso estável, pode jejuar por semanas. Um filhote, ou qualquer cobra perdendo peso, precisa de veterinário bem antes. Se respirar de boca aberta, soltar bolhas ou estiver mole, ligue para o veterinário agora.",
+   "signs": [
+    "Respira de boca aberta, faz chiado ou gorgolejo ao respirar, ou tem bolhas no nariz ou na boca",
+    "Está mole e não se enrola nem se afasta",
+    "Escamas vermelhas na barriga, ou a cobra parece fraca, por exemplo uma fêmea com ovos",
+    "Ferida de mordida de camundongo ou rato vivo, mesmo pequena",
+    "Torce o pescoço olhando para cima ou não consegue se desvirar",
+    "Muco turvo ou tipo queijo na boca, ou gengiva vermelha e inchada",
+    "Perdeu 10% do peso ou mais, ou a coluna está mais marcada",
+    "Filhote ou cobra jovem recusou duas refeições seguidas",
+    "Pontinhos pretos ou vermelhos que se mexem perto dos olhos ou do queixo",
+    "Adulta pula uma ou duas refeições, com peso estável e agindo normal",
+    "Olhos azulados e turvos e pele opaca antes da troca"
+   ],
+   "results": {
+    "now": "Ligue agora para um veterinário de répteis ou clínica de emergência, mesmo de noite. Conte o que você vê e pergunte como mantê-la aquecida no caminho.",
+    "today": "Ligue hoje para um veterinário de répteis e peça o primeiro horário disponível. Tenha em mãos o peso, a data da última refeição e as temperaturas do terrário.",
+    "watch": "Confira o terrário, pese toda semana e anote cada refeição recusada. Se ela pular mais de duas refeições fora da troca de pele, marque consulta mesmo com peso estável.",
+    "none": "Nada marcado ainda. Olhe a respiração, a boca, a pele e a coluna e marque o que combinar."
+   },
+   "causes": [
+    [
+     "Estresse ou casa nova",
+     "Fica escondida, mudou há pouco tempo ou não tem onde se sentir coberta",
+     "Costuma voltar a comer quando se adapta, às vezes semanas depois. Veterinário se demorar ou o peso cair."
+    ],
+    [
+     "Terrário frio ou umidade errada",
+     "Os termômetros marcam fora da faixa, ou a pele velha sai em pedaços",
+     "O apetite pode voltar quando o terrário está certo. Com frio ela também adoece mais fácil."
+    ],
+    [
+     "Troca de pele, inverno ou época de reprodução",
+     "Olhos turvos, meses frios ou uma fêmea com ovos",
+     "Costuma passar. Uma fêmea fraca que possa estar com ovos precisa de veterinário imediatamente."
+    ],
+    [
+     "Infecção respiratória",
+     "Muco, chiado, gorgolejo, bolhas ou boca aberta",
+     "O veterinário procura a causa e pode fazer raio-X ou colher amostras. Casos graves ficam internados."
+    ],
+    [
+     "Estomatite (boca podre)",
+     "Gengiva vermelha ou sangrando, muco grosso ou tipo queijo, cheiro ruim",
+     "Precisa de tratamento veterinário, muitas vezes por semanas. Pode aparecer junto com infecção no pulmão."
+    ],
+    [
+     "Ácaros ou parasitas internos",
+     "Pontos que se mexem, banhos longos, pontos na água ou perda de peso",
+     "O veterinário identifica o parasita e trata. No caso de ácaros, o terrário inteiro precisa de limpeza pesada."
+    ]
+   ],
+   "steps": [
+    "Olhe a respiração, os lábios, a barriga e a coluna com boa luz. Se algo combinar com um sinal de “agora”, pare aqui e ligue.",
+    "Meça o lado quente e o lado frio com dois termômetros. Corrija o aquecimento com termostato e proteja as lâmpadas.",
+    "Pese em uma balança de cozinha digital e anote o peso e a data. Repita uma vez por semana, sempre do mesmo jeito.",
+    "Confira se há uma toca justa em cada lado e água limpa. Depois deixe a cobra em paz, principalmente na troca de pele.",
+    "Na próxima refeição, ofereça à noite, com pinça, um roedor descongelado e morno, não mais largo que a cobra.",
+    "Não force comida na boca e nunca deixe roedor vivo no terrário. Alimentação forçada é trabalho de veterinário."
+   ],
+   "sections": [
+    {
+     "h": "Píton-bola pode ficar 2 semanas, 2 meses, 6 meses ou um ano sem comer?",
+     "p": [
+      "Adultas saudáveis costumam comer a cada uma ou duas semanas, então duas semanas podem ser só uma refeição perdida. Algumas recusam comida por semanas ou meses depois de uma mudança ou no inverno.",
+      "Nenhuma das nossas fontes dá um número de meses seguro. Uma delas aconselha veterinário depois de mais de umas duas refeições perdidas fora da troca de pele. Se a sua está há dois meses, seis meses ou um ano sem comer, marque um exame mesmo que pareça bem."
+     ]
+    },
+    {
+     "h": "Quanto de peso perdido é demais? E nos filhotes?",
+     "p": [
+      "Ligue para o veterinário se ela perder 10%. Numa adulta de 1500 g, são 150 g. É uma regra prática, não uma margem segura. Se o peso cair sem parar ou a coluna ficar mais marcada, ligue antes.",
+      "Não compare um filhote com o jejum de uma adulta. Pítons jovens estão crescendo e precisam comer pelo menos uma vez por semana. Ligue depois de duas refeições recusadas, ou antes se o peso cair."
+     ]
+    },
+    {
+     "h": "Por que ela não come depois da troca de pele, no inverno ou em casa nova?",
+     "p": [
+      "Muitas cobras recusam comida durante a troca de pele, que pode levar de 7 a 14 dias. Se ela continuar sem comer depois que a pele saiu, veja se sobrou pele no corpo ou nos olhos. Não tire você mesmo a pele dos olhos. Ligue para o veterinário se ela não sair, porque pode machucar o olho.",
+      "No inverno, confira se o terrário esfriou junto com o cômodo. Adultas também podem diminuir o ritmo nessa época. Uma cobra nova pode recusar comida por algumas semanas. Uma consulta na primeira semana em casa é uma boa ideia."
+     ]
+    },
+    {
+     "h": "É a temperatura, a umidade ou o camundongo congelado?",
+     "p": [
+      "A RSPCA sugere de 27 a 30 °C de dia, com um ponto quente de 30 a 32 °C. À noite pode cair para 24 a 27 °C. Ela indica umidade de cerca de 75%. O PetMD fala em 40 a 60% para pítons, então pergunte ao seu veterinário.",
+      "Pode ser só que o camundongo descongelado esteja frio. Aqueça dentro de um saco fechado em água quente até uns 37 °C. Nunca no micro-ondas."
+     ]
+    }
+   ]
+  }
+ ]
+}

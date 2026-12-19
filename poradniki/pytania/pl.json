@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Jaka temperatura jest dobra?",
+  "tempLead": "Za zimno, za gorąco czy w sam raz? Bezpieczne zakresy ze źródeł weterynaryjnych i od organizacji dbających o dobro zwierząt. Od razu sprawdzisz też swój pokój albo akwarium.",
+  "lifeTitle": "Ile żyją małe zwierzęta?",
+  "lifeLead": "Uczciwe liczby ze źródeł weterynaryjnych i to, co pomaga zwierzakowi dożyć późnej starości.",
+  "unit": "Jednostka",
+  "empty": "Wpisz temperaturę, żeby zobaczyć wynik.",
+  "more": "Więcej o Twoim zwierzaku",
+  "app": "Miej drobne sygnały pod ręką",
+  "appText": "Aplikacja Małe Łapki przypomina o codziennym przeglądzie i trzyma w jednym miejscu wagę, notatki i leki, dzięki czemu szybciej zauważysz zmianę. Podstawowe funkcje są darmowe i działają bez konta.",
+  "names": {
+   "guinea": "Świnka morska",
+   "hamster": "Chomik",
+   "axolotl": "Aksolotl",
+   "rat": "Szczur",
+   "cockatiel": "Nimfa"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "jaka-temperatura-dla-swinki-morskiej",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Jaka temperatura dla świnki morskiej? Kiedy jest za zimno",
+   "h1": "Jaka temperatura jest dobra dla świnki morskiej?",
+   "description": "Poniżej 15 °C świnka morska może się wychłodzić, a powyżej 26 °C przegrzać. Sprawdź, czy w Twoim pokoju jest dobra temperatura i co zrobić ze świnką zimą.",
+   "answer": "Poniżej 15 °C świnka morska może się wychłodzić, a jeśli mieszka na dworze, trzeba ją zabrać do domu. Zwykły pokój, w którym jest od 17 do 24 °C, bardzo jej odpowiada. Upał jest równie groźny: powyżej 26 °C świnka może dostać udaru cieplnego.",
+   "barsTitle": "Temperatura dla świnki morskiej",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Za zimno",
+     "poniżej 15 °C",
+     "zabierz świnkę do domu",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "W sam raz",
+     "17–24 °C",
+     "bez wahań i przeciągów",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Za gorąco",
+     "powyżej 26 °C",
+     "ryzyko udaru cieplnego",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "Czy w Twoim pokoju jest dobra temperatura?",
+    "p": "Wpisz temperaturę w miejscu, gdzie stoi klatka, zmierzoną na wysokości świnek.",
+    "label": "Temperatura teraz",
+    "cold": "Za zimno. Przenieś świnki w cieplejsze miejsce bez przeciągów i daj im dużo suchego siana, żeby mogły się w nim zakopać.",
+    "cool": "Trochę chłodno. Dołóż siana i ściółki, osłoń klatkę od przeciągów i sprawdź temperaturę jeszcze raz wieczorem.",
+    "ok": "W sam raz. Pilnuj, żeby tak zostało, bo świnki źle znoszą nagłe zmiany.",
+    "warm": "Robi się ciepło. Osłoń klatkę od słońca, zadbaj o ruch powietrza w pokoju i sprawdź, czy świnki mają świeżą wodę.",
+    "hot": "Za gorąco. W takiej temperaturze świnka może dostać udaru cieplnego. Od razu przenieś świnki do chłodniejszego pokoju i obserwuj, jak oddychają."
+   },
+   "sections": [
+    {
+     "h": "Dlaczego źródła podają trochę inne liczby",
+     "p": [
+      "Brytyjska organizacja RSPCA za idealną uważa temperaturę od 17 do 20 °C i ostrzega przed taką, która spada poniżej 15 °C albo przekracza 26 °C. Poradnik Merck dla opiekunów podaje, że świnki dobrze się czują przy 18 do 24 °C, a udar cieplny grozi im powyżej około 29 °C. Co do najważniejszego źródła są zgodne: zakres, w którym śwince jest dobrze, jest wąski."
+     ]
+    },
+    {
+     "h": "Czy świnka morska może zimą mieszkać na dworze?",
+     "p": [
+      "RSPCA radzi zabrać świnki do domu, gdy jest poniżej 15 °C, a to w większości miejsc oznacza całą zimę. Świnki źle znoszą też duże zmiany temperatury, więc wiosną poczekaj na łagodną pogodę, zanim znów wyniesiesz je na dwór."
+     ]
+    },
+    {
+     "h": "Najcieplejsze miejsce nie zawsze jest najlepsze",
+     "p": [
+      "Klatka powinna stać z dala od kaloryfera, nasłonecznionego okna i przeciągów. Postaw obok niej tani termometr, który zapamiętuje najniższą i najwyższą temperaturę. Pokaże Ci, co się dzieje o czwartej nad ranem, kiedy nikt nie patrzy."
+     ]
+    }
+   ],
+   "vet": [
+    "Świnka jest zimna w dotyku, wiotka albo nie reaguje. Ogrzewaj ją łagodnie i od razu zadzwoń do weterynarza.",
+    "W upale dyszy, ślini się, jest słaba albo nie chce się ruszać. To może być udar cieplny, więc zacznij ją chłodzić i natychmiast zadzwoń do weterynarza.",
+    "Przestała jeść albo robi mniej bobków."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "jaka-temperatura-dla-chomika",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Jaka temperatura dla chomika? Kiedy jest mu za zimno",
+   "h1": "Jaka temperatura jest najlepsza dla chomika?",
+   "description": "Chomik dobrze się czuje w temperaturze od 18 do 26 °C. Dlaczego w zimnym pokoju może zapaść w odrętwienie, jak odróżnić je od śmierci i jak go ogrzać.",
+   "answer": "W pokoju chomika powinno być mniej więcej od 18 do 26 °C, możliwie bez wahań. Brytyjska organizacja PDSA, która pomaga zwierzętom, zaleca od 18 do 21 °C. Gdy jest zimniej, chomik może zapaść w odrętwienie (torpor), groźny stan, który bardzo przypomina śmierć.",
+   "barsTitle": "Temperatura dla chomika",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Za zimno",
+     "poniżej 18 °C",
+     "ryzyko odrętwienia",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "W sam raz",
+     "18–26 °C",
+     "najlepiej 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Za gorąco",
+     "powyżej 27 °C",
+     "ryzyko udaru cieplnego",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "Czy w Twoim pokoju jest dobra temperatura?",
+    "p": "Wpisz temperaturę w miejscu, gdzie stoi klatka. W nocy może tam być o kilka stopni mniej niż wieczorem.",
+    "label": "Temperatura teraz",
+    "cold": "Za zimno dla chomika. Powoli ogrzej pokój, dołóż materiału na gniazdo i sprawdź, czy chomik na Ciebie reaguje.",
+    "cool": "Trochę chłodno. Dołóż materiału na gniazdo i sprawdź temperaturę jeszcze raz wieczorem.",
+    "ok": "Dobra temperatura dla chomika. Pilnuj, żeby była stała, także w nocy.",
+    "warm": "Robi się ciepło. Zabierz klatkę ze słońca i odsuń ją od kaloryfera.",
+    "hot": "Za gorąco. Chomik w klatce nie ma jak uciec przed upałem. Od razu przenieś go w chłodniejsze miejsce."
+   },
+   "sections": [
+    {
+     "h": "Odrętwienie: zimny, nieruchomy, ale żywy",
+     "p": [
+      "Gdy temperatura spada, chomik syryjski może zapaść w odrętwienie. Według PDSA trwa ono zwykle od kilku godzin do kilku dni. Jeśli Twój chomik jest zimny i się nie rusza, nie zakładaj najgorszego. Przyjrzyj się, czy powoli oddycha, delikatnie sprawdź palcami na piersi, czy bije mu serce, i pogłaszcz go, żeby zobaczyć, czy drgną mu wąsy."
+     ]
+    },
+    {
+     "h": "Jak ogrzać odrętwiałego chomika",
+     "p": [
+      "PDSA radzi sprawdzić, czy w pokoju nie zrobiło się mniej niż 20 °C, a jeśli tak, stopniowo podnieść temperaturę. Nie używaj gorącej wody i nie kładź chomika na kaloryferze. Kiedy się ogrzewa, zadzwoń do weterynarza, bo chomik w takim stanie może być też ciężko chory.",
+      "Zdrowemu chomikowi 18 °C nadal wystarcza. Próg 20 °C dotyczy chomika, który jest już zimny i się nie rusza."
+     ]
+    },
+    {
+     "h": "Nie pozwól chomikowi zapaść w sen zimowy",
+     "p": [
+      "Dla chomika to nie jest zdrowy zimowy sen. Podręcznik Merck zwraca uwagę, że chomiki syryjskie nie gromadzą wcześniej zapasu tłuszczu i umrą z głodu, jeśli co jakiś czas nie obudzą się, żeby coś zjeść."
+     ]
+    }
+   ],
+   "vet": [
+    "Chomik jest zimny i się nie rusza, nawet jeśli widzisz, że oddycha. Zadzwoń do weterynarza, a w tym czasie ogrzewaj pokój.",
+    "Nie budzi się, choć w pokoju robi się cieplej, albo po przebudzeniu jest słaby i się chwieje.",
+    "W upale dyszy, ślini się albo leży rozciągnięty."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "jaka-temperatura-wody-dla-aksolotla",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Jaka temperatura wody dla aksolotla? Ile stopni to za dużo",
+   "h1": "Jaka temperatura wody jest dobra dla aksolotla?",
+   "description": "Aksolotl potrzebuje chłodnej wody: od 15 do 18 °C i nigdy powyżej 22 °C. Sprawdź swoje akwarium, zobacz, czym grozi ciepła woda i jak ją schłodzić.",
+   "answer": "Utrzymuj wodę w temperaturze od 15 do 18 °C i nigdy nie pozwól, żeby przekroczyła 22 °C. Dla aksolotla ciepła woda jest groźniejsza niż chłodna. W większości mieszkań jest cieplej, więc mierz temperaturę w akwarium, a nie w pokoju.",
+   "barsTitle": "Temperatura wody dla aksolotla",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Idealna",
+     "15–18 °C",
+     "przez cały rok",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Za ciepła",
+     "18–22 °C",
+     "zacznij chłodzić",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Niebezpieczna",
+     "powyżej 22 °C",
+     "schładzaj od razu",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "Czy woda ma dobrą temperaturę?",
+    "p": "Wpisz temperaturę wody zmierzoną w akwarium, z dala od wylotu filtra.",
+    "label": "Woda teraz",
+    "cool": "Chłodniejsza, niż się zaleca. Nie podgrzewaj jej gwałtownie. Niech ociepli się powoli, a jutro zmierz ją jeszcze raz.",
+    "ok": "Idealna. Latem mierz ją codziennie, bo szybko się nagrzewa.",
+    "warm": "Za ciepła. Obniżaj temperaturę powoli: osłoń akwarium przed słońcem, wyłącz mocne lampy i skieruj wentylator na powierzchnię wody.",
+    "hot": "Niebezpieczna dla aksolotla. Zacznij schładzać wodę od razu, ale stopniowo, i uważnie obserwuj aksolotla."
+   },
+   "sections": [
+    {
+     "h": "Co ciepła woda robi aksolotlowi",
+     "p": [
+      "Aksolotle pochodzą z chłodnych jezior w okolicach miasta Meksyk. VCA, sieć lecznic dla zwierząt, wymienia wodę powyżej 24 °C wśród przyczyn problemów zdrowotnych, obok złej jakości wody. Uniwersytet Kentucky, który prowadzi dużą hodowlę aksolotli, utrzymuje w akwariach od 15 do 18 °C i podaje, że temperatura nigdy nie powinna przekraczać około 22 °C."
+     ]
+    },
+    {
+     "h": "Jak schłodzić wodę w akwarium",
+     "p": [
+      "Postaw akwarium w najchłodniejszym pokoju i nigdy w pełnym słońcu. Na upalne dni departament edukacji australijskiego stanu Nowa Południowa Walia radzi przykryć je wilgotnym ręcznikiem. Pomaga też wentylator, który dmucha na powierzchnię wody. Jeśli w domu jest ciepło przez całe miesiące, potrzebna będzie chłodziarka do akwarium."
+     ]
+    },
+    {
+     "h": "Podmiana wody bez szoku",
+     "p": [
+      "Co tydzień podmieniaj mniej więcej jedną czwartą wody. Nowa powinna być uzdatniona i mieć taką samą temperaturę. Utrzymuj pH od 6,5 do 8. Zapisuj wyniki, bo powolną zmianę łatwiej zauważyć na liście niż w akwarium."
+     ]
+    }
+   ],
+   "vet": [
+    "Aksolotl przestał jeść albo unosi się w wodzie i nie może wrócić na dno.",
+    "Skrzela są blade lub uszkodzone albo na skórze widać biały, puszysty nalot.",
+    "Woda miała ponad 24 °C, a aksolotl jest niespokojny, słaby albo leży na boku."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "ile-zyje-chomik",
+   "checked": "2026-12-17",
+   "short": "2–3 lata",
+   "title": "Ile żyje chomik? Długość życia chomika domowego",
+   "h1": "Ile żyje chomik?",
+   "description": "Domowy chomik syryjski żyje zwykle od 2 do 3 lat, a niektóre źródła podają od 1 do 2. Co się zmienia, gdy chomik się starzeje, i jak zauważyć to na czas.",
+   "answer": "Większość chomików syryjskich żyje od 2 do 3 lat. Niektóre źródła weterynaryjne podają mniej, od 1 do 2 lat, więc dwuletni chomik to już staruszek. U tak małego zwierzęcia życie biegnie szybko, dlatego liczą się nawet drobne zmiany.",
+   "barsTitle": "Ile lat żyje chomik",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Chomik syryjski",
+     "2–3 lata",
+     "Merck i PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Chomiki domowe ogólnie",
+     "1–2 lata",
+     "tabela Merck dla domowych gryzoni",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Dlaczego liczby się nie zgadzają",
+     "p": [
+      "Nawet w samym podręczniku Merck są różne liczby: tabela dla domowych gryzoni podaje od 1 do 2 lat, a rozdział o chomikach od 2 do 3 lat dla chomika syryjskiego. Rozdział w innej książce weterynaryjnej mówi o 1,5 do 2,5 roku. Dużo zależy od gatunku, hodowcy i szczęścia."
+     ]
+    },
+    {
+     "h": "Co pomaga chomikowi dożyć starości w zdrowiu",
+     "p": [
+      "Stała temperatura w pokoju, porządna dieta zamiast miski, z której wybiera same ulubione ziarna, głęboka ściółka do kopania i spokój w ciągu dnia. Waż chomika raz w tygodniu. Gdy zwierzę waży 120 g, różnica 10 g ma znaczenie."
+     ]
+    },
+    {
+     "h": "Po czym poznać, że chomik się starzeje",
+     "p": [
+      "Starsze chomiki więcej śpią, wolniej się ruszają i mogą chudnąć. Nie zrzucaj jednak wszystkiego na wiek. Szybki oddech lub sinawa skóra mogą oznaczać kłopoty z sercem, które u starszych chomików syryjskich są częste."
+     ]
+    }
+   ],
+   "vet": [
+    "Chomik oddycha szybko lub ciężko, chociaż odpoczywa.",
+    "Stracił 10% wagi albo wyczuwasz pod palcami jego kręgosłup.",
+    "Wyczuwasz guzek albo chomik ma mokrą i brudną pupę.",
+    "Przestał jeść."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "ile-zyje-szczur",
+   "checked": "2026-12-17",
+   "short": "2–3 lata",
+   "title": "Ile żyje szczur domowy? Wiek szczura w ludzkich latach",
+   "h1": "Ile żyje szczur domowy?",
+   "description": "Szczur domowy żyje zwykle od 2 do 3 lat. Przelicz jego wiek na ludzkie lata według zasady RSPCA i zobacz, co wydłuża mu życie i kiedy iść do weterynarza.",
+   "answer": "Szczury domowe żyją zwykle od 2 do 3 lat, a niektóre dłużej. RSPCA, brytyjska organizacja pomagająca zwierzętom, podaje, że miesiąc życia szczura to jak 2,5 roku naszego. Według tej zasady roczny szczur ma około 30 lat.",
+   "barsTitle": "Ile lat żyje szczur",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Większość domowych szczurów",
+     "2–3 lata",
+     "RSPCA i PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Przeciętny zakres",
+     "1,5–3 lata",
+     "Merck: od 18 do 36 miesięcy",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Wiek szczura w ludzkich latach",
+     "p": [
+      "Ta tabela korzysta z zasady RSPCA: miesiąc szczura to 2,5 roku człowieka. To porównanie, a nie nauka, ale dobrze pokazuje, dlaczego miesiąc bez przeglądu to dla szczura bardzo długo."
+     ],
+     "table": [
+      [
+       "Szczur",
+       "Człowiek"
+      ],
+      [
+       "6 miesięcy",
+       "15 lat"
+      ],
+      [
+       "1 rok",
+       "30 lat"
+      ],
+      [
+       "18 miesięcy",
+       "45 lat"
+      ],
+      [
+       "2 lata",
+       "60 lat"
+      ],
+      [
+       "3 lata",
+       "90 lat"
+      ]
+     ]
+    },
+    {
+     "h": "Co pomaga szczurom żyć dłużej",
+     "p": [
+      "Towarzystwo, bo szczur nie powinien mieszkać sam. Do tego zdrowa waga: według podręcznika Merck otyłość u domowych szczurów jest częsta, a zwierzęta, które dostają mniej kalorii, żyją wyraźnie dłużej. Zanim zmniejszysz porcje, zapytaj weterynarza, a w trakcie odchudzania waż szczury co tydzień."
+     ]
+    },
+    {
+     "h": "Co tydzień sprawdzaj, czy nie ma guzków",
+     "p": [
+      "Guzy sutka są u szczurów częste i mogą się pojawić wszędzie od szyi po pachwiny, także u samców. Merck opisuje operację jako prostą, a przy łagodnym guzie rokowania są dobre. Mały guzek łatwiej usunąć niż duży."
+     ]
+    }
+   ],
+   "vet": [
+    "Wyczuwasz guzek, nawet mały i taki, który chyba szczurowi nie przeszkadza.",
+    "Szczur dużo kicha, oddycha z wysiłkiem albo słychać przy tym klikanie.",
+    "Stracił 10% wagi.",
+    "Przestał jeść albo siedzi skulony z nastroszoną sierścią."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "ile-zyje-nimfa",
+   "checked": "2026-12-17",
+   "short": "10–25 lat",
+   "title": "Ile żyje nimfa? Długość życia papugi w domu",
+   "h1": "Ile żyje papuga nimfa?",
+   "description": "Nimfy często żyją od 10 do 14 lat, a zadbane ptaki potrafią przekroczyć 20. Co mówią źródła, co skraca życie nimfy i których objawów nie wolno przegapić.",
+   "answer": "Licz na co najmniej 10 do 14 lat, a przygotuj się na więcej. Zadbane nimfy potrafią żyć od 15 do 25 lat, a najstarsza, o której wiadomo, dożyła 36. Nimfa kupiona dzisiaj może być z Tobą jeszcze wtedy, gdy Twoje dzieci wyprowadzą się z domu.",
+   "barsTitle": "Ile lat żyje nimfa",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Zwykle, według VCA",
+     "10–14 lat",
+     "najwyżej 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "Pod opieką człowieka, według Animal Diversity Web",
+     "15–25 lat",
+     "rekord to 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Skąd tak szeroki zakres",
+     "p": [
+      "VCA, sieć lecznic dla zwierząt, podaje od 10 do 14 lat, a jako maksimum 24. Według MSD Veterinary Manual nimfy żyją do 20 lat. Animal Diversity Web, serwis Uniwersytetu Michigan, pisze o 15 do 25 latach u ptaków pod opieką człowieka. Żyją one dłużej niż dzikie między innymi dzięki lepszemu jedzeniu."
+     ]
+    },
+    {
+     "h": "Co pomaga nimfie dożyć starości",
+     "p": [
+      "Granulat jako podstawa diety zamiast samych ziaren, a do tego warzywa. Codziennie miejsce do latania. Powietrze bez oparów z przegrzanych patelni z powłoką nieprzywierającą, bez dymu i aerozoli. I ważenie raz w tygodniu, bo ptaki ukrywają chorobę, dopóki nie jest zaawansowana."
+     ]
+    },
+    {
+     "h": "Pomyśl, kto zajmie się nią po Tobie",
+     "p": [
+      "Ptak, który żyje 20 lat, może przetrwać niejedną pracę, mieszkanie czy związek. Zapisz, co je, ile waży i czego się boi. Dziś ułatwi to życie komuś, kto się nim zajmie pod Twoją nieobecność, a kiedyś może i nowemu opiekunowi."
+     ]
+    }
+   ],
+   "vet": [
+    "Nimfa siedzi nastroszona na dnie klatki albo jej ogon kiwa się przy każdym oddechu.",
+    "Przestała jeść albo prawie nie robi kupek.",
+    "Straciła 10% wagi, na przykład z 90 g zrobiło się 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

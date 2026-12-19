@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Hangi sıcaklık uygun?",
+  "tempLead": "Çok mu soğuk, çok mu sıcak, yoksa iyi mi? Veteriner kaynaklarından ve hayvan refahı kuruluşlarından alınan güvenli aralıklar, bir de odan ya da akvaryumun için hızlı bir kontrol.",
+  "lifeTitle": "Kaç yıl yaşarlar?",
+  "lifeLead": "Veteriner kaynaklarına göre gerçekçi ömürler ve hayvanının uzun yaşamasına yardımcı olan şeyler.",
+  "unit": "Birim",
+  "empty": "Sonucu görmek için sıcaklığı yaz.",
+  "more": "Hayvanın hakkında daha fazlası",
+  "app": "Küçük belirtiler tek bir yerde dursun",
+  "appText": "Tiny Paws günlük kontrolü hatırlatır, kiloyu, notları ve ilaçları bir arada tutar, böylece bir değişikliği daha erken fark edersin. Temel özellikler ücretsizdir, hesap açman da gerekmez.",
+  "names": {
+   "guinea": "Kobay",
+   "hamster": "Hamster",
+   "axolotl": "Aksolotl",
+   "rat": "Sıçan",
+   "cockatiel": "Sultan papağanı"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "kobay-kac-derecede-yasar",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Kobay (ginepig) kaç derecede yaşar? İdeal sıcaklık",
+   "h1": "Kobay kaç derecede yaşar, kaç derecede üşür?",
+   "description": "Kobaylar 15 °C’nin altında üşüyebilir, 26 °C’nin üzerinde sıcak çarpması yaşayabilir. İdeal oda sıcaklığı, odan için hızlı bir kontrol ve kış önerileri.",
+   "answer": "Kobayın vücudu 15 °C’nin altında fazla soğuyabilir, dışarıda yaşıyorsa içeri alınmalıdır. 17-24 °C’lik sıradan bir oda ona gayet uygundur. Sıcak da en az soğuk kadar tehlikelidir: 26 °C’nin üzerinde sıcak çarpması görülebilir.",
+   "barsTitle": "Kobaylar için sıcaklık rehberi",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Çok soğuk",
+     "15 °C altı",
+     "içeri al",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Rahat",
+     "17–24 °C",
+     "sabit, hava akımından uzak",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Çok sıcak",
+     "26 °C üzeri",
+     "sıcak çarpması riski",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "Odanın sıcaklığı uygun mu?",
+    "p": "Kafesin durduğu yerin sıcaklığını yaz. Ölçümü kobaylarının bulunduğu yükseklikte yap.",
+    "label": "Şu anki sıcaklık",
+    "cold": "Çok soğuk. Kobaylarını hava akımı olmayan daha sıcak bir yere al ve içine gömülebilecekleri bol kuru ot ver.",
+    "cool": "Biraz serin. Kuru ot ve altlık ekle, hava akımını kes ve akşam tekrar kontrol et.",
+    "ok": "Rahat bir sıcaklık. Sabit tut, çünkü ani değişiklikler kobayları zorlar.",
+    "warm": "Isınmaya başlamış. Kafesi gölgeye al, odadaki havayı hareketlendir ve taze suları olduğundan emin ol.",
+    "hot": "Çok sıcak. Bu sıcaklıkta kobaylar sıcak çarpması yaşayabilir. Onları hemen daha serin bir odaya al ve nasıl nefes aldıklarını izle."
+   },
+   "sections": [
+    {
+     "h": "Kaynaklar neden biraz farklı rakamlar veriyor?",
+     "p": [
+      "İngiltere’deki hayvan yardım kuruluşu RSPCA 17-20 °C’yi ideal buluyor, 15 °C’nin altı ve 26 °C’nin üzeri için uyarıyor. Merck’in hayvan sahipleri için hazırladığı rehbere göre rahat aralık 18-24 °C, yaklaşık 29 °C’nin üzerinde ise sıcak çarpması görülebilir. Asıl noktada birleşiyorlar: kobayların rahat ettiği aralık dardır."
+     ]
+    },
+    {
+     "h": "Kobaylar kışın dışarıda yaşayabilir mi?",
+     "p": [
+      "RSPCA, sıcaklık 15 °C’nin altına düştüğünde kobayları içeri almayı öneriyor. Bu da çoğu yerde bütün kış demek. Kobaylar büyük sıcaklık değişimlerine de zor dayanır, bu yüzden baharda onları yeniden dışarı çıkarmak için havaların yumuşamasını bekle."
+     ]
+    },
+    {
+     "h": "En sıcak köşe her zaman en iyisi değildir",
+     "p": [
+      "Kafesi kaloriferden, güneş alan pencerelerden ve hava akımından uzak tut. Yanına en düşük ve en yüksek sıcaklığı hafızasında tutan ucuz bir termometre koy. Kimsenin bakmadığı saatlerde, sabahın dördünde neler olduğunu sana gösterir."
+     ]
+    }
+   ],
+   "vet": [
+    "Kobayının vücudu soğuksa, gevşemişse ya da tepki vermiyorsa. Onu yavaşça ısıt ve hemen veterineri ara.",
+    "Sıcakta hızlı hızlı soluyorsa, salyası akıyorsa, halsizse ya da hareket etmek istemiyorsa. Bu sıcak çarpması olabilir, onu serinletmeye başla ve hiç beklemeden veterineri ara.",
+    "Yemeyi bıraktıysa ya da dışkısı azaldıysa."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "hamster-kac-derecede-yasar",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Hamster kaç derecede yaşar? İdeal sıcaklık ve üşüme",
+   "h1": "Hamster kaç derecede yaşar?",
+   "description": "Hamsterlar 18-26 °C’de rahat eder. Soğuk oda neden torpora yol açabilir, torpor ölümden nasıl ayırt edilir ve üşüyen hamster nasıl ısıtılır?",
+   "answer": "Hamsterının odası yaklaşık 18-26 °C olsun ve sıcaklık elinden geldiğince sabit kalsın. İngiltere’deki hayvan yardım kuruluşu PDSA 18-21 °C’yi öneriyor. Daha soğuk bir odada hamster torpora, yani ölüme çok benzeyen tehlikeli bir uyuşukluk hâline girebilir.",
+   "barsTitle": "Hamsterlar için sıcaklık rehberi",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Çok soğuk",
+     "18 °C altı",
+     "torpor riski",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Rahat",
+     "18–26 °C",
+     "en iyisi 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Çok sıcak",
+     "27 °C üzeri",
+     "sıcak çarpması riski",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "Odanın sıcaklığı uygun mu?",
+    "p": "Kafesin durduğu yerin sıcaklığını yaz. Gece, akşama göre birkaç derece daha düşük olabilir.",
+    "label": "Şu anki sıcaklık",
+    "cold": "Hamster için çok soğuk. Odayı yavaş yavaş ısıt, yuva malzemesi ekle ve hamsterının sana tepki verip vermediğine bak.",
+    "cool": "Biraz serin. Yuva malzemesi ekle ve akşam tekrar kontrol et.",
+    "ok": "Hamster için uygun. Gece de dahil olmak üzere sabit tut.",
+    "warm": "Isınmaya başlamış. Kafesi güneşten ve kaloriferden uzaklaştır.",
+    "hot": "Çok sıcak. Kafesteki bir hamster sıcaktan kaçamaz. Onu hemen daha serin bir yere al."
+   },
+   "sections": [
+    {
+     "h": "Torpor: soğuk, hareketsiz ama canlı",
+     "p": [
+      "Suriye hamsterları sıcaklık düştüğünde torpora girebilir. PDSA’ya göre bu genellikle birkaç saatten birkaç güne kadar sürer. Hamsterın soğuksa ve kıpırdamıyorsa hemen en kötüsünü düşünme. Yavaş yavaş nefes alıp almadığına bak, göğsüne hafifçe dokunup kalp atışını hissetmeye çalış ve bıyıkları oynuyor mu diye onu okşa."
+     ]
+    },
+    {
+     "h": "Torpora giren hamster nasıl ısıtılır?",
+     "p": [
+      "PDSA, odanın 20 °C’nin altına düşüp düşmediğine bakmanı, düştüyse sıcaklığı yavaş yavaş yükseltmeni öneriyor. Sıcak su kullanma, hamsterı kaloriferin üzerine koyma. O ısınırken veterineri ara, çünkü bu durumdaki bir hamster ağır hasta da olabilir.",
+      "Sağlıklı bir hamster için 18 °C hâlâ uygundur. 20 °C sınırı, zaten soğumuş ve hareketsiz kalmış bir hamster içindir."
+     ]
+    },
+    {
+     "h": "Hamsterının kış uykusuna yatmasına izin verme",
+     "p": [
+      "Bu sağlıklı bir kış uykusu değildir. Merck’e göre Suriye hamsterları önceden yağ depolamaz ve ara sıra uyanıp yemezlerse açlıktan ölür."
+     ]
+    }
+   ],
+   "vet": [
+    "Hamsterın soğuksa ve kıpırdamıyorsa, nefes aldığını görsen bile. Odayı ısıtırken veterineri ara.",
+    "Oda ısındığı hâlde uyanmıyorsa ya da uyandığında halsizse ve sendeliyorsa.",
+    "Sıcakta hızlı hızlı soluyorsa, salyası akıyorsa ya da boylu boyunca uzanmış yatıyorsa."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "aksolotl-su-sicakligi",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Aksolotl su sıcaklığı kaç derece olmalı?",
+   "h1": "Aksolotl su sıcaklığı kaç derece olmalı?",
+   "description": "Aksolotl serin su ister: 15-18 °C, asla 22 °C’nin üzeri değil. Akvaryumunu kontrol et, ılık suyun neden tehlikeli olduğunu ve nasıl soğutulacağını öğren.",
+   "answer": "Suyu 15-18 °C’de tut ve asla 22 °C’nin üzerine çıkmasına izin verme. Aksolotl için ılık su, serin sudan daha tehlikelidir. Evlerin çoğu bundan daha sıcaktır, bu yüzden odanın değil, akvaryumdaki suyun sıcaklığını ölç.",
+   "barsTitle": "Aksolotl için su sıcaklığı rehberi",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "İdeal",
+     "15–18 °C",
+     "bütün yıl boyunca",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Fazla ılık",
+     "18–22 °C",
+     "soğutmaya başla",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Tehlikeli",
+     "22 °C üzeri",
+     "hemen soğut",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "Suyunun sıcaklığı uygun mu?",
+    "p": "Akvaryumun içinde, filtre çıkışından uzakta ölçtüğün su sıcaklığını yaz.",
+    "label": "Suyun şu anki sıcaklığı",
+    "cool": "Önerilenden daha serin. Birden ısıtma. Yavaş yavaş yükselmesini bekle ve yarın tekrar ölç.",
+    "ok": "İdeal. Yazın her gün ölç, çünkü çabuk yükselir.",
+    "warm": "Fazla ılık. Yavaş yavaş düşür: akvaryumu gölgele, güçlü ışıkları kapat ve su yüzeyine bir vantilatör çevir.",
+    "hot": "Aksolotl için tehlikeli. Suyu hemen ama yavaş yavaş soğutmaya başla ve aksolotlunu yakından izle."
+   },
+   "sections": [
+    {
+     "h": "Ilık su aksolotla ne yapar?",
+     "p": [
+      "Aksolotllar Meksiko yakınlarındaki serin göllerden gelir. Hayvan hastanesi zinciri VCA, sağlık sorunlarının nedenleri arasında kötü su kalitesinin yanında 24 °C’nin üzerindeki suyu da sayıyor. Büyük bir aksolotl kolonisine bakan Kentucky Üniversitesi akvaryumlarını 15-18 °C’de tutuyor ve suyun yaklaşık 22 °C’nin üzerine asla çıkmaması gerektiğini söylüyor."
+     ]
+    },
+    {
+     "h": "Akvaryum suyu nasıl soğutulur?",
+     "p": [
+      "Akvaryumu evin en serin odasına koy, asla doğrudan güneş altında bırakma. Avustralya’daki Yeni Güney Galler eyaletinin eğitim bakanlığı, sıcak günlerde akvaryumun üzerine nemli bir havlu örtmeyi öneriyor. Su yüzeyine üfleyen bir vantilatör de işe yarar. Evin aylarca sıcak oluyorsa akvaryum soğutucusu alman gerekir."
+     ]
+    },
+    {
+     "h": "Suyu şok yaratmadan değiştir",
+     "p": [
+      "Her hafta suyun yaklaşık dörtte birini değiştir. Yeni su, su düzenleyiciyle hazırlanmış ve aynı sıcaklıkta olsun. pH 6,5 ile 8 arasında kalmalı. Rakamları not al, çünkü yavaş bir değişimi listede görmek akvaryumda görmekten daha kolaydır."
+     ]
+    }
+   ],
+   "vet": [
+    "Aksolotlun yemeyi bıraktıysa ya da su yüzeyinde kalıp dibe inemiyorsa.",
+    "Solungaçları soluk ya da zarar görmüşse veya derisinde beyaz, pamuksu bir tabaka varsa.",
+    "Su 24 °C’nin üzerine çıktıysa ve aksolotlun huzursuzsa, halsizse ya da yan yatıyorsa."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "hamster-kac-yil-yasar",
+   "checked": "2026-12-17",
+   "short": "2–3 yıl",
+   "title": "Hamster kaç yıl yaşar? Evcil hamsterların ömrü",
+   "h1": "Hamster kaç yıl yaşar?",
+   "description": "Evcil Suriye hamsterları genellikle 2-3 yıl yaşar, bazı kaynaklar 1-2 yıl diyor. Hamster yaşlandıkça neler değişir ve bunu zamanında nasıl fark edersin?",
+   "answer": "Suriye hamsterlarının çoğu 2-3 yıl yaşar. Bazı veteriner kaynakları 1-2 yıl gibi daha kısa bir aralık veriyor, yani iki yaşına gelmiş bir hamster artık yaşlı sayılır. Bu kadar küçük bir hayvanda hayat hızlı geçer, bu yüzden küçük değişiklikler bile önemlidir.",
+   "barsTitle": "Hamsterların ömrü (yıl)",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Suriye hamsterı",
+     "2–3 yıl",
+     "Merck ve PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Genel olarak evcil hamsterlar",
+     "1–2 yıl",
+     "Merck’in evcil kemirgen tablosu",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Rakamlar neden birbirini tutmuyor?",
+     "p": [
+      "Merck’in kendi sayfaları bile farklı: evcil kemirgen tablosu 1-2 yıl, hamster bölümü ise Suriye hamsterları için 2-3 yıl diyor. Başka bir veteriner kitabının ilgili bölümünde bu süre 1,5-2,5 yıl. Hamsterın türü, yetiştiricisi ve biraz da şans çok şeyi değiştirir."
+     ]
+    },
+    {
+     "h": "Hamsterın sağlıklı yaşlanmasına ne yardımcı olur?",
+     "p": [
+      "Sabit bir oda sıcaklığı, içinden sevdiği tohumları seçtiği bir kap yerine düzgün bir beslenme, eşeleyip gömülebileceği derin bir altlık ve gündüz sessizlik. Hamsterını haftada bir tart. 120 gramlık bir hayvanda 10 gram önemlidir."
+     ]
+    },
+    {
+     "h": "Yaşlı hamster nasıl anlaşılır?",
+     "p": [
+      "Yaşlı hamsterlar daha çok uyur, daha yavaş hareket eder ve zayıflayabilir. Yine de her şeyi yaşına bağlama. Hızlı nefes alma ya da mavimsi bir deri, yaşlı Suriye hamsterlarında sık görülen kalp sorunlarının belirtisi olabilir."
+     ]
+    }
+   ],
+   "vet": [
+    "Hamsterın dinlenirken hızlı ya da zorlanarak nefes alıyorsa.",
+    "Kilosunun %10’unu kaybettiyse ya da omurgası eline geliyorsa.",
+    "Bir şişlik bulduysan ya da arkası ıslak ve kirliyse.",
+    "Yemeyi bıraktıysa."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "sican-kac-yil-yasar",
+   "checked": "2026-12-17",
+   "short": "2–3 yıl",
+   "title": "Evcil sıçan (rat) kaç yıl yaşar? İnsan yaşı tablosu",
+   "h1": "Evcil sıçan kaç yıl yaşar?",
+   "description": "Evcil sıçanlar genellikle 2-3 yıl yaşar. RSPCA’nın kuralına göre sıçanın insan yaşı, ömrünü uzatan şeyler ve veterinere gitmeni gerektiren belirtiler.",
+   "answer": "Evcil sıçanlar genellikle 2-3 yıl yaşar, bazıları daha uzun. İngiltere’deki hayvan yardım kuruluşu RSPCA’ya göre bir sıçanın hayatındaki her ay, bizim 2,5 yılımıza denk gelir. Bu kurala göre bir yaşındaki sıçan, insan yaşıyla yaklaşık 30 yaşındadır.",
+   "barsTitle": "Sıçanların ömrü (yıl)",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Evcil sıçanların çoğu",
+     "2–3 yıl",
+     "RSPCA ve PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Ortalama aralık",
+     "1,5–3 yıl",
+     "Merck: 18–36 ay",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Sıçanın insan yaşı karşılığı",
+     "p": [
+      "Bu tabloda RSPCA’nın kuralını kullandık: sıçanın bir ayı, insanın 2,5 yılı. Bu bilimsel bir ölçü değil, bir benzetme. Ama kontrolsüz geçen bir ayın sıçan için neden uzun olduğunu gösteriyor."
+     ],
+     "table": [
+      [
+       "Sıçan",
+       "İnsan"
+      ],
+      [
+       "6 ay",
+       "15 yaş"
+      ],
+      [
+       "1 yıl",
+       "30 yaş"
+      ],
+      [
+       "18 ay",
+       "45 yaş"
+      ],
+      [
+       "2 yıl",
+       "60 yaş"
+      ],
+      [
+       "3 yıl",
+       "90 yaş"
+      ]
+     ]
+    },
+    {
+     "h": "Sıçanların daha uzun yaşamasına ne yardımcı olur?",
+     "p": [
+      "Arkadaş, çünkü sıçanlar tek başına yaşamamalı. Bir de sağlıklı kilo: Merck’e göre evcil sıçanlarda obezite yaygın ve daha az kaloriyle beslenen hayvanlar belirgin biçimde daha uzun yaşıyor. Yemini azaltmadan önce veterinere danış ve bu süre boyunca sıçanlarını her hafta tart."
+     ]
+    },
+    {
+     "h": "Her hafta elinle şişlik ara",
+     "p": [
+      "Meme tümörleri sıçanlarda sık görülür ve boyundan kasığa kadar her yerde çıkabilir, erkeklerde de. Merck ameliyatın zor olmadığını, tümör iyi huyluysa hayatta kalma oranının da iyi olduğunu yazıyor. Küçük bir şişliği almak, büyüğünü almaktan daha kolaydır."
+     ]
+    }
+   ],
+   "vet": [
+    "Bir şişlik bulduysan. Küçük olsa ve sıçanını rahatsız etmiyor gibi görünse bile ara.",
+    "Çok hapşırıyorsa, zorlanarak nefes alıyorsa ya da nefes alırken tıkırtı gibi bir ses çıkarıyorsa.",
+    "Kilosunun %10’unu kaybettiyse.",
+    "Yemeyi bıraktıysa ya da tüylerini kabartmış, kambur duruyorsa."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "sultan-papagani-kac-yil-yasar",
+   "checked": "2026-12-17",
+   "short": "10–25 yıl",
+   "title": "Sultan papağanı kaç yıl yaşar? Evde ortalama ömrü",
+   "h1": "Sultan papağanı kaç yıl yaşar?",
+   "description": "Sultan papağanları çoğu zaman 10-14 yıl yaşar, iyi bakılanlar 20 yılı geçebilir. Kaynaklar ne diyor, ömrünü ne kısaltır, hangi belirtiler önemli?",
+   "answer": "En az 10-14 yıl bekle ama daha uzununa hazırlıklı ol. İyi bakılan sultan papağanları 15-25 yıl yaşayabilir, bilinen en yaşlısı 36 yaşına ulaştı. Bugün aldığın bir sultan papağanı, çocukların evden ayrıldığında hâlâ yanında olabilir.",
+   "barsTitle": "Sultan papağanının ömrü (yıl)",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "VCA’ya göre genelde",
+     "10–14 yıl",
+     "en fazla 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "Animal Diversity Web’e göre insan bakımında",
+     "15–25 yıl",
+     "rekor 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Aralık neden bu kadar geniş?",
+     "p": [
+      "Bir hayvan hastanesi zinciri olan VCA 10-14 yıl, en fazla 24 yıl diyor. MSD Veterinary Manual’a göre 20 yıla kadar yaşıyorlar. Michigan Üniversitesi’nin yürüttüğü Animal Diversity Web ise insan bakımındaki kuşlar için 15-25 yıl veriyor. Bu kuşların yabani olanlardan uzun yaşamasının bir nedeni daha iyi beslenmeleri."
+     ]
+    },
+    {
+     "h": "Sultan papağanının uzun yaşamasına ne yardımcı olur?",
+     "p": [
+      "Yalnızca tohum yerine ana yem olarak pelet, yanında da sebze. Her gün uçabileceği bir alan. Aşırı ısınmış yapışmaz tavalardan çıkan gazların, dumanın ve spreylerin olmadığı bir hava. Bir de haftalık tartım, çünkü kuşlar hastalıklarını iyice ilerleyene kadar saklar."
+     ]
+    },
+    {
+     "h": "Senden sonra ona kim bakacak, bunu da düşün",
+     "p": [
+      "20 yıl yaşayan bir kuş bir işten, bir evden ya da bir ilişkiden daha uzun ömürlü olabilir. Ne yediğini, kaç gram geldiğini ve nelerden korktuğunu yaz. Bu notlar bugün sen yokken ona bakan kişinin, ileride de yeni yuvasının işini kolaylaştırır."
+     ]
+    }
+   ],
+   "vet": [
+    "Kuşun kafesin tabanında tüylerini kabartmış oturuyorsa ya da her nefeste kuyruğu inip kalkıyorsa.",
+    "Yemeyi bıraktıysa ya da neredeyse hiç dışkısı yoksa.",
+    "Kilosunun %10’unu kaybettiyse, örneğin 90 gramdan 81 grama düştüyse."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

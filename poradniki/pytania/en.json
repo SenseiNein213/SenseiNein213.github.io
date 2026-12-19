@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "What temperature is right?",
+  "tempLead": "Too cold, too hot or fine? Safe ranges from vet and welfare sources, with a quick check for your room or tank.",
+  "lifeTitle": "How long do they live?",
+  "lifeLead": "Honest lifespans from vet sources, and what helps a pet reach the top of the range.",
+  "unit": "Unit",
+  "empty": "Type the temperature to see the result.",
+  "more": "More about your pet",
+  "app": "Keep the small signs in one place",
+  "appText": "Tiny Paws reminds you about the daily check and keeps weight, notes and medication together, so you notice a change sooner. The basics are free and work without an account.",
+  "names": {
+   "guinea": "Guinea pig",
+   "hamster": "Hamster",
+   "axolotl": "Axolotl",
+   "rat": "Rat",
+   "cockatiel": "Cockatiel"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "guinea-pig-temperature",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "What temperature is too cold for guinea pigs?",
+   "h1": "What temperature is too cold for guinea pigs?",
+   "description": "Guinea pigs can get chilled below 15°C (59°F) and overheat above 26°C (79°F). The ideal room temperature, a quick check for your room and winter tips.",
+   "answer": "Below 15°C (59°F) a guinea pig can become chilled, and one that lives outside should come indoors. An ordinary room at 17 to 24°C (63 to 75°F) suits them well. Heat is just as risky: above 26°C (79°F) they can get heatstroke.",
+   "barsTitle": "Guinea pig temperature guide",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Too cold",
+     "below 15 °C (59 °F)",
+     "bring them indoors",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Comfortable",
+     "17–24 °C (63–75 °F)",
+     "steady, away from draughts",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Too hot",
+     "above 26 °C (79 °F)",
+     "risk of heatstroke",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "Is your room OK?",
+    "p": "Type the temperature where the cage stands, measured at the height of your guinea pigs.",
+    "label": "Temperature now",
+    "cold": "Too cold. Move your guinea pigs somewhere warmer, out of the draught, and give them plenty of dry hay to burrow in.",
+    "cool": "A bit cool. Add hay and bedding, block draughts and check again tonight.",
+    "ok": "Comfortable. Keep it steady, because quick changes are hard on them.",
+    "warm": "Getting warm. Shade the cage, move the air in the room and make sure there’s fresh water.",
+    "hot": "Too hot. Guinea pigs can get heatstroke at this temperature. Move them to a cooler room now and watch how they breathe."
+   },
+   "sections": [
+    {
+     "h": "Why sources give slightly different numbers",
+     "p": [
+      "The RSPCA, a UK animal charity, calls 17 to 20°C ideal and warns about temperatures below 15°C and above 26°C. Merck’s guide for owners gives 18 to 24°C as comfortable and says heatstroke is possible above about 29°C. They agree on the main point: the comfortable range is narrow."
+     ]
+    },
+    {
+     "h": "Can guinea pigs live outside in winter?",
+     "p": [
+      "The RSPCA’s advice is to move them indoors when it’s below 15°C, which in most places means the whole winter. Guinea pigs also cope badly with big changes, so wait for mild weather before you take them out again in spring."
+     ]
+    },
+    {
+     "h": "The warmest spot isn’t always the best one",
+     "p": [
+      "Keep the cage away from radiators, sunny windows and draughts. Put a cheap thermometer with a minimum and maximum memory next to it. It shows what happens at four in the morning, when nobody is looking."
+     ]
+    }
+   ],
+   "vet": [
+    "Your guinea pig feels cold, is limp or doesn’t react. Warm it gently and call a vet straight away.",
+    "It pants, drools, is weak or won’t move in the heat. That can be heatstroke, so start cooling it and call a vet at once.",
+    "It has stopped eating, or there are fewer droppings."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "hamster-temperature",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Best temperature for a hamster, and when it’s too cold",
+   "h1": "What is the best temperature for a hamster?",
+   "description": "Hamsters do well at 18 to 26°C (64 to 79°F). Why a cold room can send them into torpor, how to tell torpor from death and how to warm a hamster up.",
+   "answer": "Keep your hamster’s room at about 18 to 26°C (64 to 79°F), and as steady as you can. The UK charity PDSA recommends 18 to 21°C. In a colder room a hamster can slip into torpor, a dangerous state that looks a lot like death.",
+   "barsTitle": "Hamster temperature guide",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Too cold",
+     "below 18 °C (64 °F)",
+     "risk of torpor",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Comfortable",
+     "18–26 °C (64–79 °F)",
+     "18–21 °C is best",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Too hot",
+     "above 27 °C (81 °F)",
+     "risk of heatstroke",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "Is your room OK?",
+    "p": "Type the temperature where the cage stands. At night it can be several degrees lower than in the evening.",
+    "label": "Temperature now",
+    "cold": "Too cold for a hamster. Warm the room up slowly, add nesting material and check that your hamster reacts to you.",
+    "cool": "A bit cool. Add nesting material and check again tonight.",
+    "ok": "Fine for a hamster. Keep it steady, also at night.",
+    "warm": "Getting warm. Move the cage out of the sun and away from the radiator.",
+    "hot": "Too hot. A hamster in a cage can’t get away from the heat. Move it somewhere cooler now."
+   },
+   "sections": [
+    {
+     "h": "Torpor: cold, still, but alive",
+     "p": [
+      "Syrian hamsters can go into torpor when the temperature drops. According to PDSA it usually lasts from a few hours to a few days. If your hamster is cold and doesn’t move, don’t assume the worst. Watch for slow breathing, feel gently for a heartbeat on the chest and stroke it to see if the whiskers twitch."
+     ]
+    },
+    {
+     "h": "How to warm up a hamster in torpor",
+     "p": [
+      "PDSA’s advice is to check that the room hasn’t fallen below 20°C and, if it has, to raise the temperature gradually. Don’t use hot water or put the hamster on a radiator. Call a vet while it’s warming up, because a hamster in this state can also be seriously ill.",
+      "For a healthy hamster 18°C is still fine. The 20°C limit is for one that’s already cold and still."
+     ]
+    },
+    {
+     "h": "Don’t let a hamster hibernate",
+     "p": [
+      "It isn’t a healthy winter sleep. Merck notes that Syrian hamsters don’t build up fat beforehand and will starve if they don’t wake up from time to time to eat."
+     ]
+    }
+   ],
+   "vet": [
+    "Your hamster is cold and still, even if you can see it breathing. Call a vet while you warm the room.",
+    "It doesn’t wake up as the room gets warmer, or it wakes up weak and wobbly.",
+    "It pants, drools or lies stretched out in the heat."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "axolotl-water-temperature",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Axolotl water temperature: ideal range and danger limit",
+   "h1": "What water temperature does an axolotl need?",
+   "description": "Axolotls need cool water: 15 to 18°C (59 to 64°F), and never above 22°C (72°F). Check your tank, see why warm water is dangerous and how to cool it.",
+   "answer": "Keep the water at 15 to 18°C (59 to 64°F) and never let it go above 22°C (72°F). For an axolotl warm water is a bigger danger than cool water. Most rooms are warmer than an axolotl likes, so measure the tank and not the room.",
+   "barsTitle": "Axolotl water temperature guide",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideal",
+     "15–18 °C (59–64 °F)",
+     "all year round",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Too warm",
+     "18–22 °C (64–72 °F)",
+     "start cooling",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Dangerous",
+     "above 22 °C (72 °F)",
+     "cool it now",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "Is your water OK?",
+    "p": "Type the temperature of the water, measured inside the tank and away from the filter outlet.",
+    "label": "Water now",
+    "cool": "Cooler than recommended. Don’t heat it suddenly. Let it come up slowly and measure again tomorrow.",
+    "ok": "Ideal. Measure it every day in summer, because it climbs quickly.",
+    "warm": "Too warm. Bring it down slowly: shade the tank, switch off strong lights and point a fan at the surface.",
+    "hot": "Dangerous for an axolotl. Start cooling the water now, gradually, and watch your axolotl closely."
+   },
+   "sections": [
+    {
+     "h": "What warm water does to an axolotl",
+     "p": [
+      "Axolotls come from cool lakes near Mexico City. VCA lists water above 24°C among the causes of health problems, next to poor water quality. The University of Kentucky, which keeps a large axolotl colony, holds its tanks at 15 to 18°C and says they should never go above about 22°C."
+     ]
+    },
+    {
+     "h": "How to cool the tank",
+     "p": [
+      "Stand it in the coolest room and never in direct sun. On hot days the New South Wales education department suggests draping a damp towel over the tank. A fan blowing across the surface helps too. If your home is warm for months, you’ll need an aquarium chiller."
+     ]
+    },
+    {
+     "h": "Change the water without a shock",
+     "p": [
+      "Change about a quarter of the water every week and use treated water of the same temperature. The pH should stay between 6.5 and 8. Write the numbers down, because a slow drift is easier to see in a list than in the tank."
+     ]
+    }
+   ],
+   "vet": [
+    "Your axolotl has stopped eating, or it floats and can’t get back down.",
+    "The gills look pale or damaged, or there’s white fluff on the skin.",
+    "The water has been above 24°C and your axolotl is restless, weak or lying on its side."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "how-long-do-hamsters-live",
+   "checked": "2026-12-17",
+   "short": "2–3 years",
+   "title": "How long do hamsters live? Lifespan of pet hamsters",
+   "h1": "How long do hamsters live?",
+   "description": "Pet Syrian hamsters usually live 2 to 3 years, and some references say 1 to 2. What changes as a hamster gets old and how to notice it in time.",
+   "answer": "Most Syrian hamsters live 2 to 3 years. Some vet references give a shorter range of 1 to 2 years, so a hamster that has reached two is already an old one. Life goes by fast at that size, which makes small changes important.",
+   "barsTitle": "Hamster lifespan in years",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Syrian hamster",
+     "2–3 years",
+     "Merck and PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Pet hamsters in general",
+     "1–2 years",
+     "Merck’s table for pet rodents",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Why the numbers don’t match",
+     "p": [
+      "Merck’s own pages disagree: its table for pet rodents says 1 to 2 years and its hamster chapter says 2 to 3 years for Syrian hamsters. A veterinary book chapter puts it at 1.5 to 2.5. A lot depends on the species, the breeder and luck."
+     ]
+    },
+    {
+     "h": "What helps a hamster grow old well",
+     "p": [
+      "A steady room temperature, a proper diet instead of a bowl of picked seeds, deep bedding to burrow in and quiet during the day. Weigh your hamster once a week. In an animal of 120 grams, 10 grams matter."
+     ]
+    },
+    {
+     "h": "Signs of an old hamster",
+     "p": [
+      "Older hamsters sleep more, move more slowly and may get thinner. Don’t put everything down to age. Fast breathing or bluish skin can be a sign of heart trouble, which is common in older Syrian hamsters."
+     ]
+    }
+   ],
+   "vet": [
+    "Your hamster breathes fast or heavily while resting.",
+    "It has lost 10% of its weight, or you can feel its spine.",
+    "You’ve found a lump, or the bottom is wet and dirty.",
+    "It has stopped eating."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, veterinary book chapter",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "how-long-do-rats-live",
+   "checked": "2026-12-17",
+   "short": "2–3 years",
+   "title": "How long do pet rats live? Rat years in human years",
+   "h1": "How long do pet rats live?",
+   "description": "Pet rats usually live 2 to 3 years. See rat age in human years with the RSPCA’s rule, what helps rats live longer and which signs need a vet.",
+   "answer": "Pet rats usually live 2 to 3 years, and some live longer. The RSPCA, a UK animal charity, says each month of a rat’s life is like 2.5 years of ours. By that rule a one-year-old rat is about 30.",
+   "barsTitle": "Rat lifespan in years",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Most pet rats",
+     "2–3 years",
+     "RSPCA and PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Merck’s range",
+     "1.5–3 years",
+     "Merck: 18 to 36 months",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Rat age in human years",
+     "p": [
+      "This table uses the RSPCA’s rule of 2.5 human years per month. It’s a picture, not science, but it shows why a month without a check-up is a long time for a rat."
+     ],
+     "table": [
+      [
+       "Rat",
+       "Human"
+      ],
+      [
+       "6 months",
+       "15 years"
+      ],
+      [
+       "1 year",
+       "30 years"
+      ],
+      [
+       "18 months",
+       "45 years"
+      ],
+      [
+       "2 years",
+       "60 years"
+      ],
+      [
+       "3 years",
+       "90 years"
+      ]
+     ]
+    },
+    {
+     "h": "What helps rats live longer",
+     "p": [
+      "Company, because rats shouldn’t live alone. A healthy weight too: Merck says obesity is common in pet rats and that animals kept on fewer calories live markedly longer. Ask a vet before you cut food, and weigh your rats every week while you do it."
+     ]
+    },
+    {
+     "h": "Feel for lumps every week",
+     "p": [
+      "Mammary tumours are common in rats and can grow anywhere from the neck to the groin, in males as well. Merck describes the operation as straightforward, with good survival if the tumour is benign. A small lump is easier to remove than a big one."
+     ]
+    }
+   ],
+   "vet": [
+    "You’ve found a lump, even a small one that doesn’t seem to bother your rat.",
+    "It sneezes a lot, breathes with effort or makes a clicking sound.",
+    "It has lost 10% of its weight.",
+    "It has stopped eating, or it sits hunched with its fur puffed up."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "how-long-do-cockatiels-live",
+   "checked": "2026-12-17",
+   "short": "10–25 years",
+   "title": "How long do cockatiels live? Lifespan in captivity",
+   "h1": "How long do cockatiels live?",
+   "description": "Cockatiels often live 10 to 14 years, and well-kept birds can pass 20. What the sources say, what shortens a cockatiel’s life and signs to act on.",
+   "answer": "Expect at least 10 to 14 years, and plan for more. Well-kept cockatiels can live 15 to 25 years, and the oldest one on record reached 36. A cockatiel bought today may still be with you when your children leave home.",
+   "barsTitle": "Cockatiel lifespan in years",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "Typical, according to VCA",
+     "10–14 years",
+     "maximum 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "In captivity, according to Animal Diversity Web",
+     "15–25 years",
+     "the record is 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Why the range is so wide",
+     "p": [
+      "VCA, a chain of animal hospitals, gives 10 to 14 years with a maximum of 24. The MSD Veterinary Manual says up to 20. Animal Diversity Web, run by the University of Michigan, reports 15 to 25 years for birds in captivity. Better diets are one reason why captive birds outlive wild ones."
+     ]
+    },
+    {
+     "h": "What helps a cockatiel reach old age",
+     "p": [
+      "Pellets as the main food instead of seeds alone, plus vegetables. Room to fly every day. Air without fumes from overheated non-stick pans, smoke or sprays. And a weekly weigh-in, because birds hide illness until it’s advanced."
+     ]
+    },
+    {
+     "h": "Think about who comes next",
+     "p": [
+      "A bird that lives 20 years can outlast a job, a flat or a relationship. Write down what it eats, what it weighs and what it’s afraid of. It makes life easier for a sitter now and for a new home later."
+     ]
+    }
+   ],
+   "vet": [
+    "Your cockatiel sits fluffed up on the cage floor, or its tail bobs with every breath.",
+    "It has stopped eating, or there are hardly any droppings.",
+    "It has lost 10% of its weight, for example from 90 g to 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

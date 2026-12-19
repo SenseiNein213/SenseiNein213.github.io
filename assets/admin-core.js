@@ -157,6 +157,19 @@ export function api(path, body, opts) {
   });
 }
 
+/** Plik (obraz z panelu: ogłoszenia, karty kampanii): ciało = bajty pliku, odpowiedź JSON jak w [api]. */
+export function upload(path, file) {
+  if (DEMO) return import("./admin-demo.js").then((m) => m.answer(path, { size: file.size, type: file.type }));
+  return token().then((t) => fetch(API + "/" + APP + "/v1/feed/admin/" + path, {
+    method: "POST", headers: { "Content-Type": file.type || "application/octet-stream", "Authorization": "Bearer " + t }, body: file, cache: "no-store",
+  })).then((r) => r.text().then((text) => {
+    let j = {};
+    try { j = text ? JSON.parse(text) : {}; } catch (e) { j = {}; }
+    if (!r.ok) { const err = new Error(j.error || ("HTTP " + r.status)); err.status = r.status; throw err; }
+    return j;
+  }));
+}
+
 export const offline = (e) => !e.status && (e instanceof TypeError || navigator.onLine === false);
 
 const ERRORS = {
@@ -167,9 +180,31 @@ const ERRORS = {
   message_too_long: "Komunikat może mieć najwyżej 300 znaków.", bad_data: "Niepoprawny klucz albo wartość.", bad_region: "Kod kraju to dwie wielkie litery, np. PL.",
   bad_free_pets: "Limit zwierzaków: od 1 do 50.", bad_review_streak: "Prośba o ocenę: od 1 do 60 dni.", bad_legal: "Niepoprawna zasada prawa.",
   cannot_ban_admin: "Konta z dostępem do panelu nie można zbanować.", cannot_revert: "Tej zmiany nie da się cofnąć.",
+  // 1.3: karty kampanii, wersje, polecenia, ogłoszenia
+  bad_card_id: "Identyfikator karty: małe litery, cyfry i myślniki (np. pokarmy-zima).", dup_card_id: "Dwie karty mają ten sam identyfikator.",
+  card_text_too_long: "Za długi tekst karty: tytuł do 60, tekst do 160, przycisk do 24, opis obrazu do 120 znaków.",
+  card_no_en: "Karta musi mieć tytuł i tekst po angielsku (pokazujemy go w językach bez tłumaczenia).", bad_card_target: "Nieznany cel przycisku.",
+  bad_card_dates: "Sprawdź daty karty: od i do, koniec nie wcześniej niż początek.", card_too_long_period: "Karta może trwać najwyżej 62 dni.",
+  too_many_cards: "Najwyżej 10 kart kampanii.", card_loss_safe_offer: "Karta prowadząca do Plusa albo poleceń nie może być „bezpieczna po stracie”.",
+  bad_card_image: "Obraz trzeba wgrać przyciskiem „Wybierz obraz”.", bad_card_priority: "Priorytet: od 0 do 100.",
+  promo_target_retired: "Baner dla 1.2 nie może prowadzić do Plusa ani poleceń (1.2 pokazuje go bez bramki ofert, także dziecku i przy chorobie). Użyj karty kampanii.",
+  bad_latest_version: "Wersja to liczby z kropkami, np. 1.4, a numer buildu to liczba.", bad_update_every: "Okno aktualizacji: co 5 do 10 uruchomień.",
+  update_note_too_long: "Zdanie pod oknem aktualizacji: najwyżej 140 znaków.", bad_date: "Niepoprawna data.",
+  bad_referral_days: "Dni nagrody: 1, 3, 7, 30, 60, 90, 180 albo 365.", bad_species: "Gatunek małymi literami, np. guinea_pig.",
+  bad_version: "Numer buildu od 0, a „do” nie mniejsze niż „od”.", bad_platform: "Nieznany system.", bad_status: "Nieznany stan ogłoszenia.",
+  ann_no_pl_en: "Ogłoszenie potrzebuje tytułu i tekstu po polsku i po angielsku.",
+  ann_text_too_long: "Za długi tekst: tytuł do 60, tekst do 400, przycisk do 24, opis obrazu do 120 znaków.",
+  bad_ann_target: "Nieznany cel przycisku.", bad_ann_dates: "Sprawdź daty: od i do, koniec nie wcześniej niż początek.", ann_too_long_period: "Ogłoszenie może trwać najwyżej 62 dni.",
+  ann_loss_safe_offer: "Ogłoszenie prowadzące do Plusa albo poleceń nie może być „bezpieczne po stracie”.", bad_ann_image: "Obraz trzeba wgrać przyciskiem „Wybierz obraz”.",
+  bad_ann_priority: "Priorytet: od 0 do 100.", too_many_announcements: "Na żywo może być najwyżej 5 ogłoszeń naraz. Zatrzymaj któreś.",
+  media_off: "Serwer nie ma teraz miejsca na obrazy.", too_big: "Plik jest za duży (najwyżej 8 MB).", bad_image: "To nie jest obraz JPEG ani PNG.", bad_size: "Obraz jest za duży.",
 };
+/** Skaner tekstów (karty, ogłoszenia, teksty GOLD): kod „…_forbidden:<słowo>”. */
+const FORBIDDEN = "Bez cen, procentów, terminów typu „tylko do”, nagród, próśb o ocenę i „zatwierdzone przez weterynarza”; „za darmo” tylko z „do 3”.";
 export function apiError(e) {
   if (ERRORS[e.message]) return ERRORS[e.message];
+  const banned = /^[a-z_]+_forbidden:(.+)$/.exec(e.message || "");
+  if (banned) return "Tekst zawiera zakazane słowo: „" + banned[1] + "”. " + FORBIDDEN;
   if (offline(e)) return "Nie ma połączenia z serwerem. Sprawdź internet i spróbuj ponownie.";
   if (e.message === "SESSION_EXPIRED" || e.message === "NO_SESSION") return "Sesja wygasła. Zaloguj się ponownie.";
   if (e.status >= 500) return "Serwer ma kłopot (" + e.status + "). Spróbuj za chwilę.";

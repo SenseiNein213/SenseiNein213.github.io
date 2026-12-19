@@ -1,0 +1,575 @@
+{
+ "ui": {
+  "tempTitle": "Qual é a temperatura certa?",
+  "tempLead": "Frio demais, quente demais ou tudo bem? Faixas seguras de fontes veterinárias e de bem-estar animal, com um teste rápido para o seu cômodo ou aquário.",
+  "lifeTitle": "Quanto tempo eles vivem?",
+  "lifeLead": "Quanto tempo eles vivem de verdade, segundo fontes veterinárias, e o que ajuda um pet a chegar ao topo da faixa.",
+  "unit": "Unidade",
+  "empty": "Digite a temperatura para ver o resultado.",
+  "more": "Mais sobre o seu pet",
+  "app": "Os pequenos sinais em um só lugar",
+  "appText": "O Tiny Paws lembra você da checagem diária e guarda peso, anotações e medicação juntos, para você perceber uma mudança mais cedo. O básico é grátis e funciona sem conta.",
+  "names": {
+   "guinea": "Porquinho-da-índia",
+   "hamster": "Hamster",
+   "axolotl": "Axolote",
+   "rat": "Rato",
+   "cockatiel": "Calopsita"
+  }
+ },
+ "guides": [
+  {
+   "topic": "temp",
+   "animal": "guinea",
+   "slug": "temperatura-ideal-para-porquinho-da-india",
+   "checked": "2026-12-17",
+   "short": "17–24 °C",
+   "title": "Temperatura ideal para porquinho-da-índia: frio e calor",
+   "h1": "Qual é a temperatura ideal para um porquinho-da-índia?",
+   "description": "O porquinho-da-índia passa frio abaixo de 15 °C e pode ter insolação acima de 26 °C. Veja a temperatura ideal, um teste rápido do cômodo e dicas para o inverno.",
+   "answer": "Abaixo de 15 °C, o porquinho-da-índia pode passar frio demais, e quem vive do lado de fora deve ir para dentro de casa. Um cômodo comum, de 17 a 24 °C, é ótimo para ele. O calor é tão perigoso quanto o frio: acima de 26 °C, ele pode ter insolação.",
+   "barsTitle": "Temperaturas para porquinho-da-índia",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Frio demais",
+     "abaixo de 15 °C",
+     "leve para dentro de casa",
+     5,
+     15,
+     "cold"
+    ],
+    [
+     "Confortável",
+     "17–24 °C",
+     "estável, sem correntes de ar",
+     17,
+     24,
+     "good"
+    ],
+    [
+     "Quente demais",
+     "acima de 26 °C",
+     "risco de insolação",
+     26,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     15,
+     17,
+     24,
+     26
+    ],
+    "sample": "16",
+    "h": "A temperatura do cômodo está boa?",
+    "p": "Digite a temperatura do lugar onde fica a gaiola, medida na altura dos porquinhos.",
+    "label": "Temperatura agora",
+    "cold": "Frio demais. Leve os porquinhos para um lugar mais quente, sem correntes de ar, e dê bastante feno seco para eles se enfiarem dentro.",
+    "cool": "Está um pouco frio. Coloque mais feno e mais forração, bloqueie as correntes de ar e meça de novo hoje à noite.",
+    "ok": "Confortável. Mantenha a temperatura estável, porque mudanças rápidas fazem mal a eles.",
+    "warm": "Está esquentando. Deixe a gaiola na sombra, faça o ar circular no cômodo e confira se há água fresca.",
+    "hot": "Quente demais. Nessa temperatura, um porquinho-da-índia pode ter insolação. Leve todos agora para um cômodo mais fresco e observe a respiração."
+   },
+   "sections": [
+    {
+     "h": "Por que cada fonte dá números um pouco diferentes",
+     "p": [
+      "A RSPCA considera ideal de 17 a 20 °C e alerta para temperaturas abaixo de 15 °C e acima de 26 °C. O guia da Merck para tutores dá de 18 a 24 °C como faixa confortável e diz que a insolação é possível acima de uns 29 °C. No principal, as duas concordam: a faixa confortável é estreita."
+     ]
+    },
+    {
+     "h": "Porquinho-da-índia pode ficar fora de casa no inverno?",
+     "p": [
+      "A orientação da RSPCA é levá-los para dentro quando faz menos de 15 °C, o que na maioria dos lugares quer dizer o inverno inteiro. Os porquinhos-da-índia também lidam mal com grandes mudanças, então espere o tempo ficar ameno antes de levá-los para fora de novo na primavera."
+     ]
+    },
+    {
+     "h": "O canto mais quente nem sempre é o melhor",
+     "p": [
+      "Deixe a gaiola longe de aquecedores, janelas com sol e correntes de ar. Ao lado dela, ponha um termômetro barato com memória de mínima e máxima. Ele mostra o que acontece às quatro da manhã, quando ninguém está olhando."
+     ]
+    }
+   ],
+   "vet": [
+    "Seu porquinho está frio ao toque, mole ou não reage. Aqueça-o aos poucos e ligue para o veterinário na hora.",
+    "No calor, ele fica ofegante, baba, está fraco ou não quer se mexer. Pode ser insolação: comece a resfriar o porquinho e ligue para o veterinário imediatamente.",
+    "Ele parou de comer ou está fazendo menos cocô."
+   ],
+   "sources": [
+    [
+     "RSPCA: A good home for guinea pigs",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/environment"
+    ],
+    [
+     "Merck Veterinary Manual: Special considerations for guinea pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/special-considerations-for-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "hamster",
+   "slug": "temperatura-ideal-para-hamster",
+   "checked": "2026-12-17",
+   "short": "18–26 °C",
+   "title": "Temperatura ideal para hamster e quando está frio demais",
+   "h1": "Qual é a temperatura ideal para um hamster?",
+   "description": "O hamster fica bem entre 18 e 26 °C. Por que o frio pode fazer o hamster entrar em torpor, como saber se ele está vivo e como ajudar ele a se aquecer.",
+   "answer": "Mantenha o cômodo do hamster entre cerca de 18 e 26 °C, com o mínimo de variação. A PDSA, uma organização beneficente britânica que cuida de animais, recomenda de 18 a 21 °C. Em um lugar mais frio, o hamster pode entrar em torpor, um estado perigoso que parece muito com a morte.",
+   "barsTitle": "Temperaturas para hamster",
+   "scale": [
+    5,
+    35
+   ],
+   "bars": [
+    [
+     "Frio demais",
+     "abaixo de 18 °C",
+     "risco de torpor",
+     5,
+     18,
+     "cold"
+    ],
+    [
+     "Confortável",
+     "18–26 °C",
+     "o melhor é 18–21 °C",
+     18,
+     26,
+     "good"
+    ],
+    [
+     "Quente demais",
+     "acima de 27 °C",
+     "risco de insolação",
+     27,
+     35,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     18,
+     18,
+     26,
+     27
+    ],
+    "sample": "17",
+    "h": "A temperatura do cômodo está boa?",
+    "p": "Digite a temperatura do lugar onde fica a gaiola. De madrugada pode fazer vários graus a menos do que no começo da noite.",
+    "label": "Temperatura agora",
+    "cold": "Frio demais para um hamster. Aqueça o cômodo aos poucos, coloque mais material para o ninho e veja se o hamster reage a você.",
+    "cool": "Está um pouco frio. Coloque mais material para o ninho e meça de novo hoje à noite.",
+    "ok": "Boa para um hamster. Mantenha a temperatura estável, também à noite.",
+    "warm": "Está esquentando. Tire a gaiola do sol e de perto do aquecedor.",
+    "hot": "Quente demais. Na gaiola, o hamster não tem como fugir do calor. Leve-o agora para um lugar mais fresco."
+   },
+   "sections": [
+    {
+     "h": "Torpor: frio, parado, mas vivo",
+     "p": [
+      "O hamster sírio pode entrar em torpor quando a temperatura cai. Segundo a PDSA, isso costuma durar de algumas horas a alguns dias. Se o seu hamster está frio e não se mexe, não pense logo no pior. Veja se há uma respiração lenta, sinta com cuidado o coração no peito e faça carinho para ver se os bigodes se mexem."
+     ]
+    },
+    {
+     "h": "Como aquecer um hamster em torpor",
+     "p": [
+      "A orientação da PDSA é conferir se o cômodo não caiu abaixo de 20 °C e, se caiu, aumentar a temperatura aos poucos. Não use água quente nem coloque o hamster em cima do aquecedor. Ligue para o veterinário enquanto ele se aquece, porque um hamster nesse estado também pode estar gravemente doente.",
+      "Para um hamster saudável, 18 °C ainda está bom. O limite de 20 °C é para um hamster que já está frio e parado."
+     ]
+    },
+    {
+     "h": "Não deixe o hamster hibernar",
+     "p": [
+      "Não é um sono de inverno saudável. A Merck explica que o hamster sírio não acumula gordura antes e morre de fome se não acordar de vez em quando para comer."
+     ]
+    }
+   ],
+   "vet": [
+    "Seu hamster está frio e parado, mesmo que você veja que ele respira. Ligue para o veterinário enquanto aquece o cômodo.",
+    "Ele não acorda quando o cômodo esquenta, ou acorda fraco e cambaleando.",
+    "Ele fica ofegante, baba ou está deitado todo esticado por causa do calor."
+   ],
+   "sources": [
+    [
+     "PDSA: Hamster care, temperature and torpor",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Merck Veterinary Manual: Providing a home for a hamster",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Pet Rodents, capítulo de livro veterinário",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ],
+    [
+     "VCA Animal Hospitals: Health problems in rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ]
+   ]
+  },
+  {
+   "topic": "temp",
+   "animal": "axolotl",
+   "slug": "temperatura-da-agua-para-axolote",
+   "checked": "2026-12-17",
+   "short": "15–18 °C",
+   "title": "Temperatura da água para axolote: ideal e limite",
+   "h1": "Qual é a temperatura ideal da água para um axolote?",
+   "description": "O axolote precisa de água fria: de 15 a 18 °C, nunca acima de 22 °C. Teste o seu aquário, veja por que água quente é perigosa e como baixar a temperatura.",
+   "answer": "Mantenha a água de 15 a 18 °C e nunca deixe passar de 22 °C. Para um axolote (ou axolotl), água quente é mais perigosa do que água fria. A maioria das casas é mais quente do que isso, então meça o aquário, e não o cômodo.",
+   "barsTitle": "Temperatura da água para axolote",
+   "scale": [
+    8,
+    30
+   ],
+   "bars": [
+    [
+     "Ideal",
+     "15–18 °C",
+     "o ano todo",
+     15,
+     18,
+     "good"
+    ],
+    [
+     "Quente demais",
+     "18–22 °C",
+     "comece a resfriar",
+     18,
+     22,
+     "warm"
+    ],
+    [
+     "Perigosa",
+     "acima de 22 °C",
+     "resfrie agora",
+     22,
+     30,
+     "hot"
+    ]
+   ],
+   "tool": {
+    "limits": [
+     null,
+     15,
+     18,
+     22
+    ],
+    "sample": "20",
+    "h": "A temperatura da água está boa?",
+    "p": "Digite a temperatura da água, medida dentro do aquário e longe da saída do filtro.",
+    "label": "Temperatura da água agora",
+    "cool": "Mais fria do que o recomendado. Não aqueça de repente. Deixe subir aos poucos e meça de novo amanhã.",
+    "ok": "Ideal. No verão, meça todo dia, porque ela sobe rápido.",
+    "warm": "Quente demais. Baixe aos poucos: deixe o aquário na sombra, apague as luzes fortes e aponte um ventilador para a superfície.",
+    "hot": "Perigosa para um axolote. Comece a resfriar a água agora, aos poucos, e observe o seu axolote de perto."
+   },
+   "sections": [
+    {
+     "h": "O que a água quente faz com um axolote",
+     "p": [
+      "Os axolotes vêm de lagos de água fria perto da Cidade do México. A VCA cita a água acima de 24 °C entre as causas de problemas de saúde, ao lado da má qualidade da água. A Universidade de Kentucky, que mantém uma grande colônia de axolotes, deixa seus aquários de 15 a 18 °C e diz que eles nunca devem passar de cerca de 22 °C."
+     ]
+    },
+    {
+     "h": "Como resfriar o aquário",
+     "p": [
+      "Deixe o aquário no cômodo mais fresco e nunca no sol direto. Para os dias quentes, o departamento de educação de Nova Gales do Sul (Austrália) sugere cobrir o aquário com uma toalha úmida. Um ventilador soprando na superfície também ajuda. Se a sua casa fica quente por meses, você vai precisar de um resfriador (chiller) de aquário."
+     ]
+    },
+    {
+     "h": "Troque a água sem choque",
+     "p": [
+      "Troque cerca de um quarto da água toda semana e use água tratada na mesma temperatura. O pH deve ficar entre 6,5 e 8. Anote os números, porque uma mudança lenta aparece melhor em uma lista do que no aquário."
+     ]
+    }
+   ],
+   "vet": [
+    "Seu axolote parou de comer, ou boia e não consegue voltar para o fundo.",
+    "As brânquias estão pálidas ou machucadas, ou há uma espécie de algodão branco na pele.",
+    "A água passou de 24 °C e o axolote está agitado, fraco ou deitado de lado."
+   ],
+   "sources": [
+    [
+     "University of Kentucky: Guide to axolotl husbandry",
+     "https://ambystoma.as.uky.edu/education1/guide-to-axolotl-husbandry"
+    ],
+    [
+     "NSW Department of Education: Axolotls, environment",
+     "https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/axolotls/axolotls-environment"
+    ],
+    [
+     "VCA Animal Hospitals: Axolotls as pets",
+     "https://vcahospitals.com/know-your-pet/axolotls-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "hamster",
+   "slug": "quanto-tempo-vive-um-hamster",
+   "checked": "2026-12-17",
+   "short": "2–3 anos",
+   "title": "Quanto tempo vive um hamster? Expectativa de vida",
+   "h1": "Quanto tempo vive um hamster?",
+   "description": "O hamster sírio costuma viver de 2 a 3 anos, e algumas fontes falam em 1 a 2. Veja o que muda quando o hamster envelhece e como perceber a tempo.",
+   "answer": "A maioria dos hamsters sírios vive de 2 a 3 anos. Algumas fontes veterinárias dão uma faixa mais curta, de 1 a 2 anos, então um hamster que chegou aos dois já é idoso. Com esse tamanho a vida passa rápido, e por isso as pequenas mudanças são importantes.",
+   "barsTitle": "Quantos anos vive um hamster",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "Hamster sírio",
+     "2–3 anos",
+     "Merck e PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Hamsters de estimação em geral",
+     "1–2 anos",
+     "tabela da Merck de roedores de estimação",
+     1,
+     2,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Por que os números não batem",
+     "p": [
+      "Nem as páginas da própria Merck concordam: a tabela de roedores de estimação diz 1 a 2 anos, e o capítulo sobre hamsters diz 2 a 3 anos para os sírios. Um capítulo de livro veterinário fala em 1,5 a 2,5. Muita coisa depende da espécie, do criador e da sorte."
+     ]
+    },
+    {
+     "h": "O que ajuda um hamster a envelhecer bem",
+     "p": [
+      "Temperatura estável no cômodo, uma alimentação completa em vez de um pote de sementes em que ele escolhe só as preferidas, forração funda para cavar e sossego durante o dia. Pese o hamster uma vez por semana. Em um animal de 120 gramas, 10 gramas fazem diferença."
+     ]
+    },
+    {
+     "h": "Sinais de um hamster idoso",
+     "p": [
+      "Hamsters mais velhos dormem mais, andam mais devagar e podem emagrecer. Não ponha tudo na conta da idade. Respiração rápida ou pele azulada pode ser sinal de problema no coração, comum em hamsters sírios mais velhos."
+     ]
+    }
+   ],
+   "vet": [
+    "Seu hamster respira rápido ou com esforço mesmo em repouso.",
+    "Ele perdeu 10% do peso, ou dá para sentir a coluna com os dedos.",
+    "Você encontrou um caroço, ou o bumbum está molhado e sujo.",
+    "Ele parou de comer."
+   ],
+   "sources": [
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Biological data of pet rodents",
+     "https://www.merckvetmanual.com/multimedia/table/biological-data-of-pet-rodents"
+    ],
+    [
+     "PDSA: Hamster care",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/your-hamsters-diet"
+    ],
+    [
+     "Pet Rodents, capítulo de livro veterinário",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271187/"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "rat",
+   "slug": "quanto-tempo-vive-um-rato-de-estimacao",
+   "checked": "2026-12-17",
+   "short": "2–3 anos",
+   "title": "Quanto tempo vive um rato de estimação (twister)?",
+   "h1": "Quanto tempo vive um rato de estimação?",
+   "description": "Um rato de estimação costuma viver de 2 a 3 anos. Veja a idade dele em anos humanos pela regra da RSPCA, o que ajuda a viver mais e quando ir ao veterinário.",
+   "answer": "Os ratos de estimação (ou twisters) costumam viver de 2 a 3 anos, e alguns vivem mais. A RSPCA, uma organização britânica de proteção animal, diz que cada mês da vida de um rato equivale a 2,5 anos da nossa. Por essa regra, um rato de um ano tem cerca de 30.",
+   "barsTitle": "Quantos anos vive um rato",
+   "scale": [
+    0,
+    4
+   ],
+   "bars": [
+    [
+     "A maioria dos ratos de estimação",
+     "2–3 anos",
+     "RSPCA e PDSA",
+     2,
+     3,
+     "good"
+    ],
+    [
+     "Faixa média",
+     "1,5–3 anos",
+     "Merck: 18 a 36 meses",
+     1.5,
+     3,
+     "warm"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Idade do rato em anos humanos",
+     "p": [
+      "Esta tabela usa a regra da RSPCA: 2,5 anos humanos por mês. É uma comparação, não ciência, mas mostra por que um mês sem checar a saúde é muito tempo para um rato."
+     ],
+     "table": [
+      [
+       "Rato",
+       "Pessoa"
+      ],
+      [
+       "6 meses",
+       "15 anos"
+      ],
+      [
+       "1 ano",
+       "30 anos"
+      ],
+      [
+       "18 meses",
+       "45 anos"
+      ],
+      [
+       "2 anos",
+       "60 anos"
+      ],
+      [
+       "3 anos",
+       "90 anos"
+      ]
+     ]
+    },
+    {
+     "h": "O que ajuda os ratos a viver mais",
+     "p": [
+      "Companhia, porque ratos não devem viver sozinhos. E um peso saudável: a Merck diz que a obesidade é comum em ratos de estimação e que animais que comem menos calorias vivem bem mais. Fale com um veterinário antes de diminuir a comida e, enquanto isso, pese os ratos toda semana."
+     ]
+    },
+    {
+     "h": "Procure caroços com a mão toda semana",
+     "p": [
+      "Tumores de mama são comuns em ratos e podem aparecer em qualquer ponto do pescoço até a virilha, também nos machos. A Merck descreve a cirurgia como simples, com boa sobrevida se o tumor for benigno. Um caroço pequeno é mais fácil de tirar do que um grande."
+     ]
+    }
+   ],
+   "vet": [
+    "Você encontrou um caroço, mesmo pequeno e que não parece incomodar o rato.",
+    "Ele espirra muito, respira com esforço ou faz uma espécie de estalo.",
+    "Ele perdeu 10% do peso.",
+    "Ele parou de comer, ou fica encolhido e com o pelo arrepiado."
+   ],
+   "sources": [
+    [
+     "RSPCA: Pet rats",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "Merck Veterinary Manual: Mice and rats as pets",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/mice-and-rats-as-pets"
+    ]
+   ]
+  },
+  {
+   "topic": "life",
+   "animal": "cockatiel",
+   "slug": "quanto-tempo-vive-uma-calopsita",
+   "checked": "2026-12-17",
+   "short": "10–25 anos",
+   "title": "Quanto tempo vive uma calopsita? Expectativa de vida",
+   "h1": "Quanto tempo vive uma calopsita?",
+   "description": "A calopsita costuma viver de 10 a 14 anos e, bem cuidada, pode passar dos 20. O que dizem as fontes, o que encurta a vida dela e quais sinais pedem ação.",
+   "answer": "Conte com pelo menos 10 a 14 anos, e se prepare para mais. Calopsitas bem cuidadas podem viver de 15 a 25 anos, e a mais velha já registrada chegou aos 36. Uma calopsita comprada hoje ainda pode estar com você quando seus filhos saírem de casa.",
+   "barsTitle": "Quantos anos vive uma calopsita",
+   "scale": [
+    0,
+    30
+   ],
+   "bars": [
+    [
+     "O mais comum, segundo a VCA",
+     "10–14 anos",
+     "máximo de 24",
+     10,
+     14,
+     "warm"
+    ],
+    [
+     "Em cativeiro, segundo o Animal Diversity Web",
+     "15–25 anos",
+     "o recorde é 36",
+     15,
+     25,
+     "good"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Por que a faixa é tão larga",
+     "p": [
+      "A VCA, uma rede de hospitais veterinários, dá de 10 a 14 anos, com máximo de 24. O MSD Veterinary Manual diz até 20. O Animal Diversity Web, da Universidade de Michigan, fala em 15 a 25 anos para aves em cativeiro. A alimentação melhor é um dos motivos para elas viverem mais do que as selvagens."
+     ]
+    },
+    {
+     "h": "O que ajuda uma calopsita a chegar à velhice",
+     "p": [
+      "Ração extrusada como alimento principal, em vez de só sementes, e também verduras e legumes. Espaço para voar todo dia. Ar sem vapores de panelas antiaderentes superaquecidas, sem fumaça e sem sprays. E uma pesagem por semana, porque as aves escondem a doença até ela estar avançada."
+     ]
+    },
+    {
+     "h": "Pense em quem vai cuidar dela depois",
+     "p": [
+      "Uma ave que vive 20 anos pode durar mais do que um emprego, um apartamento ou um relacionamento. Anote o que ela come, quanto pesa e do que tem medo. Isso facilita a vida de quem cuida dela por uns dias agora e de um novo lar mais tarde."
+     ]
+    }
+   ],
+   "vet": [
+    "Sua calopsita fica arrepiada no chão da gaiola, ou a cauda balança a cada respiração.",
+    "Ela parou de comer ou quase não há fezes.",
+    "Ela perdeu 10% do peso, por exemplo de 90 g para 81 g."
+   ],
+   "sources": [
+    [
+     "VCA Animal Hospitals: Cockatiels, general information",
+     "https://vcahospitals.com/know-your-pet/cockatiels---general-information"
+    ],
+    [
+     "Animal Diversity Web: Nymphicus hollandicus",
+     "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+    ],
+    [
+     "MSD Veterinary Manual: Popular pet birds",
+     "https://www.msdvetmanual.com/multimedia/table/popular-pet-birds"
+    ]
+   ]
+  }
+ ]
+}

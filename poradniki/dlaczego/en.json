@@ -1,0 +1,815 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Rabbit",
+   "guinea": "Guinea pig",
+   "rat": "Rat",
+   "budgie": "Budgie",
+   "python": "Ball python"
+  },
+  "check": "Tick what you see",
+  "checkText": "The advice below changes as you tick. It helps you decide how fast to call. It can’t replace a vet.",
+  "now": "Call a vet now, even at night",
+  "today": "Call a vet today",
+  "watch": "Keep a close eye on it",
+  "steps": "What to do right now",
+  "causes": "What it can be",
+  "more": "More guides",
+  "app": "Keep the small signs in one place",
+  "appText": "Tiny Paws reminds you about the daily check and keeps weight, notes and medication together, so you notice a change sooner. The basics are free and work without an account."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "why-is-my-rabbit-not-eating",
+   "short": "Not eating",
+   "title": "Why is my rabbit not eating? When it is an emergency",
+   "h1": "Why is my rabbit not eating?",
+   "description": "A rabbit that stops eating can be in pain or have gut stasis. Learn how many hours is too long, which signs mean call now, and what to do at home.",
+   "answer": "A rabbit that stops eating often has a painful mouth, stress, or a gut that has slowed down. Any of these can turn serious within hours. If your rabbit refuses all food, has eaten nothing for six hours, or has stopped pooping, call a vet now, even at night. If it is eating less than normal, call today, even if it seems bright.",
+   "signs": [
+    [
+     "now",
+     "Nothing eaten for six hours or more"
+    ],
+    [
+     "now",
+     "No new droppings, or refuses even favorite food"
+    ],
+    [
+     "now",
+     "Hunched up, hiding, or not wanting to move"
+    ],
+    [
+     "now",
+     "Grinding its teeth loudly"
+    ],
+    [
+     "now",
+     "Bloated or sore belly, cold ears, weakness, or diarrhea"
+    ],
+    [
+     "today",
+     "Eating less than normal, but still eating"
+    ],
+    [
+     "today",
+     "Takes treats but leaves its hay or pellets"
+    ],
+    [
+     "today",
+     "Droppings are smaller, fewer or misshapen"
+    ],
+    [
+     "today",
+     "Wet chin, drooling, or dropping food from its mouth"
+    ],
+    [
+     "watch",
+     "New food this week, but eating and pooping as usual"
+    ],
+    [
+     "watch",
+     "A recent move or new pet, but eating as usual"
+    ]
+   ],
+   "results": {
+    "now": "Call a vet or an emergency clinic that sees rabbits now, at any hour. Do not wait overnight to see if it gets better.",
+    "today": "Call your vet today, as soon as you can, and do not leave it until tomorrow. If your rabbit stops eating or pooping, treat it as an emergency.",
+    "watch": "Keep checking food and droppings through the day, and note the times. Call your vet as soon as your rabbit eats less than normal.",
+    "none": "Tick everything you can see right now. If your rabbit has stopped eating, call a vet now, even if nothing else on the list fits."
+   },
+   "causes": [
+    [
+     "Tooth problems",
+     "Wet chin, dropped food, weight loss, choosing soft foods",
+     "The vet checks the mouth, often under sedation. Overgrown teeth may need regular trimming."
+    ],
+    [
+     "Stress",
+     "Less appetite after a move, loud noise or a new pet",
+     "The vet looks for other causes and helps get your rabbit eating again."
+    ],
+    [
+     "Gut stasis (the gut slows or stops)",
+     "Little or no appetite, few or no droppings, hunched posture, tooth grinding",
+     "Emergency care, often with fluids, pain relief and assisted feeding. Many rabbits stay in the hospital."
+    ],
+    [
+     "Pain or illness elsewhere",
+     "Quiet, hiding, uncomfortable, eating less",
+     "An exam and tests to find the source, such as arthritis, an infection or urine trouble."
+    ],
+    [
+     "Too little fiber, or a sudden food change",
+     "Lives mostly on pellets or treats, or just switched food",
+     "The vet treats the gut and can help you plan a diet based on hay."
+    ],
+    [
+     "Blockage in the gut",
+     "Stops eating suddenly and becomes very sick fast",
+     "Emergency care straight away, sometimes with surgery."
+    ]
+   ],
+   "steps": [
+    "Work out when your rabbit last ate and last pooped. Write down both times, because the vet will ask.",
+    "Call a vet who sees rabbits. Say the hours without food first, then describe the droppings, posture and any recent surgery.",
+    "Put fresh hay, water and familiar greens within easy reach. Let your rabbit choose, and do not let this delay the call.",
+    "Do not force-feed or syringe-feed unless a vet has examined or assessed your rabbit and told you to.",
+    "Give no medicine, human or animal, unless your vet has approved it. The wrong one can make a rabbit severely ill.",
+    "Keep the room quiet and handle your rabbit as little as you can. Leave a bonded partner with it if they are calm together."
+   ],
+   "sections": [
+    {
+     "h": "How long can a rabbit go without eating?",
+     "p": [
+      "There is no safe number of hours, and our sources draw the line in different places. PDSA warns that more than six hours without food can lead to gut stasis, which can be fatal. PetMD says more than eight hours needs a vet. House Rabbit Society calls 12 hours or more an emergency. We use the shortest limit, six hours. Do not wait for it if your rabbit refuses all food or looks unwell. PetMD also warns that liver failure can develop after 24 hours or more."
+     ]
+    },
+    {
+     "h": "Why is my rabbit not eating or pooping, or just lying down?",
+     "p": [
+      "Not eating and not pooping together is an emergency. When the gut slows or stops, gas can build up, and the pain makes eating even harder. This is called gut stasis or GI stasis. A vet may need X-rays to tell it from a blockage, so do not assume it is just gas. Lying down is harder to judge. A rabbit that stays still, hunches, hides or cannot get comfortable may be in pain. If it is also not eating, call now."
+     ]
+    },
+    {
+     "h": "Why does my rabbit eat treats but not hay or pellets, and act normal?",
+     "p": [
+      "Think of the teeth first. Blue Cross lists a preference for soft foods among the signs of dental trouble. Back teeth are hidden, so normal front teeth do not rule it out. A rabbit that still runs and plays worries vets less than one hunched in a corner. It still needs a call the same day, because eating less than normal is a warning by itself. If it stops eating completely, call a vet now, however lively it seems. Do not wait for six hours to pass."
+     ]
+    },
+    {
+     "h": "What if my rabbit is not eating after being neutered or spayed?",
+     "p": [
+      "Pain can put a rabbit off food, so ask the clinic about pain relief. Blue Cross says females may not want to eat on the first evening. Blue Cross and House Rabbit Society both say to contact the vet if a rabbit is not eating after 24 hours. We would be more careful and ring the clinic the same evening. Call at once if droppings slow or stop, or your rabbit is weak, miserable or unwilling to move."
+     ]
+    }
+   ],
+   "checked": "2026-12-17",
+   "sources": [
+    [
+     "PDSA: Reduced Appetite in a Rabbit",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ],
+    [
+     "PDSA: Why is my pet off their food?",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/why-is-my-pet-off-their-food"
+    ],
+    [
+     "PetMD: Gastrointestinal (GI) Stasis in Rabbits",
+     "https://www.petmd.com/rabbit/conditions/digestive/gastrointestinal-gi-stasis-rabbits"
+    ],
+    [
+     "House Rabbit Society: GI Stasis, The Silent Killer",
+     "https://rabbit.org/care/gi-stasis/"
+    ],
+    [
+     "House Rabbit Society: Post-Surgical Aftercare for Rabbits",
+     "https://rabbit.org/health/post-surgical-aftercare-for-rabbits/"
+    ],
+    [
+     "Blue Cross: Surgery and Rabbits (PDF)",
+     "https://www.bluecross.org.uk/sites/default/files/d8/downloads/SP10_Surgery_and_Rabbits.pdf"
+    ],
+    [
+     "VEG ER for Pets: My Rabbit is Not Eating, Is This an Emergency?",
+     "https://www.veg.com/post/my-rabbit-stopped-eating"
+    ]
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "why-is-my-guinea-pig-losing-weight",
+   "short": "Losing weight",
+   "title": "Why is my guinea pig losing weight? Causes and when to call",
+   "h1": "Why is my guinea pig losing weight?",
+   "description": "Guinea pig weight loss often points to sore teeth, gut trouble or an overactive thyroid. See when it is an emergency, when to call today and how to weigh.",
+   "answer": "Guinea pigs often lose weight because of sore or overgrown teeth, gut trouble, infection or, in older animals, an overactive thyroid. Any weight loss you cannot explain needs a vet, even if your guinea pig still eats. If it has stopped eating, or is passing few or no droppings, do not wait. Call a vet immediately, also at night.",
+   "signs": [
+    [
+     "now",
+     "Has stopped eating, eats much less, or only sniffs at food"
+    ],
+    [
+     "now",
+     "Far fewer droppings than usual, none, or diarrhea"
+    ],
+    [
+     "now",
+     "Breathing with an open mouth or struggling to breathe"
+    ],
+    [
+     "now",
+     "Swollen belly, seizures, limp, cold or lying down and unresponsive"
+    ],
+    [
+     "now",
+     "Blood in the urine, straining or crying while peeing, or no urine"
+    ],
+    [
+     "today",
+     "Weight is down again at the second weighing"
+    ],
+    [
+     "today",
+     "Losing weight but eating as usual, or more than usual"
+    ],
+    [
+     "today",
+     "Wet chin, drooling, or dropping food while chewing"
+    ],
+    [
+     "today",
+     "Hair loss, crusty skin or constant scratching"
+    ],
+    [
+     "watch",
+     "One slightly lower weight, with normal eating and droppings"
+    ],
+    [
+     "watch",
+     "Back end looks thinner, but the weight is steady"
+    ]
+   ],
+   "results": {
+    "now": "Call a vet or an emergency clinic now, also at night. A guinea pig that does not eat or pass droppings can go downhill fast, so do not wait for the next weighing.",
+    "today": "Call a vet who sees guinea pigs today and ask for the earliest visit. Bring your weight notes. If eating or droppings drop off before the visit, treat it as an emergency.",
+    "watch": "Weigh again tomorrow at the same time, on the same scale. If the weight is still lower, call a vet that day. Keep checking food and droppings.",
+    "none": "Tick everything that fits. If you are not sure, weigh your guinea pig and look at the droppings first."
+   },
+   "causes": [
+    [
+     "Dental disease",
+     "Dropping food, wet chin, choosing soft food, interested in food but not eating",
+     "The vet examines the back teeth, often under sedation with x-rays. Trimming may need repeating."
+    ],
+    [
+     "Gut trouble",
+     "Eating less, small or few droppings, diarrhea, hunched posture",
+     "This can turn critical quickly. The vet may give fluids, feeding support and other care."
+    ],
+    [
+     "Infection",
+     "Runny eyes or nose, noisy breathing, head tilt, eating poorly",
+     "The vet looks for the source and picks an antibiotic that is safe for guinea pigs."
+    ],
+    [
+     "Bladder or kidney stones",
+     "Blood in urine, straining, crying, hunched posture, poor appetite",
+     "A blockage is life-threatening. The vet uses x-rays or ultrasound, and some stones need surgery."
+    ],
+    [
+     "Overactive thyroid",
+     "Thinner despite a good appetite, drinking more, restless, soft droppings; usually over three years old",
+     "The vet checks thyroid levels and feels the neck. Treatment can control it."
+    ],
+    [
+     "Mites",
+     "Intense itching, crusty skin, hair loss, low energy",
+     "Severe itching can trigger seizures. The vet confirms mites and prescribes a safe parasite treatment."
+    ]
+   ],
+   "steps": [
+    "If any urgent sign fits, call a vet before you do anything else. Then offer fresh hay, water and a favorite vegetable, and watch whether your guinea pig really chews and swallows.",
+    "Count the droppings in a clean area over the next few hours, and compare their size with a cagemate's.",
+    "Weigh on a kitchen scale in a box or bowl. Write down the grams, the date and the time.",
+    "Look at the chin, front teeth, skin and bottom. Do not push anything into the mouth or trim teeth yourself.",
+    "Call the vet before you try syringe feeding. Ask whether your guinea pig needs it, what to use and how.",
+    "Do not give human medicine or leftover antibiotics. Some common antibiotics can kill a guinea pig."
+   ],
+   "sections": [
+    {
+     "h": "Why is my guinea pig losing weight but still eating?",
+     "p": [
+      "Look closely at what happens at the food bowl. A guinea pig with sore teeth may stay interested in food yet drop it or swallow very little. The back teeth cause many of these problems, so normal front teeth do not rule them out. If it truly eats well or more than before, an overactive thyroid is possible, mostly after age three. Ear infections can also show up as little more than weight loss. Call a vet today."
+     ]
+    },
+    {
+     "h": "How much weight loss is too much, and how often should I weigh?",
+     "p": [
+      "Weigh every week, at the same time of day. In a large UK study, half of adults weighed between 900 and 1190 g (2.0 to 2.6 lb), but healthy size varies. Compare your guinea pig with its own past weights. The sources we used give no safe number of grams. Losing 50 g (1.8 oz) is 5 percent of a 1000 g animal, but 7 percent at 700 g. RSPCA Australia says any unexplained loss needs a vet immediately."
+     ]
+    },
+    {
+     "h": "Why is my guinea pig losing weight and hair?",
+     "p": [
+      "Mites are a common reason. They cause severe itching, crusts and hair loss, and a badly affected guinea pig may lose weight. Lack of vitamin C can also cause hair loss, along with swollen joints and loose teeth. In females, hormone-producing ovarian cysts can thin the hair, often on both sides without itching. Cysts can reduce appetite too. These look alike at home, so have a vet check the skin, teeth and belly."
+     ]
+    },
+    {
+     "h": "Is it normal for an old guinea pig to get thin?",
+     "p": [
+      "Do not put it down to age. Guinea pigs count as older from about three years. Some lose muscle over the hips as they move less, so the back end can look bony. Falling weight is different. In older animals it can come from teeth, gut or kidney disease, or the thyroid. Wood Green advises seeing a vet first, before you change the diet. Weigh weekly so you notice early."
+     ]
+    }
+   ],
+   "checked": "2026-12-17",
+   "sources": [
+    [
+     "RSPCA Australia: What dental problems do guinea pigs get?",
+     "https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-dental-problems-do-guinea-pigs-get"
+    ],
+    [
+     "RSPCA Australia: What are common health problems in guinea pigs?",
+     "https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-are-common-health-problems-in-guinea-pigs"
+    ],
+    [
+     "RSPCA: Guinea Pig Health & Welfare Tips",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/health"
+    ],
+    [
+     "Merck Veterinary Manual: Common Health Problems of Guinea Pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/disorders-and-diseases-of-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Noninfectious Diseases of Guinea Pigs",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/guinea-pigs/noninfectious-diseases-of-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health Problems in Guinea Pigs",
+     "https://vcahospitals.com/know-your-pet/guinea-pigs-problems"
+    ],
+    [
+     "VCA Animal Hospitals: Mites in Guinea Pigs",
+     "https://vcahospitals.com/know-your-pet/mites-in-guinea-pigs"
+    ],
+    [
+     "Wood Green: Caring for older guinea pigs",
+     "https://woodgreen.org.uk/pet-advice/guinea-pig/caring-for-older-guinea-pigs/"
+    ],
+    [
+     "VetCompass study of UK guinea pigs, 2019 (PMC)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10971687/"
+    ]
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "why-is-my-rat-sneezing",
+   "short": "Sneezing",
+   "title": "Why is my rat sneezing? When to worry and what to do",
+   "h1": "Why is my rat sneezing?",
+   "description": "Rat sneezing can come from dust, ammonia or a chest infection. See which signs need a vet tonight, which need a call today, and what to change at home.",
+   "answer": "Rats sneeze when dust or ammonia irritates their airways, or when they have a respiratory infection, which is very common in rats. More than a few sneezes over an hour or two deserves a vet check, even if your rat acts normal. Open-mouth breathing, heaving sides or wheezing is an emergency. Call a vet right away, also at night.",
+   "signs": [
+    [
+     "now",
+     "Breathing with an open mouth, or gasping"
+    ],
+    [
+     "now",
+     "Sides or belly heaving with each breath"
+    ],
+    [
+     "now",
+     "Coughing, or wheezing or crackling sounds when breathing"
+    ],
+    [
+     "now",
+     "Head tilted to one side, or losing balance"
+    ],
+    [
+     "now",
+     "Sitting hunched and hardly moving, or refusing all food"
+    ],
+    [
+     "today",
+     "More than a few sneezes over an hour or two"
+    ],
+    [
+     "today",
+     "Clicking or snuffling noises, but breathing looks easy"
+    ],
+    [
+     "today",
+     "Red or rusty crusts around the nose or eyes"
+    ],
+    [
+     "today",
+     "Eating less, losing weight, or fur looks rough and puffed up"
+    ],
+    [
+     "watch",
+     "One or two sneezes, then none for hours"
+    ],
+    [
+     "watch",
+     "A brief sneeze after I put in fresh bedding"
+    ]
+   ],
+   "results": {
+    "now": "Call a vet or an emergency clinic now, also at night, and say your rat is struggling to breathe or very unwell. Keep the rat quiet in a small, airy carrier on the way.",
+    "today": "Call a vet who sees rats today and ask for the earliest visit. Chest infections in rats can get worse within days, so call back at once if breathing changes.",
+    "watch": "Remove dust and smells, then count sneezes morning and evening and weigh your rat. Call a vet if the sneezing returns often or any new sign appears.",
+    "none": "Tick everything you can see or hear right now. Sit by the cage quietly for a few minutes first, because rats hide illness."
+   },
+   "causes": [
+    [
+     "Bacterial infection, often Mycoplasma",
+     "Sneezing, sniffling, rusty staining, rough coat, later weight loss and hard breathing",
+     "A vet may prescribe antibiotics. They can ease the signs, but Mycoplasma is not cured and often flares again."
+    ],
+    [
+     "Dust, ammonia or strong smells",
+     "Sneezing near fresh bedding, a dirty cage, smoke, candles or cleaning sprays",
+     "The irritant is removed. Irritated airways let infection in, so continued sneezing still needs a vet."
+    ],
+    [
+     "Viral infection",
+     "Sneezing, avoiding bright light, swollen neck, reddish discharge around the eyes",
+     "It often lasts two to three weeks and spreads easily. A vet checks for bacterial infection on top."
+    ],
+    [
+     "Stress on top of an infection",
+     "Sneezing or red staining after a move, a fight or a noisy few days",
+     "Stress can weaken immunity. The vet looks for illness while you calm the surroundings."
+    ],
+    [
+     "Infection that has reached the lungs",
+     "Wheezing, heaving sides, open mouth, hunched body, weight loss",
+     "This is an emergency. A clinic may give oxygen, fluids and several medicines."
+    ]
+   ],
+   "steps": [
+    "If any urgent sign fits, call a vet before you do anything else. Otherwise watch your rat from a distance for a few minutes. Look at the sides and mouth, and listen for wheezing, crackling or clicking.",
+    "Film the sneezing or the noise on your phone, and write down how many sneezes you hear in an hour.",
+    "Take out soiled bedding and any dusty, pine or cedar litter. Replace it with plain paper-based bedding.",
+    "Keep smoke, vaping, candles, sprays and scented cleaners out of the room. Give the cage fresh air without a draft.",
+    "Weigh your rat on a kitchen scale and note what it eats, so the vet can see any drop.",
+    "Keep new or visiting rats away. Ask the vet before separating cagemates, and do not give leftover or human medicine."
+   ],
+   "sections": [
+    {
+     "h": "Why is my rat sneezing a lot but acting normal?",
+     "p": [
+      "Rats hide illness, so normal behavior does not rule out an infection. Early signs can be as small as an occasional sneeze and a little red crust near the nose. Within days to a week, some rats become very ill. RSPCA Australia suggests a vet check for more than a few sneezes over an hour or two. PetMD is stricter and wants any rat with signs of respiratory infection seen immediately."
+     ]
+    },
+    {
+     "h": "Is it normal for a new rat to sneeze in the first days?",
+     "p": [
+      "It happens, but do not write it off as settling in. Most rats carry Mycoplasma, and the stress of a move can weaken their defenses. New bedding dust may add to it. Keep a new rat apart from your other rats for at least two weeks. Call a vet today if the sneezing is frequent, or if you notice red crusts, clicking or poor appetite. Call now if it wheezes or struggles to breathe."
+     ]
+    },
+    {
+     "h": "Is the red stuff around my rat's nose blood?",
+     "p": [
+      "Usually it is porphyrin, a red pigment in tears made by a gland behind the eye. It drains through the nose and dries into crusts that look like blood. You may also find it on the front legs after grooming. The gland makes more when a rat is stressed or ill. So it is a reason to call a vet, especially with sneezing. If it looks like fresh, flowing blood, call now."
+     ]
+    },
+    {
+     "h": "My rat sneezes when excited, or makes clicking noises. What does that mean?",
+     "p": [
+      "We found no veterinary source that treats excitement as a safe explanation for sneezing. Count the sneezes when your rat is calm too. Clicking, sometimes called snicking, is a listed sign of chronic respiratory disease in rats. Call a vet today for clicking, even if it comes and goes. Wheezing or crackling belongs to the advanced signs, and so does breathing with the belly or an open mouth. Those need a vet now."
+     ]
+    }
+   ],
+   "checked": "2026-12-17",
+   "sources": [
+    [
+     "RSPCA Australia: What does an unhealthy rat look like?",
+     "https://kb.rspca.org.au/categories/companion-animals/other-pets/rats-and-mice/what-does-an-unhealthy-rat-look-like"
+    ],
+    [
+     "RSPCA Australia: What are common health problems in rats?",
+     "https://kb.rspca.org.au/knowledge-base/what-are-common-health-problems-in-rats/"
+    ],
+    [
+     "Merck Veterinary Manual: Lung and Airway Disorders of Rats",
+     "https://www.merckvetmanual.com/all-other-pets/rats/lung-and-airway-disorders-of-rats"
+    ],
+    [
+     "PetMD: Upper Respiratory Infection in Rats",
+     "https://www.petmd.com/exotic/conditions/respiratory/upper-respiratory-infection-rats"
+    ],
+    [
+     "VCA Animal Hospitals: Health Problems in Rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ],
+    [
+     "PDSA: Rats as pets",
+     "https://www.pdsa.org.uk/taking-care-of-your-pet/looking-after-your-pet/small-pets/rat-health"
+    ],
+    [
+     "RSPCA: Rat Health & Welfare Tips",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats/health"
+    ]
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "why-is-my-budgie-fluffed-up",
+   "short": "Fluffed up",
+   "title": "Why is my budgie fluffed up? Cold, resting or sick",
+   "h1": "Why is my budgie fluffed up?",
+   "description": "Budgies fluff up to keep warm, but staying fluffed up for long can mean illness. See which signs mean call a vet now and how to keep a sick bird warm.",
+   "answer": "Budgies fluff up to trap warm air, so short spells in a cool room can be normal. A budgie that stays fluffed for long periods may be cold or sick, and birds hide illness well. Call a vet now, even at night, if it is also on the cage floor, weak, or bobbing its tail with each breath.",
+   "signs": [
+    [
+     "now",
+     "Tail bobs up and down with every breath while it sits"
+    ],
+    [
+     "now",
+     "Breathing with an open mouth, or wheezing"
+    ],
+    [
+     "now",
+     "Lying or huddled on the bottom of the cage"
+    ],
+    [
+     "now",
+     "Weak, falling, twitching constantly, or not reacting to me"
+    ],
+    [
+     "now",
+     "Not eating at all, straining, or blood in the droppings"
+    ],
+    [
+     "today",
+     "Stays fluffed up for long periods, even in a warm room"
+    ],
+    [
+     "today",
+     "Sleeping more than usual, or eyes closed in the day"
+    ],
+    [
+     "today",
+     "Eating less, or noticeably thinner"
+    ],
+    [
+     "today",
+     "Droppings are fewer, runny or a new color"
+    ],
+    [
+     "watch",
+     "Fluffs up in a cool room, then smooths down and gets active"
+    ],
+    [
+     "watch",
+     "Rests on one leg, then uses both feet normally"
+    ]
+   ],
+   "results": {
+    "now": "Call an avian vet or an emergency clinic that sees birds now, at any hour. Keep your budgie warm, dark and quiet while you arrange to go.",
+    "today": "Call a vet who sees birds today, as soon as you can, even if your budgie perks up when you walk in. If it stops perching, gets weak, sits on the cage floor or struggles to breathe, go now.",
+    "watch": "Check that the room is not cool and look again soon. Note eating and droppings, and call a vet if the fluffing lasts or anything else changes.",
+    "none": "Tick everything you can see right now. Watch from a distance for a few minutes first, because birds tend to hide weakness."
+   },
+   "causes": [
+    [
+     "Cool room or rest",
+     "Fluffs up, then smooths down, moves about and eats as usual",
+     "Warm the room and watch. If the fluffing does not settle, call a vet."
+    ],
+    [
+     "Breathing infection or irritation",
+     "Ruffled, eyes closed, tail bobbing, sneezing, wheezing or a changed voice",
+     "Prompt vet care. Some birds need oxygen before the exam."
+    ],
+    [
+     "General illness",
+     "Fluffed, quiet, sleeping more, eating less, changed droppings",
+     "The vet examines your bird and may suggest tests to find the cause."
+    ],
+    [
+     "Egg binding in a female",
+     "On the cage floor, weak, straining, swollen belly, tail bobbing",
+     "Urgent vet care, often with an X-ray. Some birds need help to pass the egg."
+    ],
+    [
+     "Fumes from overheated nonstick pans",
+     "Sudden breathing trouble or collapse after cooking",
+     "Emergency. These fumes can kill birds suddenly."
+    ]
+   ],
+   "steps": [
+    "Watch your budgie quietly from across the room. Look for tail bobbing, closed eyes, and whether it can perch.",
+    "If any urgent sign fits, call a vet who sees birds before you do anything else.",
+    "Warm the room to 27 to 32°C (80 to 90°F) until a vet can see your bird. Use a thermometer near the cage.",
+    "Cover the carrier or cage on all but one side to stop drafts. Keep the room quiet and leave space for air.",
+    "Check for overheating. If your bird is panting or spreading its wings, it is probably too hot, so lower the heat.",
+    "Give no pet store medicine. It can waste time your bird does not have, and a vet needs to find the cause."
+   ],
+   "sections": [
+    {
+     "h": "When is it normal for a budgie to be fluffed up or on one leg?",
+     "p": [
+      "Fluffing traps warm air, and birds often rest with one leg tucked into their feathers to lose less heat. What matters is how long it lasts and what else you see. A budgie that soon smooths down, moves around and eats as usual is less worrying. One that is always fluffed up, or sits low over its feet, could be cold or sick. Call a vet today if warming the room does not change it. Limping or never using one foot also needs a call today."
+     ]
+    },
+    {
+     "h": "Why is my budgie fluffed up and sleepy, or sitting at the bottom of the cage?",
+     "p": [
+      "Sleeping more than usual is a sign of illness in birds. Sitting on the cage floor is more serious. Merck treats a bird that is huddled, weak or lying on the cage bottom as an emergency. In a female, it can mean an egg is stuck. Do not wait to see how the night goes. VCA notes that by the time a pet bird shows symptoms, it has likely been sick for days or weeks."
+     ]
+    },
+    {
+     "h": "What if my budgie is fluffed up and shaking, or its tail is bobbing?",
+     "p": [
+      "Shaking alone does not tell you whether a budgie is cold or ill. Warm the room and call a vet today. If it twitches constantly, loses its balance or falls, call now. Tail bobbing with each breath means your bird is working hard to breathe. VCA says a bird doing this should be seen by a vet immediately. Keep it calm, and do not handle it more than you need to."
+     ]
+    },
+    {
+     "h": "How warm should I keep a sick budgie?",
+     "p": [
+      "Merck advises a room at 27 to 32°C (80 to 90°F) until a vet can see the bird. If you cannot warm the room, it suggests a heating pad on low, under and around the cage. Put towels between the pad and the cage. That setup aims for 24 to 29°C (75 to 85°F). Panting or spread wings mean it is probably too hot. Warmth saves energy but does not treat the illness, so it never replaces the vet."
+     ]
+    }
+   ],
+   "checked": "2026-12-17",
+   "sources": [
+    [
+     "VCA Animal Hospitals: Recognizing the Signs of Illness in Pet Birds",
+     "https://vcahospitals.com/know-your-pet/recognizing-the-signs-of-illness-in-pet-birds"
+    ],
+    [
+     "VCA Animal Hospitals: Respiratory Disease in Birds",
+     "https://vcahospitals.com/know-your-pet/respiratory-disease-in-birds"
+    ],
+    [
+     "Merck Veterinary Manual: Injuries and Accidents of Pet Birds",
+     "https://www.merckvetmanual.com/bird-owners/disorders-and-diseases-of-birds/injuries-and-accidents-of-pet-birds"
+    ],
+    [
+     "Merck Veterinary Manual: Introduction to Birds",
+     "https://www.merckvetmanual.com/bird-owners/introduction-to-birds/introduction-to-birds"
+    ],
+    [
+     "Merck Veterinary Manual: Introduction to Disorders and Diseases of Pet Birds",
+     "https://www.merckvetmanual.com/bird-owners/disorders-and-diseases-of-birds/introduction-to-disorders-and-diseases-of-pet-birds"
+    ],
+    [
+     "Merck Veterinary Manual: Reproductive Disorders of Pet Birds",
+     "https://www.merckvetmanual.com/bird-owners/disorders-and-diseases-of-birds/reproductive-disorders-of-pet-birds"
+    ],
+    [
+     "Stanford University: Temperature Regulation and Behavior",
+     "https://web.stanford.edu/group/stanfordbirds/text/essays/Temperature_Regulation.html"
+    ]
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "why-is-my-ball-python-not-eating",
+   "short": "Not eating",
+   "title": "Why is my ball python not eating? When to call a vet",
+   "h1": "Why is my ball python not eating?",
+   "description": "A cold tank, stress, a shed or winter often stops a ball python eating, but illness can too. See which signs need a vet now and what to check at home.",
+   "answer": "Ball pythons often refuse food because of stress, a cold tank, a coming shed or winter. Illness can look the same. A healthy adult with steady weight may fast for weeks. A hatchling, or any snake losing weight, needs a vet much sooner. If it breathes with its mouth open, blows bubbles or lies limp, call a vet now.",
+   "signs": [
+    [
+     "now",
+     "Open-mouth breathing, wheezing, gurgling, or bubbles at the nose or mouth"
+    ],
+    [
+     "now",
+     "Lies limp and does not curl up or move away"
+    ],
+    [
+     "now",
+     "Red scales on the belly, or the snake seems weak, such as a female with eggs"
+    ],
+    [
+     "now",
+     "Bite wound from a live mouse or rat, even small"
+    ],
+    [
+     "now",
+     "Twists its neck to stare upward, or cannot turn itself upright"
+    ],
+    [
+     "today",
+     "Cloudy or cheesy mucus in the mouth, or red, swollen gums"
+    ],
+    [
+     "today",
+     "Weight down 10 percent or more, or the spine looks sharper"
+    ],
+    [
+     "today",
+     "Hatchling or young snake has refused two meals in a row"
+    ],
+    [
+     "today",
+     "Tiny black or red specks moving around the eyes or chin"
+    ],
+    [
+     "watch",
+     "Adult skips a meal or two, weight steady, behaving normally"
+    ],
+    [
+     "watch",
+     "Cloudy blue eyes and dull skin before a shed"
+    ]
+   ],
+   "results": {
+    "now": "Call a reptile vet or an emergency clinic now, even at night. Say what you see and ask how to keep the snake warm on the way.",
+    "today": "Call a reptile vet today and ask for the earliest visit. Have the weight, the last meal date and the tank temperatures ready.",
+    "watch": "Check the tank, weigh the snake weekly and write down each refused meal. If it misses more than two meals outside a shed, book a vet visit even if its weight is steady.",
+    "none": "Nothing ticked yet. Look at the breathing, mouth, skin and spine, then tick anything that matches."
+   },
+   "causes": [
+    [
+     "Stress or a new home",
+     "It hides, has moved recently or has nowhere to feel covered",
+     "Often starts eating once settled, which can take weeks. Vet if it drags on or weight drops"
+    ],
+    [
+     "Tank too cold, or humidity off",
+     "Thermometers read outside the range, or old skin comes off in pieces",
+     "Appetite may return once the tank is right. A cold snake also gets ill more easily"
+    ],
+    [
+     "Shed, winter or breeding season",
+     "Cloudy eyes, colder months, or a female carrying eggs",
+     "Usually passes. A weak or unresponsive female that may carry eggs needs a vet immediately"
+    ],
+    [
+     "Respiratory infection",
+     "Mucus, wheezing, gurgling, bubbles or an open mouth",
+     "Vet looks for the cause and may take X-rays or swabs. Severe cases need hospital care"
+    ],
+    [
+     "Mouth rot",
+     "Red or bleeding gums, thick or cheesy mucus, a sour smell",
+     "Needs vet treatment, often for weeks. It can occur together with a lung infection"
+    ],
+    [
+     "Mites or internal parasites",
+     "Moving specks, long soaks, specks in the water, or weight loss",
+     "Vet identifies the parasite and treats it. For mites the whole tank needs a deep clean"
+    ]
+   ],
+   "steps": [
+    "Look at the breathing, lips, belly and spine in good light. If anything matches a \"now\" sign, stop here and call.",
+    "Measure the warm end and the cool end with two thermometers. Correct the heating through a thermostat, with a guard over any lamp.",
+    "Weigh the snake on a digital kitchen scale and write it down with the date. Repeat once a week, at the same point.",
+    "Check that there is a snug hide at each end and fresh water. Then leave the snake undisturbed, especially during a shed.",
+    "At the next feeding, offer one thawed, warmed rodent at night with tongs. It should be no wider than the snake.",
+    "Do not force food into its mouth, and never leave a live rodent in the tank. Force feeding is a job for vets."
+   ],
+   "sections": [
+    {
+     "h": "Can a ball python go 2 weeks, 2 months, 6 months or a year without eating?",
+     "p": [
+      "Healthy adults usually eat every one to two weeks, so a two-week gap can be just one missed meal. Some refuse food for weeks to months after a move or over winter.",
+      "None of our sources names a number of months that is safe. One advises a vet after more than a couple of missed meals outside a shed. If your snake has gone two months, six months or a year, book an exam, even if it looks well."
+     ]
+    },
+    {
+     "h": "How much weight loss is too much, and what about hatchlings?",
+     "p": [
+      "Call a vet at 10 percent. For a 1,500 g (3.3 lb) adult, that is 150 g (5.3 oz). It is a rule of thumb, not a safe allowance. A steady fall or a sharper spine is reason to call earlier.",
+      "Hatchlings should not be judged by adult fasts. Young pythons are growing and need food at least once a week. Call after two refused meals, or sooner if the weight falls."
+     ]
+    },
+    {
+     "h": "Why is it not eating after a shed, in winter or in a new home?",
+     "p": [
+      "Many snakes refuse food while shedding, which can take 7 to 14 days. If yours still refuses after the old skin is off, check for stuck skin or eye caps. Do not peel eye caps off yourself. Call a vet if they stay on, because they can damage the eye.",
+      "In winter, check whether the tank has cooled along with the room. Adults may also slow down in this season. A new snake may refuse food for a few weeks. A vet check within a week of bringing it home is a good idea."
+     ]
+    },
+    {
+     "h": "Is it the tank temperature, the humidity or the frozen mouse?",
+     "p": [
+      "The RSPCA suggests 27 to 30°C (81 to 86°F) by day, with a 30 to 32°C (86 to 90°F) hot spot. Nights can drop to 24 to 27°C (75 to 81°F). It gives humidity of about 75 percent. PetMD says 40 to 60 percent for pythons, so ask your vet.",
+      "A thawed mouse may simply be too cool. Warm it in a sealed bag in hot water to about 37°C (98 to 100°F). Never microwave it."
+     ]
+    }
+   ],
+   "checked": "2026-12-17",
+   "sources": [
+    [
+     "VCA: Common Problems in Pet Snakes",
+     "https://vcahospitals.com/know-your-pet/snakes-problems"
+    ],
+    [
+     "VCA: Common Diseases of Pet Snakes",
+     "https://vcahospitals.com/know-your-pet/snakes-diseases"
+    ],
+    [
+     "VCA: Owning a Pet Snake",
+     "https://vcahospitals.com/know-your-pet/snakes-owning"
+    ],
+    [
+     "PetMD: How Can I Tell if My Snake is Sick?",
+     "https://www.petmd.com/reptile/care/evr_rp_how-can-i-tell-if-my-snake-sick"
+    ],
+    [
+     "PetMD: Pet Python Snake Care Sheet",
+     "https://www.petmd.com/reptile/pet-python-snake-care-sheet"
+    ],
+    [
+     "RSPCA: Royal or ball python care sheet (PDF)",
+     "https://www.rspca.org.uk/documents/1494939/7712578/Royal+python.pdf/08f5d00e-ab02-9493-2c30-38e4a5170fa5?version=1.0&t=1554710457431&download=true"
+    ],
+    [
+     "ReptiFiles: Ball Python Feeding",
+     "https://reptifiles.com/ball-python/care-guide/ball-python-feeding"
+    ]
+   ]
+  }
+ ]
+}
