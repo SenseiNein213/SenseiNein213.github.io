@@ -1,0 +1,796 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Coniglio",
+   "guinea": "Porcellino d’India",
+   "rat": "Ratto",
+   "budgie": "Cocorita",
+   "python": "Pitone reale",
+   "hamster": "Criceto"
+  },
+  "check": "Spunta ciò che vedi",
+  "checkText": "Il consiglio qui sotto cambia mentre spunti. Ti aiuta a decidere con quanta urgenza chiamare. Non sostituisce il veterinario.",
+  "now": "Chiama subito il veterinario, anche di notte",
+  "today": "Chiama il veterinario oggi",
+  "watch": "Tienilo d’occhio da vicino",
+  "steps": "Cosa fare subito",
+  "causes": "Cosa può essere",
+  "more": "Altre guide",
+  "app": "Tutti i piccoli segnali in un unico posto",
+  "appText": "Tiny Paws ti ricorda il controllo quotidiano e tiene insieme peso, appunti e terapie, così noti prima ogni cambiamento. Le funzioni di base sono gratuite e funzionano senza account."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "perche-il-mio-coniglio-non-mangia",
+   "short": "Non mangia",
+   "title": "Perché il mio coniglio non mangia? Quando è un’emergenza",
+   "h1": "Perché il mio coniglio non mangia?",
+   "description": "Un coniglio che smette di mangiare può avere dolore o una stasi intestinale. Scopri quante ore sono troppe, quali segni vogliono una chiamata subito e cosa fare a casa.",
+   "answer": "Un coniglio che smette di mangiare spesso ha male alla bocca, è stressato o ha l’intestino rallentato. Ognuna di queste cose può diventare grave nel giro di poche ore. Se rifiuta ogni cibo, non mangia nulla da sei ore o ha smesso di fare le palline di feci, chiama subito il veterinario, anche di notte. Se mangia meno del solito, chiama oggi, anche se ti sembra vispo.",
+   "signs": [
+    "Non mangia nulla da sei ore o più",
+    "Nessuna pallina di feci nuova, oppure rifiuta anche il cibo preferito",
+    "Raggomitolato, nascosto o senza voglia di muoversi",
+    "Digrigna forte i denti",
+    "Pancia gonfia o dolente, orecchie fredde, debolezza o diarrea",
+    "Mangia meno del solito, ma mangia ancora",
+    "Accetta i premietti, ma lascia il fieno o i pellet",
+    "Feci più piccole, più rade o deformi",
+    "Mento bagnato, bava o cibo che gli cade di bocca",
+    "Cibo nuovo questa settimana, ma mangia e fa le feci come sempre",
+    "Trasloco recente o nuovo animale in casa, ma mangia come sempre"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario o una clinica d’urgenza che visita conigli, a qualsiasi ora. Non aspettare fino a domani per vedere se migliora.",
+    "today": "Chiama oggi il tuo veterinario, il prima possibile, e non rimandare a domani. Se il coniglio smette di mangiare o di fare le feci, trattalo come un’emergenza.",
+    "watch": "Continua a controllare cibo e feci durante la giornata e annota gli orari. Chiama il veterinario non appena il coniglio mangia meno del solito.",
+    "none": "Spunta tutto ciò che vedi in questo momento. Se il coniglio ha smesso di mangiare, chiama subito il veterinario, anche se nient’altro nell’elenco corrisponde."
+   },
+   "causes": [
+    [
+     "Problemi ai denti",
+     "Mento bagnato, cibo che cade, perdita di peso, preferenza per i cibi morbidi",
+     "Il veterinario controlla la bocca, spesso in sedazione. I denti troppo lunghi possono richiedere limature regolari."
+    ],
+    [
+     "Stress",
+     "Meno appetito dopo un trasloco, un rumore forte o un nuovo animale",
+     "Il veterinario cerca altre cause e aiuta il coniglio a riprendere a mangiare."
+    ],
+    [
+     "Stasi intestinale (l’intestino rallenta o si ferma)",
+     "Poco o nessun appetito, feci scarse o assenti, postura raggomitolata, digrignamento dei denti",
+     "Cure d’urgenza, spesso con liquidi, antidolorifici e alimentazione assistita. Molti conigli restano ricoverati."
+    ],
+    [
+     "Dolore o malattia altrove",
+     "Quieto, nascosto, a disagio, mangia meno",
+     "Una visita ed esami per trovare l’origine, per esempio artrite, un’infezione o problemi urinari."
+    ],
+    [
+     "Poca fibra o un cambio brusco di cibo",
+     "Vive soprattutto di pellet o premietti, oppure ha appena cambiato alimentazione",
+     "Il veterinario cura l’intestino e può aiutarti a impostare una dieta a base di fieno."
+    ],
+    [
+     "Ostruzione intestinale",
+     "Smette di mangiare all’improvviso e peggiora molto in fretta",
+     "Cure d’urgenza immediate, a volte con un intervento chirurgico."
+    ]
+   ],
+   "steps": [
+    "Calcola quando il coniglio ha mangiato e fatto le feci l’ultima volta. Annota entrambi gli orari, perché il veterinario te li chiederà.",
+    "Chiama un veterinario che visita conigli. Di’ prima da quante ore non mangia, poi descrivi le feci, la postura e gli eventuali interventi recenti.",
+    "Metti a portata di zampa fieno fresco, acqua e verdure che conosce. Lascia che scelga lui, e non rimandare la chiamata per questo.",
+    "Non forzarlo a mangiare e non dargli cibo con la siringa, a meno che un veterinario lo abbia visitato o valutato e te lo abbia detto.",
+    "Non dargli nessun medicinale, né per persone né per animali, senza l’ok del veterinario. Quello sbagliato può farlo stare molto male.",
+    "Tieni la stanza tranquilla e tocca il coniglio il meno possibile. Lascia con lui il compagno, se stanno bene insieme."
+   ],
+   "sections": [
+    {
+     "h": "Quanto può restare un coniglio senza mangiare?",
+     "p": [
+      "Non esiste un numero di ore sicuro, e le nostre fonti fissano il limite in punti diversi. La PDSA avverte che più di sei ore senza cibo possono portare a una stasi intestinale, che può essere mortale. PetMD dice che oltre otto ore serve il veterinario. La House Rabbit Society considera un’emergenza 12 ore o più. Noi usiamo il limite più breve, sei ore. Non aspettare che passino, se il coniglio rifiuta ogni cibo o sta male. PetMD avverte anche che dopo 24 ore o più può comparire un’insufficienza epatica."
+     ]
+    },
+    {
+     "h": "Perché il mio coniglio non mangia né fa le feci, oppure se ne sta sdraiato?",
+     "p": [
+      "Non mangiare e non fare le feci insieme è un’emergenza. Quando l’intestino rallenta o si ferma, si accumulano gas, e il dolore toglie ancora di più la voglia di mangiare. Si chiama stasi intestinale. Il veterinario può avere bisogno di radiografie per distinguerla da un’ostruzione, quindi non dare per scontato che siano solo gas. Lo stare sdraiato è più difficile da valutare. Un coniglio che resta immobile, si raggomitola, si nasconde o non trova una posizione comoda può avere dolore. Se in più non mangia, chiama subito."
+     ]
+    },
+    {
+     "h": "Perché il mio coniglio mangia i premietti ma non il fieno o i pellet, e sembra normale?",
+     "p": [
+      "Pensa prima di tutto ai denti. Blue Cross elenca la preferenza per i cibi morbidi tra i segni di problemi dentali. I molari sono nascosti, quindi gli incisivi a posto non escludono nulla. Un coniglio che corre e gioca preoccupa i veterinari meno di uno raggomitolato in un angolo. Ma serve comunque una chiamata in giornata, perché mangiare meno del solito è già un campanello d’allarme. Se smette del tutto di mangiare, chiama subito un veterinario, per quanto sembri vivace. Non aspettare che passino sei ore."
+     ]
+    },
+    {
+     "h": "E se il mio coniglio non mangia dopo la sterilizzazione o la castrazione?",
+     "p": [
+      "Il dolore può togliere l’appetito, quindi chiedi alla clinica degli antidolorifici. Blue Cross dice che le femmine possono non voler mangiare la prima sera. Blue Cross e House Rabbit Society dicono entrambe di contattare il veterinario se il coniglio non mangia dopo 24 ore. Noi saremmo più prudenti e telefoneremmo alla clinica la sera stessa. Chiama subito se le feci diminuiscono o si fermano, o se il coniglio è debole, abbattuto o non vuole muoversi."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "perche-il-mio-porcellino-d-india-dimagrisce",
+   "short": "Dimagrisce",
+   "title": "Perché il mio porcellino d’India dimagrisce? Cause e quando chiamare",
+   "h1": "Perché il mio porcellino d’India dimagrisce?",
+   "description": "Il dimagrimento nel porcellino d’India spesso indica denti dolenti, problemi intestinali o una tiroide iperattiva. Scopri quando è un’emergenza, quando chiamare oggi e come pesarlo.",
+   "answer": "I porcellini d’India dimagriscono spesso per denti dolenti o troppo lunghi, problemi intestinali, infezioni o, negli animali anziani, una tiroide iperattiva. Ogni calo di peso senza spiegazione richiede il veterinario, anche se il porcellino mangia ancora. Se ha smesso di mangiare o fa poche feci o nessuna, non aspettare. Chiama subito un veterinario, anche di notte.",
+   "signs": [
+    "Ha smesso di mangiare, mangia molto meno o si limita ad annusare il cibo",
+    "Molte meno feci del solito, niente feci o diarrea",
+    "Respira con la bocca aperta o fa fatica a respirare",
+    "Pancia gonfia, convulsioni, floscio, freddo o sdraiato e senza reazioni",
+    "Sangue nelle urine, sforzo o lamenti mentre urina, oppure nessuna urina",
+    "Il peso è sceso ancora alla seconda pesata",
+    "Dimagrisce ma mangia come al solito, o più del solito",
+    "Mento bagnato, bava o cibo che cade mentre mastica",
+    "Perdita di pelo, pelle con croste o prurito continuo",
+    "Un solo peso leggermente più basso, con appetito e feci normali",
+    "La parte posteriore sembra più magra, ma il peso è stabile"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario o una clinica d’urgenza, anche di notte. Un porcellino d’India che non mangia o non fa feci può peggiorare rapidamente, quindi non aspettare la pesata successiva.",
+    "today": "Chiama oggi un veterinario che visita porcellini d’India e chiedi la prima visita disponibile. Porta gli appunti sul peso. Se mangia meno o fa meno feci prima della visita, trattalo come un’emergenza.",
+    "watch": "Pesalo di nuovo domani alla stessa ora, con la stessa bilancia. Se il peso è ancora più basso, chiama un veterinario quel giorno. Continua a controllare cibo e feci.",
+    "none": "Spunta tutto ciò che corrisponde. Se non sei sicuro, pesa il porcellino d’India e guarda prima le feci."
+   },
+   "causes": [
+    [
+     "Malattia dentale",
+     "Il cibo cade, mento bagnato, preferisce i cibi morbidi, è interessato al cibo ma non mangia",
+     "Il veterinario esamina i molari, spesso in sedazione e con radiografie. La limatura può dover essere ripetuta."
+    ],
+    [
+     "Problemi intestinali",
+     "Mangia meno, feci piccole o scarse, diarrea, postura raggomitolata",
+     "Può diventare critico in fretta. Il veterinario può dare liquidi, supporto nell’alimentazione e altre cure."
+    ],
+    [
+     "Infezione",
+     "Occhi o naso che colano, respiro rumoroso, testa inclinata, mangia poco",
+     "Il veterinario cerca l’origine e sceglie un antibiotico sicuro per i porcellini d’India."
+    ],
+    [
+     "Calcoli alla vescica o ai reni",
+     "Sangue nelle urine, sforzo, lamenti, postura raggomitolata, poco appetito",
+     "Un’ostruzione mette in pericolo la vita. Il veterinario usa radiografie o ecografia, e alcuni calcoli richiedono un intervento."
+    ],
+    [
+     "Tiroide iperattiva",
+     "Più magro nonostante il buon appetito, beve di più, è irrequieto, feci molli; di solito oltre i tre anni",
+     "Il veterinario controlla i valori della tiroide e palpa il collo. La cura può tenerla sotto controllo."
+    ],
+    [
+     "Acari",
+     "Prurito intenso, pelle con croste, perdita di pelo, poca energia",
+     "Il prurito forte può scatenare convulsioni. Il veterinario conferma gli acari e prescrive un antiparassitario sicuro."
+    ]
+   ],
+   "steps": [
+    "Se corrisponde un segno urgente, chiama un veterinario prima di fare qualsiasi altra cosa. Poi offri fieno fresco, acqua e la verdura preferita, e guarda se il porcellino mastica e inghiotte davvero.",
+    "Conta le feci in una zona pulita nelle prossime ore e confronta la loro dimensione con quelle di un compagno di gabbia.",
+    "Pesalo su una bilancia da cucina, dentro una scatola o una ciotola. Annota i grammi, la data e l’ora.",
+    "Guarda il mento, gli incisivi, la pelle e il sederino. Non infilare nulla in bocca e non limare i denti da solo.",
+    "Chiama il veterinario prima di provare l’alimentazione con la siringa. Chiedi se il porcellino ne ha bisogno, cosa usare e come.",
+    "Non dare medicinali per persone né antibiotici avanzati. Alcuni antibiotici comuni possono uccidere un porcellino d’India."
+   ],
+   "sections": [
+    {
+     "h": "Perché il mio porcellino d’India dimagrisce ma mangia ancora?",
+     "p": [
+      "Guarda con attenzione cosa succede alla ciotola. Un porcellino con i denti dolenti può restare interessato al cibo, ma lasciarlo cadere o inghiottirne pochissimo. I molari causano molti di questi problemi, quindi gli incisivi normali non li escludono. Se mangia davvero bene o più di prima, è possibile una tiroide iperattiva, soprattutto dopo i tre anni. Anche le infezioni all’orecchio possono mostrarsi con poco più che un calo di peso. Chiama un veterinario oggi."
+     ]
+    },
+    {
+     "h": "Quanto dimagrimento è troppo, e ogni quanto devo pesarlo?",
+     "p": [
+      "Pesalo ogni settimana, alla stessa ora del giorno. In un ampio studio britannico metà degli adulti pesava tra 900 e 1190 g, ma la taglia sana varia. Confronta il porcellino con i suoi pesi precedenti. Le fonti che abbiamo usato non indicano un numero di grammi sicuro. Perdere 50 g è il 5 per cento di un animale di 1000 g, ma il 7 per cento a 700 g. La RSPCA Australia dice che ogni perdita di peso senza spiegazione richiede subito il veterinario."
+     ]
+    },
+    {
+     "h": "Perché il mio porcellino d’India perde peso e pelo?",
+     "p": [
+      "Gli acari sono una causa frequente. Provocano prurito intenso, croste e perdita di pelo, e un porcellino colpito gravemente può dimagrire. Anche la mancanza di vitamina C può far cadere il pelo, insieme a giunture gonfie e denti che ballano. Nelle femmine, le cisti ovariche che producono ormoni possono diradare il pelo, spesso su entrambi i lati e senza prurito. Le cisti possono ridurre anche l’appetito. A casa queste cause si assomigliano, quindi fai controllare a un veterinario la pelle, i denti e la pancia."
+     ]
+    },
+    {
+     "h": "È normale che un porcellino d’India anziano diventi magro?",
+     "p": [
+      "Non attribuirlo all’età. I porcellini d’India si considerano anziani da circa tre anni. Alcuni perdono muscolo sui fianchi perché si muovono meno, e il posteriore può sembrare ossuto. Un peso che scende è un’altra cosa. Negli animali anziani può dipendere dai denti, da malattie dell’intestino o dei reni, oppure dalla tiroide. Wood Green consiglia di vedere prima un veterinario, prima di cambiare la dieta. Pesalo ogni settimana, così te ne accorgi presto."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "perche-il-mio-ratto-starnutisce",
+   "short": "Starnuti",
+   "title": "Perché il mio ratto starnutisce? Quando preoccuparsi e cosa fare",
+   "h1": "Perché il mio ratto starnutisce?",
+   "description": "Gli starnuti del ratto possono dipendere da polvere, ammoniaca o un’infezione al torace. Scopri quali segni richiedono il veterinario stasera, quali una chiamata oggi e cosa cambiare a casa.",
+   "answer": "I ratti starnutiscono quando polvere o ammoniaca irritano le vie respiratorie, o quando hanno un’infezione respiratoria, molto comune nei ratti. Più di qualche starnuto in un’ora o due merita una visita dal veterinario, anche se il ratto si comporta normalmente. Respirare a bocca aperta, con i fianchi che si muovono forte o con un fischio è un’emergenza. Chiama subito un veterinario, anche di notte.",
+   "signs": [
+    "Respira con la bocca aperta, o boccheggia",
+    "Fianchi o pancia che si sollevano forte a ogni respiro",
+    "Tosse, oppure fischi o crepitii quando respira",
+    "Testa inclinata da un lato, o perde l’equilibrio",
+    "Sta raggomitolato e si muove a malapena, oppure rifiuta ogni cibo",
+    "Più di qualche starnuto in un’ora o due",
+    "Schiocchi o rumori da naso chiuso, ma respira senza fatica",
+    "Croste rosse o color ruggine intorno al naso o agli occhi",
+    "Mangia meno, dimagrisce, oppure il pelo è arruffato e gonfio",
+    "Uno o due starnuti, poi nessuno per ore",
+    "Un breve starnuto dopo aver messo la lettiera fresca"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario o una clinica d’urgenza, anche di notte, e di’ che il ratto fa fatica a respirare o sta molto male. Durante il viaggio tienilo tranquillo in un trasportino piccolo e ben aerato.",
+    "today": "Chiama oggi un veterinario che visita ratti e chiedi la prima visita disponibile. Le infezioni al torace nei ratti possono peggiorare nel giro di pochi giorni, quindi richiama subito se il respiro cambia.",
+    "watch": "Elimina polvere e odori, poi conta gli starnuti mattina e sera e pesa il ratto. Chiama un veterinario se gli starnuti tornano spesso o compare un segno nuovo.",
+    "none": "Spunta tutto ciò che vedi o senti in questo momento. Prima siediti in silenzio vicino alla gabbia per qualche minuto, perché i ratti nascondono la malattia."
+   },
+   "causes": [
+    [
+     "Infezione batterica, spesso da Mycoplasma",
+     "Starnuti, naso che cola, macchie color ruggine, pelo arruffato, poi perdita di peso e respiro difficile",
+     "Il veterinario può prescrivere antibiotici. Possono attenuare i segni, ma il Mycoplasma non si elimina e spesso si ripresenta."
+    ],
+    [
+     "Polvere, ammoniaca o odori forti",
+     "Starnuti vicino alla lettiera fresca, gabbia sporca, fumo, candele o spray per le pulizie",
+     "L’irritante viene eliminato. Le vie respiratorie irritate lasciano entrare le infezioni, quindi se continua a starnutire serve comunque il veterinario."
+    ],
+    [
+     "Infezione virale",
+     "Starnuti, evita la luce forte, collo gonfio, secrezioni rossastre intorno agli occhi",
+     "Spesso dura due o tre settimane e si trasmette facilmente. Il veterinario controlla se si è aggiunta un’infezione batterica."
+    ],
+    [
+     "Stress che si aggiunge a un’infezione",
+     "Starnuti o macchie rosse dopo un trasloco, una lite o qualche giorno rumoroso",
+     "Lo stress può indebolire le difese. Il veterinario cerca la malattia mentre tu calmi l’ambiente."
+    ],
+    [
+     "Infezione arrivata ai polmoni",
+     "Fischi, fianchi che si sollevano, bocca aperta, corpo raggomitolato, perdita di peso",
+     "È un’emergenza. La clinica può dare ossigeno, liquidi e diversi farmaci."
+    ]
+   ],
+   "steps": [
+    "Se corrisponde un segno urgente, chiama un veterinario prima di fare qualsiasi altra cosa. Altrimenti osserva il ratto da lontano per qualche minuto. Guarda i fianchi e la bocca, e ascolta se senti fischi, crepitii o schiocchi.",
+    "Filma lo starnuto o il rumore con il telefono, e annota quanti starnuti senti in un’ora.",
+    "Togli la lettiera sporca e ogni lettiera polverosa, di pino o di cedro. Sostituiscila con una semplice lettiera di carta.",
+    "Tieni lontani dalla stanza fumo, sigarette elettroniche, candele, spray e detersivi profumati. Dai alla gabbia aria fresca, senza correnti.",
+    "Pesa il ratto su una bilancia da cucina e annota cosa mangia, così il veterinario può vedere un eventuale calo.",
+    "Tieni lontani ratti nuovi o ospiti. Chiedi al veterinario prima di separare i compagni di gabbia, e non dare medicinali avanzati o per persone."
+   ],
+   "sections": [
+    {
+     "h": "Perché il mio ratto starnutisce molto ma si comporta normalmente?",
+     "p": [
+      "I ratti nascondono la malattia, quindi un comportamento normale non esclude un’infezione. I primi segni possono essere piccoli come uno starnuto ogni tanto e una leggera crosta rossa vicino al naso. In pochi giorni o in una settimana, alcuni ratti stanno molto male. La RSPCA Australia consiglia una visita se starnutisce più di qualche volta in un’ora o due. PetMD è più severo e vuole che ogni ratto con segni di infezione respiratoria sia visitato subito."
+     ]
+    },
+    {
+     "h": "È normale che un ratto nuovo starnutisca nei primi giorni?",
+     "p": [
+      "Succede, ma non liquidarlo come un periodo di adattamento. La maggior parte dei ratti porta il Mycoplasma, e lo stress del trasloco può indebolire le difese. La polvere della lettiera nuova può aggiungersi. Tieni un ratto nuovo separato dagli altri per almeno due settimane. Chiama un veterinario oggi se gli starnuti sono frequenti, o se noti croste rosse, schiocchi o poco appetito. Chiama subito se respira fischiando o fa fatica a respirare."
+     ]
+    },
+    {
+     "h": "La sostanza rossa intorno al naso del mio ratto è sangue?",
+     "p": [
+      "Di solito è porfirina, un pigmento rosso nelle lacrime prodotto da una ghiandola dietro l’occhio. Scende attraverso il naso e si secca in croste che sembrano sangue. Puoi trovarla anche sulle zampe anteriori dopo la toelettatura. La ghiandola ne produce di più quando il ratto è stressato o malato. Quindi è un motivo per chiamare il veterinario, soprattutto con gli starnuti. Se sembra sangue fresco che cola, chiama subito."
+     ]
+    },
+    {
+     "h": "Il mio ratto starnutisce quando è eccitato o fa dei clic. Cosa significa?",
+     "p": [
+      "Non abbiamo trovato nessuna fonte veterinaria che consideri l’eccitazione una spiegazione sicura degli starnuti. Conta gli starnuti anche quando il ratto è calmo. I clic, a volte chiamati schiocchi, sono un segno elencato della malattia respiratoria cronica dei ratti. Chiama un veterinario oggi per i clic, anche se vanno e vengono. Fischi o crepitii fanno parte dei segni avanzati, come il respirare con la pancia o con la bocca aperta. Questi segni richiedono il veterinario subito."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "perche-la-mia-cocorita-ha-le-piume-arruffate",
+   "short": "Piume arruffate",
+   "title": "Perché la mia cocorita ha le piume arruffate? Freddo, riposo o malattia",
+   "h1": "Perché la mia cocorita ha le piume arruffate?",
+   "description": "Le cocorite arruffano le piume per tenersi al caldo, ma restare arruffate a lungo può indicare una malattia. Scopri quali segni richiedono il veterinario subito e come tenere al caldo un uccello malato.",
+   "answer": "Le cocorite arruffano le piume per trattenere l’aria calda, quindi brevi momenti in una stanza fresca possono essere normali. Una cocorita che resta arruffata a lungo può avere freddo o essere malata, e gli uccelli nascondono bene la malattia. Chiama subito il veterinario, anche di notte, se è anche sul fondo della gabbia, debole o muove la coda su e giù a ogni respiro.",
+   "signs": [
+    "La coda va su e giù a ogni respiro mentre è posata",
+    "Respira con il becco aperto, o respira fischiando",
+    "Sdraiata o accucciata sul fondo della gabbia",
+    "Debole, cade, ha spasmi continui o non reagisce a me",
+    "Non mangia per niente, fa sforzi o ha sangue nelle feci",
+    "Resta arruffata a lungo, anche in una stanza calda",
+    "Dorme più del solito, o ha gli occhi chiusi di giorno",
+    "Mangia meno, o è visibilmente più magra",
+    "Feci più scarse, liquide o di un colore nuovo",
+    "Si arruffa in una stanza fresca, poi si liscia e torna attiva",
+    "Riposa su una zampa, poi usa normalmente entrambe"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario aviare o una clinica d’urgenza che visita uccelli, a qualsiasi ora. Tieni la cocorita al caldo, al buio e in silenzio mentre organizzi il trasporto.",
+    "today": "Chiama oggi un veterinario che visita uccelli, il prima possibile, anche se la cocorita si anima quando entri. Se smette di stare sul posatoio, diventa debole, sta sul fondo della gabbia o fa fatica a respirare, vai subito.",
+    "watch": "Controlla che la stanza non sia fresca e riguarda tra poco. Annota quanto mangia e come sono le feci, e chiama un veterinario se l’arruffamento dura o cambia qualcos’altro.",
+    "none": "Spunta tutto ciò che vedi in questo momento. Prima osserva da lontano per qualche minuto, perché gli uccelli tendono a nascondere la debolezza."
+   },
+   "causes": [
+    [
+     "Stanza fresca o riposo",
+     "Si arruffa, poi si liscia, si muove e mangia come sempre",
+     "Scalda la stanza e osserva. Se l’arruffamento non passa, chiama un veterinario."
+    ],
+    [
+     "Infezione o irritazione respiratoria",
+     "Piume arruffate, occhi chiusi, coda che si muove, starnuti, fischi o voce cambiata",
+     "Cure veterinarie rapide. Alcuni uccelli hanno bisogno di ossigeno prima della visita."
+    ],
+    [
+     "Malattia generale",
+     "Arruffata, quieta, dorme di più, mangia meno, feci cambiate",
+     "Il veterinario visita l’uccello e può proporre esami per trovare la causa."
+    ],
+    [
+     "Ritenzione d’uovo in una femmina",
+     "Sul fondo della gabbia, debole, fa sforzi, pancia gonfia, coda che si muove",
+     "Cure veterinarie urgenti, spesso con una radiografia. Alcuni uccelli hanno bisogno di aiuto per espellere l’uovo."
+    ],
+    [
+     "Fumi di pentole antiaderenti surriscaldate",
+     "Difficoltà respiratoria improvvisa o collasso dopo aver cucinato",
+     "Emergenza. Questi fumi possono uccidere gli uccelli all’improvviso."
+    ]
+   ],
+   "steps": [
+    "Osserva la cocorita in silenzio dall’altra parte della stanza. Guarda se la coda si muove, se ha gli occhi chiusi e se riesce a stare sul posatoio.",
+    "Se corrisponde un segno urgente, chiama un veterinario che visita uccelli prima di fare qualsiasi altra cosa.",
+    "Scalda la stanza a una temperatura tra 27 e 32 °C finché un veterinario può vedere l’uccello. Metti un termometro vicino alla gabbia.",
+    "Copri il trasportino o la gabbia su tutti i lati tranne uno, per evitare le correnti. Tieni la stanza silenziosa e lascia spazio all’aria.",
+    "Controlla che non sia troppo caldo. Se l’uccello ansima o apre le ali, probabilmente ha troppo caldo, quindi abbassa la temperatura.",
+    "Non dare medicinali da negozio per animali. Possono far perdere tempo che l’uccello non ha, e un veterinario deve trovare la causa."
+   ],
+   "sections": [
+    {
+     "h": "Quando è normale che una cocorita sia arruffata o stia su una zampa?",
+     "p": [
+      "Arruffarsi trattiene l’aria calda, e gli uccelli spesso riposano con una zampa nascosta tra le piume per disperdere meno calore. Conta quanto dura e cos’altro si vede. Una cocorita che si liscia presto, si muove e mangia come sempre preoccupa meno. Una sempre arruffata, o che sta bassa sulle zampe, potrebbe avere freddo o essere malata. Chiama un veterinario oggi se scaldare la stanza non cambia nulla. Anche zoppicare o non usare mai una zampa richiede una chiamata oggi."
+     ]
+    },
+    {
+     "h": "Perché la mia cocorita è arruffata e assonnata, o sta sul fondo della gabbia?",
+     "p": [
+      "Dormire più del solito è un segno di malattia negli uccelli. Stare sul fondo della gabbia è più grave. Il Merck considera un’emergenza un uccello accucciato, debole o sdraiato sul fondo della gabbia. In una femmina può voler dire che un uovo è bloccato. Non aspettare di vedere come va la notte. VCA osserva che quando un uccello da compagnia mostra i sintomi, è probabilmente malato da giorni o settimane."
+     ]
+    },
+    {
+     "h": "E se la cocorita è arruffata e trema, o muove la coda su e giù?",
+     "p": [
+      "Il tremore da solo non dice se la cocorita ha freddo o è malata. Scalda la stanza e chiama un veterinario oggi. Se ha spasmi continui, perde l’equilibrio o cade, chiama subito. La coda che si muove a ogni respiro significa che l’uccello fa fatica a respirare. VCA dice che un uccello che fa così deve essere visto subito da un veterinario. Mantienilo calmo e non maneggiarlo più del necessario."
+     ]
+    },
+    {
+     "h": "Che temperatura devo mantenere per una cocorita malata?",
+     "p": [
+      "Il Merck consiglia una stanza tra 27 e 32 °C finché un veterinario può vedere l’uccello. Se non riesci a scaldare la stanza, suggerisce una piastra riscaldante al minimo, sotto e intorno alla gabbia. Metti degli asciugamani tra la piastra e la gabbia. Questa soluzione punta a una temperatura tra 24 e 29 °C. Se ansima o tiene le ali aperte, probabilmente è troppo caldo. Il calore fa risparmiare energia ma non cura la malattia, quindi non sostituisce mai il veterinario."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "perche-il-mio-pitone-reale-non-mangia",
+   "short": "Non mangia",
+   "title": "Perché il mio pitone reale non mangia? Quando chiamare il veterinario",
+   "h1": "Perché il mio pitone reale non mangia?",
+   "description": "Un terrario freddo, lo stress, la muta o l’inverno spesso fanno smettere di mangiare un pitone reale, ma può esserci anche una malattia. Scopri quali segni richiedono il veterinario subito e cosa controllare a casa.",
+   "answer": "I pitoni reali spesso rifiutano il cibo per stress, un terrario freddo, una muta in arrivo o l’inverno. Anche una malattia può sembrare uguale. Un adulto sano con peso stabile può digiunare per settimane. Un cucciolo, o qualsiasi serpente che perde peso, ha bisogno del veterinario molto prima. Se respira con la bocca aperta, fa bolle o sta floscio, chiama subito un veterinario.",
+   "signs": [
+    "Respira con la bocca aperta, fischia, gorgoglia o ha bolle dal naso o dalla bocca",
+    "Sta floscio e non si arrotola né si allontana",
+    "Scaglie rosse sul ventre, oppure il serpente sembra debole, per esempio una femmina con uova",
+    "Morso da un topo o ratto vivo, anche piccolo",
+    "Gira il collo e fissa verso l’alto, oppure non riesce a rimettersi dritto",
+    "Muco torbido o caseoso in bocca, oppure gengive rosse e gonfie",
+    "Peso sceso del 10 per cento o più, oppure la colonna vertebrale sporge di più",
+    "Cucciolo o giovane che ha rifiutato due pasti di fila",
+    "Minuscoli puntini neri o rossi che si muovono intorno agli occhi o al mento",
+    "Adulto che salta un pasto o due, peso stabile, comportamento normale",
+    "Occhi azzurri e opachi e pelle spenta prima della muta"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario per rettili o una clinica d’urgenza, anche di notte. Di’ cosa vedi e chiedi come tenere al caldo il serpente durante il viaggio.",
+    "today": "Chiama oggi un veterinario per rettili e chiedi la prima visita disponibile. Tieni pronti il peso, la data dell’ultimo pasto e le temperature del terrario.",
+    "watch": "Controlla il terrario, pesa il serpente ogni settimana e annota ogni pasto rifiutato. Se salta più di due pasti fuori dal periodo di muta, prenota una visita anche se il peso è stabile.",
+    "none": "Non hai ancora spuntato nulla. Guarda il respiro, la bocca, la pelle e la colonna vertebrale, poi spunta tutto ciò che corrisponde."
+   },
+   "causes": [
+    [
+     "Stress o una nuova casa",
+     "Si nasconde, si è trasferito da poco o non ha un posto dove sentirsi coperto",
+     "Spesso ricomincia a mangiare quando si è ambientato, e può volerci qualche settimana. Veterinario se si prolunga o il peso scende"
+    ],
+    [
+     "Terrario troppo freddo, o umidità sbagliata",
+     "I termometri segnano fuori dai valori giusti, oppure la vecchia pelle si stacca a pezzi",
+     "L’appetito può tornare quando il terrario è a posto. Un serpente al freddo si ammala anche più facilmente"
+    ],
+    [
+     "Muta, inverno o stagione riproduttiva",
+     "Occhi opachi, mesi freddi, oppure una femmina con uova",
+     "Di solito passa. Una femmina debole o che non reagisce, che potrebbe avere uova, ha bisogno subito del veterinario"
+    ],
+    [
+     "Infezione respiratoria",
+     "Muco, fischi, gorgoglii, bolle o bocca aperta",
+     "Il veterinario cerca la causa e può fare radiografie o tamponi. I casi gravi richiedono il ricovero"
+    ],
+    [
+     "Stomatite (infezione della bocca)",
+     "Gengive rosse o sanguinanti, muco denso o caseoso, odore acido",
+     "Richiede una cura veterinaria, spesso per settimane. Può comparire insieme a un’infezione polmonare"
+    ],
+    [
+     "Acari o parassiti interni",
+     "Puntini che si muovono, lunghi bagni, puntini nell’acqua o perdita di peso",
+     "Il veterinario identifica il parassita e lo cura. Per gli acari serve una pulizia profonda di tutto il terrario"
+    ]
+   ],
+   "steps": [
+    "Guarda il respiro, le labbra, il ventre e la colonna vertebrale con buona luce. Se qualcosa corrisponde a un segno «subito», fermati qui e chiama.",
+    "Misura il lato caldo e il lato fresco con due termometri. Correggi il riscaldamento con un termostato, con una protezione sopra ogni lampada.",
+    "Pesa il serpente su una bilancia da cucina digitale e annota il peso con la data. Ripeti una volta alla settimana, nello stesso momento.",
+    "Controlla che ci sia una tana aderente a ogni estremità e acqua fresca. Poi lascia il serpente indisturbato, soprattutto durante la muta.",
+    "Al pasto successivo, offri un roditore scongelato e riscaldato, di sera, con le pinze. Non deve essere più largo del serpente.",
+    "Non forzare il cibo in bocca e non lasciare mai un roditore vivo nel terrario. Alimentare a forza è un compito per i veterinari."
+   ],
+   "sections": [
+    {
+     "h": "Un pitone reale può stare 2 settimane, 2 mesi, 6 mesi o un anno senza mangiare?",
+     "p": [
+      "Gli adulti sani di solito mangiano ogni una o due settimane, quindi un intervallo di due settimane può essere solo un pasto saltato. Alcuni rifiutano il cibo per settimane o mesi dopo un trasloco o in inverno.",
+      "Nessuna delle nostre fonti indica un numero di mesi che sia sicuro. Una consiglia il veterinario dopo più di un paio di pasti saltati fuori dalla muta. Se il tuo serpente è fermo da due mesi, sei mesi o un anno, prenota una visita, anche se sembra stare bene."
+     ]
+    },
+    {
+     "h": "Quanto dimagrimento è troppo, e cosa vale per i cuccioli?",
+     "p": [
+      "Chiama un veterinario al 10 per cento. Per un adulto di 1500 g sono 150 g. È una regola pratica, non una soglia di sicurezza. Un calo costante o una colonna vertebrale che sporge di più sono motivi per chiamare prima.",
+      "I cuccioli non vanno giudicati con i digiuni degli adulti. I giovani pitoni crescono e hanno bisogno di mangiare almeno una volta alla settimana. Chiama dopo due pasti rifiutati, o prima se il peso scende."
+     ]
+    },
+    {
+     "h": "Perché non mangia dopo la muta, in inverno o in una casa nuova?",
+     "p": [
+      "Molti serpenti rifiutano il cibo durante la muta, che può durare da 7 a 14 giorni. Se il tuo rifiuta ancora dopo che la vecchia pelle è caduta, controlla che non ci siano pelle rimasta o scaglie oculari. Non staccare le scaglie oculari da solo. Chiama un veterinario se restano, perché possono danneggiare l’occhio.",
+      "In inverno controlla se il terrario si è raffreddato insieme alla stanza. In questa stagione anche gli adulti possono rallentare. Un serpente nuovo può rifiutare il cibo per qualche settimana. Una visita veterinaria entro una settimana dall’arrivo a casa è una buona idea."
+     ]
+    },
+    {
+     "h": "Dipende dalla temperatura del terrario, dall’umidità o dal topo congelato?",
+     "p": [
+      "La RSPCA suggerisce da 27 a 30 °C di giorno, con un punto caldo da 30 a 32 °C. Di notte può scendere a 24 o 27 °C. Indica un’umidità di circa il 75 per cento. PetMD dice dal 40 al 60 per cento per i pitoni, quindi chiedi al tuo veterinario.",
+      "Un topo scongelato può essere semplicemente troppo freddo. Scaldalo in un sacchetto chiuso in acqua calda fino a circa 37 °C. Non scaldarlo mai nel microonde."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "perche-le-feci-del-mio-coniglio-sono-piccole",
+   "short": "Feci piccole",
+   "title": "Perché le feci del mio coniglio sono piccole? Cosa significa ogni tipo",
+   "h1": "Perché le feci del mio coniglio sono piccole?",
+   "description": "Feci di coniglio piccole, molli, appiccicate o assenti possono essere un primo segno di stasi intestinale. Scopri come sono le feci normali e quando chiamare subito il veterinario.",
+   "answer": "Feci piccole, secche o più rade spesso indicano che l’intestino sta rallentando, e può essere l’inizio di una stasi intestinale. Chiama il veterinario oggi. Chiama subito se il coniglio mangia anche meno, ha smesso di fare le feci o sembra stare male. Le feci sane sono rotonde, secche e abbondanti. I grappoli molli e appiccicosi sono ciecotrofi, che i conigli normalmente mangiano, quindi trovarli merita comunque una chiamata.",
+   "signs": [
+    "Nessuna pallina di feci nuova",
+    "Feci piccole o poche, e mangia meno o non mangia",
+    "Palline minuscole ricoperte di muco trasparente o giallo",
+    "Diarrea acquosa, oppure qualsiasi feci liquide in un coniglio giovane",
+    "Pancia gonfia, oppure quieto e sofferente con poche feci",
+    "Feci unite da fili di pelo, e il coniglio sembra quieto o sofferente",
+    "Mosche o larve intorno al sederino sporco",
+    "Feci più piccole, più secche o più dure del solito, anche se mangia ancora",
+    "Meno feci del solito",
+    "Feci molli o pastose, oppure feci attaccate al sederino",
+    "Grappoli molli e appiccicosi (ciecotrofi) lasciati in gabbia",
+    "Feci deformi, o qualsiasi cosa diversa dalle normali palline rotonde",
+    "Feci unite da fili di pelo durante la muta, ma mangia bene e fa tante palline grandi",
+    "Tante palline rotonde e secche, come al solito"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario o una clinica d’urgenza che visita conigli, a qualsiasi ora. Non aspettare di vedere se compaiono altre feci.",
+    "today": "Chiama oggi il tuo veterinario, il prima possibile, e se puoi porta un campione di feci fresche. Se il coniglio smette di mangiare o di fare le feci, trattalo come un’emergenza.",
+    "watch": "Continua a controllare le feci ogni giorno e spazzola ogni giorno un coniglio in muta. Chiama il veterinario non appena le feci diventano più piccole o più rade, o il coniglio mangia meno.",
+    "none": "Spunta tutto ciò che vedi in questo momento. Se il coniglio ha smesso di fare le feci o di mangiare, chiama subito un veterinario, anche se nient’altro nell’elenco corrisponde."
+   },
+   "causes": [
+    [
+     "Stasi intestinale (l’intestino rallenta o si ferma)",
+     "Feci molto piccole o assenti, a volte con muco, mangia meno, pancia gonfia",
+     "Cure d’urgenza. Il veterinario può fare radiografie per escludere un’ostruzione, poi dà antidolorifici e farmaci per rimettere in moto l’intestino."
+    ],
+    [
+     "Poco fieno, troppo cibo ricco",
+     "Ciecotrofi non mangiati o molli, sederino sporco, tanti pellet o premietti nella dieta",
+     "Il veterinario cerca altre cause e ti aiuta a passare a una dieta fatta soprattutto di fieno."
+    ],
+    [
+     "Dolore, stress o malattia altrove",
+     "Feci più piccole o più molli e un coniglio più quieto. Denti, infezioni e problemi urinari sono origini comuni",
+     "Una visita per trovare e curare la causa. Le feci spesso si sistemano quando la causa è curata."
+    ],
+    [
+     "Sovrappeso o articolazioni rigide",
+     "Ciecotrofi normali schiacciati nel pelo, spesso in un coniglio pesante o anziano",
+     "Un piano per il peso, o una cura per l’artrite, così il coniglio può raggiungere di nuovo il sederino."
+    ],
+    [
+     "Pelo ingerito durante la muta",
+     "Feci unite da fili di pelo, come un filo di perle",
+     "Spazzolatura quotidiana e tanto fieno. Serve il veterinario se le feci diventano piccole o il coniglio sembra stare male."
+    ],
+    [
+     "Infezione o parassiti",
+     "Diarrea acquosa, più spesso nei conigli giovani",
+     "Cure urgenti e un esame delle feci per trovare la causa. In un coniglietto ogni ora conta."
+    ]
+   ],
+   "steps": [
+    "Guarda subito la lettiera. Annota quante feci ci sono rispetto al solito, la dimensione e la forma, e l’eventuale muco o i grappoli molli. Scrivi quando hai visto feci fresche l’ultima volta e quando il coniglio ha mangiato.",
+    "Chiama un veterinario che visita conigli. Di’ prima se il coniglio mangia e fa le feci, poi descrivi cosa hai trovato.",
+    "Metti qualche pallina fresca e gli eventuali grappoli molli in un sacchetto o in un barattolo puliti da portare con te. Il veterinario potrebbe volerli analizzare.",
+    "Tieni a portata di zampa fieno fresco e acqua. Lascia che scelga lui, e non rimandare la chiamata per questo.",
+    "Non dare nessun medicinale senza l’ok del veterinario. Alcuni antibiotici possono far stare molto male un coniglio.",
+    "Se il sederino è sporco, tienilo pulito e controllalo spesso, perché le feci secche attirano le mosche. Chiedi al veterinario come pulirlo in sicurezza.",
+    "D’ora in poi controlla le feci ogni giorno, e spazzola ogni giorno un coniglio in muta."
+   ],
+   "sections": [
+    {
+     "h": "Come sono le feci normali di un coniglio?",
+     "p": [
+      "I conigli fanno due tipi di feci. Quelle che vedi nella lettiera sono rotonde, secche e friabili, fatte soprattutto di fieno masticato. Il secondo tipo, i ciecotrofi, sembrano un piccolo grappolo scuro di uva, molli, lucidi e dall’odore forte. I conigli li mangiano direttamente dal sederino, soprattutto quando nessuno li guarda, perché contengono nutrienti importanti. In un coniglio sano dovresti trovarli di rado."
+     ]
+    },
+    {
+     "h": "Perché le feci del mio coniglio sono piccole, secche o più rade del solito?",
+     "p": [
+      "Feci piccole spesso significano che passa meno cibo nell’intestino. La RWAF dice che feci piccole e secche, o più dure e meno numerose, devono far suonare un campanello d’allarme, e il coniglio deve essere visto da un veterinario il prima possibile. Feci molto piccole o assenti sono un segno principale di stasi intestinale, un’emergenza in cui l’intestino rallenta o si ferma. Se il coniglio mangia anche meno, è quieto o gonfio, chiama subito. Dopo la cura per una stasi intestinale, le prime feci sono spesso piccole e deformi. È prevedibile, ma dillo al veterinario."
+     ]
+    },
+    {
+     "h": "Sono feci molli, ciecotrofi o diarrea?",
+     "p": [
+      "I grappoli molli e appiccicosi lasciati in gabbia sono di solito ciecotrofi che il coniglio non ha mangiato. Le nostre fonti li vedono in modo diverso. La House Rabbit Society dice che molti ciecotrofi non mangiati spesso indicano un cibo troppo ricco e poco fieno. La PDSA dice di prenotare una visita se ne trovi anche uno, perché i conigli li lasciano solo quando qualcosa non va. Noi seguiamo la PDSA e consigliamo una chiamata in giornata. Le feci pastose come dentifricio attaccato al sederino sono di solito ciecotrofi formati male, spesso per troppo cibo amidaceo, dolore o stress. La vera diarrea acquosa è rara nei conigli adulti ed è un grave segnale d’allarme a qualsiasi età. In un coniglietto può uccidere nel giro di poche ore, quindi vai subito dal veterinario."
+     ]
+    },
+    {
+     "h": "Perché le feci del mio coniglio sono unite in fila?",
+     "p": [
+      "Le feci unite da fili di pelo, come un filo di perle, mostrano che il coniglio sta espellendo pelo ingerito. È comune durante la muta. La RWAF dice che basta tenerlo d’occhio se il coniglio mangia bene e fa tante feci grandi. Se è quieto o sta male, può iniziare una stasi intestinale e serve il veterinario con urgenza. Spazzola ogni giorno un coniglio in muta, così ingerisce meno pelo. Il pelo fermo nell’intestino di solito è una conseguenza di un intestino lento, non la causa."
+     ]
+    },
+    {
+     "h": "Quanto può restare un coniglio senza fare feci?",
+     "p": [
+      "Non esiste un numero di ore sicuro. La House Rabbit Society considera un’emergenza 12 ore o più senza mangiare né fare feci. La PDSA avverte che più di sei ore senza cibo possono portare a una stasi intestinale, che può essere mortale. Noi usiamo il limite più breve. Se non vedi feci nuove, o il coniglio rifiuta ogni cibo, chiama subito un veterinario e non aspettare che passino le ore."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "perche-il-mio-porcellino-d-india-non-mangia",
+   "short": "Non mangia",
+   "title": "Perché il mio porcellino d’India non mangia? Quando è un’emergenza",
+   "h1": "Perché il mio porcellino d’India non mangia?",
+   "description": "Un porcellino d’India che smette di mangiare può sviluppare in fretta una stasi intestinale. Scopri quali segni richiedono una chiamata subito, quali possono essere le cause e cosa fare mentre chiami il veterinario.",
+   "answer": "I porcellini d’India brucano giorno e notte, e il loro intestino ha bisogno di un flusso costante di cibo. Cause comuni del non mangiare sono denti dolenti, stasi intestinale, dolore o malattia, poca vitamina C, stress e caldo. Se il porcellino rifiuta ogni cibo, mangia meno del solito, fa meno feci o nessuna, o è raggomitolato o debole, chiama subito un veterinario, anche di notte. La RSPCA dice che ogni cambiamento nel mangiare o nelle feci richiede subito il veterinario.",
+   "signs": [
+    "Rifiuta ogni cibo, anche le sue verdure preferite",
+    "Mangia meno del solito, anche se mangia e fa ancora le feci",
+    "Mangia le verdure morbide ma lascia il fieno o i pellet",
+    "Feci poche, piccole o assenti, oppure diarrea",
+    "Raggomitolato, digrigna i denti, oppure pancia gonfia o dura",
+    "Floscio, freddo al tatto, oppure immobile e senza reazioni",
+    "Bava, respiro rapido e superficiale o debolezza in una stanza calda",
+    "Sangue nelle urine, oppure sforzo o lamenti mentre urina",
+    "Il cibo cade, ha il mento bagnato o mastica in modo strano, ma mangia quanto al solito",
+    "Pelo arruffato, giunture gonfie o zoppia",
+    "Occhi o naso che colano, o starnuti",
+    "Cibo cambiato di recente, ma mangia e fa le feci come sempre",
+    "Un trasloco o un nuovo compagno, ma mangia e fa le feci come sempre"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario o una clinica d’urgenza che visita porcellini d’India, anche di notte. Un porcellino che smette di mangiare può sviluppare una stasi intestinale, e può diventare pericolosa per la vita nel giro di uno o due giorni.",
+    "today": "Chiama oggi un veterinario che visita porcellini d’India e chiedi la prima visita disponibile. Tieni pronti gli orari dell’ultimo pasto e delle ultime feci. Se prima della visita mangia meno o fa meno feci, chiama subito.",
+    "watch": "Controlla cibo e feci più volte oggi e annota gli orari. Pesa il porcellino ogni giorno con la stessa bilancia. Chiama subito un veterinario se mangia meno del solito o fa meno feci.",
+    "none": "Spunta tutto ciò che corrisponde. Se il porcellino ha smesso di mangiare, chiama subito un veterinario, anche se nient’altro nell’elenco corrisponde."
+   },
+   "causes": [
+    [
+     "Problemi ai denti",
+     "Il cibo cade, mento bagnato, lascia il fieno o i cibi più duri, vuole il cibo ma non lo mangia",
+     "Il veterinario controlla i molari, spesso in sedazione con radiografie. Alcuni porcellini hanno bisogno di limature anche ogni mese."
+    ],
+    [
+     "Stasi intestinale (l’intestino rallenta)",
+     "Poco o nessun appetito, feci scarse o assenti, postura raggomitolata, digrignamento dei denti, pancia gonfia",
+     "Cure d’urgenza, spesso con radiografie, liquidi, antidolorifici e alimentazione assistita."
+    ],
+    [
+     "Carenza di vitamina C",
+     "Poco appetito, pelo arruffato, giunture gonfie, zoppia, perdita di peso",
+     "Il veterinario cerca anche altre cause e dà la vitamina C per bocca o con un’iniezione."
+    ],
+    [
+     "Dolore o malattia altrove",
+     "Occhi o naso che colano, starnuti, sangue nelle urine, sforzo per urinare",
+     "Una visita ed esami per trovare la causa. Il veterinario sceglie farmaci sicuri per i porcellini d’India."
+    ],
+    [
+     "Stress o un cambio brusco di cibo",
+     "Mangia meno dopo un trasloco, un nuovo compagno, tante manipolazioni o un passaggio rapido a un altro cibo",
+     "Il veterinario esclude altre cause. Il cibo nuovo va introdotto piano, nell’arco di due o quattro settimane."
+    ],
+    [
+     "Colpo di calore",
+     "Stanza calda, bava, respiro rapido e superficiale, debolezza, gengive pallide",
+     "Raffreddamento e cure d’emergenza. I porcellini d’India possono surriscaldarsi già da circa 24 °C."
+    ]
+   ],
+   "steps": [
+    "Calcola quando il porcellino ha mangiato e fatto le feci l’ultima volta. Annota entrambi gli orari, perché il veterinario te li chiederà.",
+    "Chiama un veterinario che visita porcellini d’India. Di’ prima da quanto tempo non mangia, poi descrivi le feci e gli altri segni.",
+    "Metti a portata di zampa fieno fresco, acqua e una verdura preferita. Guarda se mastica e inghiotte davvero, e non rimandare la chiamata per questo.",
+    "Se la stanza è calda e il porcellino ha bava, ansima o è debole, avvolgilo in un asciugamano fresco e bagnato e vai subito dal veterinario. Non perdere tempo a raffreddarlo a casa.",
+    "Chiama il veterinario prima di provare l’alimentazione con la siringa. Chiedi se il porcellino ne ha bisogno, cosa usare e come.",
+    "Non dare medicinali per persone né antibiotici avanzati. Alcuni antibiotici sicuri per altri animali possono uccidere un porcellino d’India.",
+    "Tieni la stanza tranquilla e tocca il porcellino il meno possibile."
+   ],
+   "sections": [
+    {
+     "h": "Quanto può restare un porcellino d’India senza mangiare?",
+     "p": [
+      "Nessuna delle nostre fonti indica un numero di ore sicuro. I porcellini d’India brucano giorno e notte, e il loro intestino dipende da un passaggio continuo di cibo. La PDSA avverte che un porcellino che smette di mangiare rischia una stasi intestinale, che mette in pericolo la vita. PetMD dice che senza cure la stasi intestinale può diventare mortale in 24 o 48 ore. La RSPCA dice di contattare subito un veterinario se cambia il modo di mangiare o se le feci rallentano o si fermano. Quindi, se il porcellino rifiuta ogni cibo o mangia meno del solito, chiama subito. Non aspettare che passino le ore."
+     ]
+    },
+    {
+     "h": "Perché il mio porcellino d’India non mangia né fa le feci, e sta fermo?",
+     "p": [
+      "Trattalo come un’emergenza. Non mangiare, poche feci o nessuna, postura raggomitolata e digrignamento dei denti sono segni di stasi intestinale, in cui l’intestino rallenta. Il veterinario può avere bisogno di radiografie per vedere i gas e come si muove l’intestino. Una pancia gonfia con debolezza improvvisa può voler dire che lo stomaco si è riempito di gas e si è torto, e può uccidere rapidamente. Anche un porcellino che al tatto è freddo è un brutto segno, perché VCA collega una temperatura corporea bassa a una minore sopravvivenza. Chiama subito."
+     ]
+    },
+    {
+     "h": "Perché il mio porcellino d’India mangia le verdure ma non il fieno?",
+     "p": [
+      "Pensa prima di tutto ai denti. I denti dei porcellini d’India crescono per tutta la vita, e il fieno aiuta a consumarli. Denti dolenti possono far rifiutare i cibi più duri mentre il porcellino vuole ancora quelli più morbidi. I problemi dei molari si vedono di rado quando il porcellino è sveglio, quindi gli incisivi normali non li escludono. La PDSA dice che il fieno dovrebbe essere dall’85 al 90 per cento della dieta, e PetMD avverte che troppo poco fieno può rallentare l’intestino. Chiama subito un veterinario, perché la RSPCA dice che ogni cambiamento nel mangiare richiede subito il veterinario."
+     ]
+    },
+    {
+     "h": "La poca vitamina C può far smettere di mangiare un porcellino d’India?",
+     "p": [
+      "Sì. I porcellini d’India non producono la vitamina C e devono assumerla ogni giorno con il cibo. Il Merck elenca perdita di appetito, problemi dentali, giunture gonfie, pelo arruffato e zoppia tra i segni di carenza. La vitamina C nei pellet si degrada con calore, luce e umidità, quindi i pellet vecchi possono non dare abbastanza. Peperone, broccoli, prezzemolo e cavolo riccio ne sono ricchi. Non provare a risolvere con la sola vitamina C il caso di un porcellino che ha smesso di mangiare. Serve un veterinario che trovi la causa e stabilisca la dose."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "perche-il-mio-criceto-ha-la-coda-bagnata",
+   "short": "Coda bagnata",
+   "title": "Perché il mio criceto ha la coda bagnata? Quando è un’emergenza",
+   "h1": "Perché il mio criceto ha la coda bagnata?",
+   "description": "La coda bagnata è la diarrea del criceto e può uccidere nel giro di pochi giorni. Scopri quali segni richiedono una chiamata subito, quali sono le cause e cosa fare mentre aspetti.",
+   "answer": "La coda bagnata (wet tail) è il nome della diarrea nei criceti. Può dipendere da una grave infezione batterica, da stress, parassiti, alcuni antibiotici o da un cambio improvviso di cibo. I criceti perdono liquidi in fretta e nascondono la malattia finché stanno molto male, quindi la coda bagnata può uccidere nel giro di pochi giorni, a volte all’improvviso. Se il pelo sotto la coda è bagnato o sporco, o le feci sono molli o liquide, chiama subito un veterinario che visita criceti, anche di notte.",
+   "signs": [
+    "Pelo bagnato o sporco sotto la coda",
+    "Feci liquide o acquose, o con sangue",
+    "Feci più molli o più bagnate del solito, anche se il pelo sotto la coda è ancora pulito",
+    "Non mangia né beve",
+    "Raggomitolato, assonnato o debole nei momenti in cui di solito è attivo",
+    "Occhi infossati o spenti",
+    "Pancia gonfia o dura, oppure fa sforzi",
+    "Qualcosa di rosa o rosso che esce dal sederino",
+    "Perde peso sulla bilancia da cucina",
+    "Mangia un po’ meno del solito, con feci dure e secche",
+    "Un trasloco, una gabbia nuova o un cibo nuovo questa settimana, con feci dure e secche",
+    "Ha mangiato più frutta o verdura del solito, con feci dure e secche"
+   ],
+   "results": {
+    "now": "Chiama subito un veterinario o una clinica d’urgenza che visita criceti, a qualsiasi ora. Non aspettare la mattina per vedere se migliora. Un animale così piccolo può peggiorare molto in fretta.",
+    "today": "Chiama oggi un veterinario che visita criceti e chiedi il primo appuntamento libero. Controlla sotto la coda ogni poche ore. Se il pelo si bagna o si sporca, le feci si ammorbidiscono o il criceto smette di mangiare, chiama subito.",
+    "watch": "Controlla le feci e il pelo sotto la coda mattina e sera, tieni la gabbia tranquilla e pulita e non cambiare di nuovo il cibo. Chiama subito un veterinario non appena vedi feci molli o pelo bagnato.",
+    "none": "Spunta tutto ciò che vedi in questo momento. Guarda sotto la coda e nell’angolo che usa come bagno. Se il pelo lì è bagnato o sporco, chiama subito un veterinario, anche se nient’altro nell’elenco corrisponde."
+   },
+   "causes": [
+    [
+     "Ileite proliferativa (un’infezione batterica dell’intestino)",
+     "Soprattutto criceti siriani giovani, da 3 a 10 settimane circa. Diarrea acquosa, coda bagnata, niente appetito, debolezza",
+     "Liquidi, antibiotici e alimentazione con la siringa, a volte in ricovero. Alcuni criceti muoiono anche con cure precoci."
+    ],
+    [
+     "Altre infezioni intestinali",
+     "Diarrea, disidratazione, perdita di peso, a volte morte improvvisa. Alcune si trasmettono con le feci",
+     "Esami su un campione di feci, liquidi e il farmaco giusto per la causa."
+    ],
+    [
+     "Diarrea dopo gli antibiotici",
+     "Un criceto adulto, pochi giorni dopo aver iniziato certi antibiotici come la penicillina",
+     "Chiama subito il veterinario che li ha prescritti. Alcuni antibiotici sconvolgono i batteri intestinali e possono essere mortali per i criceti."
+    ],
+    [
+     "Parassiti",
+     "Criceti giovani o stressati con diarrea, a volte vermi visibili nelle feci",
+     "Un esame su un campione di feci e un farmaco contro il parassita."
+    ],
+    [
+     "Cambio improvviso di cibo o troppo cibo fresco",
+     "Feci molli dopo pellet nuovi, tanta frutta o verdura, o dolcetti zuccherati",
+     "Un controllo per escludere un’infezione, poi una dieta costante con solo piccole quantità di cibo fresco."
+    ],
+    [
+     "Intestino ostruito o prolasso",
+     "Sforzi, pancia gonfia, o tessuto che esce dal sederino, spesso dopo la diarrea",
+     "Cure d’urgenza immediate."
+    ]
+   ],
+   "steps": [
+    "Chiama un veterinario che visita piccoli animali come i criceti. Di’ prima che ha la coda bagnata, poi indica l’età, quando l’hai notato per la prima volta e se mangia e beve.",
+    "Racconta al veterinario tutto ciò che è cambiato di recente, per esempio un trasloco, un nuovo criceto, cibo nuovo o antibiotici. Porta una pallina di feci fresca in un contenitore pulito, se puoi.",
+    "Se divide la gabbia con altri, spostalo in una gabbia separata e pulita. Chiedi al veterinario se anche gli altri criceti vanno controllati.",
+    "Lascia acqua fresca e il suo cibo abituale a portata di zampa. Non aggiungere cibi nuovi né frutta e verdura in più.",
+    "Non dare nessun medicinale, né per persone né per animali, e nessun antibiotico avanzato. Alcuni antibiotici possono uccidere un criceto.",
+    "Tieni la stanza tranquilla e non calda, e tocca il criceto il meno possibile. Lavati le mani dopo aver toccato lui, la lettiera o le feci, perché alcuni di questi germi possono passare alle persone."
+   ],
+   "sections": [
+    {
+     "h": "La coda bagnata è la stessa cosa della diarrea?",
+     "p": [
+      "Sì. I veterinari usano «coda bagnata» come nome della diarrea nei criceti, qualunque sia la causa. La causa più nota è l’ileite proliferativa, un’infezione da batteri Lawsonia intracellularis. Colpisce più duramente i criceti siriani giovani di circa 3-10 settimane, ma la coda bagnata può comparire a qualsiasi età. Altri germi, parassiti, alcuni antibiotici e i cambi improvvisi di cibo possono sembrare uguali a casa. Solo un veterinario può distinguerli, spesso con un campione di feci."
+     ]
+    },
+    {
+     "h": "In quanto tempo la coda bagnata può uccidere un criceto?",
+     "p": [
+      "Le fonti che abbiamo usato non indicano un numero di ore sicuro. Wood Green dice che la coda bagnata può essere mortale nel giro di giorni, e la PDSA elenca la morte improvvisa tra i segni. La RSPCA avverte che i criceti possono peggiorare molto in fretta e spesso mostrano solo piccoli segni finché stanno molto male. Anche i consigli sui tempi sono diversi. PetMD dice che un criceto con la coda bagnata dovrebbe idealmente vedere un veterinario di animali esotici entro 24 ore, mentre la RSPCA dice di andare subito. Noi seguiamo il consiglio più rapido: chiama subito, anche di notte."
+     ]
+    },
+    {
+     "h": "Un criceto può sopravvivere alla coda bagnata?",
+     "p": [
+      "Molti sì, soprattutto con una cura precoce, ma le fonti non concordano su quanto sia probabile. PetMD dice che molti criceti guariscono del tutto se curati presto, spesso migliorando in due o tre giorni. Wood Green dice che la coda bagnata spesso non risponde bene alle cure, e VCA dice che i criceti possono morire anche con una cura precoce e intensa. Quindi non aspettare di vedere come va. I criceti che guariscono possono poi avere un intestino ostruito o tessuto spinto fuori dal sederino. Chiama subito un veterinario se vedi sforzi o una pancia gonfia."
+     ]
+    },
+    {
+     "h": "Perché il mio criceto ha la coda bagnata? Stress e altri fattori scatenanti",
+     "p": [
+      "Lo stress è il fattore scatenante nominato più spesso. Il Merck elenca viaggi, sovraffollamento, interventi, malattie e cambi di dieta. Wood Green aggiunge i cambiamenti dell’ambiente, un altro animale vicino e una gabbia sporca. PetMD elenca anche caldo e umidità alta. Anche troppa frutta, verdura o dolcetti zuccherati, o un cambio improvviso di pellet, possono sconvolgere l’intestino. Nei criceti adulti, alcuni antibiotici come la penicillina possono causare diarrea pochi giorni dopo l’inizio."
+     ]
+    },
+    {
+     "h": "Il mio criceto ha la coda bagnata ma non vedo diarrea. È comunque coda bagnata?",
+     "p": [
+      "Trattala come coda bagnata finché un veterinario non dice altro. Le fonti che abbiamo usato collegano il pelo bagnato e sporco sotto la coda alla diarrea e non descrivono una forma innocua. La RSPCA elenca le feci bagnate o la diarrea che sporca il posteriore come motivo per vedere subito un veterinario. Controlla l’angolo del bagno e la lettiera in cerca di feci molli, ma non lasciare che la ricerca ritardi la chiamata."
+     ]
+    },
+    {
+     "h": "Posso curare la coda bagnata a casa?",
+     "p": [
+      "No. I criceti con diarrea perdono molti liquidi, e ancora di più se smettono di mangiare. I veterinari li reintegrano con liquidi sottocutanei o per bocca e scelgono il farmaco adatto alla causa. Il Merck e la RSPCA avvertono che alcuni antibiotici possono essere mortali per i criceti o causare gravi problemi intestinali, quindi non dare mai medicinali avanzati o per persone. A casa, tienilo tranquillo, tieni vicini acqua e il suo cibo abituale, e portalo dal veterinario. Chiedi al veterinario prima di dare qualsiasi cosa con la siringa."
+     ]
+    }
+   ]
+  }
+ ]
+}

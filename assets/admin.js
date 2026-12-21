@@ -6,11 +6,12 @@ import * as people from "./admin-people.js";
 import * as content from "./admin-content.js";
 import * as notices from "./admin-notices.js";
 import * as numbers from "./admin-analytics.js";
+import * as studio from "./admin-studio.js";
 import { hideTip } from "./admin-charts.js";
 
 const NAV = [
   { id: "dzis", name: "Dziś", icon: "sun", tabs: [] },
-  { id: "analityka", name: "Analityka", icon: "chart", tabs: [["przeglad", "Przegląd"], ["uzytkownicy", "Użytkownicy"], ["powroty", "Powroty"], ["ruch", "Społeczność"], ["awarie", "Awarie"], ["strona", "Strona WWW"], ["wzrost", "Wzrost"]] },
+  { id: "analityka", name: "Liczby", icon: "chart", tabs: [["przeglad", "Przegląd"], ["uzytkownicy", "Użytkownicy"], ["powroty", "Powroty"], ["ruch", "Społeczność"], ["awarie", "Awarie"], ["strona", "Strona WWW"], ["wzrost", "Wzrost"]] },
   { id: "spolecznosc", name: "Społeczność", icon: "people", tabs: [["zgloszenia", "Zgłoszenia"], ["odwolania", "Odwołania"], ["konta", "Konta"], ["zablokowani", "Zablokowani"], ["odznaki", "Odznaki"], ["przychodnie", "Przychodnie"], ["temat", "Temat"], ["galeria", "Galeria"], ["dziennik", "Dziennik"]] },
   { id: "tresci", name: "Treści", icon: "doc", tabs: [["bledy", "Błędy od użytkowników"], ["teksty", "Poprawki tekstów"], ["normy", "Normy i pokarmy"], ["ustawienia", "Ustawienia aplikacji"], ["ogloszenia", "Ogłoszenia"], ["historia", "Historia zmian"]] },
   { id: "wiecej", name: "Więcej", icon: "more", tabs: [["panel", "Panel"], ["kampanie", "Linki kampanii"]] },
@@ -70,7 +71,7 @@ function route() {
     all("[data-tab]").forEach((a) => (a.dataset.tab === s.id + "/" + want ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     all("[data-sub-of]").forEach((d) => { d.hidden = d.dataset.subOf !== s.id; });
     const name = (s.tabs.find((t) => t[0] === want) || [])[1];
-    $("title").textContent = s.id === "dzis" ? hello() : s.id === "analityka" ? "Analityka" + (want === "przeglad" ? "" : ": " + name.toLowerCase().replace("www", "WWW")) : want === "panel" ? "Więcej" : name;
+    $("title").textContent = s.id === "dzis" ? hello() : s.id === "analityka" ? "Liczby" + (want === "przeglad" ? "" : ": " + name.toLowerCase().replace("www", "WWW")) : want === "panel" ? "Więcej" : name;
     $("subtitle").textContent = s.id === "dzis" ? new Date().toLocaleDateString("pl-PL", { weekday: "long", day: "numeric", month: "long" }) : LEAD[want] || "";
     document.title = (DEMO ? "DEMO: " : "") + (name || s.name) + ", Łąka";
     if (session) open(s.id, want);
@@ -94,7 +95,7 @@ const LOAD = {
 };
 function open(section, tab) {
   if (section === "analityka") numbers.showTab(tab);
-  else if (section === "dzis") numbers.drawToday();
+  else if (section === "dzis") { numbers.drawToday(); studio.show(); }
   const f = LOAD[section + "/" + tab];
   if (f) f();
 }
@@ -153,6 +154,7 @@ function refresh(byHand) {
   lastRefresh = Date.now();
   $("refresh").setAttribute("aria-busy", "true");
   const jobs = [people.loadQueues(), numbers.loadAnalytics(), loadCrashes(), people.loadClaims(), people.loadPlaces(), content.loadReports(), content.loadConfig()];
+  if (here[0] === "dzis") jobs.push(studio.load(false));
   if (byHand && here[0] !== "analityka" && here[0] !== "dzis") open(here[0], here[1]);
   return jobs[0].then(() => { queueError = ""; show("panel"); setOnline(true); }).catch((e) => {
     if (e.status === 403) { ended("denied"); return; }
@@ -344,6 +346,9 @@ function setupApp() {
   const local = ["localhost", "127.0.0.1"].includes(location.hostname);
   if (!("serviceWorker" in navigator) || (location.protocol !== "https:" && !(local && q.has("sw")))) return;
   const update = () => { $("update").hidden = false; };
+  // Nowy service worker przejął stronę: dopiero wtedy proponujemy odświeżenie (bez wymuszania, żeby nie zgubić formularza).
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController) update(); });
   navigator.serviceWorker.addEventListener("message", (ev) => {
     if (ev.data && ev.data.type === "update") update();
     if (ev.data && ev.data.type === "switched") location.reload();
@@ -371,6 +376,7 @@ content.setup({ wait, stats: drawStats });
 notices.setup();
 numbers.setup();
 setupPull();
+studio.start();
 setupApp();
 
 $("demo-mark").hidden = !DEMO;

@@ -1,0 +1,796 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Lapin",
+   "guinea": "Cochon d’Inde",
+   "rat": "Rat",
+   "budgie": "Perruche",
+   "python": "Python royal",
+   "hamster": "Hamster"
+  },
+  "check": "Coche ce que tu vois",
+  "checkText": "Le conseil change selon ce que tu coches. Il t’aide à décider à quelle vitesse appeler. Il ne remplace pas le vétérinaire.",
+  "now": "Appelle un vétérinaire tout de suite, même la nuit",
+  "today": "Appelle un vétérinaire aujourd’hui",
+  "watch": "Surveille de près",
+  "steps": "Que faire tout de suite",
+  "causes": "Ce que ça peut être",
+  "more": "Autres guides",
+  "app": "Garde les petits signes au même endroit",
+  "appText": "Petites Pattes te rappelle la vérification quotidienne et réunit le poids, les notes et les médicaments, pour que tu remarques plus tôt un changement. L’essentiel est gratuit et fonctionne sans compte."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "pourquoi-mon-lapin-ne-mange-pas",
+   "short": "Ne mange pas",
+   "title": "Pourquoi mon lapin ne mange pas ? Quand c’est une urgence",
+   "h1": "Pourquoi mon lapin ne mange pas ?",
+   "description": "Un lapin qui arrête de manger peut avoir mal ou une stase digestive. Découvre combien d’heures c’est trop, quels signes demandent d’appeler tout de suite et que faire à la maison.",
+   "answer": "Un lapin qui arrête de manger a souvent une bouche douloureuse, du stress ou un intestin qui ralentit. Chacune de ces causes peut devenir grave en quelques heures. Si ton lapin refuse toute nourriture, n’a rien mangé depuis six heures ou ne fait plus de crottes, appelle un vétérinaire tout de suite, même la nuit. S’il mange moins que d’habitude, appelle aujourd’hui, même s’il a l’air en forme.",
+   "signs": [
+    "Plus rien mangé depuis six heures ou plus",
+    "Aucune nouvelle crotte, ou refuse même sa nourriture préférée",
+    "Recroquevillé, caché, ou refuse de bouger",
+    "Grince fort des dents",
+    "Ventre gonflé ou douloureux, oreilles froides, faiblesse ou diarrhée",
+    "Mange moins que d’habitude, mais mange encore",
+    "Prend les friandises mais laisse son foin ou ses granulés",
+    "Crottes plus petites, moins nombreuses ou déformées",
+    "Menton mouillé, bave, ou laisse tomber la nourriture de sa bouche",
+    "Nourriture nouvelle cette semaine, mais mange et fait des crottes comme d’habitude",
+    "Déménagement récent ou nouvel animal, mais mange comme d’habitude"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire ou une clinique d’urgence qui soigne les lapins, à n’importe quelle heure. N’attends pas le lendemain pour voir si ça va mieux.",
+    "today": "Appelle ton vétérinaire aujourd’hui, dès que possible, et ne remets pas à demain. Si ton lapin arrête de manger ou de faire des crottes, considère que c’est une urgence.",
+    "watch": "Continue de surveiller la nourriture et les crottes pendant la journée et note les heures. Appelle ton vétérinaire dès que ton lapin mange moins que d’habitude.",
+    "none": "Coche tout ce que tu vois en ce moment. Si ton lapin a arrêté de manger, appelle un vétérinaire tout de suite, même si rien d’autre dans la liste ne correspond."
+   },
+   "causes": [
+    [
+     "Problèmes de dents",
+     "Menton mouillé, nourriture qui tombe, perte de poids, préfère les aliments mous",
+     "Le vétérinaire examine la bouche, souvent sous sédation. Des dents qui poussent trop peuvent demander des limages réguliers."
+    ],
+    [
+     "Stress",
+     "Moins d’appétit après un déménagement, un bruit fort ou un nouvel animal",
+     "Le vétérinaire cherche d’autres causes et aide ton lapin à se remettre à manger."
+    ],
+    [
+     "Stase gastro-intestinale (l’intestin ralentit ou s’arrête)",
+     "Peu ou pas d’appétit, peu ou pas de crottes, posture recroquevillée, grincements de dents",
+     "Soins d’urgence, souvent avec des perfusions, des antidouleurs et une alimentation assistée. Beaucoup de lapins restent hospitalisés."
+    ],
+    [
+     "Douleur ou maladie ailleurs",
+     "Calme, caché, mal à l’aise, mange moins",
+     "Un examen et des analyses pour trouver l’origine, comme de l’arthrose, une infection ou un problème urinaire."
+    ],
+    [
+     "Pas assez de fibres, ou changement brutal d’alimentation",
+     "Vit surtout de granulés ou de friandises, ou vient de changer de nourriture",
+     "Le vétérinaire soigne l’intestin et peut t’aider à organiser une alimentation basée sur le foin."
+    ],
+    [
+     "Occlusion de l’intestin",
+     "Arrête de manger d’un coup et devient très malade en peu de temps",
+     "Soins d’urgence immédiats, parfois avec une opération."
+    ]
+   ],
+   "steps": [
+    "Calcule quand ton lapin a mangé et fait des crottes pour la dernière fois. Note les deux heures, car le vétérinaire te les demandera.",
+    "Appelle un vétérinaire qui soigne les lapins. Dis d’abord depuis combien d’heures il ne mange pas, puis décris les crottes, la posture et toute opération récente.",
+    "Mets du foin frais, de l’eau et des légumes verts qu’il connaît à portée de patte. Laisse-le choisir, et ne retarde pas l’appel pour ça.",
+    "Ne le force pas à manger et ne le nourris pas à la seringue, sauf si un vétérinaire l’a examiné ou évalué et te l’a dit.",
+    "Ne lui donne aucun médicament, pour humains ou pour animaux, sans l’accord du vétérinaire. Un mauvais médicament peut le rendre gravement malade.",
+    "Garde la pièce calme et touche-le le moins possible. Laisse son compagnon avec lui s’ils sont tranquilles ensemble."
+   ],
+   "sections": [
+    {
+     "h": "Combien de temps un lapin peut-il rester sans manger ?",
+     "p": [
+      "Il n’existe pas de nombre d’heures sans danger, et nos sources placent la limite à des endroits différents. La PDSA prévient que plus de six heures sans manger peuvent mener à une stase digestive, qui peut être mortelle. PetMD dit que plus de huit heures demandent un vétérinaire. House Rabbit Society parle d’urgence à partir de 12 heures. Nous retenons la limite la plus courte, six heures. Ne l’attends pas si ton lapin refuse toute nourriture ou a mauvaise mine. PetMD prévient aussi qu’une insuffisance du foie peut apparaître après 24 heures ou plus."
+     ]
+    },
+    {
+     "h": "Pourquoi mon lapin ne mange pas et ne fait pas de crottes, ou reste couché ?",
+     "p": [
+      "Ne pas manger et ne pas faire de crottes en même temps est une urgence. Quand l’intestin ralentit ou s’arrête, des gaz s’accumulent et la douleur coupe encore plus l’appétit. On appelle cela une stase gastro-intestinale. Le vétérinaire peut avoir besoin de radios pour la distinguer d’une occlusion, donc ne suppose pas que ce sont juste des gaz. Rester couché est plus difficile à juger. Un lapin qui reste immobile, recroquevillé, caché ou qui ne trouve pas de position confortable peut avoir mal. S’il ne mange pas non plus, appelle tout de suite."
+     ]
+    },
+    {
+     "h": "Pourquoi mon lapin mange les friandises mais pas le foin ni les granulés, et semble normal ?",
+     "p": [
+      "Pense d’abord aux dents. Blue Cross compte la préférence pour les aliments mous parmi les signes de problèmes dentaires. Les molaires sont cachées, donc des incisives normales n’écartent pas ce problème. Un lapin qui court et joue inquiète moins les vétérinaires qu’un lapin recroquevillé dans un coin. Il faut quand même appeler le jour même, car manger moins est déjà un avertissement. S’il arrête complètement de manger, appelle un vétérinaire tout de suite, même s’il a l’air vif. N’attends pas que six heures passent."
+     ]
+    },
+    {
+     "h": "Et si mon lapin ne mange pas après une castration ou une stérilisation ?",
+     "p": [
+      "La douleur peut lui couper l’appétit, alors demande à la clinique des antidouleurs. Blue Cross dit que les femelles peuvent ne pas vouloir manger le premier soir. Blue Cross et House Rabbit Society disent d’appeler si le lapin ne mange toujours pas au bout de 24 heures. Nous serions plus prudents et appellerions la clinique le soir même. Appelle tout de suite si les crottes diminuent ou s’arrêtent, ou si ton lapin est faible, abattu ou ne veut pas bouger."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "pourquoi-mon-cochon-d-inde-maigrit",
+   "short": "Perd du poids",
+   "title": "Pourquoi mon cochon d’Inde maigrit ? Causes et quand appeler",
+   "h1": "Pourquoi mon cochon d’Inde maigrit ?",
+   "description": "La perte de poids chez le cochon d’Inde vient souvent de dents douloureuses, de troubles digestifs ou d’une thyroïde trop active. Découvre quand c’est une urgence, quand appeler aujourd’hui et comment peser.",
+   "answer": "Les cochons d’Inde perdent souvent du poids à cause de dents douloureuses ou trop longues, de troubles digestifs, d’une infection ou, chez les plus âgés, d’une thyroïde trop active. Toute perte de poids inexpliquée demande un vétérinaire, même si ton cochon d’Inde mange encore. S’il a arrêté de manger, ou s’il fait peu de crottes ou aucune, n’attends pas. Appelle un vétérinaire tout de suite, même la nuit.",
+   "signs": [
+    "A arrêté de manger, mange beaucoup moins, ou ne fait que renifler la nourriture",
+    "Beaucoup moins de crottes que d’habitude, aucune, ou diarrhée",
+    "Respire la bouche ouverte ou a du mal à respirer",
+    "Ventre gonflé, convulsions, mou, froid ou couché sans réagir",
+    "Sang dans l’urine, effort ou cris en urinant, ou pas d’urine",
+    "Le poids a encore baissé à la deuxième pesée",
+    "Perd du poids mais mange comme d’habitude, ou plus que d’habitude",
+    "Menton mouillé, bave, ou laisse tomber la nourriture en mâchant",
+    "Perte de poils, peau croûteuse ou grattage constant",
+    "Un poids un peu plus bas une fois, avec un appétit et des crottes normaux",
+    "L’arrière-train paraît plus mince, mais le poids est stable"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire ou une clinique d’urgence, même la nuit. Un cochon d’Inde qui ne mange pas ou ne fait pas de crottes peut s’aggraver vite, donc n’attends pas la prochaine pesée.",
+    "today": "Appelle aujourd’hui un vétérinaire qui soigne les cochons d’Inde et demande le rendez-vous le plus proche. Apporte tes notes de poids. Si l’appétit ou les crottes diminuent avant la visite, considère que c’est une urgence.",
+    "watch": "Pèse de nouveau demain à la même heure, sur la même balance. Si le poids est toujours plus bas, appelle un vétérinaire ce jour-là. Continue de surveiller la nourriture et les crottes.",
+    "none": "Coche tout ce qui correspond. Si tu n’es pas sûr, pèse d’abord ton cochon d’Inde et regarde ses crottes."
+   },
+   "causes": [
+    [
+     "Maladie dentaire",
+     "Laisse tomber la nourriture, menton mouillé, choisit les aliments mous, s’intéresse à la nourriture mais ne mange pas",
+     "Le vétérinaire examine les molaires, souvent sous sédation avec des radios. Les limages peuvent devoir être répétés."
+    ],
+    [
+     "Troubles digestifs",
+     "Mange moins, crottes petites ou peu nombreuses, diarrhée, posture recroquevillée",
+     "Cela peut devenir critique rapidement. Le vétérinaire peut donner des perfusions, une aide à l’alimentation et d’autres soins."
+    ],
+    [
+     "Infection",
+     "Yeux ou nez qui coulent, respiration bruyante, tête penchée, mange mal",
+     "Le vétérinaire cherche l’origine et choisit un antibiotique sans danger pour les cochons d’Inde."
+    ],
+    [
+     "Calculs de la vessie ou des reins",
+     "Sang dans l’urine, effort, cris, posture recroquevillée, mauvais appétit",
+     "Un blocage met la vie en danger. Le vétérinaire utilise des radios ou une échographie, et certains calculs demandent une opération."
+    ],
+    [
+     "Thyroïde trop active",
+     "Plus mince malgré un bon appétit, boit plus, agité, crottes molles ; en général plus de trois ans",
+     "Le vétérinaire contrôle les taux de thyroïde et palpe le cou. Un traitement peut la contrôler."
+    ],
+    [
+     "Acariens",
+     "Démangeaisons intenses, peau croûteuse, perte de poils, manque d’énergie",
+     "De fortes démangeaisons peuvent déclencher des convulsions. Le vétérinaire confirme la présence d’acariens et prescrit un antiparasitaire sûr."
+    ]
+   ],
+   "steps": [
+    "Si un signe urgent correspond, appelle un vétérinaire avant de faire quoi que ce soit d’autre. Propose ensuite du foin frais, de l’eau et un légume préféré, et regarde si ton cochon d’Inde mâche et avale vraiment.",
+    "Compte les crottes sur une zone propre pendant les prochaines heures, et compare leur taille avec celles d’un compagnon de cage.",
+    "Pèse-le sur une balance de cuisine, dans une boîte ou un bol. Note les grammes, la date et l’heure.",
+    "Regarde le menton, les dents de devant, la peau et l’arrière-train. Ne mets rien dans sa bouche et ne coupe pas les dents toi-même.",
+    "Appelle le vétérinaire avant d’essayer de le nourrir à la seringue. Demande s’il en a besoin, avec quoi et comment.",
+    "Ne donne pas de médicament pour humains ni d’antibiotiques restants. Certains antibiotiques courants peuvent tuer un cochon d’Inde."
+   ],
+   "sections": [
+    {
+     "h": "Pourquoi mon cochon d’Inde maigrit alors qu’il mange encore ?",
+     "p": [
+      "Regarde bien ce qui se passe près de la gamelle. Un cochon d’Inde aux dents douloureuses peut rester intéressé par la nourriture, mais la laisser tomber ou avaler très peu. Les molaires causent beaucoup de ces problèmes, donc des dents de devant normales ne les écartent pas. S’il mange vraiment bien ou plus qu’avant, une thyroïde trop active est possible, surtout après trois ans. Les infections d’oreille peuvent aussi ne se voir que par une perte de poids. Appelle un vétérinaire aujourd’hui."
+     ]
+    },
+    {
+     "h": "Quelle perte de poids est trop importante, et à quelle fréquence peser ?",
+     "p": [
+      "Pèse chaque semaine, à la même heure de la journée. Dans une grande étude au Royaume-Uni, la moitié des adultes pesaient entre 900 et 1 190 g (2,0 à 2,6 lb), mais le poids de forme varie. Compare ton cochon d’Inde avec ses propres pesées passées. Les sources que nous avons utilisées ne donnent aucun nombre de grammes sans danger. Perdre 50 g (1,8 oz) représente 5 % pour un animal de 1 000 g, mais 7 % pour un animal de 700 g. RSPCA Australia dit que toute perte inexpliquée demande un vétérinaire immédiatement."
+     ]
+    },
+    {
+     "h": "Pourquoi mon cochon d’Inde perd du poids et des poils ?",
+     "p": [
+      "Les acariens sont une cause fréquente. Ils provoquent de fortes démangeaisons, des croûtes et une perte de poils, et un cochon d’Inde très atteint peut maigrir. Un manque de vitamine C peut aussi faire tomber les poils, avec des articulations gonflées et des dents qui bougent. Chez les femelles, des kystes des ovaires qui produisent des hormones peuvent éclaircir le pelage, souvent des deux côtés et sans démangeaisons. Les kystes peuvent aussi réduire l’appétit. Ces causes se ressemblent à la maison, alors fais examiner la peau, les dents et le ventre par un vétérinaire."
+     ]
+    },
+    {
+     "h": "Est-il normal qu’un vieux cochon d’Inde maigrisse ?",
+     "p": [
+      "Ne mets pas cela sur le compte de l’âge. Un cochon d’Inde est considéré comme âgé à partir de trois ans environ. Certains perdent du muscle au niveau des hanches en bougeant moins, et l’arrière-train peut paraître osseux. Mais une baisse de poids, c’est différent. Chez les animaux âgés, elle peut venir des dents, de l’intestin, des reins ou de la thyroïde. Wood Green conseille de voir d’abord un vétérinaire, avant de changer l’alimentation. Pèse chaque semaine pour remarquer les changements tôt."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "pourquoi-mon-rat-eternue",
+   "short": "Éternue",
+   "title": "Pourquoi mon rat éternue ? Quand s’inquiéter et que faire",
+   "h1": "Pourquoi mon rat éternue ?",
+   "description": "Un rat qui éternue peut réagir à la poussière, à l’ammoniac ou avoir une infection respiratoire. Découvre quels signes demandent un vétérinaire ce soir, lesquels un appel aujourd’hui, et que changer à la maison.",
+   "answer": "Les rats éternuent quand la poussière ou l’ammoniac irrite leurs voies respiratoires, ou quand ils ont une infection respiratoire, très fréquente chez les rats. Plus de quelques éternuements en une heure ou deux méritent un examen chez le vétérinaire, même si ton rat se comporte normalement. Respirer la bouche ouverte, les flancs qui se soulèvent ou des sifflements sont une urgence. Appelle un vétérinaire tout de suite, même la nuit.",
+   "signs": [
+    "Respire la bouche ouverte, ou halète",
+    "Les flancs ou le ventre se soulèvent à chaque respiration",
+    "Tousse, ou on entend des sifflements ou des craquements en respirant",
+    "Tête penchée sur le côté, ou perd l’équilibre",
+    "Reste recroquevillé et bouge à peine, ou refuse toute nourriture",
+    "Plus de quelques éternuements en une heure ou deux",
+    "Bruits de clics ou de reniflements, mais la respiration paraît sans effort",
+    "Croûtes rouges ou rouille autour du nez ou des yeux",
+    "Mange moins, perd du poids, ou le poil est ébouriffé et hérissé",
+    "Un ou deux éternuements, puis plus rien pendant des heures",
+    "Un bref éternuement après avoir mis de la litière fraîche"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire ou une clinique d’urgence, même la nuit, et dis que ton rat a du mal à respirer ou va très mal. Garde-le au calme dans une petite caisse de transport aérée pendant le trajet.",
+    "today": "Appelle aujourd’hui un vétérinaire qui soigne les rats et demande le rendez-vous le plus proche. Les infections respiratoires des rats peuvent s’aggraver en quelques jours, donc rappelle tout de suite si la respiration change.",
+    "watch": "Enlève la poussière et les odeurs, puis compte les éternuements matin et soir et pèse ton rat. Appelle un vétérinaire si les éternuements reviennent souvent ou si un nouveau signe apparaît.",
+    "none": "Coche tout ce que tu vois ou entends en ce moment. Reste d’abord quelques minutes près de la cage sans bruit, car les rats cachent leur maladie."
+   },
+   "causes": [
+    [
+     "Infection bactérienne, souvent à Mycoplasma",
+     "Éternuements, reniflements, taches couleur rouille, poil terne, puis perte de poids et respiration difficile",
+     "Un vétérinaire peut prescrire des antibiotiques. Ils peuvent soulager les signes, mais Mycoplasma ne se guérit pas et revient souvent."
+    ],
+    [
+     "Poussière, ammoniac ou odeurs fortes",
+     "Éternuements près de la litière fraîche, d’une cage sale, de fumée, de bougies ou de sprays de ménage",
+     "L’irritant est retiré. Des voies respiratoires irritées laissent entrer l’infection, donc des éternuements qui continuent demandent quand même un vétérinaire."
+    ],
+    [
+     "Infection virale",
+     "Éternuements, évite la lumière vive, cou gonflé, écoulement rougeâtre autour des yeux",
+     "Elle dure souvent deux à trois semaines et se transmet facilement. Un vétérinaire vérifie s’il y a une infection bactérienne en plus."
+    ],
+    [
+     "Stress en plus d’une infection",
+     "Éternuements ou taches rouges après un déménagement, une bagarre ou quelques jours bruyants",
+     "Le stress peut affaiblir l’immunité. Le vétérinaire cherche une maladie pendant que tu calmes l’environnement."
+    ],
+    [
+     "Infection qui a atteint les poumons",
+     "Sifflements, flancs qui se soulèvent, bouche ouverte, corps recroquevillé, perte de poids",
+     "C’est une urgence. Une clinique peut donner de l’oxygène, des perfusions et plusieurs médicaments."
+    ]
+   ],
+   "steps": [
+    "Si un signe urgent correspond, appelle un vétérinaire avant de faire quoi que ce soit d’autre. Sinon, observe ton rat de loin pendant quelques minutes. Regarde les flancs et la bouche, et écoute s’il y a des sifflements, des craquements ou des clics.",
+    "Filme les éternuements ou le bruit avec ton téléphone, et note combien d’éternuements tu entends en une heure.",
+    "Retire la litière sale et toute litière poussiéreuse, de pin ou de cèdre. Remplace-la par une litière simple à base de papier.",
+    "Garde la fumée, la cigarette électronique, les bougies, les sprays et les produits ménagers parfumés hors de la pièce. Aère autour de la cage sans courant d’air.",
+    "Pèse ton rat sur une balance de cuisine et note ce qu’il mange, pour que le vétérinaire voie toute baisse.",
+    "Tiens à l’écart les rats nouveaux ou de passage. Demande au vétérinaire avant de séparer les compagnons de cage, et ne donne ni médicament restant ni médicament pour humains."
+   ],
+   "sections": [
+    {
+     "h": "Pourquoi mon rat éternue beaucoup mais se comporte normalement ?",
+     "p": [
+      "Les rats cachent leur maladie, donc un comportement normal n’écarte pas une infection. Les premiers signes peuvent être très discrets, comme un éternuement de temps en temps et une petite croûte rouge près du nez. En quelques jours à une semaine, certains rats deviennent très malades. RSPCA Australia suggère un examen chez le vétérinaire pour plus de quelques éternuements en une heure ou deux. PetMD est plus strict et veut que tout rat avec des signes d’infection respiratoire soit vu immédiatement."
+     ]
+    },
+    {
+     "h": "Est-il normal qu’un nouveau rat éternue les premiers jours ?",
+     "p": [
+      "Cela arrive, mais ne mets pas cela sur le compte de l’adaptation. La plupart des rats portent Mycoplasma, et le stress d’un déménagement peut affaiblir leurs défenses. La poussière de la nouvelle litière peut s’y ajouter. Garde un nouveau rat à l’écart de tes autres rats pendant au moins deux semaines. Appelle un vétérinaire aujourd’hui si les éternuements sont fréquents, ou si tu remarques des croûtes rouges, des clics ou un mauvais appétit. Appelle tout de suite s’il siffle ou a du mal à respirer."
+     ]
+    },
+    {
+     "h": "Le rouge autour du nez de mon rat, c’est du sang ?",
+     "p": [
+      "En général, c’est de la porphyrine, un pigment rouge des larmes fabriqué par une glande derrière l’œil. Elle s’écoule par le nez et sèche en croûtes qui ressemblent à du sang. Tu peux aussi en trouver sur les pattes avant après la toilette. La glande en produit davantage quand un rat est stressé ou malade. C’est donc une raison d’appeler un vétérinaire, surtout avec des éternuements. Si cela ressemble à du sang frais qui coule, appelle tout de suite."
+     ]
+    },
+    {
+     "h": "Mon rat éternue quand il est excité, ou fait des clics. Qu’est-ce que ça veut dire ?",
+     "p": [
+      "Nous n’avons trouvé aucune source vétérinaire qui présente l’excitation comme une explication sans danger pour les éternuements. Compte aussi les éternuements quand ton rat est calme. Les clics, parfois appelés « snicking », sont un signe connu de maladie respiratoire chronique chez le rat. Appelle un vétérinaire aujourd’hui pour des clics, même s’ils vont et viennent. Les sifflements ou les craquements font partie des signes avancés, tout comme respirer avec le ventre ou la bouche ouverte. Ceux-là demandent un vétérinaire tout de suite."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "pourquoi-ma-perruche-a-les-plumes-gonflees",
+   "short": "Plumes gonflées",
+   "title": "Pourquoi ma perruche a les plumes gonflées ? Froid, repos ou maladie",
+   "h1": "Pourquoi ma perruche a les plumes gonflées ?",
+   "description": "Les perruches gonflent leurs plumes pour se réchauffer, mais rester gonflée longtemps peut signaler une maladie. Découvre quels signes demandent d’appeler un vétérinaire tout de suite et comment garder un oiseau malade au chaud.",
+   "answer": "Les perruches gonflent leurs plumes pour garder l’air chaud, donc de courts moments dans une pièce fraîche peuvent être normaux. Une perruche qui reste gonflée longtemps peut avoir froid ou être malade, et les oiseaux cachent très bien leur maladie. Appelle un vétérinaire tout de suite, même la nuit, si elle est aussi au fond de la cage, faible, ou si sa queue bouge de haut en bas à chaque respiration.",
+   "signs": [
+    "La queue bouge de haut en bas à chaque respiration, même posée",
+    "Respire le bec ouvert, ou siffle",
+    "Couchée ou blottie au fond de la cage",
+    "Faible, tombe, a des secousses sans arrêt, ou ne réagit pas à moi",
+    "Ne mange plus du tout, force pour faire ses besoins, ou sang dans les fientes",
+    "Reste gonflée longtemps, même dans une pièce chaude",
+    "Dort plus que d’habitude, ou a les yeux fermés en journée",
+    "Mange moins, ou est nettement plus maigre",
+    "Fientes moins nombreuses, liquides ou d’une nouvelle couleur",
+    "Se gonfle dans une pièce fraîche, puis se lisse et redevient active",
+    "Se repose sur une patte, puis utilise bien les deux pattes"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire pour oiseaux ou une clinique d’urgence qui soigne les oiseaux, à n’importe quelle heure. Garde ta perruche au chaud, dans le noir et au calme pendant que tu organises le trajet.",
+    "today": "Appelle aujourd’hui un vétérinaire qui soigne les oiseaux, dès que possible, même si ta perruche se ranime quand tu entres. Si elle ne se perche plus, devient faible, reste au fond de la cage ou a du mal à respirer, pars tout de suite.",
+    "watch": "Vérifie que la pièce n’est pas fraîche et regarde de nouveau bientôt. Note ce qu’elle mange et ses fientes, et appelle un vétérinaire si elle reste gonflée ou si autre chose change.",
+    "none": "Coche tout ce que tu vois en ce moment. Observe d’abord de loin pendant quelques minutes, car les oiseaux ont tendance à cacher leur faiblesse."
+   },
+   "causes": [
+    [
+     "Pièce fraîche ou repos",
+     "Se gonfle, puis se lisse, se déplace et mange comme d’habitude",
+     "Réchauffe la pièce et observe. Si le gonflement ne disparaît pas, appelle un vétérinaire."
+    ],
+    [
+     "Infection ou irritation respiratoire",
+     "Plumes ébouriffées, yeux fermés, queue qui bouge, éternuements, sifflements ou voix changée",
+     "Soins vétérinaires rapides. Certains oiseaux ont besoin d’oxygène avant l’examen."
+    ],
+    [
+     "Maladie générale",
+     "Gonflée, calme, dort plus, mange moins, fientes changées",
+     "Le vétérinaire examine ton oiseau et peut proposer des analyses pour trouver la cause."
+    ],
+    [
+     "Rétention d’œuf chez une femelle",
+     "Au fond de la cage, faible, fait des efforts, ventre gonflé, queue qui bouge",
+     "Soins vétérinaires urgents, souvent avec une radio. Certains oiseaux ont besoin d’aide pour expulser l’œuf."
+    ],
+    [
+     "Vapeurs de poêles antiadhésives surchauffées",
+     "Difficultés respiratoires soudaines ou effondrement après la cuisine",
+     "Urgence. Ces vapeurs peuvent tuer un oiseau très vite."
+    ]
+   ],
+   "steps": [
+    "Observe tranquillement ta perruche depuis l’autre bout de la pièce. Regarde si la queue bouge, si les yeux sont fermés et si elle peut se percher.",
+    "Si un signe urgent correspond, appelle un vétérinaire qui soigne les oiseaux avant de faire quoi que ce soit d’autre.",
+    "Réchauffe la pièce à 27 à 32 °C (80 à 90 °F) jusqu’à ce qu’un vétérinaire puisse voir ton oiseau. Utilise un thermomètre près de la cage.",
+    "Couvre la caisse de transport ou la cage sur tous les côtés sauf un pour éviter les courants d’air. Garde la pièce calme et laisse passer l’air.",
+    "Vérifie qu’elle n’a pas trop chaud. Si ton oiseau halète ou écarte les ailes, il a sans doute trop chaud, donc baisse la chaleur.",
+    "Ne donne aucun médicament d’animalerie. Cela peut faire perdre un temps que ton oiseau n’a pas, et un vétérinaire doit trouver la cause."
+   ],
+   "sections": [
+    {
+     "h": "Quand est-il normal qu’une perruche soit gonflée ou sur une patte ?",
+     "p": [
+      "Gonfler les plumes garde l’air chaud, et les oiseaux se reposent souvent avec une patte rentrée dans les plumes pour perdre moins de chaleur. Ce qui compte, c’est la durée et ce que tu vois d’autre. Une perruche qui se lisse vite, bouge et mange comme d’habitude inquiète moins. Une perruche toujours gonflée, ou posée bas sur ses pattes, peut avoir froid ou être malade. Appelle un vétérinaire aujourd’hui si réchauffer la pièce ne change rien. Boiter ou ne jamais utiliser une patte demande aussi un appel aujourd’hui."
+     ]
+    },
+    {
+     "h": "Pourquoi ma perruche est gonflée et endormie, ou assise au fond de la cage ?",
+     "p": [
+      "Dormir plus que d’habitude est un signe de maladie chez les oiseaux. Rester au fond de la cage est plus grave. Merck considère qu’un oiseau blotti, faible ou couché au fond de la cage est une urgence. Chez une femelle, cela peut vouloir dire qu’un œuf est bloqué. N’attends pas de voir comment se passe la nuit. VCA note que, quand un oiseau de compagnie montre des symptômes, il est probablement malade depuis des jours ou des semaines."
+     ]
+    },
+    {
+     "h": "Et si ma perruche est gonflée et tremble, ou si sa queue bouge ?",
+     "p": [
+      "Le tremblement seul ne dit pas si une perruche a froid ou est malade. Réchauffe la pièce et appelle un vétérinaire aujourd’hui. Si elle a des secousses sans arrêt, perd l’équilibre ou tombe, appelle tout de suite. Une queue qui bouge à chaque respiration signifie que ton oiseau fait un effort pour respirer. VCA dit qu’un oiseau dans cet état doit être vu immédiatement par un vétérinaire. Garde-le au calme et ne le manipule pas plus que nécessaire."
+     ]
+    },
+    {
+     "h": "À quelle température garder une perruche malade ?",
+     "p": [
+      "Merck conseille une pièce à 27 à 32 °C (80 à 90 °F) jusqu’à ce qu’un vétérinaire puisse voir l’oiseau. Si tu ne peux pas réchauffer la pièce, il suggère un coussin chauffant sur faible puissance, sous et autour de la cage. Mets des serviettes entre le coussin et la cage. Ce montage vise 24 à 29 °C (75 à 85 °F). Un oiseau qui halète ou écarte les ailes a sans doute trop chaud. La chaleur économise l’énergie mais ne soigne pas la maladie, donc elle ne remplace jamais le vétérinaire."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "pourquoi-mon-python-royal-ne-mange-pas",
+   "short": "Ne mange pas",
+   "title": "Pourquoi mon python royal ne mange pas ? Quand appeler un vétérinaire",
+   "h1": "Pourquoi mon python royal ne mange pas ?",
+   "description": "Un terrarium trop froid, le stress, une mue ou l’hiver font souvent refuser la nourriture à un python royal, mais une maladie aussi. Découvre quels signes demandent un vétérinaire tout de suite et que vérifier à la maison.",
+   "answer": "Les pythons royaux refusent souvent la nourriture à cause du stress, d’un terrarium trop froid, d’une mue proche ou de l’hiver. Une maladie peut avoir le même aspect. Un adulte en bonne santé au poids stable peut jeûner pendant des semaines. Un bébé, ou tout serpent qui perd du poids, a besoin d’un vétérinaire beaucoup plus tôt. S’il respire la bouche ouverte, fait des bulles ou reste mou, appelle un vétérinaire tout de suite.",
+   "signs": [
+    "Respire la bouche ouverte, siffle, gargouille, ou a des bulles au nez ou à la bouche",
+    "Reste mou, ne s’enroule pas et ne s’éloigne pas",
+    "Écailles rouges sur le ventre, ou serpent qui paraît faible, par exemple une femelle avec des œufs",
+    "Morsure d’une souris ou d’un rat vivant, même petite",
+    "Tord le cou pour regarder vers le haut, ou ne peut pas se remettre à l’endroit",
+    "Mucus trouble ou caséeux dans la bouche, ou gencives rouges et gonflées",
+    "Poids en baisse de 10 % ou plus, ou la colonne vertébrale paraît plus saillante",
+    "Un bébé ou un jeune serpent a refusé deux repas de suite",
+    "De minuscules points noirs ou rouges qui bougent autour des yeux ou du menton",
+    "Un adulte saute un repas ou deux, poids stable, comportement normal",
+    "Yeux bleutés troubles et peau terne avant une mue"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire pour reptiles ou une clinique d’urgence, même la nuit. Dis ce que tu vois et demande comment garder le serpent au chaud pendant le trajet.",
+    "today": "Appelle aujourd’hui un vétérinaire pour reptiles et demande le rendez-vous le plus proche. Prépare le poids, la date du dernier repas et les températures du terrarium.",
+    "watch": "Vérifie le terrarium, pèse le serpent chaque semaine et note chaque repas refusé. S’il manque plus de deux repas en dehors d’une mue, prends rendez-vous chez le vétérinaire même si son poids est stable.",
+    "none": "Rien n’est encore coché. Regarde la respiration, la bouche, la peau et la colonne vertébrale, puis coche ce qui correspond."
+   },
+   "causes": [
+    [
+     "Stress ou nouveau foyer",
+     "Se cache, a déménagé récemment ou n’a nulle part où se sentir à couvert",
+     "Il se remet souvent à manger une fois installé, ce qui peut prendre des semaines. Vétérinaire si cela dure ou si le poids baisse"
+    ],
+    [
+     "Terrarium trop froid, ou humidité incorrecte",
+     "Les thermomètres indiquent des valeurs hors de la plage, ou l’ancienne peau part par morceaux",
+     "L’appétit peut revenir quand le terrarium est réglé. Un serpent froid tombe aussi malade plus facilement"
+    ],
+    [
+     "Mue, hiver ou saison de reproduction",
+     "Yeux troubles, mois froids, ou femelle qui porte des œufs",
+     "Cela passe en général. Une femelle faible ou sans réaction qui peut porter des œufs a besoin d’un vétérinaire immédiatement"
+    ],
+    [
+     "Infection respiratoire",
+     "Mucus, sifflements, gargouillis, bulles ou bouche ouverte",
+     "Le vétérinaire cherche la cause et peut faire des radios ou des prélèvements. Les cas graves demandent une hospitalisation"
+    ],
+    [
+     "Stomatite (infection de la bouche)",
+     "Gencives rouges ou qui saignent, mucus épais ou caséeux, odeur aigre",
+     "Demande un traitement vétérinaire, souvent pendant des semaines. Elle peut apparaître en même temps qu’une infection des poumons"
+    ],
+    [
+     "Acariens ou parasites internes",
+     "Points qui bougent, longs bains, points dans l’eau, ou perte de poids",
+     "Le vétérinaire identifie le parasite et le traite. Pour les acariens, tout le terrarium doit être nettoyé à fond"
+    ]
+   ],
+   "steps": [
+    "Regarde la respiration, les lèvres, le ventre et la colonne vertébrale en pleine lumière. Si quelque chose correspond à un signe de la liste « tout de suite », arrête-toi ici et appelle.",
+    "Mesure le côté chaud et le côté frais avec deux thermomètres. Règle le chauffage avec un thermostat et mets une protection sur chaque lampe.",
+    "Pèse le serpent sur une balance de cuisine numérique et note le poids avec la date. Recommence une fois par semaine, au même moment.",
+    "Vérifie qu’il y a une cachette bien ajustée à chaque bout et de l’eau fraîche. Puis laisse le serpent tranquille, surtout pendant une mue.",
+    "Au prochain repas, propose un rongeur décongelé et réchauffé, le soir, avec une pince. Il ne doit pas être plus large que le serpent.",
+    "Ne force pas la nourriture dans sa bouche et ne laisse jamais un rongeur vivant dans le terrarium. Le gavage est un travail pour les vétérinaires."
+   ],
+   "sections": [
+    {
+     "h": "Un python royal peut-il rester 2 semaines, 2 mois, 6 mois ou un an sans manger ?",
+     "p": [
+      "Les adultes en bonne santé mangent en général toutes les une à deux semaines, donc un écart de deux semaines peut n’être qu’un repas manqué. Certains refusent la nourriture pendant des semaines, voire des mois, après un déménagement ou pendant l’hiver.",
+      "Aucune de nos sources ne cite un nombre de mois sans danger. L’une conseille un vétérinaire après plus de deux repas manqués en dehors d’une mue. Si ton serpent a passé deux mois, six mois ou un an sans manger, prends rendez-vous pour un examen, même s’il a l’air bien."
+     ]
+    },
+    {
+     "h": "Quelle perte de poids est trop importante, et pour les bébés ?",
+     "p": [
+      "Appelle un vétérinaire à 10 %. Pour un adulte de 1 500 g (3,3 lb), cela fait 150 g (5,3 oz). C’est une règle empirique, pas une marge sans danger. Une baisse régulière ou une colonne vertébrale plus saillante est une raison d’appeler plus tôt.",
+      "Les bébés ne doivent pas être jugés selon les jeûnes des adultes. Les jeunes pythons grandissent et ont besoin de manger au moins une fois par semaine. Appelle après deux repas refusés, ou plus tôt si le poids baisse."
+     ]
+    },
+    {
+     "h": "Pourquoi ne mange-t-il pas après une mue, en hiver ou dans un nouveau foyer ?",
+     "p": [
+      "Beaucoup de serpents refusent la nourriture pendant la mue, qui peut durer 7 à 14 jours. Si le tien refuse encore après la chute de l’ancienne peau, cherche de la peau restée collée ou des lunettes oculaires. N’enlève pas les lunettes oculaires toi-même. Appelle un vétérinaire si elles restent, car elles peuvent abîmer l’œil.",
+      "En hiver, vérifie si le terrarium s’est refroidi avec la pièce. Les adultes peuvent aussi ralentir à cette saison. Un nouveau serpent peut refuser la nourriture pendant quelques semaines. Une visite chez le vétérinaire dans la semaine qui suit son arrivée est une bonne idée."
+     ]
+    },
+    {
+     "h": "Est-ce la température du terrarium, l’humidité ou la souris congelée ?",
+     "p": [
+      "La RSPCA suggère 27 à 30 °C (81 à 86 °F) le jour, avec un point chaud à 30 à 32 °C (86 à 90 °F). Les nuits peuvent descendre à 24 à 27 °C (75 à 81 °F). Elle indique une humidité d’environ 75 %. PetMD dit 40 à 60 % pour les pythons, alors demande à ton vétérinaire.",
+      "Une souris décongelée est peut-être simplement trop froide. Réchauffe-la dans un sachet fermé plongé dans de l’eau chaude jusqu’à environ 37 °C (98 à 100 °F). Ne la passe jamais au micro-ondes."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "pourquoi-les-crottes-de-mon-lapin-sont-petites",
+   "short": "Petites crottes",
+   "title": "Pourquoi les crottes de mon lapin sont petites ? Ce que chaque sorte veut dire",
+   "h1": "Pourquoi les crottes de mon lapin sont petites ?",
+   "description": "Des crottes de lapin petites, molles, collées ou absentes peuvent être un premier signe de stase digestive. Découvre à quoi ressemblent des crottes normales et quand appeler un vétérinaire tout de suite.",
+   "answer": "Des crottes petites, sèches ou moins nombreuses montrent souvent que l’intestin ralentit, ce qui peut être le début d’une stase digestive. Appelle ton vétérinaire aujourd’hui. Appelle tout de suite si ton lapin mange aussi moins, a arrêté de faire des crottes ou semble malade. Des crottes saines sont rondes, sèches et nombreuses. Des amas mous et collants sont des cécotrophes, que les lapins mangent normalement, donc en trouver mérite aussi un appel.",
+   "signs": [
+    "Aucune nouvelle crotte",
+    "Crottes petites ou peu nombreuses, et mange moins ou pas du tout",
+    "Minuscules crottes recouvertes d’un mucus transparent ou jaune",
+    "Diarrhée liquide, ou toute crotte molle chez un jeune lapin",
+    "Ventre gonflé, ou calme et mal en point avec peu de crottes",
+    "Crottes enfilées sur des poils, et ton lapin paraît calme ou mal en point",
+    "Mouches ou asticots autour d’un arrière-train sale",
+    "Crottes plus petites, plus sèches ou plus dures que d’habitude, même s’il mange encore",
+    "Moins de crottes que d’habitude",
+    "Crottes molles ou pâteuses, ou crottes collées à l’arrière-train",
+    "Amas mous et collants (cécotrophes) laissés dans la cage",
+    "Crottes déformées, ou autre chose que les crottes rondes normales",
+    "Crottes enfilées sur des poils pendant une mue, avec un bon appétit et beaucoup de grosses crottes",
+    "Beaucoup de crottes rondes et sèches, comme d’habitude"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire ou une clinique d’urgence qui soigne les lapins, à n’importe quelle heure. N’attends pas de voir si d’autres crottes apparaissent.",
+    "today": "Appelle ton vétérinaire aujourd’hui, dès que possible, et apporte si possible un échantillon de crottes fraîches. Si ton lapin arrête de manger ou de faire des crottes, considère que c’est une urgence.",
+    "watch": "Continue de vérifier les crottes chaque jour et brosse chaque jour un lapin en mue. Appelle ton vétérinaire dès que les crottes deviennent plus petites ou moins nombreuses, ou que ton lapin mange moins.",
+    "none": "Coche tout ce que tu vois en ce moment. Si ton lapin a arrêté de faire des crottes ou de manger, appelle un vétérinaire tout de suite, même si rien d’autre dans la liste ne correspond."
+   },
+   "causes": [
+    [
+     "Stase gastro-intestinale (l’intestin ralentit ou s’arrête)",
+     "Crottes très petites ou absentes, parfois avec du mucus, mange moins, ventre gonflé",
+     "Soins d’urgence. Le vétérinaire peut faire des radios pour écarter une occlusion, puis donner un antidouleur et un médicament pour relancer l’intestin."
+    ],
+    [
+     "Pas assez de foin, trop d’aliments riches",
+     "Cécotrophes non mangés ou pâteux, arrière-train sale, beaucoup de granulés ou de friandises dans l’alimentation",
+     "Le vétérinaire cherche d’autres causes et t’aide à passer à une alimentation composée surtout de foin."
+    ],
+    [
+     "Douleur, stress ou maladie ailleurs",
+     "Crottes plus petites ou plus molles et lapin plus calme. Les dents, les infections et les problèmes urinaires sont des origines fréquentes",
+     "Un examen pour trouver et traiter la cause. Les crottes se normalisent souvent une fois la cause traitée."
+    ],
+    [
+     "Surpoids ou articulations raides",
+     "Cécotrophes normaux écrasés dans le poil, souvent chez un lapin lourd ou âgé",
+     "Un plan de poids, ou un traitement de l’arthrose, pour que ton lapin puisse de nouveau atteindre son arrière-train."
+    ],
+    [
+     "Poils avalés pendant une mue",
+     "Crottes reliées par des brins de poils, comme un collier de perles",
+     "Brossage quotidien et beaucoup de foin. Il faut un vétérinaire si les crottes deviennent petites ou si ton lapin semble mal en point."
+    ],
+    [
+     "Infection ou parasites",
+     "Diarrhée liquide, le plus souvent chez les jeunes lapins",
+     "Soins urgents et analyse des crottes pour trouver la cause. Chez un bébé lapin, chaque heure compte."
+    ]
+   ],
+   "steps": [
+    "Regarde la litière maintenant. Note combien il y a de crottes par rapport à la normale, leur taille et leur forme, et tout mucus ou amas mou. Note quand tu as vu des crottes fraîches pour la dernière fois et quand ton lapin a mangé pour la dernière fois.",
+    "Appelle un vétérinaire qui soigne les lapins. Dis d’abord si ton lapin mange et fait des crottes, puis décris ce que tu as trouvé.",
+    "Mets quelques crottes fraîches et les amas mous dans un sac ou un pot propre à emporter. Le vétérinaire voudra peut-être les analyser.",
+    "Garde du foin frais et de l’eau à portée de patte. Laisse-le choisir, et ne retarde pas l’appel pour ça.",
+    "Ne donne aucun médicament sans l’accord de ton vétérinaire. Certains antibiotiques peuvent rendre un lapin très malade.",
+    "Si son arrière-train est sale, garde-le propre et vérifie-le souvent, car les crottes séchées attirent les mouches. Demande à ton vétérinaire comment le nettoyer sans risque.",
+    "À partir de maintenant, vérifie les crottes chaque jour, et brosse chaque jour un lapin en mue."
+   ],
+   "sections": [
+    {
+     "h": "À quoi ressemblent des crottes de lapin normales ?",
+     "p": [
+      "Les lapins font deux sortes de crottes. Celles que tu vois dans la litière sont rondes, sèches et friables, faites surtout de foin mâché. La deuxième sorte, les cécotrophes, ressemble à une petite grappe de raisin foncée, molle, brillante et malodorante. Les lapins les mangent directement à la sortie, surtout quand personne ne regarde, car elles contiennent des nutriments importants. Chez un lapin en bonne santé, tu devrais rarement en trouver."
+     ]
+    },
+    {
+     "h": "Pourquoi les crottes de mon lapin sont petites, sèches ou moins nombreuses que d’habitude ?",
+     "p": [
+      "Des crottes petites montrent souvent que moins de nourriture passe dans l’intestin. RWAF dit que des crottes petites et sèches, ou plus dures et moins nombreuses, doivent alerter, et que le lapin doit voir un vétérinaire dès que possible. Des crottes très petites ou absentes sont un signe principal de stase digestive, une urgence où l’intestin ralentit ou s’arrête. Si ton lapin mange aussi moins, est calme ou ballonné, appelle tout de suite. Après un traitement de stase digestive, les premières crottes sont souvent petites et déformées. C’est attendu, mais préviens ton vétérinaire."
+     ]
+    },
+    {
+     "h": "Est-ce une crotte molle, des cécotrophes ou de la diarrhée ?",
+     "p": [
+      "Des amas mous et collants laissés dans la cage sont en général des cécotrophes que ton lapin n’a pas mangés. Nos sources ne voient pas cela de la même façon. House Rabbit Society dit que beaucoup de cécotrophes non mangés indiquent souvent une alimentation trop riche et pas assez de foin. La PDSA dit de prendre rendez-vous chez le vétérinaire si tu en trouves, car les lapins ne les laissent que quand quelque chose ne va pas. Nous suivons la PDSA et conseillons un appel le jour même. Des crottes pâteuses, comme du dentifrice collé à l’arrière-train, sont en général des cécotrophes mal formés, souvent à cause de trop d’aliments riches en amidon, de douleur ou de stress. Une vraie diarrhée liquide est rare chez le lapin adulte et un signe d’alerte grave à tout âge. Chez un bébé lapin, elle peut tuer en quelques heures, donc va chez un vétérinaire tout de suite."
+     ]
+    },
+    {
+     "h": "Pourquoi les crottes de mon lapin sont-elles enfilées ensemble ?",
+     "p": [
+      "Des crottes reliées par des brins de poils, comme un collier de perles, montrent que ton lapin élimine des poils avalés. C’est fréquent pendant une mue. RWAF dit qu’on peut simplement surveiller si ton lapin mange bien et fait beaucoup de grosses crottes. S’il est calme ou mal en point, une stase digestive peut commencer et il lui faut un vétérinaire en urgence. Brosse chaque jour un lapin en mue pour qu’il avale moins de poils. Des poils bloqués dans l’intestin sont en général la conséquence d’un intestin lent, pas la cause."
+     ]
+    },
+    {
+     "h": "Combien de temps un lapin peut-il rester sans faire de crottes ?",
+     "p": [
+      "Il n’existe pas de nombre d’heures sans danger. House Rabbit Society parle d’urgence à partir de 12 heures sans manger ni faire de crottes. La PDSA prévient que plus de six heures sans nourriture peuvent mener à une stase digestive, qui peut être mortelle. Nous retenons la limite la plus courte. Si tu ne vois aucune nouvelle crotte, ou si ton lapin refuse toute nourriture, appelle un vétérinaire tout de suite et n’attends pas que les heures passent."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "pourquoi-mon-cochon-d-inde-ne-mange-pas",
+   "short": "Ne mange pas",
+   "title": "Pourquoi mon cochon d’Inde ne mange pas ? Quand c’est une urgence",
+   "h1": "Pourquoi mon cochon d’Inde ne mange pas ?",
+   "description": "Un cochon d’Inde qui arrête de manger peut vite développer une stase digestive. Découvre quels signes demandent d’appeler tout de suite, quelles sont les causes et que faire pendant que tu appelles le vétérinaire.",
+   "answer": "Les cochons d’Inde broutent jour et nuit, et leur intestin a besoin d’un apport régulier de nourriture. Les causes fréquentes d’un refus de manger sont des dents douloureuses, une stase digestive, une douleur ou une maladie, un manque de vitamine C, le stress et la chaleur. Si ton cochon d’Inde refuse toute nourriture, mange moins que d’habitude, fait moins de crottes ou aucune, ou est recroquevillé ou faible, appelle un vétérinaire tout de suite, même la nuit. La RSPCA dit que tout changement dans l’appétit ou les crottes demande un vétérinaire immédiatement.",
+   "signs": [
+    "Refuse toute nourriture, même ses légumes préférés",
+    "Mange moins que d’habitude, même s’il mange et fait encore des crottes",
+    "Mange les légumes mous mais laisse son foin ou ses granulés",
+    "Peu de crottes, petites ou aucune, ou diarrhée",
+    "Recroquevillé, grince des dents, ou ventre gonflé ou dur",
+    "Mou, froid au toucher, ou couché immobile sans réagir",
+    "Bave, respiration rapide et superficielle ou faiblesse dans une pièce chaude",
+    "Sang dans l’urine, ou effort ou cris en urinant",
+    "Laisse tomber la nourriture, a le menton mouillé ou mâche bizarrement, mais mange autant que d’habitude",
+    "Poil terne, articulations gonflées ou boiterie",
+    "Yeux ou nez qui coulent, ou éternuements",
+    "Nourriture changée récemment, mais mange et fait des crottes comme d’habitude",
+    "Déménagement ou nouveau compagnon, mais mange et fait des crottes comme d’habitude"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire ou une clinique d’urgence qui soigne les cochons d’Inde, même la nuit. Un cochon d’Inde qui arrête de manger peut développer une stase digestive, qui peut mettre sa vie en danger en un jour ou deux.",
+    "today": "Appelle aujourd’hui un vétérinaire qui soigne les cochons d’Inde et demande le rendez-vous le plus proche. Prépare les heures du dernier repas et des dernières crottes. S’il se met à manger moins ou à faire moins de crottes avant la visite, appelle tout de suite.",
+    "watch": "Vérifie la nourriture et les crottes plusieurs fois aujourd’hui et note les heures. Pèse ton cochon d’Inde sur la même balance chaque jour. Appelle un vétérinaire tout de suite s’il mange moins que d’habitude ou fait moins de crottes.",
+    "none": "Coche tout ce qui correspond. Si ton cochon d’Inde a arrêté de manger, appelle un vétérinaire tout de suite, même si rien d’autre dans la liste ne correspond."
+   },
+   "causes": [
+    [
+     "Problèmes de dents",
+     "Laisse tomber la nourriture, menton mouillé, laisse le foin ou les aliments durs, veut manger mais n’y arrive pas",
+     "Le vétérinaire examine les molaires, souvent sous sédation avec des radios. Certains cochons d’Inde ont besoin de limages aussi souvent que chaque mois."
+    ],
+    [
+     "Stase digestive (l’intestin ralentit)",
+     "Peu ou pas d’appétit, peu ou pas de crottes, posture recroquevillée, grincements de dents, ventre ballonné",
+     "Soins d’urgence, souvent avec des radios, des perfusions, des antidouleurs et une alimentation assistée."
+    ],
+    [
+     "Pas assez de vitamine C",
+     "Mauvais appétit, poil terne, articulations gonflées, boiterie, perte de poids",
+     "Le vétérinaire cherche aussi d’autres causes et donne de la vitamine C par la bouche ou en injection."
+    ],
+    [
+     "Douleur ou maladie ailleurs",
+     "Yeux ou nez qui coulent, éternuements, sang dans l’urine, effort pour uriner",
+     "Un examen et des analyses pour trouver la cause. Le vétérinaire choisit des médicaments sans danger pour les cochons d’Inde."
+    ],
+    [
+     "Stress ou changement brutal d’alimentation",
+     "Mange moins après un déménagement, un nouveau compagnon, beaucoup de manipulations, ou un changement rapide de nourriture",
+     "Le vétérinaire écarte les autres causes. Une nouvelle nourriture doit être introduite lentement, sur deux à quatre semaines."
+    ],
+    [
+     "Coup de chaleur",
+     "Pièce chaude, bave, respiration rapide et superficielle, faiblesse, gencives pâles",
+     "Refroidissement et soins d’urgence. Les cochons d’Inde peuvent surchauffer à partir d’environ 24 °C (75 °F)."
+    ]
+   ],
+   "steps": [
+    "Calcule quand ton cochon d’Inde a mangé et fait des crottes pour la dernière fois. Note les deux heures, car le vétérinaire te les demandera.",
+    "Appelle un vétérinaire qui soigne les cochons d’Inde. Dis d’abord depuis combien de temps il ne mange pas, puis décris les crottes et les autres signes.",
+    "Mets du foin frais, de l’eau et un légume préféré à portée de patte. Regarde s’il mâche et avale vraiment, et ne retarde pas l’appel pour ça.",
+    "Si la pièce est chaude et que ton cochon d’Inde bave, halète ou est faible, enveloppe-le dans une serviette humide et fraîche et va tout de suite chez le vétérinaire. Ne perds pas de temps à le refroidir à la maison.",
+    "Appelle le vétérinaire avant d’essayer de le nourrir à la seringue. Demande s’il en a besoin, avec quoi et comment.",
+    "Ne donne pas de médicament pour humains ni d’antibiotiques restants. Certains antibiotiques sans danger pour d’autres animaux peuvent tuer un cochon d’Inde.",
+    "Garde la pièce calme et manipule ton cochon d’Inde le moins possible."
+   ],
+   "sections": [
+    {
+     "h": "Combien de temps un cochon d’Inde peut-il rester sans manger ?",
+     "p": [
+      "Aucune de nos sources ne donne un nombre d’heures sans danger. Les cochons d’Inde broutent jour et nuit, et leur intestin dépend d’un passage continu de nourriture. La PDSA prévient qu’un cochon d’Inde qui arrête de manger risque une stase digestive, qui met sa vie en danger. PetMD dit qu’une stase digestive peut devenir mortelle en 24 à 48 heures sans traitement. La RSPCA dit de contacter un vétérinaire immédiatement si l’appétit change ou si les crottes ralentissent ou s’arrêtent. Donc si ton cochon d’Inde refuse toute nourriture ou mange moins que d’habitude, appelle tout de suite. N’attends pas que les heures passent."
+     ]
+    },
+    {
+     "h": "Pourquoi mon cochon d’Inde ne mange pas ni ne fait de crottes, et reste immobile ?",
+     "p": [
+      "Considère que c’est une urgence. Ne pas manger, peu ou pas de crottes, une posture recroquevillée et des grincements de dents sont des signes de stase digestive, où l’intestin ralentit. Le vétérinaire peut avoir besoin de radios pour voir les gaz et le mouvement de l’intestin. Un ventre gonflé avec une faiblesse soudaine peut signifier que l’estomac s’est rempli de gaz et s’est tordu, ce qui peut tuer rapidement. Un cochon d’Inde qui est froid au toucher est aussi un mauvais signe, car VCA associe une basse température du corps à une moins bonne survie. Appelle tout de suite."
+     ]
+    },
+    {
+     "h": "Pourquoi mon cochon d’Inde mange les légumes mais pas le foin ?",
+     "p": [
+      "Pense d’abord aux dents. Les dents des cochons d’Inde poussent toute leur vie, et le foin aide à les user. Des dents douloureuses peuvent faire refuser les aliments plus durs alors qu’il veut encore les plus mous. Les problèmes de molaires se voient rarement quand le cochon d’Inde est éveillé, donc des dents de devant normales ne les écartent pas. La PDSA dit que le foin doit représenter 85 à 90 % de l’alimentation, et PetMD prévient que trop peu de foin peut ralentir l’intestin. Appelle un vétérinaire tout de suite, car la RSPCA dit que tout changement dans l’appétit demande un vétérinaire immédiatement."
+     ]
+    },
+    {
+     "h": "Un manque de vitamine C peut-il empêcher un cochon d’Inde de manger ?",
+     "p": [
+      "Oui. Les cochons d’Inde ne fabriquent pas la vitamine C et doivent en recevoir chaque jour par l’alimentation. Merck cite la perte d’appétit, les problèmes dentaires, les articulations gonflées, le poil terne et la boiterie parmi les signes d’un manque. La vitamine C des granulés se détruit avec la chaleur, la lumière et l’humidité, donc de vieux granulés peuvent ne pas en apporter assez. Le poivron, le brocoli, le persil et le chou frisé en sont riches. N’essaie pas de soigner un cochon d’Inde qui a arrêté de manger avec la vitamine C seule. Un vétérinaire doit trouver la cause et fixer la dose."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "pourquoi-mon-hamster-a-la-queue-mouillee",
+   "short": "Queue mouillée",
+   "title": "Pourquoi mon hamster a la queue mouillée ? Quand c’est une urgence",
+   "h1": "Pourquoi mon hamster a la queue mouillée ?",
+   "description": "La queue mouillée est une diarrhée chez le hamster, et elle peut tuer en quelques jours. Découvre quels signes demandent d’appeler tout de suite, quelles sont les causes et que faire en attendant.",
+   "answer": "La queue mouillée est le nom donné à la diarrhée chez le hamster. Elle peut venir d’une infection bactérienne grave, du stress, de parasites, de certains antibiotiques ou d’un changement brutal d’alimentation. Les hamsters perdent vite du liquide et cachent leur maladie jusqu’à être très malades, donc la queue mouillée peut tuer en quelques jours, parfois soudainement. Si le poil sous la queue est mouillé ou sale, ou si les crottes sont molles ou liquides, appelle tout de suite un vétérinaire qui soigne les hamsters, même la nuit.",
+   "signs": [
+    "Poil mouillé ou sale sous la queue",
+    "Crottes liquides ou aqueuses, ou avec du sang",
+    "Crottes plus molles ou plus humides que d’habitude, même si le poil sous la queue est encore propre",
+    "Ne mange ni ne boit",
+    "Recroquevillé, endormi ou faible à des moments où il est d’habitude actif",
+    "Yeux enfoncés ou ternes",
+    "Ventre gonflé ou dur, ou efforts",
+    "Quelque chose de rose ou de rouge qui sort de l’arrière-train",
+    "Perd du poids sur la balance de cuisine",
+    "Mange un peu moins que d’habitude, mais les crottes sont fermes et sèches",
+    "Un déménagement, une nouvelle cage ou une nouvelle nourriture cette semaine, mais les crottes sont fermes et sèches",
+    "A mangé plus de fruits ou de légumes que d’habitude, mais les crottes sont fermes et sèches"
+   ],
+   "results": {
+    "now": "Appelle tout de suite un vétérinaire ou une clinique d’urgence qui soigne les hamsters, à n’importe quelle heure. N’attends pas le matin pour voir si ça va mieux. Un animal si petit peut s’aggraver très vite.",
+    "today": "Appelle aujourd’hui un vétérinaire qui soigne les hamsters et demande le premier rendez-vous libre. Regarde sous la queue toutes les quelques heures. Si le poil devient mouillé ou sale, si les crottes deviennent molles ou si ton hamster arrête de manger, appelle tout de suite.",
+    "watch": "Vérifie les crottes et le poil sous la queue matin et soir, garde la cage au calme et propre, et ne change plus la nourriture. Appelle un vétérinaire tout de suite dès que tu vois des crottes molles ou du poil mouillé.",
+    "none": "Coche tout ce que tu vois en ce moment. Regarde sous la queue et dans le coin qu’il utilise comme toilettes. Si le poil y est mouillé ou sale, appelle un vétérinaire tout de suite, même si rien d’autre dans la liste ne correspond."
+   },
+   "causes": [
+    [
+     "Iléite proliférative (une infection bactérienne de l’intestin)",
+     "Surtout des jeunes hamsters dorés de 3 à 10 semaines environ. Diarrhée liquide, queue mouillée, pas d’appétit, faiblesse",
+     "Perfusions, antibiotiques et alimentation à la seringue, parfois à l’hôpital. Certains hamsters meurent même avec des soins précoces."
+    ],
+    [
+     "Autres infections de l’intestin",
+     "Diarrhée, déshydratation, perte de poids, parfois mort soudaine. Certaines se transmettent par les crottes",
+     "Analyses sur un échantillon de crottes, perfusions et médicament adapté à la cause."
+    ],
+    [
+     "Diarrhée après des antibiotiques",
+     "Un hamster adulte, quelques jours après le début de certains antibiotiques comme la pénicilline",
+     "Appelle tout de suite le vétérinaire qui les a prescrits. Certains antibiotiques perturbent les bactéries de l’intestin et peuvent être mortels pour les hamsters."
+    ],
+    [
+     "Parasites",
+     "Hamsters jeunes ou stressés avec diarrhée, parfois des vers visibles dans les crottes",
+     "Une analyse sur un échantillon de crottes et un médicament contre le parasite."
+    ],
+    [
+     "Changement brutal d’alimentation ou trop d’aliments frais",
+     "Crottes molles après de nouveaux granulés, beaucoup de fruits ou de légumes, ou des friandises sucrées",
+     "Un contrôle pour écarter une infection, puis une alimentation stable avec seulement de petites quantités d’aliments frais."
+    ],
+    [
+     "Intestin bloqué ou prolapsus",
+     "Efforts, ventre gonflé, ou tissu qui sort de l’arrière-train, souvent après une diarrhée",
+     "Soins d’urgence immédiats."
+    ]
+   ],
+   "steps": [
+    "Appelle un vétérinaire qui soigne les petits animaux comme les hamsters. Dis d’abord qu’il a la queue mouillée, puis donne son âge, quand tu l’as remarqué pour la première fois et s’il mange et boit.",
+    "Parle au vétérinaire de tout ce qui a changé récemment, comme un déménagement, un nouveau hamster, une nouvelle nourriture ou des antibiotiques. Apporte une crotte fraîche dans un récipient propre si tu peux.",
+    "S’il partage une cage, mets-le dans une cage propre à part. Demande au vétérinaire si les autres hamsters doivent être examinés.",
+    "Laisse de l’eau fraîche et sa nourriture habituelle à portée de patte. N’ajoute ni nouvelle nourriture ni fruits ou légumes en plus.",
+    "Ne donne aucun médicament, pour humains ou pour animaux, ni antibiotiques restants. Certains antibiotiques peuvent tuer un hamster.",
+    "Garde la pièce calme et pas chaude, et manipule-le le moins possible. Lave-toi les mains après avoir touché le hamster, sa litière ou ses crottes, car certains de ces germes peuvent se transmettre aux personnes."
+   ],
+   "sections": [
+    {
+     "h": "La queue mouillée, c’est la même chose que la diarrhée ?",
+     "p": [
+      "Oui. Les vétérinaires emploient « queue mouillée » comme nom de la diarrhée chez le hamster, quelle qu’en soit la cause. La cause la plus connue est l’iléite proliférative, une infection par la bactérie Lawsonia intracellularis. Elle touche surtout les jeunes hamsters dorés de 3 à 10 semaines environ, mais la queue mouillée peut arriver à tout âge. D’autres germes, des parasites, certains antibiotiques et des changements brutaux d’alimentation peuvent ressembler à cela à la maison. Seul un vétérinaire peut les distinguer, souvent avec un échantillon de crottes."
+     ]
+    },
+    {
+     "h": "À quelle vitesse la queue mouillée peut-elle tuer un hamster ?",
+     "p": [
+      "Les sources que nous avons utilisées ne donnent aucun nombre d’heures sans danger. Wood Green dit que la queue mouillée peut être mortelle en quelques jours, et la PDSA cite la mort soudaine parmi les signes. La RSPCA prévient que les hamsters peuvent s’aggraver très vite et ne montrent souvent que de petits signes jusqu’à être très malades. Les conseils sur le délai diffèrent aussi. PetMD dit qu’un hamster avec la queue mouillée devrait idéalement voir un vétérinaire pour NAC dans les 24 heures, alors que la RSPCA dit d’y aller immédiatement. Nous suivons le conseil le plus rapide : appelle tout de suite, même la nuit."
+     ]
+    },
+    {
+     "h": "Un hamster peut-il survivre à la queue mouillée ?",
+     "p": [
+      "Beaucoup le peuvent, surtout avec un traitement précoce, mais les sources ne sont pas d’accord sur la probabilité. PetMD dit que beaucoup de hamsters guérissent complètement s’ils sont traités tôt, avec souvent une amélioration en deux à trois jours. Wood Green dit que la queue mouillée répond souvent mal au traitement, et VCA dit que les hamsters peuvent mourir même avec un traitement précoce et fort. N’attends donc pas de voir comment ça évolue. Les hamsters qui guérissent peuvent plus tard avoir un intestin bloqué ou du tissu qui sort de l’arrière-train. Appelle tout de suite un vétérinaire si tu vois des efforts ou un ventre gonflé."
+     ]
+    },
+    {
+     "h": "Pourquoi mon hamster a-t-il eu la queue mouillée ? Stress et autres déclencheurs",
+     "p": [
+      "Le stress est le déclencheur cité le plus souvent. Merck cite le voyage, la promiscuité, une opération, une maladie et les changements d’alimentation. Wood Green ajoute les changements d’environnement, un autre animal à proximité et une cage sale. PetMD cite aussi la chaleur et l’humidité élevée. Trop de fruits, de légumes ou de friandises sucrées, ou un changement brutal de granulés, peut aussi perturber l’intestin. Chez les hamsters adultes, certains antibiotiques comme la pénicilline peuvent causer une diarrhée quelques jours après le début du traitement."
+     ]
+    },
+    {
+     "h": "Mon hamster a la queue mouillée mais je ne vois pas de diarrhée. Est-ce quand même la queue mouillée ?",
+     "p": [
+      "Considère que c’est la queue mouillée jusqu’à ce qu’un vétérinaire dise le contraire. Les sources que nous avons utilisées relient le poil mouillé et sale sous la queue à une diarrhée et ne décrivent aucune forme sans danger. La RSPCA cite des crottes liquides ou une diarrhée qui salit l’arrière-train comme une raison de voir un vétérinaire immédiatement. Regarde dans le coin des toilettes et dans la litière s’il y a des crottes molles, mais ne laisse pas cette recherche retarder l’appel."
+     ]
+    },
+    {
+     "h": "Puis-je soigner la queue mouillée à la maison ?",
+     "p": [
+      "Non. Les hamsters qui ont la diarrhée perdent beaucoup de liquide, encore plus quand ils arrêtent aussi de manger. Les vétérinaires le remplacent par du liquide sous la peau ou par la bouche, et ils choisissent un médicament adapté à la cause. Merck et la RSPCA préviennent que certains antibiotiques peuvent être mortels pour les hamsters ou causer de graves problèmes digestifs, donc ne donne jamais de médicament restant ou pour humains. À la maison, garde-le au calme, garde l’eau et sa nourriture habituelle à portée et emmène-le chez un vétérinaire. Demande au vétérinaire avant de donner quoi que ce soit à la seringue."
+     ]
+    }
+   ]
+  }
+ ]
+}

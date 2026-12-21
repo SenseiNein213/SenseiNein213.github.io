@@ -1,0 +1,796 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Królik",
+   "guinea": "Świnka morska",
+   "rat": "Szczur",
+   "budgie": "Papużka falista",
+   "python": "Pyton królewski",
+   "hamster": "Chomik"
+  },
+  "check": "Zaznacz to, co widzisz",
+  "checkText": "Wskazówka poniżej zmienia się, gdy coś zaznaczasz. Pomaga zdecydować, jak szybko zadzwonić. Nie zastąpi weterynarza.",
+  "now": "Zadzwoń do weterynarza od razu, także w nocy",
+  "today": "Zadzwoń do weterynarza dzisiaj",
+  "watch": "Obserwuj uważnie",
+  "steps": "Co zrobić od razu",
+  "causes": "Co to może być",
+  "more": "Więcej poradników",
+  "app": "Wszystkie drobne sygnały w jednym miejscu",
+  "appText": "Małe Łapki przypominają o codziennej kontroli i trzymają razem wagę, notatki i leki, dzięki czemu szybciej zauważysz zmianę. Podstawy są za darmo i działają bez konta."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "dlaczego-moj-krolik-nie-je",
+   "short": "Nie je",
+   "title": "Dlaczego mój królik nie je? Kiedy to nagły przypadek",
+   "h1": "Dlaczego mój królik nie je?",
+   "description": "Królik, który przestaje jeść, może cierpieć z bólu albo mieć zastój jelitowy. Sprawdź, ile godzin to za długo, które objawy znaczą „dzwoń od razu” i co robić w domu.",
+   "answer": "Królik, który przestaje jeść, często ma bolesną jamę ustną, stres albo spowolnione jelita. Każda z tych rzeczy może w ciągu kilku godzin zrobić się poważna. Jeśli królik odmawia całego jedzenia, nie zjadł nic od sześciu godzin albo przestał robić bobki, zadzwoń do weterynarza od razu, także w nocy. Jeśli je mniej niż zwykle, zadzwoń dzisiaj, nawet gdy wydaje się w dobrej formie.",
+   "signs": [
+    "Nic nie zjadł od sześciu godzin lub dłużej",
+    "Brak świeżych bobków albo odmawia nawet ulubionego jedzenia",
+    "Skulony, ukrywa się albo nie chce się ruszać",
+    "Głośno zgrzyta zębami",
+    "Wzdęty lub bolesny brzuch, zimne uszy, osłabienie albo biegunka",
+    "Je mniej niż zwykle, ale jeszcze je",
+    "Bierze przysmaki, ale zostawia siano lub granulat",
+    "Bobki są mniejsze, rzadsze lub zniekształcone",
+    "Mokra broda, ślinienie się albo wypadanie jedzenia z pyszczka",
+    "W tym tygodniu nowe jedzenie, ale je i robi bobki jak zwykle",
+    "Niedawna przeprowadzka albo nowe zwierzę, ale je jak zwykle"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza albo kliniki całodobowej, która przyjmuje króliki, o każdej porze. Nie czekaj do rana, żeby zobaczyć, czy się poprawi.",
+    "today": "Zadzwoń do weterynarza dzisiaj, jak najszybciej, i nie zostawiaj tego na jutro. Jeśli królik przestanie jeść albo robić bobki, potraktuj to jak nagły przypadek.",
+    "watch": "Przez cały dzień sprawdzaj jedzenie i bobki i zapisuj godziny. Zadzwoń do weterynarza, gdy tylko królik zje mniej niż zwykle.",
+    "none": "Zaznacz wszystko, co teraz widzisz. Jeśli królik przestał jeść, zadzwoń do weterynarza od razu, nawet gdy nic więcej z listy nie pasuje."
+   },
+   "causes": [
+    [
+     "Problemy z zębami",
+     "Mokra broda, wypadające jedzenie, chudnięcie, wybieranie miękkich rzeczy",
+     "Weterynarz ogląda jamę ustną, często w znieczuleniu. Przerośnięte zęby mogą wymagać regularnego skracania."
+    ],
+    [
+     "Stres",
+     "Mniejszy apetyt po przeprowadzce, głośnym hałasie albo pojawieniu się nowego zwierzęcia",
+     "Weterynarz szuka innych przyczyn i pomaga królikowi znów jeść."
+    ],
+    [
+     "Zastój jelitowy (jelita zwalniają albo stają)",
+     "Mały lub zerowy apetyt, mało bobków albo ich brak, skulona postawa, zgrzytanie zębami",
+     "Pilna pomoc, często z płynami, lekami przeciwbólowymi i dokarmianiem. Wiele królików zostaje w klinice."
+    ],
+    [
+     "Ból lub choroba w innym miejscu",
+     "Cichy, ukrywa się, wygląda na niewygodnie, je mniej",
+     "Badanie i testy, żeby znaleźć źródło, na przykład zapalenie stawów, infekcję albo kłopoty z moczem."
+    ],
+    [
+     "Za mało błonnika albo nagła zmiana jedzenia",
+     "Żyje głównie na granulacie lub przysmakach albo właśnie zmienił karmę",
+     "Weterynarz leczy jelita i pomaga ułożyć dietę opartą na sianie."
+    ],
+    [
+     "Niedrożność jelit",
+     "Nagle przestaje jeść i bardzo szybko się pogarsza",
+     "Natychmiastowa pomoc w klinice, czasem z operacją."
+    ]
+   ],
+   "steps": [
+    "Ustal, kiedy królik ostatnio jadł i kiedy ostatnio zrobił bobki. Zapisz obie godziny, bo weterynarz o nie zapyta.",
+    "Zadzwoń do weterynarza, który przyjmuje króliki. Najpierw powiedz, ile godzin królik nie je, potem opisz bobki, postawę i ewentualną niedawną operację.",
+    "Połóż w zasięgu świeże siano, wodę i znaną mu zieleninę. Niech sam wybiera i nie opóźniaj przez to telefonu.",
+    "Nie karm na siłę ani strzykawką, chyba że weterynarz zbadał królika i kazał to robić.",
+    "Nie podawaj żadnych leków, ani ludzkich, ani dla zwierząt, bez zgody weterynarza. Niewłaściwy lek może bardzo pogorszyć stan królika.",
+    "Utrzymaj w pokoju ciszę i dotykaj królika jak najmniej. Jeśli towarzysz jest spokojny, zostaw go z chorym."
+   ],
+   "sections": [
+    {
+     "h": "Jak długo królik może nie jeść?",
+     "p": [
+      "Nie ma bezpiecznej liczby godzin, a nasze źródła stawiają granicę w różnych miejscach. PDSA ostrzega, że ponad sześć godzin bez jedzenia może prowadzić do zastoju jelitowego, który bywa śmiertelny. PetMD pisze, że ponad osiem godzin wymaga weterynarza. House Rabbit Society uznaje 12 godzin lub więcej za nagły przypadek. My przyjmujemy najkrótszą granicę, sześć godzin. Nie czekaj na nią, jeśli królik odmawia całego jedzenia albo źle wygląda. PetMD ostrzega też, że po 24 godzinach lub dłużej może dojść do niewydolności wątroby."
+     ]
+    },
+    {
+     "h": "Dlaczego mój królik nie je i nie robi bobków albo tylko leży?",
+     "p": [
+      "Brak jedzenia i brak bobków naraz to nagły przypadek. Gdy jelita zwalniają lub stają, gromadzą się gazy, a ból jeszcze bardziej zniechęca do jedzenia. Nazywa się to zastojem jelitowym. Weterynarz może potrzebować zdjęć rentgenowskich, żeby odróżnić go od niedrożności, więc nie zakładaj, że to tylko gazy. Samo leżenie trudniej ocenić. Królik, który siedzi bez ruchu, garbi się, ukrywa albo nie może znaleźć wygodnej pozycji, może cierpieć z bólu. Jeśli do tego nie je, zadzwoń od razu."
+     ]
+    },
+    {
+     "h": "Dlaczego mój królik zjada przysmaki, ale nie siano ani granulat, i zachowuje się normalnie?",
+     "p": [
+      "Pomyśl najpierw o zębach. Blue Cross wymienia wybieranie miękkiego jedzenia wśród objawów kłopotów z zębami. Zęby trzonowe są ukryte, więc prawidłowe siekacze niczego nie wykluczają. Królik, który jeszcze biega i się bawi, martwi weterynarzy mniej niż skulony w kącie. Mimo to potrzebuje telefonu jeszcze tego samego dnia, bo jedzenie mniej niż zwykle jest ostrzeżeniem samo w sobie. Jeśli przestanie jeść całkiem, zadzwoń do weterynarza od razu, choćby wydawał się pełen energii. Nie czekaj, aż minie sześć godzin."
+     ]
+    },
+    {
+     "h": "A jeśli królik nie je po kastracji lub sterylizacji?",
+     "p": [
+      "Ból może odebrać królikowi apetyt, więc zapytaj w klinice o leki przeciwbólowe. Blue Cross pisze, że samice mogą nie chcieć jeść pierwszego wieczoru. Blue Cross i House Rabbit Society zalecają kontakt z weterynarzem, jeśli królik nie je po 24 godzinach. My byśmy zachowali większą ostrożność i zadzwonili do kliniki jeszcze tego samego wieczoru. Dzwoń od razu, jeśli bobków jest mniej albo ich nie ma, albo gdy królik jest osłabiony, apatyczny lub nie chce się ruszać."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "dlaczego-moja-swinka-morska-chudnie",
+   "short": "Chudnie",
+   "title": "Dlaczego moja świnka morska chudnie? Przyczyny i kiedy dzwonić",
+   "h1": "Dlaczego moja świnka morska chudnie?",
+   "description": "Chudnięcie świnki morskiej często wskazuje na bolące zęby, kłopoty z jelitami albo nadczynność tarczycy. Sprawdź, kiedy to nagły przypadek, kiedy dzwonić dzisiaj i jak ważyć.",
+   "answer": "Świnki morskie często chudną z powodu bolących lub przerośniętych zębów, kłopotów z jelitami, infekcji albo, u starszych zwierząt, nadczynności tarczycy. Każdy spadek wagi, którego nie umiesz wyjaśnić, wymaga weterynarza, nawet jeśli świnka nadal je. Jeśli przestała jeść albo robi mało bobków lub wcale, nie czekaj. Zadzwoń do weterynarza od razu, także w nocy.",
+   "signs": [
+    "Przestała jeść, je dużo mniej albo tylko obwąchuje jedzenie",
+    "Dużo mniej bobków niż zwykle, brak bobków albo biegunka",
+    "Oddycha z otwartym pyszczkiem albo z trudem łapie powietrze",
+    "Spuchnięty brzuch, drgawki, wiotkość, zimne ciało albo leży nieruchomo i nie reaguje",
+    "Krew w moczu, parcie lub piszczenie przy sikaniu albo brak moczu",
+    "Waga znów spadła przy drugim ważeniu",
+    "Chudnie, ale je jak zwykle albo więcej niż zwykle",
+    "Mokra broda, ślinienie się albo wypuszczanie jedzenia podczas żucia",
+    "Wypadanie sierści, strupy na skórze albo ciągłe drapanie",
+    "Jedna nieco niższa waga, ale jedzenie i bobki bez zmian",
+    "Tył wygląda szczuplej, ale waga jest stała"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza albo kliniki całodobowej, także w nocy. Świnka morska, która nie je albo nie robi bobków, może szybko stracić siły, więc nie czekaj do następnego ważenia.",
+    "today": "Zadzwoń dzisiaj do weterynarza, który przyjmuje świnki morskie, i poproś o najwcześniejszy termin. Zabierz notatki o wadze. Jeśli przed wizytą spadnie jedzenie lub liczba bobków, potraktuj to jak nagły przypadek.",
+    "watch": "Zważ ją jutro o tej samej porze na tej samej wadze. Jeśli waga nadal jest niższa, zadzwoń do weterynarza jeszcze tego dnia. Sprawdzaj dalej jedzenie i bobki.",
+    "none": "Zaznacz wszystko, co pasuje. Jeśli nie masz pewności, najpierw zważ świnkę i obejrzyj bobki."
+   },
+   "causes": [
+    [
+     "Choroba zębów",
+     "Wypuszcza jedzenie, mokra broda, wybiera miękkie jedzenie, interesuje się jedzeniem, ale go nie zjada",
+     "Weterynarz ogląda zęby trzonowe, często w znieczuleniu i ze zdjęciami rentgenowskimi. Skracanie może wymagać powtarzania."
+    ],
+    [
+     "Kłopoty z jelitami",
+     "Je mniej, małe lub nieliczne bobki, biegunka, skulona postawa",
+     "To może szybko stać się stanem krytycznym. Weterynarz może podać płyny, wesprzeć karmienie i zastosować inne leczenie."
+    ],
+    [
+     "Infekcja",
+     "Łzawiące oczy lub katar, głośny oddech, przechylona głowa, słabe jedzenie",
+     "Weterynarz szuka źródła i dobiera antybiotyk bezpieczny dla świnek morskich."
+    ],
+    [
+     "Kamienie w pęcherzu lub nerkach",
+     "Krew w moczu, parcie, piszczenie, skulona postawa, słaby apetyt",
+     "Zablokowanie zagraża życiu. Weterynarz robi zdjęcia rentgenowskie lub USG, a niektóre kamienie wymagają operacji."
+    ],
+    [
+     "Nadczynność tarczycy",
+     "Chudnie mimo dobrego apetytu, pije więcej, niespokojna, miękkie bobki; zwykle powyżej trzech lat",
+     "Weterynarz sprawdza poziom hormonów tarczycy i bada szyję. Leczenie może to opanować."
+    ],
+    [
+     "Roztocza",
+     "Silne swędzenie, strupy, wypadanie sierści, mało energii",
+     "Silne swędzenie może wywołać drgawki. Weterynarz potwierdza roztocza i zapisuje bezpieczne leczenie przeciw pasożytom."
+    ]
+   ],
+   "steps": [
+    "Jeśli pasuje którykolwiek pilny objaw, najpierw zadzwoń do weterynarza. Potem podaj świeże siano, wodę i ulubione warzywo i obserwuj, czy świnka naprawdę żuje i połyka.",
+    "Przez najbliższe godziny policz bobki na czystym kawałku podłoża i porównaj ich wielkość z bobkami towarzysza z klatki.",
+    "Zważ świnkę na wadze kuchennej w pudełku lub misce. Zapisz gramy, datę i godzinę.",
+    "Obejrzyj brodę, przednie zęby, skórę i okolice ogonka. Nie wkładaj niczego do pyszczka i nie skracaj zębów sam.",
+    "Zadzwoń do weterynarza, zanim spróbujesz karmić strzykawką. Zapytaj, czy świnka tego potrzebuje, czym i jak karmić.",
+    "Nie podawaj ludzkich leków ani resztek antybiotyków. Niektóre popularne antybiotyki mogą zabić świnkę morską."
+   ],
+   "sections": [
+    {
+     "h": "Dlaczego moja świnka morska chudnie, ale nadal je?",
+     "p": [
+      "Przyjrzyj się dokładnie, co dzieje się przy misce. Świnka z bolącymi zębami może nadal interesować się jedzeniem, ale je wypuszczać albo połykać bardzo mało. Wiele takich problemów dotyczy zębów trzonowych, więc prawidłowe siekacze niczego nie wykluczają. Jeśli naprawdę je dobrze albo więcej niż dawniej, możliwa jest nadczynność tarczycy, głównie po trzecim roku życia. Zapalenie ucha może też objawiać się niemal tylko chudnięciem. Zadzwoń do weterynarza dzisiaj."
+     ]
+    },
+    {
+     "h": "Ile utraty wagi to za dużo i jak często ważyć?",
+     "p": [
+      "Waż świnkę co tydzień o tej samej porze dnia. W dużym brytyjskim badaniu połowa dorosłych świnek ważyła od 900 do 1190 g, ale zdrowa waga bywa różna. Porównuj świnkę z jej własnymi wcześniejszymi wynikami. Źródła, z których korzystaliśmy, nie podają bezpiecznej liczby gramów. Utrata 50 g to 5 procent wagi zwierzęcia ważącego 1000 g, ale 7 procent przy 700 g. RSPCA Australia pisze, że każda niewyjaśniona utrata wagi wymaga weterynarza od razu."
+     ]
+    },
+    {
+     "h": "Dlaczego moja świnka morska traci wagę i sierść?",
+     "p": [
+      "Częstą przyczyną są roztocza. Powodują silne swędzenie, strupy i wypadanie sierści, a mocno dotknięta świnka może chudnąć. Brak witaminy C też może powodować wypadanie sierści, razem z opuchniętymi stawami i luźnymi zębami. U samic cysty jajników produkujące hormony mogą przerzedzać sierść, często po obu stronach i bez swędzenia. Cysty mogą też zmniejszać apetyt. W domu te przyczyny wyglądają podobnie, więc niech weterynarz obejrzy skórę, zęby i brzuch."
+     ]
+    },
+    {
+     "h": "Czy to normalne, że stara świnka morska chudnie?",
+     "p": [
+      "Nie zrzucaj tego na wiek. Świnki morskie uchodzą za starsze mniej więcej od trzech lat. Niektóre tracą mięśnie nad biodrami, gdy mniej się ruszają, więc tył może wyglądać kościście. Spadek wagi to jednak co innego. U starszych zwierząt może wynikać z chorób zębów, jelit, nerek albo z tarczycy. Wood Green radzi, żeby najpierw pójść do weterynarza, zanim zmienisz dietę. Waż co tydzień, żeby szybko zauważyć zmianę."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "dlaczego-moj-szczur-kicha",
+   "short": "Kicha",
+   "title": "Dlaczego mój szczur kicha? Kiedy się martwić i co robić",
+   "h1": "Dlaczego mój szczur kicha?",
+   "description": "Kichanie szczura może wynikać z kurzu, amoniaku albo infekcji klatki piersiowej. Sprawdź, które objawy wymagają weterynarza dziś w nocy, a które telefonu dzisiaj, i co zmienić w domu.",
+   "answer": "Szczury kichają, gdy kurz lub amoniak drażnią drogi oddechowe albo gdy mają infekcję układu oddechowego, co u szczurów jest bardzo częste. Więcej niż kilka kichnięć w ciągu godziny lub dwóch wymaga wizyty u weterynarza, nawet jeśli szczur zachowuje się normalnie. Oddychanie z otwartym pyszczkiem, mocno pracujące boki lub świszczący oddech to nagły przypadek. Zadzwoń do weterynarza od razu, także w nocy.",
+   "signs": [
+    "Oddycha z otwartym pyszczkiem albo łapie powietrze",
+    "Boki lub brzuch unoszą się mocno przy każdym oddechu",
+    "Kaszel albo świszczący lub trzeszczący dźwięk przy oddychaniu",
+    "Głowa przechylona na bok albo traci równowagę",
+    "Siedzi skulony i prawie się nie rusza albo odmawia całego jedzenia",
+    "Więcej niż kilka kichnięć w ciągu godziny lub dwóch",
+    "Klikanie lub posapywanie, ale oddycha swobodnie",
+    "Czerwone lub rdzawe strupy wokół nosa albo oczu",
+    "Je mniej, chudnie albo sierść jest matowa i nastroszona",
+    "Jedno lub dwa kichnięcia, potem kilka godzin spokoju",
+    "Krótkie kichnięcie po wsypaniu świeżej ściółki"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza albo kliniki całodobowej, także w nocy, i powiedz, że szczur ma trudności z oddychaniem albo jest bardzo chory. W drodze trzymaj go w spokoju w małym, przewiewnym transporterze.",
+    "today": "Zadzwoń dzisiaj do weterynarza, który przyjmuje szczury, i poproś o najwcześniejszy termin. Infekcje klatki piersiowej u szczurów mogą się pogorszyć w ciągu kilku dni, więc zadzwoń ponownie od razu, jeśli zmieni się oddech.",
+    "watch": "Usuń kurz i zapachy, potem policz kichnięcia rano i wieczorem i zważ szczura. Zadzwoń do weterynarza, jeśli kichanie często wraca albo pojawi się jakikolwiek nowy objaw.",
+    "none": "Zaznacz wszystko, co teraz widzisz lub słyszysz. Najpierw posiedź chwilę cicho przy klatce, bo szczury ukrywają chorobę."
+   },
+   "causes": [
+    [
+     "Infekcja bakteryjna, często Mycoplasma",
+     "Kichanie, pociąganie nosem, rdzawe zabarwienia, szorstka sierść, później chudnięcie i trudny oddech",
+     "Weterynarz może przepisać antybiotyki. Łagodzą objawy, ale Mycoplasmy nie da się wyleczyć i często nawraca."
+    ],
+    [
+     "Kurz, amoniak lub silne zapachy",
+     "Kichanie przy świeżej ściółce, brudnej klatce, dymie, świecach albo sprayach do sprzątania",
+     "Usuwa się czynnik drażniący. Podrażnione drogi oddechowe ułatwiają infekcję, więc dalsze kichanie nadal wymaga weterynarza."
+    ],
+    [
+     "Infekcja wirusowa",
+     "Kichanie, unikanie jasnego światła, opuchnięta szyja, czerwonawa wydzielina wokół oczu",
+     "Często trwa dwa do trzech tygodni i łatwo się roznosi. Weterynarz sprawdza, czy nie doszła infekcja bakteryjna."
+    ],
+    [
+     "Stres przy infekcji",
+     "Kichanie lub czerwone zabarwienia po przeprowadzce, bójce albo hałaśliwych dniach",
+     "Stres może osłabiać odporność. Weterynarz szuka choroby, a ty uspokajasz otoczenie."
+    ],
+    [
+     "Infekcja, która dotarła do płuc",
+     "Świszczący oddech, mocno pracujące boki, otwarty pyszczek, skulone ciało, chudnięcie",
+     "To nagły przypadek. Klinika może podać tlen, płyny i kilka leków."
+    ]
+   ],
+   "steps": [
+    "Jeśli pasuje którykolwiek pilny objaw, najpierw zadzwoń do weterynarza. W innym razie obserwuj szczura z daleka przez kilka minut. Patrz na boki i pyszczek i nasłuchuj świstów, trzeszczenia lub klikania.",
+    "Nagraj kichanie lub dźwięk telefonem i zapisz, ile kichnięć słyszysz w ciągu godziny.",
+    "Usuń zabrudzoną ściółkę i każdą pylącą, sosnową lub cedrową. Zastąp ją zwykłą ściółką z papieru.",
+    "Nie dopuszczaj do pokoju dymu, e-papierosów, świec, sprayów i pachnących środków czystości. Zapewnij klatce świeże powietrze bez przeciągu.",
+    "Zważ szczura na wadze kuchennej i zanotuj, co je, żeby weterynarz zobaczył ewentualny spadek.",
+    "Trzymaj z daleka nowe lub odwiedzające szczury. Zapytaj weterynarza, zanim rozdzielisz towarzyszy z klatki, i nie podawaj resztek ani ludzkich leków."
+   ],
+   "sections": [
+    {
+     "h": "Dlaczego mój szczur dużo kicha, ale zachowuje się normalnie?",
+     "p": [
+      "Szczury ukrywają chorobę, więc normalne zachowanie nie wyklucza infekcji. Wczesne objawy mogą być bardzo małe, jak sporadyczne kichnięcie i trochę czerwonego strupa przy nosie. W ciągu kilku dni do tygodnia niektóre szczury chorują bardzo ciężko. RSPCA Australia zaleca wizytę u weterynarza przy więcej niż kilku kichnięciach w ciągu godziny lub dwóch. PetMD jest surowsze i chce, żeby każdy szczur z objawami infekcji dróg oddechowych od razu trafił do weterynarza."
+     ]
+    },
+    {
+     "h": "Czy to normalne, że nowy szczur kicha w pierwszych dniach?",
+     "p": [
+      "Zdarza się, ale nie zbywaj tego jako przyzwyczajania się. Większość szczurów nosi w sobie Mycoplasmę, a stres przeprowadzki może osłabiać ich obronę. Kurz z nowej ściółki może to nasilać. Trzymaj nowego szczura oddzielnie od pozostałych przez co najmniej dwa tygodnie. Zadzwoń do weterynarza dzisiaj, jeśli kichanie jest częste albo zauważysz czerwone strupy, klikanie lub słaby apetyt. Zadzwoń od razu, jeśli szczur świszcze albo ma trudności z oddychaniem."
+     ]
+    },
+    {
+     "h": "Czy czerwona wydzielina wokół nosa szczura to krew?",
+     "p": [
+      "Zwykle to porfiryna, czerwony barwnik we łzach, wytwarzany przez gruczoł za okiem. Spływa przez nos i zasycha w strupy, które wyglądają jak krew. Możesz znaleźć ją też na przednich łapkach po myciu. Gruczoł produkuje jej więcej, gdy szczur jest zestresowany lub chory. Dlatego to powód, żeby zadzwonić do weterynarza, zwłaszcza przy kichaniu. Jeśli wygląda jak świeża, płynąca krew, zadzwoń od razu."
+     ]
+    },
+    {
+     "h": "Mój szczur kicha z podekscytowania albo klika. Co to znaczy?",
+     "p": [
+      "Nie znaleźliśmy źródła weterynaryjnego, które uznaje podekscytowanie za bezpieczne wyjaśnienie kichania. Policz kichnięcia także wtedy, gdy szczur jest spokojny. Klikanie, czasem nazywane snickingiem, jest wymienianym objawem przewlekłej choroby układu oddechowego u szczurów. Zadzwoń do weterynarza dzisiaj przy klikaniu, nawet jeśli pojawia się i znika. Świszczący lub trzeszczący oddech należy do objawów zaawansowanych, tak samo jak oddychanie brzuchem lub otwartym pyszczkiem. Te wymagają weterynarza od razu."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "dlaczego-moja-papuzka-falista-jest-nastroszona",
+   "short": "Nastroszona",
+   "title": "Dlaczego moja papużka falista jest nastroszona? Zimno, odpoczynek czy choroba",
+   "h1": "Dlaczego moja papużka falista jest nastroszona?",
+   "description": "Papużki stroszą pióra, żeby się ogrzać, ale długie siedzenie nastroszonej może oznaczać chorobę. Sprawdź, które objawy znaczą „dzwoń do weterynarza od razu” i jak ogrzać chorego ptaka.",
+   "answer": "Papużki stroszą pióra, żeby zatrzymać ciepłe powietrze, więc krótkie okresy w chłodnym pokoju mogą być normalne. Papużka, która długo pozostaje nastroszona, może marznąć albo być chora, a ptaki świetnie ukrywają chorobę. Zadzwoń do weterynarza od razu, także w nocy, jeśli papużka siedzi na dnie klatki, jest osłabiona albo przy każdym oddechu podrzuca ogonem.",
+   "signs": [
+    "Ogon unosi się i opada przy każdym oddechu, gdy siedzi",
+    "Oddycha z otwartym dziobem albo świszczy",
+    "Leży lub kuli się na dnie klatki",
+    "Osłabiona, spada z patyczka, ciągle drga albo nie reaguje na mnie",
+    "Wcale nie je, napina się albo w kupkach jest krew",
+    "Długo pozostaje nastroszona, nawet w ciepłym pokoju",
+    "Śpi więcej niż zwykle albo ma zamknięte oczy w ciągu dnia",
+    "Je mniej albo wyraźnie schudła",
+    "Kupek jest mniej, są rzadkie albo mają nowy kolor",
+    "Stroszy się w chłodnym pokoju, potem się wygładza i staje się ruchliwa",
+    "Odpoczywa na jednej nodze, potem normalnie używa obu łapek"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza ptaków albo kliniki całodobowej, która przyjmuje ptaki, o każdej porze. Trzymaj papużkę w cieple, ciemności i ciszy, gdy organizujesz dojazd.",
+    "today": "Zadzwoń dzisiaj do weterynarza, który przyjmuje ptaki, jak najszybciej, nawet jeśli papużka ożywi się na twój widok. Jeśli przestanie siedzieć na patyczku, osłabnie, usiądzie na dnie klatki albo będzie miała trudności z oddychaniem, jedź od razu.",
+    "watch": "Sprawdź, czy w pokoju nie jest chłodno, i zaraz spójrz jeszcze raz. Zanotuj jedzenie i kupki i zadzwoń do weterynarza, jeśli stroszenie trwa albo cokolwiek innego się zmieni.",
+    "none": "Zaznacz wszystko, co teraz widzisz. Najpierw poobserwuj z daleka przez kilka minut, bo ptaki mają skłonność do ukrywania słabości."
+   },
+   "causes": [
+    [
+     "Chłodny pokój albo odpoczynek",
+     "Stroszy się, potem wygładza, rusza się i je jak zwykle",
+     "Ogrzej pokój i obserwuj. Jeśli stroszenie nie ustępuje, zadzwoń do weterynarza."
+    ],
+    [
+     "Infekcja lub podrażnienie dróg oddechowych",
+     "Rozczochrana, zamknięte oczy, unoszący się ogon, kichanie, świszczący oddech lub zmieniony głos",
+     "Szybka pomoc weterynaryjna. Niektóre ptaki potrzebują tlenu jeszcze przed badaniem."
+    ],
+    [
+     "Ogólna choroba",
+     "Nastroszona, cicha, śpi więcej, je mniej, zmienione kupki",
+     "Weterynarz bada ptaka i może zaproponować testy, żeby znaleźć przyczynę."
+    ],
+    [
+     "Zatrzymanie jajka u samicy",
+     "Na dnie klatki, osłabiona, napina się, spuchnięty brzuch, unoszący się ogon",
+     "Pilna pomoc weterynaryjna, często ze zdjęciem rentgenowskim. Niektóre ptaki potrzebują pomocy, żeby zniosły jajko."
+    ],
+    [
+     "Opary z przegrzanych patelni nieprzywierających",
+     "Nagłe trudności z oddychaniem lub zasłabnięcie po gotowaniu",
+     "Nagły przypadek. Te opary mogą nagle zabić ptaki."
+    ]
+   ],
+   "steps": [
+    "Obserwuj papużkę po cichu z drugiego końca pokoju. Patrz, czy ogon się unosi, czy oczy są zamknięte i czy potrafi usiąść na patyczku.",
+    "Jeśli pasuje którykolwiek pilny objaw, najpierw zadzwoń do weterynarza, który przyjmuje ptaki.",
+    "Ogrzej pokój do 27 do 32°C, zanim weterynarz zobaczy ptaka. Postaw termometr blisko klatki.",
+    "Zakryj transporter lub klatkę ze wszystkich stron oprócz jednej, żeby zatrzymać przeciągi. Zachowaj w pokoju ciszę i zostaw miejsce na powietrze.",
+    "Sprawdź, czy ptak się nie przegrzewa. Jeśli dyszy albo rozkłada skrzydła, prawdopodobnie jest mu za gorąco, więc zmniejsz ogrzewanie.",
+    "Nie podawaj żadnych leków ze sklepu zoologicznego. Mogą zmarnować czas, którego ptak nie ma, a przyczynę musi znaleźć weterynarz."
+   ],
+   "sections": [
+    {
+     "h": "Kiedy to normalne, że papużka jest nastroszona albo stoi na jednej nodze?",
+     "p": [
+      "Stroszenie zatrzymuje ciepłe powietrze, a ptaki często odpoczywają z jedną nogą schowaną w piórach, żeby tracić mniej ciepła. Liczy się to, jak długo to trwa i co jeszcze widzisz. Papużka, która szybko się wygładza, rusza się i je jak zwykle, martwi mniej. Taka, która jest stale nastroszona albo siedzi nisko nad łapkami, może marznąć albo być chora. Zadzwoń do weterynarza dzisiaj, jeśli ogrzanie pokoju niczego nie zmienia. Kulawizna albo nieużywanie jednej łapki też wymaga telefonu dzisiaj."
+     ]
+    },
+    {
+     "h": "Dlaczego moja papużka jest nastroszona i śpiąca albo siedzi na dnie klatki?",
+     "p": [
+      "Spanie więcej niż zwykle jest u ptaków objawem choroby. Siedzenie na dnie klatki jest poważniejsze. Merck traktuje ptaka, który kuli się, jest osłabiony albo leży na dnie klatki, jako nagły przypadek. U samicy może to oznaczać zatrzymane jajko. Nie czekaj, żeby zobaczyć, jak minie noc. VCA zauważa, że gdy domowy ptak pokazuje objawy, jest zwykle chory od dni lub tygodni."
+     ]
+    },
+    {
+     "h": "Co jeśli papużka jest nastroszona i drży albo podrzuca ogonem?",
+     "p": [
+      "Samo drżenie nie mówi, czy papużce jest zimno, czy jest chora. Ogrzej pokój i zadzwoń do weterynarza dzisiaj. Jeśli ciągle drga, traci równowagę albo spada, zadzwoń od razu. Unoszenie ogona przy każdym oddechu oznacza, że ptak z trudem oddycha. VCA pisze, że ptak, który tak robi, powinien natychmiast trafić do weterynarza. Trzymaj go w spokoju i nie dotykaj bardziej, niż to konieczne."
+     ]
+    },
+    {
+     "h": "Jak ciepło trzymać chorą papużkę?",
+     "p": [
+      "Merck radzi pokój o temperaturze 27 do 32°C, dopóki weterynarz nie zobaczy ptaka. Jeśli nie możesz ogrzać pokoju, proponuje podkładkę grzewczą na niskim ustawieniu, pod klatką i wokół niej. Połóż ręczniki między podkładką a klatką. Taki układ ma dawać 24 do 29°C. Dyszenie lub rozłożone skrzydła oznaczają, że prawdopodobnie jest za gorąco. Ciepło oszczędza siły, ale nie leczy choroby, więc nigdy nie zastępuje weterynarza."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "dlaczego-moj-pyton-krolewski-nie-je",
+   "short": "Nie je",
+   "title": "Dlaczego mój pyton królewski nie je? Kiedy dzwonić do weterynarza",
+   "h1": "Dlaczego mój pyton królewski nie je?",
+   "description": "Zimne terrarium, stres, wylinka albo zima często odbierają pytonowi królewskiemu apetyt, ale może to też być choroba. Sprawdź, które objawy wymagają weterynarza od razu i co sprawdzić w domu.",
+   "answer": "Pytony królewskie często odmawiają jedzenia z powodu stresu, zimnego terrarium, zbliżającej się wylinki albo zimy. Choroba może wyglądać tak samo. Zdrowy dorosły o stałej wadze może pościć tygodniami. Młody wąż albo każdy wąż, który chudnie, potrzebuje weterynarza znacznie wcześniej. Jeśli oddycha z otwartym pyskiem, puszcza bąbelki albo leży bezwładnie, zadzwoń do weterynarza od razu.",
+   "signs": [
+    "Oddychanie z otwartym pyskiem, świszczenie, bulgotanie albo bąbelki z nosa lub pyska",
+    "Leży bezwładnie, nie zwija się i nie odsuwa",
+    "Czerwone łuski na brzuchu albo wąż wygląda na osłabionego, na przykład samica z jajami",
+    "Ukąszenie od żywej myszy lub szczura, nawet małe",
+    "Skręca szyję, patrząc w górę, albo nie potrafi sam się odwrócić",
+    "Mętny lub serowaty śluz w pysku albo czerwone, opuchnięte dziąsła",
+    "Waga spadła o 10 procent lub więcej albo kręgosłup wygląda ostrzej",
+    "Młody wąż odmówił dwóch posiłków z rzędu",
+    "Maleńkie czarne lub czerwone kropki poruszające się wokół oczu lub brody",
+    "Dorosły opuszcza posiłek lub dwa, waga stała, zachowuje się normalnie",
+    "Mętne niebieskie oczy i matowa skóra przed wylinką"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza gadów albo kliniki całodobowej, nawet w nocy. Powiedz, co widzisz, i zapytaj, jak utrzymać ciepło węża w drodze.",
+    "today": "Zadzwoń dzisiaj do weterynarza gadów i poproś o najwcześniejszy termin. Przygotuj wagę, datę ostatniego posiłku i temperatury w terrarium.",
+    "watch": "Sprawdź terrarium, waż węża co tydzień i zapisuj każdy odmówiony posiłek. Jeśli pominie więcej niż dwa posiłki poza okresem wylinki, umów wizytę u weterynarza, nawet gdy waga jest stała.",
+    "none": "Na razie nic nie zaznaczono. Sprawdź oddech, pysk, skórę i kręgosłup, potem zaznacz wszystko, co pasuje."
+   },
+   "causes": [
+    [
+     "Stres lub nowy dom",
+     "Ukrywa się, niedawno się przeprowadził albo nie ma gdzie poczuć się osłonięty",
+     "Często zaczyna jeść, gdy się oswoi, co może zająć tygodnie. Weterynarz, jeśli się przeciąga albo waga spada"
+    ],
+    [
+     "Terrarium za zimne albo wilgotność nieodpowiednia",
+     "Termometry pokazują wartości poza zakresem albo stara skóra schodzi kawałkami",
+     "Apetyt może wrócić, gdy terrarium będzie w porządku. Zimny wąż łatwiej też choruje"
+    ],
+    [
+     "Wylinka, zima lub okres rozrodczy",
+     "Mętne oczy, chłodniejsze miesiące albo samica z jajami",
+     "Zwykle mija. Osłabiona lub niereagująca samica, która może nosić jaja, potrzebuje weterynarza od razu"
+    ],
+    [
+     "Infekcja dróg oddechowych",
+     "Śluz, świszczenie, bulgotanie, bąbelki albo otwarty pysk",
+     "Weterynarz szuka przyczyny i może zrobić zdjęcia rentgenowskie lub wymazy. Ciężkie przypadki wymagają leczenia w klinice"
+    ],
+    [
+     "Zgnilizna pyska",
+     "Czerwone lub krwawiące dziąsła, gęsty lub serowaty śluz, kwaśny zapach",
+     "Wymaga leczenia u weterynarza, często przez tygodnie. Może wystąpić razem z infekcją płuc"
+    ],
+    [
+     "Roztocza lub pasożyty wewnętrzne",
+     "Poruszające się kropki, długie kąpiele, kropki w wodzie albo chudnięcie",
+     "Weterynarz rozpoznaje pasożyta i leczy. Przy roztoczach całe terrarium wymaga gruntownego czyszczenia"
+    ]
+   ],
+   "steps": [
+    "Obejrzyj oddech, wargi, brzuch i kręgosłup przy dobrym świetle. Jeśli cokolwiek pasuje do objawu „teraz”, przerwij tutaj i zadzwoń.",
+    "Zmierz temperaturę po ciepłej i po chłodnej stronie dwoma termometrami. Ustaw ogrzewanie przez termostat, a każdą lampę zabezpiecz osłoną.",
+    "Zważ węża na elektronicznej wadze kuchennej i zapisz wynik z datą. Powtarzaj raz w tygodniu, w tym samym momencie.",
+    "Sprawdź, czy z każdej strony jest ciasna kryjówka i czy jest świeża woda. Potem zostaw węża w spokoju, zwłaszcza w czasie wylinki.",
+    "Przy następnym karmieniu wieczorem podaj szczypcami jednego rozmrożonego, ogrzanego gryzonia. Nie powinien być szerszy niż wąż.",
+    "Nie wpychaj jedzenia na siłę do pyska i nigdy nie zostawiaj w terrarium żywego gryzonia. Karmienie na siłę to zadanie dla weterynarzy."
+   ],
+   "sections": [
+    {
+     "h": "Czy pyton królewski może nie jeść 2 tygodnie, 2 miesiące, 6 miesięcy albo rok?",
+     "p": [
+      "Zdrowe dorosłe jedzą zwykle co jeden do dwóch tygodni, więc dwutygodniowa przerwa może być tylko jednym opuszczonym posiłkiem. Niektóre odmawiają jedzenia przez tygodnie lub miesiące po przeprowadzce albo zimą.",
+      "Żadne z naszych źródeł nie podaje liczby miesięcy, która jest bezpieczna. Jedno radzi iść do weterynarza po więcej niż kilku opuszczonych posiłkach poza wylinką. Jeśli wąż nie je od dwóch miesięcy, sześciu miesięcy albo roku, umów badanie, nawet gdy wygląda dobrze."
+     ]
+    },
+    {
+     "h": "Ile utraty wagi to za dużo i co z młodymi?",
+     "p": [
+      "Zadzwoń do weterynarza przy 10 procentach. Dla dorosłego ważącego 1500 g to 150 g. To zasada orientacyjna, a nie bezpieczny limit. Stałe spadanie lub ostrzejszy kręgosłup to powód, by zadzwonić wcześniej.",
+      "Młodych nie ocenia się według postów dorosłych. Młode pytony rosną i potrzebują jedzenia co najmniej raz w tygodniu. Zadzwoń po dwóch odmówionych posiłkach albo wcześniej, jeśli spada waga."
+     ]
+    },
+    {
+     "h": "Dlaczego nie je po wylince, zimą albo w nowym domu?",
+     "p": [
+      "Wiele węży odmawia jedzenia podczas wylinki, która może trwać 7 do 14 dni. Jeśli twój nadal odmawia po zejściu starej skóry, sprawdź, czy nie została skóra albo nakładki na oczach. Nie zdejmuj nakładek z oczu sam. Zadzwoń do weterynarza, jeśli zostają, bo mogą uszkodzić oko.",
+      "Zimą sprawdź, czy terrarium nie wychłodziło się razem z pokojem. Dorosłe mogą w tej porze roku też zwalniać. Nowy wąż może odmawiać jedzenia przez kilka tygodni. Dobrze jest zrobić badanie u weterynarza w ciągu tygodnia od przyniesienia go do domu."
+     ]
+    },
+    {
+     "h": "Czy to temperatura w terrarium, wilgotność, czy mrożona mysz?",
+     "p": [
+      "RSPCA proponuje 27 do 30°C w dzień z miejscem nagrzewania 30 do 32°C. Nocą może spadać do 24 do 27°C. Podaje wilgotność około 75 procent. PetMD podaje 40 do 60 procent dla pytonów, więc zapytaj weterynarza.",
+      "Rozmrożona mysz może być po prostu za zimna. Ogrzej ją w zamkniętym woreczku w gorącej wodzie do około 37°C. Nigdy nie podgrzewaj jej w mikrofalówce."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "dlaczego-kupki-mojego-krolika-sa-male",
+   "short": "Małe kupki",
+   "title": "Dlaczego kupki mojego królika są małe? Co znaczy każdy rodzaj kupek",
+   "h1": "Dlaczego kupki mojego królika są małe?",
+   "description": "Małe, miękkie, przyklejone albo brakujące kupki królika mogą być wczesnym znakiem zastoju jelitowego. Zobacz, jak wyglądają prawidłowe bobki i kiedy dzwonić do weterynarza od razu.",
+   "answer": "Małe, suche lub rzadsze bobki często oznaczają, że jelita zwalniają, co może być początkiem zastoju jelitowego. Zadzwoń do weterynarza dzisiaj. Zadzwoń od razu, jeśli królik dodatkowo je mniej, przestał robić bobki albo wygląda na chorego. Zdrowe bobki są okrągłe, suche i liczne. Miękkie, lepkie skupiska to cekotrofy, które króliki normalnie zjadają, więc ich znalezienie też jest powodem do telefonu.",
+   "signs": [
+    "Zupełny brak świeżych bobków",
+    "Małe lub nieliczne bobki i je mniej albo wcale",
+    "Maleńkie bobki pokryte przezroczystym lub żółtym śluzem",
+    "Wodnista biegunka albo każda rzadka kupa u młodego królika",
+    "Wzdęty brzuch albo cichy i chory z nielicznymi bobkami",
+    "Bobki nanizane na sierść, a królik jest cichy lub wygląda na chorego",
+    "Muchy lub larwy wokół brudnego tyłka",
+    "Bobki mniejsze, suchsze lub twardsze niż zwykle, nawet jeśli nadal je",
+    "Mniej bobków niż zwykle",
+    "Miękka lub papkowata kupa albo kupa przyklejona do tyłka",
+    "Miękkie, lepkie skupiska (cekotrofy) zostawione w klatce",
+    "Zniekształcone bobki albo cokolwiek innego niż normalne, okrągłe",
+    "Bobki nanizane na sierść podczas linienia, gdy królik dobrze je i robi dużo dużych bobków",
+    "Dużo okrągłych, suchych bobków, tak samo jak zwykle"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza albo kliniki całodobowej, która przyjmuje króliki, o każdej porze. Nie czekaj, czy pojawi się więcej bobków.",
+    "today": "Zadzwoń do weterynarza dzisiaj, jak najszybciej, i jeśli można, zabierz świeżą próbkę kupy. Jeśli królik przestanie jeść albo robić bobki, potraktuj to jak nagły przypadek.",
+    "watch": "Sprawdzaj bobki codziennie, a królika w linieniu szczotkuj codziennie. Zadzwoń do weterynarza, gdy tylko bobki staną się mniejsze lub rzadsze albo królik zje mniej.",
+    "none": "Zaznacz wszystko, co teraz widzisz. Jeśli królik przestał robić bobki lub jeść, zadzwoń do weterynarza od razu, nawet gdy nic więcej z listy nie pasuje."
+   },
+   "causes": [
+    [
+     "Zastój jelitowy (jelita zwalniają albo stają)",
+     "Bardzo małe bobki lub ich brak, czasem ze śluzem, je mniej, wzdęty brzuch",
+     "Pilna pomoc. Weterynarz może zrobić zdjęcia rentgenowskie, żeby wykluczyć niedrożność, a potem poda leki przeciwbólowe i leki pobudzające jelita."
+    ],
+    [
+     "Za mało siana, za dużo bogatego jedzenia",
+     "Niezjedzone lub papkowate cekotrofy, brudny tyłek, dużo granulatu lub przysmaków w diecie",
+     "Weterynarz sprawdza inne przyczyny i pomaga przejść na dietę opartą głównie na sianie."
+    ],
+    [
+     "Ból, stres lub choroba w innym miejscu",
+     "Mniejsze lub miękkie bobki i cichszy królik. Częste źródła to zęby, infekcje i kłopoty z moczem",
+     "Badanie, żeby znaleźć i leczyć przyczynę. Bobki często wracają do normy, gdy przyczyna jest leczona."
+    ],
+    [
+     "Nadwaga lub sztywne stawy",
+     "Prawidłowe cekotrofy rozgniecione w sierści, często u ciężkiego lub starszego królika",
+     "Plan odchudzania albo leczenie zapalenia stawów, żeby królik znów mógł dosięgnąć tyłka."
+    ],
+    [
+     "Połknięta sierść podczas linienia",
+     "Bobki połączone nitkami sierści jak sznur pereł",
+     "Codzienne szczotkowanie i dużo siana. Weterynarz jest potrzebny, jeśli bobki robią się małe albo królik wygląda na chorego."
+    ],
+    [
+     "Infekcja lub pasożyty",
+     "Wodnista biegunka, najczęściej u młodych królików",
+     "Pilna pomoc i badanie kupy, żeby znaleźć przyczynę. U małego królika liczy się każda godzina."
+    ]
+   ],
+   "steps": [
+    "Obejrzyj teraz kuwetę. Zanotuj, ile jest bobków w porównaniu z normą, ich wielkość i kształt oraz ewentualny śluz lub miękkie skupiska. Zapisz, kiedy ostatnio widziałeś świeże bobki i kiedy królik ostatnio jadł.",
+    "Zadzwoń do weterynarza, który przyjmuje króliki. Najpierw powiedz, czy królik je i robi bobki, potem opisz, co znalazłeś.",
+    "Włóż kilka świeżych bobków i miękkie skupiska do czystej torebki lub pojemnika, żeby zabrać je ze sobą. Weterynarz może chcieć je zbadać.",
+    "Trzymaj świeże siano i wodę w zasięgu. Niech królik wybiera sam i nie opóźniaj przez to telefonu.",
+    "Nie podawaj żadnych leków bez zgody weterynarza. Niektóre antybiotyki mogą bardzo rozchorować królika.",
+    "Jeśli tyłek jest brudny, utrzymuj go w czystości i często sprawdzaj, bo zaschnięta kupa przyciąga muchy. Zapytaj weterynarza, jak bezpiecznie go umyć.",
+    "Od teraz sprawdzaj bobki codziennie, a królika w linieniu szczotkuj codziennie."
+   ],
+   "sections": [
+    {
+     "h": "Jak wygląda prawidłowa kupa królika?",
+     "p": [
+      "Króliki robią dwa rodzaje kup. Te, które widzisz w kuwecie, są okrągłe, suche i kruche, zrobione głównie z przeżutego siana. Drugi rodzaj, cekotrofy, wygląda jak mała ciemna kiść winogron, jest miękki, błyszczący i brzydko pachnie. Króliki zjadają je prosto z tyłka, zwykle gdy nikt nie patrzy, bo zawierają ważne składniki odżywcze. U zdrowego królika rzadko je znajdziesz."
+     ]
+    },
+    {
+     "h": "Dlaczego kupki królika są małe, suche albo rzadsze niż zwykle?",
+     "p": [
+      "Małe bobki często znaczą, że przez jelita przechodzi mniej jedzenia. RWAF pisze, że małe i suche albo twardsze i mniej liczne bobki powinny wzbudzić alarm, a królik powinien trafić do weterynarza jak najszybciej. Bardzo małe lub brakujące bobki to główny objaw zastoju jelitowego, nagłego przypadku, w którym jelita zwalniają albo stają. Jeśli królik dodatkowo je mniej, jest cichy lub wzdęty, zadzwoń od razu. Po leczeniu zastoju pierwsze bobki bywają małe i zniekształcone. To oczekiwane, ale powiedz o tym weterynarzowi."
+     ]
+    },
+    {
+     "h": "Czy to miękka kupa, cekotrofy czy biegunka?",
+     "p": [
+      "Miękkie, lepkie skupiska zostawione w klatce to zwykle cekotrofy, których królik nie zjadł. Nasze źródła widzą to różnie. House Rabbit Society pisze, że dużo niezjedzonych cekotrofów często wskazuje na bogate jedzenie i za mało siana. PDSA zaleca wizytę u weterynarza, jeśli znajdziesz jakiekolwiek, bo króliki zostawiają je tylko wtedy, gdy coś jest nie tak. My idziemy za PDSA i radzimy telefon jeszcze tego samego dnia. Papkowata kupa jak pasta do zębów przyklejona do tyłka to zwykle źle uformowane cekotrofy, często od zbyt dużej ilości skrobiowego jedzenia, bólu lub stresu. Prawdziwa wodnista biegunka jest u dorosłych królików rzadka i w każdym wieku to poważny sygnał ostrzegawczy. U małego królika może zabić w ciągu godzin, więc idź do weterynarza od razu."
+     ]
+    },
+    {
+     "h": "Dlaczego bobki mojego królika są połączone w sznur?",
+     "p": [
+      "Bobki połączone nitkami sierści, jak sznur pereł, pokazują, że królik wydala połkniętą sierść. To częste podczas linienia. RWAF pisze, że można to obserwować, jeśli królik dobrze je i robi dużo dużych bobków. Jeśli jest cichy lub wygląda na chorego, może zaczynać się zastój jelitowy i potrzebuje pilnie weterynarza. Szczotkuj królika w linieniu codziennie, żeby połykał mniej sierści. Sierść zalegająca w jelitach zwykle jest skutkiem spowolnionych jelit, a nie przyczyną."
+     ]
+    },
+    {
+     "h": "Jak długo królik może nie robić bobków?",
+     "p": [
+      "Nie ma bezpiecznej liczby godzin. House Rabbit Society uznaje 12 godzin lub więcej bez jedzenia i bobków za nagły przypadek. PDSA ostrzega, że ponad sześć godzin bez jedzenia może prowadzić do zastoju jelitowego, który bywa śmiertelny. My przyjmujemy krótszą granicę. Jeśli nie widzisz świeżych bobków albo królik odmawia całego jedzenia, zadzwoń do weterynarza od razu i nie czekaj, aż upłyną godziny."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "dlaczego-moja-swinka-morska-nie-je",
+   "short": "Nie je",
+   "title": "Dlaczego moja świnka morska nie je? Kiedy to nagły przypadek",
+   "h1": "Dlaczego moja świnka morska nie je?",
+   "description": "Świnka morska, która przestaje jeść, może szybko dostać zastoju jelitowego. Sprawdź, które objawy znaczą „dzwoń od razu”, co może być przyczyną i co robić, gdy dzwonisz do weterynarza.",
+   "answer": "Świnki morskie skubią dniem i nocą, a ich jelita potrzebują stałego dopływu jedzenia. Częste przyczyny braku apetytu to bolące zęby, zastój jelitowy, ból lub choroba, za mało witaminy C, stres i upał. Jeśli świnka odmawia całego jedzenia, je mniej niż zwykle, robi mniej bobków lub wcale, albo jest skulona lub osłabiona, zadzwoń do weterynarza od razu, także w nocy. RSPCA pisze, że każda zmiana w jedzeniu lub bobkach wymaga weterynarza natychmiast.",
+   "signs": [
+    "Odmawia całego jedzenia, nawet ulubionych warzyw",
+    "Je mniej niż zwykle, nawet jeśli jeszcze je i robi bobki",
+    "Je miękkie warzywa, ale zostawia siano lub granulat",
+    "Mało, małe lub brak bobków albo biegunka",
+    "Skulona, zgrzyta zębami albo ma spuchnięty lub twardy brzuch",
+    "Wiotka, zimna w dotyku albo leży nieruchomo i nie reaguje",
+    "Ślini się, oddycha szybko i płytko albo jest osłabiona w ciepłym pokoju",
+    "Krew w moczu albo parcie lub piszczenie przy sikaniu",
+    "Wypuszcza jedzenie, ma mokrą brodę albo dziwnie żuje, ale je tyle co zwykle",
+    "Szorstka sierść, opuchnięte stawy albo kulawizna",
+    "Łzawiące oczy lub katar albo kichanie",
+    "Niedawno zmieniono jedzenie, ale je i robi bobki jak zwykle",
+    "Przeprowadzka albo nowy towarzysz, ale je i robi bobki jak zwykle"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza albo kliniki całodobowej, która przyjmuje świnki morskie, także w nocy. Świnka, która przestaje jeść, może dostać zastoju jelitowego, a to w ciągu doby lub dwóch może zagrażać życiu.",
+    "today": "Zadzwoń dzisiaj do weterynarza, który przyjmuje świnki morskie, i poproś o najwcześniejszy termin. Przygotuj godziny ostatniego posiłku i ostatnich bobków. Jeśli przed wizytą zacznie jeść mniej lub robić mniej bobków, zadzwoń od razu.",
+    "watch": "Sprawdzaj jedzenie i bobki kilka razy dzisiaj i zapisuj godziny. Waż świnkę codziennie na tej samej wadze. Zadzwoń do weterynarza od razu, jeśli je mniej niż zwykle albo robi mniej bobków.",
+    "none": "Zaznacz wszystko, co pasuje. Jeśli świnka przestała jeść, zadzwoń do weterynarza od razu, nawet gdy nic więcej z listy nie pasuje."
+   },
+   "causes": [
+    [
+     "Problemy z zębami",
+     "Wypuszcza jedzenie, mokra broda, zostawia siano lub twardsze jedzenie, chce jeść, ale nie zjada",
+     "Weterynarz sprawdza zęby trzonowe, często w znieczuleniu i ze zdjęciami rentgenowskimi. Niektóre świnki potrzebują skracania nawet co miesiąc."
+    ],
+    [
+     "Zastój jelitowy (jelita zwalniają)",
+     "Mały lub zerowy apetyt, mało bobków albo ich brak, skulona postawa, zgrzytanie zębami, wzdęty brzuch",
+     "Pilna pomoc, często ze zdjęciami rentgenowskimi, płynami, lekami przeciwbólowymi i dokarmianiem."
+    ],
+    [
+     "Za mało witaminy C",
+     "Słaby apetyt, szorstka sierść, opuchnięte stawy, kulawizna, chudnięcie",
+     "Weterynarz szuka też innych przyczyn i podaje witaminę C doustnie lub w zastrzyku."
+    ],
+    [
+     "Ból lub choroba w innym miejscu",
+     "Łzawiące oczy lub katar, kichanie, krew w moczu, parcie przy sikaniu",
+     "Badanie i testy, żeby znaleźć przyczynę. Weterynarz dobiera leki bezpieczne dla świnek morskich."
+    ],
+    [
+     "Stres lub nagła zmiana jedzenia",
+     "Je mniej po przeprowadzce, nowym towarzyszu, częstym braniu na ręce albo szybkiej zmianie karmy",
+     "Weterynarz wyklucza inne przyczyny. Nowe jedzenie wprowadza się powoli, przez dwa do czterech tygodni."
+    ],
+    [
+     "Przegrzanie",
+     "Ciepły pokój, ślinienie się, szybki płytki oddech, osłabienie, blade dziąsła",
+     "Pilne chłodzenie i pomoc. Świnki morskie mogą się przegrzać już od około 24 °C."
+    ]
+   ],
+   "steps": [
+    "Ustal, kiedy świnka ostatnio jadła i kiedy ostatnio zrobiła bobki. Zapisz obie godziny, bo weterynarz o nie zapyta.",
+    "Zadzwoń do weterynarza, który przyjmuje świnki morskie. Najpierw powiedz, jak długo nie je, potem opisz bobki i inne objawy.",
+    "Połóż w zasięgu świeże siano, wodę i ulubione warzywo. Obserwuj, czy naprawdę żuje i połyka, i nie opóźniaj przez to telefonu.",
+    "Jeśli w pokoju jest gorąco, a świnka się ślini, dyszy albo jest osłabiona, owiń ją chłodnym, mokrym ręcznikiem i jedź do weterynarza od razu. Nie trać czasu na długie chłodzenie w domu.",
+    "Zadzwoń do weterynarza, zanim spróbujesz karmić strzykawką. Zapytaj, czy świnka tego potrzebuje, czym i jak karmić.",
+    "Nie podawaj ludzkich leków ani resztek antybiotyków. Niektóre antybiotyki bezpieczne dla innych zwierząt mogą zabić świnkę morską.",
+    "Utrzymaj w pokoju ciszę i dotykaj świnki jak najmniej."
+   ],
+   "sections": [
+    {
+     "h": "Jak długo świnka morska może nie jeść?",
+     "p": [
+      "Żadne z naszych źródeł nie podaje bezpiecznej liczby godzin. Świnki morskie skubią dniem i nocą, a ich jelita zależą od ciągłego przepływu jedzenia. PDSA ostrzega, że świnka, która przestaje jeść, jest narażona na zastój jelitowy, który zagraża życiu. PetMD pisze, że zastój jelitowy bez leczenia może stać się śmiertelny w ciągu 24 do 48 godzin. RSPCA zaleca kontakt z weterynarzem natychmiast, jeśli zmienia się jedzenie albo bobków jest mniej lub wcale. Dlatego jeśli świnka odmawia całego jedzenia albo je mniej niż zwykle, zadzwoń od razu. Nie czekaj, aż upłyną godziny."
+     ]
+    },
+    {
+     "h": "Dlaczego moja świnka morska nie je i nie robi bobków, tylko siedzi bez ruchu?",
+     "p": [
+      "Potraktuj to jak nagły przypadek. Brak jedzenia, mało bobków lub ich brak, skulona postawa i zgrzytanie zębami to objawy zastoju jelitowego, w którym jelita zwalniają. Weterynarz może potrzebować zdjęć rentgenowskich, żeby zobaczyć gaz i ruch jelit. Spuchnięty brzuch z nagłym osłabieniem może oznaczać, że żołądek wypełnił się gazem i skręcił się, co może szybko zabić. Zimna świnka to też zły znak, bo VCA wiąże niską temperaturę ciała z mniejszą szansą przeżycia. Zadzwoń od razu."
+     ]
+    },
+    {
+     "h": "Dlaczego moja świnka morska je warzywa, ale nie siano?",
+     "p": [
+      "Pomyśl najpierw o zębach. Zęby świnek morskich rosną przez całe życie, a siano pomaga je ścierać. Bolące zęby mogą sprawić, że świnka odmawia twardszego jedzenia, ale nadal chce miększego. Problemy z zębami trzonowymi rzadko widać, gdy świnka jest przytomna, więc prawidłowe siekacze niczego nie wykluczają. PDSA pisze, że siano powinno stanowić 85 do 90 procent diety, a PetMD ostrzega, że za mało siana może spowalniać jelita. Zadzwoń do weterynarza od razu, bo RSPCA pisze, że każda zmiana w jedzeniu wymaga weterynarza natychmiast."
+     ]
+    },
+    {
+     "h": "Czy za mało witaminy C może sprawić, że świnka morska nie je?",
+     "p": [
+      "Tak. Świnki morskie nie potrafią wytwarzać witaminy C i muszą dostawać ją z jedzenia codziennie. Merck wymienia utratę apetytu, problemy z zębami, opuchnięte stawy, szorstką sierść i kulawiznę wśród objawów niedoboru. Witamina C w granulacie rozkłada się pod wpływem ciepła, światła i wilgoci, więc stary granulat może jej nie dawać dość. Dużo jej mają papryka, brokuł, pietruszka i jarmuż. Nie próbuj naprawiać samą witaminą C świnki, która przestała jeść. Przyczynę musi znaleźć weterynarz, a on ustali też dawkę."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "dlaczego-moj-chomik-ma-mokry-ogon",
+   "short": "Mokry ogon",
+   "title": "Dlaczego mój chomik ma mokry ogon? Kiedy to nagły przypadek",
+   "h1": "Dlaczego mój chomik ma mokry ogon?",
+   "description": "Mokry ogon to biegunka u chomika i może zabić w ciągu kilku dni. Sprawdź, które objawy znaczą „dzwoń od razu”, co go wywołuje i co robić, gdy czekasz na pomoc.",
+   "answer": "Mokry ogon to nazwa biegunki u chomików. Może wynikać z poważnej infekcji bakteryjnej, stresu, pasożytów, niektórych antybiotyków albo nagłej zmiany jedzenia. Chomiki szybko tracą płyny i ukrywają chorobę do czasu, aż są bardzo chore, więc mokry ogon może zabić w ciągu kilku dni, czasem nagle. Jeśli sierść pod ogonem jest mokra lub brudna albo bobki są miękkie lub płynne, zadzwoń od razu do weterynarza, który przyjmuje chomiki, także w nocy.",
+   "signs": [
+    "Mokra lub brudna sierść pod ogonem",
+    "Płynne lub wodniste bobki albo krew w nich",
+    "Bobki bardziej miękkie lub mokre niż zwykle, nawet jeśli sierść pod ogonem jest jeszcze czysta",
+    "Nie je ani nie pije",
+    "Skulony, śpiący lub osłabiony o porach, gdy zwykle jest aktywny",
+    "Zapadnięte lub matowe oczy",
+    "Spuchnięty lub twardy brzuch albo parcie",
+    "Coś różowego lub czerwonego wystaje z tyłka",
+    "Chudnie na wadze kuchennej",
+    "Je trochę mniej niż zwykle, ale bobki są twarde i suche",
+    "W tym tygodniu przeprowadzka, nowa klatka lub nowe jedzenie, ale bobki są twarde i suche",
+    "Zjadł więcej owoców lub warzyw niż zwykle, ale bobki są twarde i suche"
+   ],
+   "results": {
+    "now": "Zadzwoń od razu do weterynarza albo kliniki całodobowej, która przyjmuje chomiki, o każdej porze. Nie czekaj do rana, żeby zobaczyć, czy się poprawi. Tak małe zwierzę może bardzo szybko stracić siły.",
+    "today": "Zadzwoń dzisiaj do weterynarza, który przyjmuje chomiki, i poproś o pierwszy wolny termin. Sprawdzaj okolice pod ogonem co kilka godzin. Jeśli sierść zrobi się mokra lub brudna, bobki zmiękną albo chomik przestanie jeść, zadzwoń od razu.",
+    "watch": "Sprawdzaj bobki i sierść pod ogonem rano i wieczorem, trzymaj klatkę w ciszy i czystości i nie zmieniaj znów jedzenia. Zadzwoń do weterynarza od razu, gdy tylko zobaczysz miękkie bobki lub mokrą sierść.",
+    "none": "Zaznacz wszystko, co teraz widzisz. Obejrzyj okolice pod ogonem i kącik, którego chomik używa jako toalety. Jeśli sierść tam jest mokra lub brudna, zadzwoń do weterynarza od razu, nawet gdy nic więcej z listy nie pasuje."
+   },
+   "causes": [
+    [
+     "Proliferacyjne zapalenie jelit (bakteryjna infekcja jelit)",
+     "Głównie młode chomiki syryjskie, mniej więcej w wieku 3 do 10 tygodni. Wodnista biegunka, mokry ogon, brak apetytu, osłabienie",
+     "Płyny, antybiotyki i karmienie strzykawką, czasem w klinice. Niektóre chomiki umierają nawet przy wczesnej pomocy."
+    ],
+    [
+     "Inne infekcje jelit",
+     "Biegunka, odwodnienie, chudnięcie, czasem nagła śmierć. Niektóre rozprzestrzeniają się przez bobki",
+     "Badanie próbki bobków, płyny i właściwy lek dla danej przyczyny."
+    ],
+    [
+     "Biegunka po antybiotykach",
+     "Dorosły chomik, kilka dni po rozpoczęciu niektórych antybiotyków, na przykład penicyliny",
+     "Zadzwoń od razu do weterynarza, który je przepisał. Niektóre antybiotyki zaburzają bakterie jelitowe i mogą być dla chomików śmiertelne."
+    ],
+    [
+     "Pasożyty",
+     "Młode lub zestresowane chomiki z biegunką, czasem robaki widoczne w bobkach",
+     "Badanie próbki bobków i lek przeciw pasożytowi."
+    ],
+    [
+     "Nagła zmiana jedzenia albo za dużo świeżego jedzenia",
+     "Miękkie bobki po nowym granulacie, dużej ilości owoców lub warzyw albo słodkich przysmakach",
+     "Badanie, żeby wykluczyć infekcję, potem stała dieta z małymi ilościami świeżego jedzenia."
+    ],
+    [
+     "Niedrożność jelit lub wypadnięcie",
+     "Parcie, spuchnięty brzuch albo tkanka wystająca z tyłka, często po biegunce",
+     "Natychmiastowa pomoc w klinice."
+    ]
+   ],
+   "steps": [
+    "Zadzwoń do weterynarza, który przyjmuje małe zwierzęta, takie jak chomiki. Najpierw powiedz, że to mokry ogon, potem podaj wiek, kiedy to zauważyłeś i czy chomik je i pije.",
+    "Powiedz weterynarzowi o wszystkim, co niedawno się zmieniło, na przykład przeprowadzce, nowym chomiku, nowym jedzeniu albo antybiotykach. Jeśli możesz, zabierz świeże bobki w czystym pojemniku.",
+    "Jeśli mieszka we wspólnej klatce, przenieś go do osobnej, czystej klatki. Zapytaj weterynarza, czy pozostałe chomiki wymagają badania.",
+    "Zostaw świeżą wodę i zwykłe jedzenie w zasięgu. Nie dodawaj nowych rzeczy ani dodatkowych owoców i warzyw.",
+    "Nie podawaj żadnych leków, ani ludzkich, ani dla zwierząt, ani resztek antybiotyków. Niektóre antybiotyki mogą zabić chomika.",
+    "Utrzymuj w pokoju ciszę i temperaturę niezbyt wysoką i dotykaj chomika jak najmniej. Umyj ręce po dotknięciu go, jego ściółki lub bobków, bo niektóre z tych drobnoustrojów mogą przenosić się na ludzi."
+   ],
+   "sections": [
+    {
+     "h": "Czy mokry ogon to to samo co biegunka?",
+     "p": [
+      "Tak. Weterynarze używają określenia mokry ogon na biegunkę u chomików, niezależnie od przyczyny. Najlepiej znaną przyczyną jest proliferacyjne zapalenie jelit, infekcja bakterią Lawsonia intracellularis. Najmocniej dotyka młode chomiki syryjskie w wieku mniej więcej 3 do 10 tygodni, ale mokry ogon może wystąpić w każdym wieku. Inne drobnoustroje, pasożyty, niektóre antybiotyki i nagłe zmiany jedzenia mogą w domu wyglądać tak samo. Odróżnić je może tylko weterynarz, często dzięki próbce bobków."
+     ]
+    },
+    {
+     "h": "Jak szybko mokry ogon może zabić chomika?",
+     "p": [
+      "Źródła, z których korzystaliśmy, nie podają bezpiecznej liczby godzin. Wood Green pisze, że mokry ogon może być śmiertelny w ciągu dni, a PDSA wymienia nagłą śmierć wśród objawów. RSPCA ostrzega, że chomiki mogą bardzo szybko tracić siły i często pokazują tylko drobne objawy, aż są bardzo chore. Rady co do czasu też się różnią. PetMD pisze, że chomik z mokrym ogonem powinien najlepiej trafić do weterynarza zwierząt egzotycznych w ciągu 24 godzin, a RSPCA mówi, żeby iść natychmiast. Idziemy za szybszą radą: zadzwoń od razu, także w nocy."
+     ]
+    },
+    {
+     "h": "Czy chomik może przeżyć mokry ogon?",
+     "p": [
+      "Wiele może, zwłaszcza przy wczesnym leczeniu, ale źródła nie zgadzają się co do tego, jak to jest prawdopodobne. PetMD pisze, że wiele chomików wraca do pełni zdrowia, jeśli leczy się je wcześnie, często poprawiając się w ciągu dwóch do trzech dni. Wood Green pisze, że mokry ogon często słabo reaguje na leczenie, a VCA, że chomiki mogą umrzeć nawet przy wczesnym, silnym leczeniu. Nie czekaj więc, żeby zobaczyć, jak będzie. Chomiki, które wyzdrowieją, mogą później dostać niedrożności jelit albo wypadnięcia tkanki z tyłka. Zadzwoń do weterynarza od razu, jeśli zobaczysz parcie albo spuchnięty brzuch."
+     ]
+    },
+    {
+     "h": "Dlaczego mój chomik dostał mokrego ogona? Stres i inne czynniki",
+     "p": [
+      "Stres to najczęściej wymieniany czynnik. Merck wymienia podróż, tłok, operację, chorobę i zmiany diety. Wood Green dodaje zmiany otoczenia, obecność innego zwierzęcia w pobliżu i brudną klatkę. PetMD wymienia też upał i wysoką wilgotność. Za dużo owoców, warzyw lub słodkich przysmaków albo nagła zmiana granulatu też może rozstroić jelita. U dorosłych chomików niektóre antybiotyki, takie jak penicylina, mogą powodować biegunkę kilka dni po rozpoczęciu."
+     ]
+    },
+    {
+     "h": "Mój chomik ma mokry ogon, ale nie widzę biegunki. Czy to nadal mokry ogon?",
+     "p": [
+      "Traktuj to jak mokry ogon, dopóki weterynarz nie powie inaczej. Źródła, z których korzystaliśmy, łączą mokrą, brudną sierść pod ogonem z biegunką i nie opisują łagodnej odmiany. RSPCA wymienia mokre bobki lub biegunkę brudzącą tył jako powód do natychmiastowej wizyty u weterynarza. Sprawdź kącik toaletowy i ściółkę pod kątem miękkich bobków, ale nie pozwól, żeby szukanie opóźniło telefon."
+     ]
+    },
+    {
+     "h": "Czy mogę leczyć mokry ogon w domu?",
+     "p": [
+      "Nie. Chomiki z biegunką tracą dużo płynów, a tym bardziej, gdy przestają jeść. Weterynarze uzupełniają je płynami pod skórę lub doustnie i dobierają lek do przyczyny. Merck i RSPCA ostrzegają, że niektóre antybiotyki mogą być dla chomików śmiertelne albo powodować poważne kłopoty z jelitami, więc nigdy nie podawaj resztek ani ludzkich leków. W domu trzymaj chomika w ciszy, miej wodę i zwykłe jedzenie w zasięgu i zawieź go do weterynarza. Zapytaj weterynarza, zanim podasz cokolwiek strzykawką."
+     ]
+    }
+   ]
+  }
+ ]
+}

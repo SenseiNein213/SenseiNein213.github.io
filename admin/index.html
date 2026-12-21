@@ -7,19 +7,19 @@
   <meta name="referrer" content="no-referrer">
   <!-- Skrypty i style tylko z własnych plików; łączymy się wyłącznie z serwerem studia i logowaniem Firebase. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https: data:; connect-src 'self' https://api.mysticapp.pl https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; manifest-src 'self'; worker-src 'self'; form-action 'self'; base-uri 'none'">
-  <title>Łąka, panel Małych Łapek</title>
+  <title>Centrum Małych Łapek</title>
   <meta name="theme-color" content="#f6f0df" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1a14" media="(prefers-color-scheme: dark)">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Łąka">
+  <meta name="apple-mobile-web-app-title" content="Małe Łapki">
   <meta name="format-detection" content="telephone=no">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="../assets/panel-192.png">
-  <link rel="apple-touch-icon" href="../assets/panel-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/panel-180.png">
   <link rel="preload" href="../assets/nunito.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/admin.css?v=2ddddd91">
+  <link rel="stylesheet" href="../assets/admin.css?v=18b20761">
   <link rel="modulepreload" href="../assets/admin-core.js">
   <link rel="modulepreload" href="../assets/admin-charts.js">
   <link rel="modulepreload" href="../assets/admin-people.js">
@@ -27,6 +27,7 @@
   <link rel="modulepreload" href="../assets/admin-analytics.js">
   <link rel="modulepreload" href="../assets/admin-notices.js">
   <link rel="modulepreload" href="../assets/admin-gallery.js">
+  <link rel="modulepreload" href="../assets/admin-studio.js">
 </head>
 <body>
   <svg hidden aria-hidden="true">
@@ -115,6 +116,7 @@
           <div id="today-field" hidden></div>
         </div>
         <p class="notice warn" id="paused-note" hidden><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><span>Społeczność jest wstrzymana. Nikt nie doda posta ani komentarza.</span> <a href="#tresci/ustawienia">Zmień w ustawieniach</a></p>
+        <div class="cc" id="studio" aria-live="polite"><div class="skel"><i></i><i></i></div></div>
         <div class="today">
           <div class="today-main">
             <div class="todo" id="todo"></div>
@@ -355,6 +357,6 @@
   <div class="update" id="update" role="status" hidden><span>Jest nowa wersja panelu.</span><button type="button" class="btn primary" id="update-now">Odśwież</button><button type="button" class="btn" id="update-later">Później</button></div>
   <div class="toast" id="toast" role="status" popover="manual" hidden></div>
   <noscript>Panel potrzebuje JavaScriptu.</noscript>
-  <script type="module" src="../assets/admin.js?v=cf407aa8"></script>
+  <script type="module" src="../assets/admin.js?v=8291aa1d"></script>
 </body>
 </html>

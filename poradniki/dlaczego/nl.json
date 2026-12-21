@@ -1,0 +1,796 @@
+{
+  "ui": {
+    "names": {
+      "rabbit": "Konijn",
+      "guinea": "Cavia",
+      "rat": "Rat",
+      "budgie": "Grasparkiet",
+      "python": "Koningspython",
+      "hamster": "Hamster"
+    },
+    "check": "Vink aan wat je ziet",
+    "checkText": "Het advies hieronder verandert met wat je aanvinkt. Het helpt je te bepalen hoe snel je moet bellen. Het vervangt de dierenarts niet.",
+    "now": "Bel nu een dierenarts, ook 's nachts",
+    "today": "Bel vandaag een dierenarts",
+    "watch": "Houd je dier goed in de gaten",
+    "steps": "Wat je nu meteen doet",
+    "causes": "Wat het kan zijn",
+    "more": "Meer gidsen",
+    "app": "Houd de kleine signalen op één plek bij",
+    "appText": "Tiny Paws herinnert je aan de dagelijkse check en bewaart gewicht, notities en medicijnen bij elkaar. Zo merk je een verandering eerder op. De basis is gratis en werkt zonder account."
+  },
+  "guides": [
+    {
+      "animal": "rabbit",
+      "slug": "waarom-eet-mijn-konijn-niet",
+      "short": "Eet niet",
+      "title": "Waarom eet mijn konijn niet? Wanneer is het een noodgeval",
+      "h1": "Waarom eet mijn konijn niet?",
+      "description": "Een konijn dat stopt met eten kan pijn hebben of een stilgevallen darm. Lees hoeveel uur te lang is, welke tekenen betekenen dat je nu belt en wat je thuis kunt doen.",
+      "answer": "Een konijn dat stopt met eten heeft vaak pijn in de mond, stress of een darm die trager is gaan werken. Elk van die dingen kan binnen een paar uur ernstig worden. Weigert je konijn al het eten, heeft het zes uur lang niets gegeten of is het gestopt met keutels maken, bel dan nu een dierenarts, ook 's nachts. Eet het minder dan normaal, bel dan vandaag, ook als het er fit uitziet.",
+      "signs": [
+        "Zes uur of langer niets gegeten",
+        "Geen nieuwe keutels, of het weigert zelfs zijn lievelingseten",
+        "Zit opgekruld, verstopt zich of wil niet bewegen",
+        "Knarst luid met de tanden",
+        "Opgezette of pijnlijke buik, koude oren, zwakte of diarree",
+        "Eet minder dan normaal, maar eet nog wel",
+        "Neemt snoepjes, maar laat het hooi of de korrels liggen",
+        "Keutels zijn kleiner, minder of misvormd",
+        "Natte kin, kwijlen of eten uit de bek laten vallen",
+        "Deze week nieuw voer, maar het eet en poept zoals altijd",
+        "Recent verhuisd of een nieuw huisdier, maar het eet zoals altijd"
+      ],
+      "results": {
+        "now": "Bel nu een dierenarts of een spoedkliniek die konijnen behandelt, op elk uur. Wacht niet tot morgen om te zien of het beter gaat.",
+        "today": "Bel vandaag je dierenarts, zo snel je kunt, en stel het niet uit tot morgen. Stopt je konijn met eten of met keutels maken, behandel het dan als een noodgeval.",
+        "watch": "Blijf de hele dag op het eten en de keutels letten en noteer de tijden. Bel de dierenarts zodra je konijn minder eet dan normaal.",
+        "none": "Vink alles aan wat je nu ziet. Is je konijn gestopt met eten, bel dan nu een dierenarts, ook als niets anders uit de lijst past."
+      },
+      "causes": [
+        [
+          "Problemen met de tanden",
+          "Natte kin, eten laten vallen, afvallen, zacht eten kiezen",
+          "De dierenarts bekijkt de mond, vaak onder verdoving. Overgroeide tanden moeten soms regelmatig worden bijgeslepen."
+        ],
+        [
+          "Stress",
+          "Minder eetlust na een verhuizing, hard geluid of een nieuw huisdier",
+          "De dierenarts zoekt naar andere oorzaken en helpt je konijn weer aan het eten."
+        ],
+        [
+          "Darmstilstand (de darm werkt trager of staat stil)",
+          "Weinig of geen eetlust, weinig of geen keutels, opgekruld zitten, tandenknarsen",
+          "Spoedeisende zorg, vaak met vocht, pijnstilling en bijvoeding. Veel konijnen blijven opgenomen in de kliniek."
+        ],
+        [
+          "Pijn of ziekte elders",
+          "Stil, verstopt, ongemakkelijk, eet minder",
+          "Een onderzoek en tests om de bron te vinden, zoals artrose, een infectie of plasproblemen."
+        ],
+        [
+          "Te weinig vezels, of een plotselinge voerwisseling",
+          "Leeft vooral van korrels of snoepjes, of heeft net ander voer gekregen",
+          "De dierenarts behandelt de darm en helpt je een voedingsplan op basis van hooi te maken."
+        ],
+        [
+          "Verstopping in de darm",
+          "Stopt plotseling met eten en wordt snel erg ziek",
+          "Meteen spoedeisende zorg, soms met een operatie."
+        ]
+      ],
+      "steps": [
+        "Bedenk wanneer je konijn voor het laatst at en voor het laatst keutels maakte. Schrijf beide tijden op, want de dierenarts vraagt ernaar.",
+        "Bel een dierenarts die konijnen behandelt. Noem eerst hoeveel uur je konijn niet heeft gegeten en beschrijf dan de keutels, de houding en eventuele recente operaties.",
+        "Leg vers hooi, water en bekende groenten binnen handbereik. Laat je konijn zelf kiezen en laat dit het bellen niet uitstellen.",
+        "Dwing je konijn niet te eten en geef geen voer met een spuit, tenzij een dierenarts je konijn heeft onderzocht of beoordeeld en je dat heeft gezegd.",
+        "Geef geen medicijn, voor mens of dier, tenzij je dierenarts het heeft goedgekeurd. Het verkeerde middel kan een konijn heel ziek maken.",
+        "Houd de kamer rustig en raak je konijn zo min mogelijk aan. Laat een maatje bij hem als ze rustig bij elkaar zijn."
+      ],
+      "sections": [
+        {
+          "h": "Hoe lang kan een konijn zonder eten?",
+          "p": [
+            "Er is geen veilig aantal uren, en onze bronnen leggen de grens op verschillende plekken. PDSA waarschuwt dat meer dan zes uur zonder eten kan leiden tot darmstilstand, die dodelijk kan zijn. PetMD zegt dat meer dan acht uur een dierenarts nodig heeft. House Rabbit Society noemt 12 uur of meer een noodgeval. Wij hanteren de kortste grens, zes uur. Wacht er niet op als je konijn al het eten weigert of er ziek uitziet. PetMD waarschuwt ook dat na 24 uur of meer leverfalen kan ontstaan."
+          ]
+        },
+        {
+          "h": "Waarom eet en poept mijn konijn niet, of ligt het alleen maar stil?",
+          "p": [
+            "Niet eten en niet poepen samen is een noodgeval. Wanneer de darm trager gaat werken of stilvalt, kan er gas ophopen en door de pijn gaat eten nog moeilijker. Dit heet darmstilstand of GI-stase. Een dierenarts heeft soms röntgenfoto's nodig om het van een verstopping te onderscheiden, dus ga er niet van uit dat het alleen gas is. Stil liggen is lastiger te beoordelen. Een konijn dat stil blijft zitten, opgekruld zit, zich verstopt of geen comfortabele houding vindt, kan pijn hebben. Eet het ook niet, bel dan nu."
+          ]
+        },
+        {
+          "h": "Waarom eet mijn konijn wel snoepjes maar geen hooi of korrels, terwijl het normaal doet?",
+          "p": [
+            "Denk eerst aan de tanden. Blue Cross noemt een voorkeur voor zacht eten als een teken van gebitsproblemen. De kiezen zie je niet, dus normale voortanden sluiten het niet uit. Een konijn dat nog rondrent en speelt, baart dierenartsen minder zorgen dan een konijn dat opgekruld in een hoek zit. Toch moet je dezelfde dag bellen, want minder eten dan normaal is op zichzelf al een waarschuwing. Stopt het helemaal met eten, bel dan nu een dierenarts, hoe levendig het er ook uitziet. Wacht niet tot er zes uur voorbij zijn."
+          ]
+        },
+        {
+          "h": "Wat als mijn konijn niet eet na een castratie of sterilisatie?",
+          "p": [
+            "Pijn kan een konijn de eetlust ontnemen, dus vraag de kliniek naar pijnstilling. Blue Cross zegt dat vrouwtjes de eerste avond soms niet willen eten. Blue Cross en House Rabbit Society zeggen allebei dat je de dierenarts moet bellen als een konijn na 24 uur nog niet eet. Wij zouden voorzichtiger zijn en dezelfde avond de kliniek bellen. Bel meteen als de keutels minder worden of ophouden, of als je konijn zwak is, er ellendig uitziet of niet wil bewegen."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "guinea",
+      "slug": "waarom-valt-mijn-cavia-af",
+      "short": "Valt af",
+      "title": "Waarom valt mijn cavia af? Oorzaken en wanneer je belt",
+      "h1": "Waarom valt mijn cavia af?",
+      "description": "Gewichtsverlies bij een cavia wijst vaak op pijnlijke tanden, darmproblemen of een overactieve schildklier. Lees wanneer het een noodgeval is, wanneer je vandaag belt en hoe je weegt.",
+      "answer": "Cavia's vallen vaak af door pijnlijke of overgroeide tanden, darmproblemen, een infectie of, bij oudere dieren, een overactieve schildklier. Elk gewichtsverlies dat je niet kunt verklaren heeft een dierenarts nodig, ook als je cavia nog eet. Is je cavia gestopt met eten, of maakt hij weinig of geen keutels, wacht dan niet. Bel direct een dierenarts, ook 's nachts.",
+      "signs": [
+        "Is gestopt met eten, eet veel minder of snuffelt alleen aan het eten",
+        "Veel minder keutels dan normaal, geen keutels of diarree",
+        "Ademt met open bek of heeft moeite met ademen",
+        "Opgezette buik, stuipen, slap, koud of liggend en niet reagerend",
+        "Bloed in de urine, persen of piepen bij het plassen, of geen urine",
+        "Gewicht is bij de tweede weging weer gedaald",
+        "Valt af maar eet zoals altijd, of meer dan anders",
+        "Natte kin, kwijlen of eten laten vallen tijdens het kauwen",
+        "Haarverlies, korstige huid of voortdurend krabben",
+        "Eén keer een iets lager gewicht, met normaal eten en normale keutels",
+        "Achterkant ziet er magerder uit, maar het gewicht is stabiel"
+      ],
+      "results": {
+        "now": "Bel nu een dierenarts of een spoedkliniek, ook 's nachts. Een cavia die niet eet of geen keutels maakt, kan snel achteruitgaan, dus wacht niet op de volgende weging.",
+        "today": "Bel vandaag een dierenarts die cavia's behandelt en vraag om de eerste afspraak. Neem je gewichtsnotities mee. Gaan het eten of de keutels voor de afspraak achteruit, behandel het dan als een noodgeval.",
+        "watch": "Weeg morgen opnieuw, op hetzelfde tijdstip en met dezelfde weegschaal. Is het gewicht nog lager, bel dan diezelfde dag een dierenarts. Blijf op het eten en de keutels letten.",
+        "none": "Vink alles aan wat past. Weet je het niet zeker, weeg je cavia dan eerst en kijk naar de keutels."
+      },
+      "causes": [
+        [
+          "Gebitsziekte",
+          "Eten laten vallen, natte kin, zacht eten kiezen, interesse in eten maar toch niet eten",
+          "De dierenarts bekijkt de kiezen, vaak onder verdoving met röntgenfoto's. Bijslijpen moet soms herhaald worden."
+        ],
+        [
+          "Darmproblemen",
+          "Minder eten, kleine of weinig keutels, diarree, opgekruld zitten",
+          "Dit kan snel levensbedreigend worden. De dierenarts kan vocht, voedingsondersteuning en andere zorg geven."
+        ],
+        [
+          "Infectie",
+          "Lopende ogen of neus, hoorbare ademhaling, scheve kop, slecht eten",
+          "De dierenarts zoekt de bron en kiest een antibioticum dat veilig is voor cavia's."
+        ],
+        [
+          "Blaas- of nierstenen",
+          "Bloed in de urine, persen, piepen, opgekruld zitten, weinig eetlust",
+          "Een verstopping is levensbedreigend. De dierenarts gebruikt röntgenfoto's of echo en sommige stenen vragen een operatie."
+        ],
+        [
+          "Overactieve schildklier",
+          "Magerder ondanks een goede eetlust, meer drinken, onrustig, zachte keutels; meestal ouder dan drie jaar",
+          "De dierenarts controleert de schildklierwaarden en voelt aan de hals. Behandeling kan de ziekte onder controle houden."
+        ],
+        [
+          "Mijten",
+          "Hevige jeuk, korstige huid, haarverlies, weinig energie",
+          "Hevige jeuk kan stuipen uitlokken. De dierenarts stelt mijten vast en schrijft een veilige behandeling tegen parasieten voor."
+        ]
+      ],
+      "steps": [
+        "Past een urgent teken, bel dan een dierenarts voordat je iets anders doet. Bied daarna vers hooi, water en een favoriete groente aan en kijk of je cavia echt kauwt en slikt.",
+        "Tel de komende uren de keutels op een schone plek en vergelijk de grootte met die van een maatje.",
+        "Weeg op een keukenweegschaal in een doos of kom. Schrijf de grammen, de datum en het tijdstip op.",
+        "Kijk naar de kin, de voortanden, de huid en de achterkant. Duw niets in de bek en knip de tanden niet zelf bij.",
+        "Bel de dierenarts voordat je voer met een spuit probeert te geven. Vraag of je cavia dat nodig heeft, wat je moet gebruiken en hoe.",
+        "Geef geen medicijnen voor mensen of antibiotica die over zijn. Sommige gangbare antibiotica kunnen een cavia doden."
+      ],
+      "sections": [
+        {
+          "h": "Waarom valt mijn cavia af terwijl hij nog eet?",
+          "p": [
+            "Kijk goed wat er bij de voerbak gebeurt. Een cavia met pijnlijke tanden blijft misschien geïnteresseerd in eten, maar laat het vallen of slikt heel weinig door. De kiezen veroorzaken veel van deze problemen, dus normale voortanden sluiten ze niet uit. Eet hij echt goed of meer dan eerst, dan is een overactieve schildklier mogelijk, vooral na het derde jaar. Ook oorontstekingen kunnen weinig meer laten zien dan gewichtsverlies. Bel vandaag een dierenarts."
+          ]
+        },
+        {
+          "h": "Hoeveel gewichtsverlies is te veel, en hoe vaak moet ik wegen?",
+          "p": [
+            "Weeg elke week, op hetzelfde tijdstip van de dag. In een groot Brits onderzoek woog de helft van de volwassen dieren tussen 900 en 1190 g, maar een gezonde grootte verschilt. Vergelijk je cavia met zijn eigen eerdere gewichten. De bronnen die wij gebruikten noemen geen veilig aantal grammen. Verlies van 50 g is 5 procent van een dier van 1000 g, maar 7 procent bij 700 g. RSPCA Australia zegt dat elk onverklaard gewichtsverlies direct een dierenarts nodig heeft."
+          ]
+        },
+        {
+          "h": "Waarom verliest mijn cavia gewicht en haar?",
+          "p": [
+            "Mijten zijn een veelvoorkomende oorzaak. Ze geven hevige jeuk, korsten en haarverlies, en een ernstig aangetaste cavia kan afvallen. Een tekort aan vitamine C kan ook haarverlies geven, samen met gezwollen gewrichten en loszittende tanden. Bij vrouwtjes kunnen hormoonproducerende eierstokcysten het haar dunner maken, vaak aan beide kanten en zonder jeuk. Cysten kunnen ook de eetlust verminderen. Thuis lijken deze oorzaken op elkaar, dus laat een dierenarts de huid, de tanden en de buik controleren."
+          ]
+        },
+        {
+          "h": "Is het normaal dat een oude cavia mager wordt?",
+          "p": [
+            "Schrijf het niet af op de leeftijd. Cavia's gelden vanaf ongeveer drie jaar als ouder. Sommige verliezen spiermassa boven de heupen omdat ze minder bewegen, waardoor de achterkant benig kan lijken. Dalend gewicht is iets anders. Bij oudere dieren kan het komen door tanden, darmen of nierziekte, of door de schildklier. Wood Green adviseert eerst naar een dierenarts te gaan voordat je het voer aanpast. Weeg wekelijks, zodat je het vroeg merkt."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "rat",
+      "slug": "waarom-niest-mijn-rat",
+      "short": "Niezen",
+      "title": "Waarom niest mijn rat? Wanneer maak je je zorgen en wat doe je",
+      "h1": "Waarom niest mijn rat?",
+      "description": "Een niezende rat kan last hebben van stof, ammoniak of een longinfectie. Lees welke tekenen vanavond een dierenarts vragen, welke een telefoontje vandaag en wat je thuis kunt aanpassen.",
+      "answer": "Ratten niezen wanneer stof of ammoniak de luchtwegen prikkelt, of wanneer ze een luchtweginfectie hebben, wat bij ratten heel vaak voorkomt. Meer dan een paar keer niezen binnen een uur of twee verdient een controle door de dierenarts, ook als je rat zich normaal gedraagt. Ademen met open bek, heftig bewegende zijkanten of piepen is een noodgeval. Bel direct een dierenarts, ook 's nachts.",
+      "signs": [
+        "Ademt met open bek of snakt naar adem",
+        "Zijkanten of buik bewegen heftig bij elke ademhaling",
+        "Hoest, of piept of kraakt bij het ademen",
+        "Kop scheef of verliest het evenwicht",
+        "Zit opgekruld en beweegt nauwelijks, of weigert al het eten",
+        "Meer dan een paar keer niezen binnen een uur of twee",
+        "Klikkende of snuivende geluiden, maar de ademhaling lijkt makkelijk",
+        "Rode of roestkleurige korsten rond de neus of ogen",
+        "Eet minder, valt af of de vacht ziet er ruw en opgezet uit",
+        "Een of twee keer niezen, daarna uren niet meer",
+        "Even niezen nadat ik vers strooisel heb neergelegd"
+      ],
+      "results": {
+        "now": "Bel nu een dierenarts of een spoedkliniek, ook 's nachts, en zeg dat je rat moeite heeft met ademen of heel ziek is. Houd de rat onderweg rustig in een kleine, luchtige reismand.",
+        "today": "Bel vandaag een dierenarts die ratten behandelt en vraag om de eerste afspraak. Longinfecties bij ratten kunnen binnen dagen verergeren, dus bel direct terug als de ademhaling verandert.",
+        "watch": "Verwijder stof en geuren, tel dan 's ochtends en 's avonds het niezen en weeg je rat. Bel een dierenarts als het niezen vaak terugkomt of er een nieuw teken bijkomt.",
+        "none": "Vink alles aan wat je nu ziet of hoort. Ga eerst een paar minuten rustig bij de kooi zitten, want ratten verbergen ziekte."
+      },
+      "causes": [
+        [
+          "Bacteriële infectie, vaak Mycoplasma",
+          "Niezen, snuffelen, roestkleurige vlekken, ruwe vacht, later gewichtsverlies en moeilijke ademhaling",
+          "Een dierenarts kan antibiotica voorschrijven. Die kunnen de klachten verlichten, maar Mycoplasma wordt niet genezen en laait vaak weer op."
+        ],
+        [
+          "Stof, ammoniak of sterke geuren",
+          "Niezen bij vers strooisel, een vieze kooi, rook, kaarsen of schoonmaaksprays",
+          "De prikkel wordt weggehaald. Geprikkelde luchtwegen laten infecties binnen, dus blijft het niezen, ga dan toch naar een dierenarts."
+        ],
+        [
+          "Virusinfectie",
+          "Niezen, fel licht mijden, gezwollen hals, roodachtige uitvloeiing rond de ogen",
+          "Duurt vaak twee tot drie weken en verspreidt zich makkelijk. Een dierenarts controleert op een bacteriële infectie erbovenop."
+        ],
+        [
+          "Stress bovenop een infectie",
+          "Niezen of rode vlekken na een verhuizing, een gevecht of een rumoerige paar dagen",
+          "Stress kan de afweer verzwakken. De dierenarts zoekt naar ziekte terwijl jij de omgeving rustig maakt."
+        ],
+        [
+          "Infectie die de longen heeft bereikt",
+          "Piepen, heftig bewegende zijkanten, open bek, opgekruld lichaam, gewichtsverlies",
+          "Dit is een noodgeval. Een kliniek kan zuurstof, vocht en meerdere medicijnen geven."
+        ]
+      ],
+      "steps": [
+        "Past een urgent teken, bel dan een dierenarts voordat je iets anders doet. Kijk anders een paar minuten vanaf een afstand naar je rat. Let op de zijkanten en de bek en luister naar piepen, kraken of klikken.",
+        "Film het niezen of het geluid met je telefoon en schrijf op hoe vaak je je rat per uur hoort niezen.",
+        "Haal vuil strooisel weg, en ook stoffig strooisel van dennen- of cederhout. Vervang het door gewoon strooisel van papier.",
+        "Houd rook, vapen, kaarsen, sprays en geparfumeerde schoonmaakmiddelen uit de kamer. Zorg voor frisse lucht bij de kooi, zonder tocht.",
+        "Weeg je rat op een keukenweegschaal en noteer wat hij eet, zodat de dierenarts een daling kan zien.",
+        "Houd nieuwe of logerende ratten uit de buurt. Vraag de dierenarts voordat je kooigenoten scheidt en geef geen medicijnen die over zijn of voor mensen bedoeld zijn."
+      ],
+      "sections": [
+        {
+          "h": "Waarom niest mijn rat veel, maar gedraagt hij zich normaal?",
+          "p": [
+            "Ratten verbergen ziekte, dus normaal gedrag sluit een infectie niet uit. Vroege tekenen kunnen zo klein zijn als af en toe een niesje en een beetje rode korst bij de neus. Binnen enkele dagen tot een week worden sommige ratten heel ziek. RSPCA Australia raadt een controle bij de dierenarts aan bij meer dan een paar keer niezen in een uur of twee. PetMD is strenger en wil elke rat met tekenen van een luchtweginfectie direct laten onderzoeken."
+          ]
+        },
+        {
+          "h": "Is het normaal dat een nieuwe rat de eerste dagen niest?",
+          "p": [
+            "Het komt voor, maar schrijf het niet af als wennen. De meeste ratten dragen Mycoplasma bij zich en de stress van een verhuizing kan hun afweer verzwakken. Stof van nieuw strooisel kan meespelen. Houd een nieuwe rat minstens twee weken apart van je andere ratten. Bel vandaag een dierenarts als het niezen vaak is, of als je rode korsten, klikken of slechte eetlust ziet. Bel nu als hij piept of moeite heeft met ademen."
+          ]
+        },
+        {
+          "h": "Is het rode spul rond de neus van mijn rat bloed?",
+          "p": [
+            "Meestal is het porfyrine, een rood pigment in tranen dat een klier achter het oog maakt. Het loopt via de neus weg en droogt op tot korsten die op bloed lijken. Na het wassen vind je het soms ook op de voorpoten. De klier maakt er meer van als een rat gestrest of ziek is. Het is dus een reden om een dierenarts te bellen, zeker samen met niezen. Ziet het eruit als vers, stromend bloed, bel dan nu."
+          ]
+        },
+        {
+          "h": "Mijn rat niest als hij opgewonden is of maakt klikgeluiden. Wat betekent dat?",
+          "p": [
+            "Wij vonden geen diergeneeskundige bron die opwinding een veilige verklaring voor niezen noemt. Tel het niezen ook als je rat rustig is. Klikken, soms snicken genoemd, staat als teken van chronische luchtwegziekte bij ratten in de bronnen. Bel vandaag een dierenarts bij klikken, ook als het komt en gaat. Piepen of kraken hoort bij de gevorderde tekenen, net als ademen met de buik of met open bek. Die vragen nu een dierenarts."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "budgie",
+      "slug": "waarom-zit-mijn-grasparkiet-met-opgezette-veren",
+      "short": "Opgezette veren",
+      "title": "Waarom zit mijn grasparkiet met opgezette veren? Koud, rustend of ziek",
+      "h1": "Waarom zit mijn grasparkiet met opgezette veren?",
+      "description": "Grasparkieten zetten hun veren op om warm te blijven, maar lang opgezet blijven zitten kan ziekte betekenen. Lees welke tekenen betekenen dat je nu de dierenarts belt en hoe je een zieke vogel warm houdt.",
+      "answer": "Grasparkieten zetten hun veren op om warme lucht vast te houden, dus korte periodes in een koele kamer kunnen normaal zijn. Een parkiet die lang opgezet blijft zitten, heeft het misschien koud of is ziek, en vogels verbergen ziekte goed. Bel nu een dierenarts, ook 's nachts, als hij ook op de kooibodem zit, zwak is of bij elke ademhaling met de staart op en neer gaat.",
+      "signs": [
+        "Staart gaat bij elke ademhaling op en neer terwijl hij zit",
+        "Ademt met open bek of piept",
+        "Ligt of zit ineengedoken op de bodem van de kooi",
+        "Zwak, valt, trilt voortdurend of reageert niet op mij",
+        "Eet helemaal niet, perst of heeft bloed in de poep",
+        "Blijft lange tijd opgezet, ook in een warme kamer",
+        "Slaapt meer dan normaal of heeft overdag de ogen dicht",
+        "Eet minder of is zichtbaar magerder",
+        "Poep is minder, waterig of heeft een nieuwe kleur",
+        "Zet de veren op in een koele kamer, maar gaat dan weer gladder zitten en is actief",
+        "Rust op één poot en gebruikt daarna beide poten normaal"
+      ],
+      "results": {
+        "now": "Bel nu een vogelarts of een spoedkliniek die vogels behandelt, op elk uur. Houd je parkiet warm, donker en rustig terwijl je regelt dat je erheen kunt.",
+        "today": "Bel vandaag een dierenarts die vogels behandelt, zo snel je kunt, ook als je parkiet opfleurt zodra je binnenkomt. Zit hij niet meer op stok, wordt hij zwak, zit hij op de kooibodem of heeft hij moeite met ademen, ga dan nu.",
+        "watch": "Controleer of de kamer niet koel is en kijk binnenkort opnieuw. Noteer het eten en de poep en bel een dierenarts als het opgezet zitten aanhoudt of er iets anders verandert.",
+        "none": "Vink alles aan wat je nu ziet. Kijk eerst een paar minuten vanaf een afstand, want vogels verbergen zwakte vaak."
+      },
+      "causes": [
+        [
+          "Koele kamer of rust",
+          "Zet de veren op en gaat daarna weer gladder zitten, beweegt en eet zoals altijd",
+          "Maak de kamer warmer en let op. Trekt het opgezet zitten niet weg, bel dan een dierenarts."
+        ],
+        [
+          "Luchtweginfectie of irritatie",
+          "Opgezet, ogen dicht, staart op en neer, niezen, piepen of een veranderde stem",
+          "Snelle zorg van een dierenarts. Sommige vogels hebben vóór het onderzoek zuurstof nodig."
+        ],
+        [
+          "Algemene ziekte",
+          "Opgezet, stil, slaapt meer, eet minder, veranderde poep",
+          "De dierenarts onderzoekt je vogel en stelt misschien tests voor om de oorzaak te vinden."
+        ],
+        [
+          "Eiblokkade bij een vrouwtje",
+          "Op de kooibodem, zwak, perst, opgezette buik, staart op en neer",
+          "Dringende zorg van een dierenarts, vaak met een röntgenfoto. Sommige vogels hebben hulp nodig om het ei kwijt te raken."
+        ],
+        [
+          "Dampen van oververhitte pannen met antiaanbaklaag",
+          "Plotselinge ademnood of instorten na het koken",
+          "Noodgeval. Deze dampen kunnen vogels plotseling doden."
+        ]
+      ],
+      "steps": [
+        "Kijk rustig vanaf de andere kant van de kamer naar je parkiet. Let op een op en neer gaande staart, gesloten ogen en of hij op stok kan zitten.",
+        "Past een urgent teken, bel dan een dierenarts die vogels behandelt voordat je iets anders doet.",
+        "Verwarm de kamer tot 27 tot 32°C totdat een dierenarts je vogel kan zien. Gebruik een thermometer bij de kooi.",
+        "Dek de reismand of kooi aan alle kanten af behalve één kant om tocht te voorkomen. Houd de kamer rustig en laat ruimte voor lucht.",
+        "Controleer op oververhitting. Hijgt je vogel of spreidt hij de vleugels, dan is het waarschijnlijk te warm, dus zet de verwarming lager.",
+        "Geef geen medicijnen uit de dierenwinkel. Dat kan tijd kosten die je vogel niet heeft en een dierenarts moet de oorzaak vinden."
+      ],
+      "sections": [
+        {
+          "h": "Wanneer is het normaal dat een grasparkiet opgezet zit of op één poot staat?",
+          "p": [
+            "Opzetten houdt warme lucht vast en vogels rusten vaak met één poot in de veren om minder warmte te verliezen. Het gaat om hoe lang het duurt en wat je nog meer ziet. Een parkiet die snel weer gladder gaat zitten, rondloopt en eet zoals altijd, is minder zorgelijk. Een parkiet die altijd opgezet is of laag op zijn poten zit, kan het koud hebben of ziek zijn. Bel vandaag een dierenarts als verwarmen van de kamer niets verandert. Ook kreupel lopen of een poot nooit gebruiken vraagt om een telefoontje vandaag."
+          ]
+        },
+        {
+          "h": "Waarom zit mijn grasparkiet opgezet en slaperig, of onderin de kooi?",
+          "p": [
+            "Meer slapen dan normaal is bij vogels een teken van ziekte. Op de kooibodem zitten is ernstiger. Merck behandelt een vogel die ineengedoken, zwak of op de kooibodem ligt als een noodgeval. Bij een vrouwtje kan het betekenen dat een ei vastzit. Wacht niet af hoe de nacht verloopt. VCA merkt op dat een huisvogel die symptomen laat zien waarschijnlijk al dagen of weken ziek is."
+          ]
+        },
+        {
+          "h": "Wat als mijn grasparkiet opgezet zit en trilt, of zijn staart op en neer gaat?",
+          "p": [
+            "Trillen alleen zegt niet of een parkiet het koud heeft of ziek is. Verwarm de kamer en bel vandaag een dierenarts. Trilt hij voortdurend, verliest hij zijn evenwicht of valt hij, bel dan nu. Een staart die bij elke ademhaling op en neer gaat, betekent dat je vogel moeite heeft met ademen. VCA zegt dat een vogel die dit doet direct door een dierenarts gezien moet worden. Houd hem rustig en pak hem niet meer op dan nodig is."
+          ]
+        },
+        {
+          "h": "Hoe warm moet ik een zieke grasparkiet houden?",
+          "p": [
+            "Merck adviseert een kamer van 27 tot 32°C totdat een dierenarts de vogel kan zien. Kun je de kamer niet verwarmen, dan stelt Merck een warmtekussen op lage stand voor, onder en rond de kooi. Leg handdoeken tussen het kussen en de kooi. Zo'n opstelling mikt op 24 tot 29°C. Hijgen of gespreide vleugels betekenen dat het waarschijnlijk te warm is. Warmte spaart energie maar behandelt de ziekte niet, dus het vervangt de dierenarts nooit."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "python",
+      "slug": "waarom-eet-mijn-koningspython-niet",
+      "short": "Eet niet",
+      "title": "Waarom eet mijn koningspython niet? Wanneer bel je een dierenarts",
+      "h1": "Waarom eet mijn koningspython niet?",
+      "description": "Een koud terrarium, stress, een vervelling of de winter laat een koningspython vaak niet eten, maar ziekte kan ook. Lees welke tekenen nu een dierenarts vragen en wat je thuis controleert.",
+      "answer": "Koningspythons weigeren vaak voer door stress, een te koud terrarium, een aanstaande vervelling of de winter. Ziekte kan er hetzelfde uitzien. Een gezonde volwassen slang met stabiel gewicht kan wekenlang vasten. Een jonge slang, of elke slang die afvalt, heeft veel eerder een dierenarts nodig. Ademt hij met open bek, blaast hij bellen of ligt hij slap, bel dan nu een dierenarts.",
+      "signs": [
+        "Ademt met open bek, piept, gorgelt of heeft bellen bij neus of bek",
+        "Ligt slap en kruipt niet op of weg",
+        "Rode schubben op de buik, of de slang lijkt zwak, zoals een vrouwtje met eieren",
+        "Bijtwond van een levende muis of rat, ook een kleine",
+        "Draait de nek om omhoog te staren, of kan zichzelf niet rechtop draaien",
+        "Troebel of kaasachtig slijm in de bek, of rood, gezwollen tandvlees",
+        "Gewicht 10 procent of meer gedaald, of de ruggengraat steekt scherper uit",
+        "Jonge slang heeft twee maaltijden achter elkaar geweigerd",
+        "Kleine zwarte of rode stipjes die rond de ogen of kin bewegen",
+        "Volwassen slang slaat een maaltijd of twee over, gewicht stabiel, gedraagt zich normaal",
+        "Troebelblauwe ogen en doffe huid vóór een vervelling"
+      ],
+      "results": {
+        "now": "Bel nu een reptielendierenarts of een spoedkliniek, ook 's nachts. Vertel wat je ziet en vraag hoe je de slang onderweg warm houdt.",
+        "today": "Bel vandaag een reptielendierenarts en vraag om de eerste afspraak. Houd het gewicht, de datum van de laatste maaltijd en de temperaturen in het terrarium bij de hand.",
+        "watch": "Controleer het terrarium, weeg de slang wekelijks en schrijf elke geweigerde maaltijd op. Mist hij buiten een vervelling om meer dan twee maaltijden, maak dan een afspraak bij de dierenarts, ook als het gewicht stabiel is.",
+        "none": "Nog niets aangevinkt. Kijk naar de ademhaling, de bek, de huid en de ruggengraat en vink aan wat past."
+      },
+      "causes": [
+        [
+          "Stress of een nieuw thuis",
+          "Verstopt zich, is onlangs verhuisd of heeft nergens een beschut plekje",
+          "Begint vaak weer te eten als hij gewend is, wat weken kan duren. Ga naar de dierenarts als het blijft duren of het gewicht daalt"
+        ],
+        [
+          "Terrarium te koud, of luchtvochtigheid niet goed",
+          "Thermometers wijzen buiten het bereik, of de oude huid komt in stukken los",
+          "De eetlust kan terugkomen zodra het terrarium goed is. Een koude slang wordt ook sneller ziek"
+        ],
+        [
+          "Vervelling, winter of paartijd",
+          "Troebele ogen, koudere maanden of een vrouwtje met eieren",
+          "Gaat meestal vanzelf over. Een zwak of niet reagerend vrouwtje dat eieren kan dragen, heeft direct een dierenarts nodig"
+        ],
+        [
+          "Luchtweginfectie",
+          "Slijm, piepen, gorgelen, bellen of een open bek",
+          "De dierenarts zoekt de oorzaak en maakt mogelijk röntgenfoto's of neemt uitstrijkjes. Ernstige gevallen vragen opname in de kliniek"
+        ],
+        [
+          "Mondrot",
+          "Rood of bloedend tandvlees, dik of kaasachtig slijm, een zure geur",
+          "Heeft behandeling door de dierenarts nodig, vaak wekenlang. Kan samen met een longinfectie voorkomen"
+        ],
+        [
+          "Mijten of inwendige parasieten",
+          "Bewegende stipjes, lang in bad zitten, stipjes in het water of gewichtsverlies",
+          "De dierenarts stelt de parasiet vast en behandelt die. Bij mijten moet het hele terrarium grondig schoon"
+        ]
+      ],
+      "steps": [
+        "Bekijk de ademhaling, de lippen, de buik en de ruggengraat in goed licht. Past iets bij een teken uit ‘Bel nu’, stop dan hier en bel.",
+        "Meet de warme en de koele kant met twee thermometers. Stel de verwarming bij met een thermostaat en zet een beschermkap voor elke lamp.",
+        "Weeg de slang op een digitale keukenweegschaal en schrijf het met de datum op. Herhaal dit eens per week, op hetzelfde moment.",
+        "Controleer of er aan elke kant een nauwsluitend schuilhok is en vers water. Laat de slang daarna ongemoeid, vooral tijdens een vervelling.",
+        "Bied bij de volgende voeding 's avonds met een tang één ontdooid, opgewarmd knaagdier aan. Het mag niet breder zijn dan de slang.",
+        "Dwing geen voer in zijn bek en laat nooit een levend knaagdier in het terrarium achter. Dwangvoeren is werk voor dierenartsen."
+      ],
+      "sections": [
+        {
+          "h": "Kan een koningspython 2 weken, 2 maanden, 6 maanden of een jaar zonder eten?",
+          "p": [
+            "Gezonde volwassen dieren eten meestal elke een tot twee weken, dus een pauze van twee weken kan gewoon één gemiste maaltijd zijn. Sommige weigeren weken tot maanden voer na een verhuizing of in de winter.",
+            "Geen van onze bronnen noemt een aantal maanden dat veilig is. Een bron adviseert een dierenarts na meer dan een paar gemiste maaltijden buiten een vervelling om. Heeft je slang twee maanden, zes maanden of een jaar niet gegeten, maak dan een afspraak voor een onderzoek, ook als hij er goed uitziet."
+          ]
+        },
+        {
+          "h": "Hoeveel gewichtsverlies is te veel, en hoe zit het met jonge slangen?",
+          "p": [
+            "Bel een dierenarts bij 10 procent. Bij een volwassen dier van 1500 g is dat 150 g. Het is een vuistregel, geen veilige marge. Een gestage daling of een scherpere ruggengraat is reden om eerder te bellen.",
+            "Beoordeel jonge slangen niet naar het vasten van volwassenen. Jonge pythons groeien en hebben minstens een keer per week voer nodig. Bel na twee geweigerde maaltijden, of eerder als het gewicht daalt."
+          ]
+        },
+        {
+          "h": "Waarom eet hij niet na een vervelling, in de winter of in een nieuw huis?",
+          "p": [
+            "Veel slangen weigeren voer tijdens het vervellen, wat 7 tot 14 dagen kan duren. Weigert de jouwe nog steeds nadat de oude huid eraf is, controleer dan op vastzittende huid of oogdoppen. Trek oogdoppen niet zelf los. Bel een dierenarts als ze blijven zitten, want ze kunnen het oog beschadigen.",
+            "Controleer in de winter of het terrarium samen met de kamer is afgekoeld. Volwassen dieren kunnen in dit seizoen ook trager worden. Een nieuwe slang weigert soms een paar weken voer. Een controle bij de dierenarts binnen een week na thuiskomst is een goed idee."
+          ]
+        },
+        {
+          "h": "Is het de temperatuur in het terrarium, de luchtvochtigheid of de diepgevroren muis?",
+          "p": [
+            "De RSPCA stelt overdag 27 tot 30°C voor, met een warme plek van 30 tot 32°C. 's Nachts mag het zakken tot 24 tot 27°C. Voor de luchtvochtigheid noemt ze ongeveer 75 procent. PetMD noemt 40 tot 60 procent voor pythons, dus vraag het je dierenarts.",
+            "Een ontdooide muis kan gewoon te koud zijn. Verwarm hem in een afgesloten zakje in heet water tot ongeveer 37°C. Gebruik hiervoor nooit de magnetron."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "rabbit",
+      "slug": "waarom-zijn-de-keutels-van-mijn-konijn-klein",
+      "short": "Kleine keutels",
+      "title": "Waarom zijn de keutels van mijn konijn klein? Wat elke soort poep betekent",
+      "h1": "Waarom zijn de keutels van mijn konijn klein?",
+      "description": "Kleine, zachte, vastgekleefde of ontbrekende konijnenkeutels kunnen een vroeg teken zijn van darmstilstand. Lees hoe normale keutels eruitzien en wanneer je nu de dierenarts belt.",
+      "answer": "Kleine, droge of minder keutels betekenen vaak dat de darm trager wordt, wat het begin van darmstilstand kan zijn. Bel vandaag je dierenarts. Bel nu als je konijn ook minder eet, is gestopt met keutels maken of ziek lijkt. Gezonde keutels zijn rond, droog en talrijk. Zachte, plakkerige klonten zijn blindedarmkeutels, die konijnen normaal opeten, dus ook als je die vindt, is bellen verstandig.",
+      "signs": [
+        "Helemaal geen nieuwe keutels",
+        "Kleine of weinig keutels, en eet minder of niet",
+        "Piepkleine keutels bedekt met helder of geel slijm",
+        "Waterige diarree, of elke slappe poep bij een jong konijn",
+        "Opgezette buik, of stil en ziek met weinig keutels",
+        "Keutels aan elkaar geregen aan haar, en je konijn lijkt stil of ziek",
+        "Vliegen of maden rond een vieze achterkant",
+        "Keutels kleiner, droger of harder dan normaal, ook als het nog eet",
+        "Minder keutels dan normaal",
+        "Zachte of papperige poep, of poep die aan de achterkant vastzit",
+        "Zachte, plakkerige klonten (blindedarmkeutels) in de kooi",
+        "Misvormde keutels, of iets anders dan normale ronde",
+        "Keutels aan haar geregen tijdens de rui, terwijl het goed eet en veel grote keutels maakt",
+        "Veel ronde, droge keutels, hetzelfde als altijd"
+      ],
+      "results": {
+        "now": "Bel nu een dierenarts of een spoedkliniek die konijnen behandelt, op elk uur. Wacht niet af of er meer keutels komen.",
+        "today": "Bel vandaag je dierenarts, zo snel je kunt, en neem zo mogelijk een vers poepmonster mee. Stopt je konijn met eten of met keutels maken, behandel het dan als een noodgeval.",
+        "watch": "Controleer de keutels elke dag en borstel een ruiend konijn dagelijks. Bel je dierenarts zodra de keutels kleiner of minder worden, of je konijn minder eet.",
+        "none": "Vink alles aan wat je nu ziet. Is je konijn gestopt met keutels maken of eten, bel dan nu een dierenarts, ook als niets anders uit de lijst past."
+      },
+      "causes": [
+        [
+          "Darmstilstand (de darm werkt trager of staat stil)",
+          "Heel kleine of geen keutels, soms met slijm, minder eten, opgezette buik",
+          "Spoedeisende zorg. De dierenarts maakt mogelijk röntgenfoto's om een verstopping uit te sluiten en geeft dan pijnstilling en medicijnen om de darm weer op gang te brengen."
+        ],
+        [
+          "Te weinig hooi, te veel rijk voer",
+          "Niet opgegeten of papperige blindedarmkeutels, een vieze achterkant, veel korrels of snoepjes in het voer",
+          "De dierenarts controleert op andere oorzaken en helpt je over te stappen op voer dat vooral uit hooi bestaat."
+        ],
+        [
+          "Pijn, stress of ziekte elders",
+          "Kleinere of zachtere poep en een stiller konijn. Tanden, infecties en plasproblemen zijn veelvoorkomende bronnen",
+          "Een onderzoek om de oorzaak te vinden en te behandelen. De poep herstelt vaak zodra de oorzaak is behandeld."
+        ],
+        [
+          "Overgewicht of stijve gewrichten",
+          "Normale blindedarmkeutels platgedrukt in de vacht, vaak bij een zwaar of ouder konijn",
+          "Een gewichtsplan, of behandeling van artrose, zodat je konijn zijn achterkant weer kan bereiken."
+        ],
+        [
+          "Ingeslikte haren tijdens de rui",
+          "Keutels aan elkaar geregen aan haarstrengen, als een parelsnoer",
+          "Dagelijks borstelen en veel hooi. Een dierenarts is nodig als de keutels klein worden of je konijn ziek lijkt."
+        ],
+        [
+          "Infectie of parasieten",
+          "Waterige diarree, meestal bij jonge konijnen",
+          "Dringende zorg en een poeptest om de oorzaak te vinden. Bij een babykonijn telt elk uur."
+        ]
+      ],
+      "steps": [
+        "Kijk nu naar het strooisel. Noteer hoeveel keutels er zijn vergeleken met normaal, hun grootte en vorm en eventueel slijm of zachte klonten. Schrijf op wanneer je voor het laatst verse keutels zag en wanneer je konijn voor het laatst at.",
+        "Bel een dierenarts die konijnen behandelt. Zeg eerst of je konijn eet en keutels maakt en beschrijf dan wat je hebt gevonden.",
+        "Doe een paar verse keutels en eventuele zachte klonten in een schoon zakje of potje om mee te nemen. De dierenarts wil ze misschien testen.",
+        "Leg vers hooi en water binnen handbereik. Laat je konijn zelf kiezen en laat dit het bellen niet uitstellen.",
+        "Geef geen medicijn tenzij je dierenarts het heeft goedgekeurd. Sommige antibiotica kunnen een konijn heel ziek maken.",
+        "Is de achterkant vies, houd hem dan schoon en controleer hem vaak, want opgedroogde poep trekt vliegen aan. Vraag je dierenarts hoe je hem veilig schoonmaakt.",
+        "Controleer vanaf nu elke dag de keutels en borstel een ruiend konijn dagelijks."
+      ],
+      "sections": [
+        {
+          "h": "Hoe ziet normale konijnenpoep eruit?",
+          "p": [
+            "Konijnen maken twee soorten poep. De keutels die je in de bak ziet zijn rond, droog en brokkelig, en bestaan vooral uit gekauwd hooi. De tweede soort, blindedarmkeutels, lijken op een klein donker trosje druiven, zacht, glanzend en stinkend. Konijnen eten ze rechtstreeks van hun achterkant, meestal als niemand kijkt, omdat ze belangrijke voedingsstoffen bevatten. Bij een gezond konijn vind je ze zelden."
+          ]
+        },
+        {
+          "h": "Waarom zijn de keutels van mijn konijn klein, droog of minder dan normaal?",
+          "p": [
+            "Kleine keutels betekenen vaak dat er minder voedsel door de darm gaat. RWAF zegt dat kleine en droge keutels, of hardere keutels in kleinere aantallen, alarmbellen moeten doen rinkelen en dat het konijn zo snel mogelijk naar een dierenarts moet. Heel kleine of ontbrekende keutels zijn een belangrijk teken van darmstilstand, een noodgeval waarbij de darm trager wordt of stilvalt. Eet je konijn ook minder, is het stil of opgezwollen, bel dan nu. Na behandeling van darmstilstand zijn de eerste keutels vaak klein en misvormd. Dat is te verwachten, maar vertel het je dierenarts."
+          ]
+        },
+        {
+          "h": "Is het zachte poep, blindedarmkeutels of diarree?",
+          "p": [
+            "Zachte, plakkerige klonten in de kooi zijn meestal blindedarmkeutels die je konijn niet heeft opgegeten. Onze bronnen zien dit verschillend. House Rabbit Society zegt dat veel niet opgegeten blindedarmkeutels vaak wijzen op rijk voer en te weinig hooi. PDSA zegt dat je een dierenarts moet bellen als je er een vindt, omdat konijnen ze alleen laten liggen als er iets mis is. Wij volgen PDSA en raden aan dezelfde dag te bellen. Papperige poep als tandpasta die aan de achterkant vastzit, zijn meestal slecht gevormde blindedarmkeutels, vaak door te veel zetmeelrijk voer, pijn of stress. Echte waterige diarree is zeldzaam bij volwassen konijnen en is op elke leeftijd een serieus waarschuwingsteken. Bij een babykonijn kan het binnen enkele uren dodelijk zijn, dus ga direct naar een dierenarts."
+          ]
+        },
+        {
+          "h": "Waarom zitten de keutels van mijn konijn aan elkaar geregen?",
+          "p": [
+            "Keutels die aan haarstrengen vastzitten, als een parelsnoer, laten zien dat je konijn ingeslikte haren uitpoept. Dat komt vaak voor tijdens de rui. RWAF zegt dat je dit rustig kunt aanzien als je konijn goed eet en veel grote keutels maakt. Is het stil of ziek, dan kan darmstilstand beginnen en heeft het dringend een dierenarts nodig. Borstel een ruiend konijn elke dag, zodat het minder haar inslikt. Haar dat in de darm vastzit is meestal het gevolg van een trage darm, niet de oorzaak."
+          ]
+        },
+        {
+          "h": "Hoe lang kan een konijn zonder keutels?",
+          "p": [
+            "Er is geen veilig aantal uren. House Rabbit Society noemt 12 uur of meer zonder eten of keutels een noodgeval. PDSA waarschuwt dat meer dan zes uur zonder eten kan leiden tot darmstilstand, die dodelijk kan zijn. Wij hanteren de kortere grens. Zie je geen nieuwe keutels, of weigert je konijn al het eten, bel dan nu een dierenarts en wacht niet tot de uren voorbij zijn."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "guinea",
+      "slug": "waarom-eet-mijn-cavia-niet",
+      "short": "Eet niet",
+      "title": "Waarom eet mijn cavia niet? Wanneer is het een noodgeval",
+      "h1": "Waarom eet mijn cavia niet?",
+      "description": "Een cavia die stopt met eten kan snel darmstilstand krijgen. Lees welke tekenen betekenen dat je nu belt, wat de oorzaak kan zijn en wat je doet terwijl je de dierenarts belt.",
+      "answer": "Cavia's grazen dag en nacht en hun darm heeft een gestage stroom voedsel nodig. Veelvoorkomende oorzaken van niet eten zijn pijnlijke tanden, darmstilstand, pijn of ziekte, te weinig vitamine C, stress en hitte. Weigert je cavia al het eten, eet hij minder dan normaal, maakt hij minder of geen keutels of zit hij opgekruld of zwak, bel dan nu een dierenarts, ook 's nachts. RSPCA zegt dat elke verandering in eten of keutels direct een dierenarts nodig heeft.",
+      "signs": [
+        "Weigert al het eten, zelfs zijn lievelingsgroenten",
+        "Eet minder dan normaal, ook als hij nog eet en keutels maakt",
+        "Eet zachte groenten maar laat zijn hooi of korrels liggen",
+        "Weinig, kleine of geen keutels, of diarree",
+        "Opgekruld, knarst met de tanden, of een opgezette of harde buik",
+        "Slap, koud aan te voelen, of ligt stil en reageert niet",
+        "Kwijlen, snelle oppervlakkige ademhaling of zwakte in een warme kamer",
+        "Bloed in de urine, of persen of piepen bij het plassen",
+        "Laat eten vallen, heeft een natte kin of kauwt vreemd, maar eet nog evenveel als anders",
+        "Ruwe vacht, gezwollen gewrichten of kreupel lopen",
+        "Lopende ogen of neus, of niezen",
+        "Voer onlangs veranderd, maar eet en poept zoals altijd",
+        "Een verhuizing of een nieuw maatje, maar eet en poept zoals altijd"
+      ],
+      "results": {
+        "now": "Bel nu een dierenarts of een spoedkliniek die cavia's behandelt, ook 's nachts. Een cavia die stopt met eten kan darmstilstand krijgen, en dat kan binnen een dag of twee levensbedreigend worden.",
+        "today": "Bel vandaag een dierenarts die cavia's behandelt en vraag om de eerste afspraak. Houd de tijden van de laatste maaltijd en de laatste keutels klaar. Gaat hij minder eten of minder keutels maken voor de afspraak, bel dan nu.",
+        "watch": "Controleer vandaag meerdere keren het eten en de keutels en noteer de tijden. Weeg je cavia elke dag op dezelfde weegschaal. Bel nu een dierenarts als hij minder eet dan normaal of minder keutels maakt.",
+        "none": "Vink alles aan wat past. Is je cavia gestopt met eten, bel dan nu een dierenarts, ook als niets anders uit de lijst past."
+      },
+      "causes": [
+        [
+          "Problemen met de tanden",
+          "Laat eten vallen, natte kin, laat hooi of harder eten liggen, wil eten maar eet het niet",
+          "De dierenarts bekijkt de kiezen, vaak onder verdoving met röntgenfoto's. Sommige cavia's moeten zelfs elke maand worden bijgeslepen."
+        ],
+        [
+          "Darmstilstand (de darm werkt trager)",
+          "Weinig of geen eetlust, weinig of geen keutels, opgekruld zitten, tandenknarsen, opgezette buik",
+          "Spoedeisende zorg, vaak met röntgenfoto's, vocht, pijnstilling en bijvoeding."
+        ],
+        [
+          "Te weinig vitamine C",
+          "Slechte eetlust, ruwe vacht, gezwollen gewrichten, kreupel lopen, gewichtsverlies",
+          "De dierenarts zoekt ook naar andere oorzaken en geeft vitamine C via de mond of met een injectie."
+        ],
+        [
+          "Pijn of ziekte elders",
+          "Lopende ogen of neus, niezen, bloed in de urine, persen bij het plassen",
+          "Een onderzoek en tests om de oorzaak te vinden. De dierenarts kiest medicijnen die veilig zijn voor cavia's."
+        ],
+        [
+          "Stress of een plotselinge voerwisseling",
+          "Eet minder na een verhuizing, een nieuw maatje, veel oppakken of een snelle overstap op ander voer",
+          "De dierenarts sluit andere oorzaken uit. Nieuw voer moet langzaam worden ingevoerd, over twee tot vier weken."
+        ],
+        [
+          "Hittestress",
+          "Warme kamer, kwijlen, snelle oppervlakkige ademhaling, zwakte, bleek tandvlees",
+          "Spoedeisende afkoeling en zorg. Cavia's kunnen vanaf ongeveer 24 °C oververhit raken."
+        ]
+      ],
+      "steps": [
+        "Bedenk wanneer je cavia voor het laatst at en voor het laatst keutels maakte. Schrijf beide tijden op, want de dierenarts vraagt ernaar.",
+        "Bel een dierenarts die cavia's behandelt. Zeg eerst hoe lang hij zonder eten is en beschrijf dan de keutels en andere tekenen.",
+        "Leg vers hooi, water en een favoriete groente binnen handbereik. Kijk of hij echt kauwt en slikt en laat dit het bellen niet uitstellen.",
+        "Is de kamer heet en kwijlt je cavia, hijgt hij of is hij zwak, wikkel hem dan in een koele, natte handdoek en ga direct naar de dierenarts. Besteed thuis niet veel tijd aan afkoelen.",
+        "Bel de dierenarts voordat je voer met een spuit probeert te geven. Vraag of je cavia dat nodig heeft, wat je moet gebruiken en hoe.",
+        "Geef geen medicijnen voor mensen en geen antibiotica die over zijn. Sommige antibiotica die veilig zijn voor andere huisdieren kunnen een cavia doden.",
+        "Houd de kamer rustig en raak je cavia zo min mogelijk aan."
+      ],
+      "sections": [
+        {
+          "h": "Hoe lang kan een cavia zonder eten?",
+          "p": [
+            "Geen van onze bronnen noemt een veilig aantal uren. Cavia's grazen dag en nacht en hun darm hangt af van voedsel dat voortdurend doorbeweegt. PDSA waarschuwt dat een cavia die stopt met eten risico loopt op darmstilstand, die levensbedreigend is. PetMD zegt dat darmstilstand zonder behandeling binnen 24 tot 48 uur dodelijk kan worden. RSPCA zegt direct een dierenarts te bellen als het eten verandert of de keutels afnemen of ophouden. Weigert je cavia dus al het eten of eet hij minder dan normaal, bel dan nu. Wacht niet tot er uren voorbij zijn."
+          ]
+        },
+        {
+          "h": "Waarom eet en poept mijn cavia niet, en zit hij alleen maar stil?",
+          "p": [
+            "Behandel dit als een noodgeval. Niet eten, weinig of geen keutels, opgekruld zitten en tandenknarsen zijn tekenen van darmstilstand, waarbij de darm trager gaat werken. Een dierenarts heeft soms röntgenfoto's nodig om het gas en de beweging van de darm te zien. Een opgezette buik met plotselinge zwakte kan betekenen dat de maag zich met gas heeft gevuld en is gedraaid, wat snel dodelijk kan zijn. Een cavia die koud aanvoelt is ook een slecht teken, want VCA koppelt een lage lichaamstemperatuur aan een lagere overlevingskans. Bel nu."
+          ]
+        },
+        {
+          "h": "Waarom eet mijn cavia wel groenten maar geen hooi?",
+          "p": [
+            "Denk eerst aan de tanden. Caviatanden groeien hun hele leven en hooi helpt ze af te slijten. Pijnlijke tanden kunnen een cavia hardere voeding laten weigeren terwijl hij nog zachter eten wil. Problemen met de kiezen zijn zelden zichtbaar als een cavia wakker is, dus normale voortanden sluiten ze niet uit. PDSA zegt dat hooi 85 tot 90 procent van het voer moet uitmaken, en PetMD waarschuwt dat te weinig hooi de darm kan vertragen. Bel nu een dierenarts, want RSPCA zegt dat elke verandering in eten direct een dierenarts nodig heeft."
+          ]
+        },
+        {
+          "h": "Kan te weinig vitamine C ervoor zorgen dat een cavia niet eet?",
+          "p": [
+            "Ja. Cavia's kunnen geen vitamine C maken en moeten het elke dag uit voer halen. Merck noemt verlies van eetlust, gebitsproblemen, gezwollen gewrichten, een ruwe vacht en kreupel lopen als tekenen van een tekort. Vitamine C in korrels breekt af door hitte, licht en vocht, dus oude korrels geven mogelijk niet genoeg. Paprika, broccoli, peterselie en boerenkool zijn er rijk aan. Probeer een cavia die is gestopt met eten niet alleen met vitamine C te verhelpen. Een dierenarts moet de oorzaak vinden en de dosis bepalen."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "hamster",
+      "slug": "waarom-heeft-mijn-hamster-natte-staart",
+      "short": "Natte staart",
+      "title": "Waarom heeft mijn hamster natte staart? Wanneer is het een noodgeval",
+      "h1": "Waarom heeft mijn hamster natte staart?",
+      "description": "Natte staart is diarree bij een hamster en kan binnen enkele dagen dodelijk zijn. Lees welke tekenen betekenen dat je nu belt, wat de oorzaken zijn en wat je doet terwijl je wacht.",
+      "answer": "Natte staart is de naam voor diarree bij hamsters. Het kan komen door een ernstige bacteriële infectie, stress, parasieten, bepaalde antibiotica of een plotselinge voerwisseling. Hamsters verliezen snel vocht en verbergen ziekte tot ze heel ziek zijn, dus natte staart kan binnen enkele dagen dodelijk zijn, soms plotseling. Is de vacht onder de staart nat of vies, of zijn de keutels zacht of waterig, bel dan nu een dierenarts die hamsters behandelt, ook 's nachts.",
+      "signs": [
+        "Natte of vieze vacht onder de staart",
+        "Waterige of slappe keutels, of bloed erin",
+        "Keutels zachter of natter dan normaal, ook als de vacht onder de staart nog schoon is",
+        "Eet of drinkt niet",
+        "Opgekruld, slaperig of zwak op momenten dat hij normaal actief is",
+        "Ingevallen of doffe ogen",
+        "Opgezette of harde buik, of persen",
+        "Er steekt iets roze of roods uit zijn achterkant",
+        "Valt af op de keukenweegschaal",
+        "Eet iets minder dan normaal, met stevige, droge keutels",
+        "Een verhuizing, nieuwe kooi of nieuw voer deze week, met stevige, droge keutels",
+        "Meer fruit of groente gegeten dan anders, met stevige, droge keutels"
+      ],
+      "results": {
+        "now": "Bel nu een dierenarts of een spoedkliniek die hamsters behandelt, op elk uur. Wacht niet tot de ochtend om te zien of het beter gaat. Een dier van deze grootte kan heel snel achteruitgaan.",
+        "today": "Bel vandaag een dierenarts die hamsters behandelt en vraag om de eerste vrije afspraak. Controleer om de paar uur onder de staart. Wordt de vacht nat of vies, worden de keutels zacht of stopt je hamster met eten, bel dan nu.",
+        "watch": "Controleer 's ochtends en 's avonds de keutels en de vacht onder de staart, houd de kooi rustig en schoon en verander het voer niet opnieuw. Bel nu een dierenarts zodra je zachte keutels of een natte vacht ziet.",
+        "none": "Vink alles aan wat je nu ziet. Kijk onder de staart en in het hoekje dat hij als wc gebruikt. Is de vacht daar nat of vies, bel dan nu een dierenarts, ook als niets anders uit de lijst past."
+      },
+      "causes": [
+        [
+          "Proliferatieve ileïtis (een bacteriële darminfectie)",
+          "Vooral jonge Syrische hamsters van ongeveer 3 tot 10 weken. Waterige diarree, natte staart, geen eetlust, zwakte",
+          "Vocht, antibiotica en bijvoeding met een spuit, soms in de kliniek. Sommige hamsters sterven ondanks vroege zorg."
+        ],
+        [
+          "Andere darminfecties",
+          "Diarree, uitdroging, gewichtsverlies, soms plotselinge dood. Sommige verspreiden zich via keutels",
+          "Tests op een keutelmonster, vocht en het juiste medicijn voor de oorzaak."
+        ],
+        [
+          "Diarree na antibiotica",
+          "Een volwassen hamster, een paar dagen nadat bepaalde antibiotica zoals penicilline zijn gestart",
+          "Bel nu de dierenarts die ze heeft voorgeschreven. Sommige antibiotica verstoren de darmbacteriën en kunnen dodelijk zijn voor hamsters."
+        ],
+        [
+          "Parasieten",
+          "Jonge of gestreste hamsters met diarree, soms wormen te zien in de keutels",
+          "Een test op een keutelmonster en medicijn tegen de parasiet."
+        ],
+        [
+          "Plotselinge voerwisseling of te veel vers voer",
+          "Zachte keutels na nieuwe korrels, veel fruit of groente, of zoete snoepjes",
+          "Een controle om infectie uit te sluiten, daarna een vast voerpatroon met slechts kleine hoeveelheden vers voer."
+        ],
+        [
+          "Verstopte darm of uitzakking",
+          "Persen, een opgezette buik of weefsel dat uit de achterkant steekt, vaak na diarree",
+          "Meteen spoedeisende zorg."
+        ]
+      ],
+      "steps": [
+        "Bel een dierenarts die kleine huisdieren zoals hamsters behandelt. Zeg eerst dat het natte staart is en geef dan zijn leeftijd, wanneer je het voor het eerst zag en of hij eet en drinkt.",
+        "Vertel de dierenarts alles wat recent is veranderd, zoals een verhuizing, een nieuwe hamster, nieuw voer of antibiotica. Neem zo mogelijk een verse keutel mee in een schone verpakking.",
+        "Deelt hij een kooi, zet hem dan in een aparte, schone kooi. Vraag de dierenarts of de andere hamsters ook gecontroleerd moeten worden.",
+        "Laat vers water en zijn gewone voer binnen handbereik. Voeg geen nieuw eten of extra fruit en groente toe.",
+        "Geef geen medicijn, voor mens of dier, en geen antibiotica die over zijn. Sommige antibiotica kunnen een hamster doden.",
+        "Houd de kamer rustig en niet warm en raak hem zo min mogelijk aan. Was je handen nadat je hem, zijn strooisel of zijn keutels hebt aangeraakt, want sommige van deze bacteriën kunnen op mensen overgaan."
+      ],
+      "sections": [
+        {
+          "h": "Is natte staart hetzelfde als diarree?",
+          "p": [
+            "Ja. Dierenartsen gebruiken natte staart als naam voor diarree bij hamsters, wat de oorzaak ook is. De bekendste oorzaak is proliferatieve ileïtis, een infectie met de bacterie Lawsonia intracellularis. Die treft vooral jonge Syrische hamsters van ongeveer 3 tot 10 weken, maar natte staart kan op elke leeftijd voorkomen. Andere bacteriën, parasieten, sommige antibiotica en plotselinge voerwisselingen kunnen er thuis hetzelfde uitzien. Alleen een dierenarts kan ze uit elkaar houden, vaak met een keutelmonster."
+          ]
+        },
+        {
+          "h": "Hoe snel kan natte staart een hamster doden?",
+          "p": [
+            "De bronnen die wij gebruikten noemen geen veilig aantal uren. Wood Green zegt dat natte staart binnen enkele dagen dodelijk kan zijn en PDSA noemt plotselinge dood onder de tekenen. RSPCA waarschuwt dat hamsters heel snel kunnen achteruitgaan en vaak maar kleine tekenen laten zien tot ze heel ziek zijn. Ook het advies over timing verschilt. PetMD zegt dat een hamster met natte staart idealiter binnen 24 uur een dierenarts voor exotische dieren moet zien, terwijl RSPCA zegt direct te gaan. Wij volgen het snelste advies: bel nu, ook 's nachts."
+          ]
+        },
+        {
+          "h": "Kan een hamster natte staart overleven?",
+          "p": [
+            "Veel hamsters wel, vooral bij vroege behandeling, maar de bronnen zijn het niet eens over de kans. PetMD zegt dat veel hamsters volledig herstellen als ze vroeg worden behandeld, vaak met verbetering binnen twee tot drie dagen. Wood Green zegt dat natte staart vaak niet goed op behandeling reageert en VCA zegt dat hamsters kunnen overlijden, zelfs bij vroege, sterke behandeling. Wacht dus niet af hoe het gaat. Hamsters die herstellen kunnen later een verstopte darm krijgen of weefsel dat uit de achterkant wordt geduwd. Bel direct een dierenarts als je persen of een opgezette buik ziet."
+          ]
+        },
+        {
+          "h": "Waarom kreeg mijn hamster natte staart? Stress en andere oorzaken",
+          "p": [
+            "Stress wordt het vaakst als oorzaak genoemd. Merck noemt reizen, drukte, operaties, ziekte en veranderingen in het voer. Wood Green voegt veranderingen in de omgeving, een ander dier in de buurt en een vieze kooi toe. PetMD noemt ook hitte en hoge luchtvochtigheid. Te veel fruit, groente of zoete snoepjes, of een plotselinge overstap op andere korrels, kan de darm ook van streek maken. Bij volwassen hamsters kunnen sommige antibiotica, zoals penicilline, een paar dagen na de start diarree veroorzaken."
+          ]
+        },
+        {
+          "h": "Mijn hamster heeft een natte staart, maar ik zie geen diarree. Is het dan nog steeds natte staart?",
+          "p": [
+            "Behandel het als natte staart tot een dierenarts anders zegt. De bronnen die wij gebruikten koppelen natte, vieze vacht onder de staart aan diarree en beschrijven geen onschuldige vorm. RSPCA noemt natte keutels of diarree die de achterkant bevuilt als reden om direct naar een dierenarts te gaan. Kijk in de wc-hoek en in het strooisel naar zachte keutels, maar laat het zoeken het bellen niet uitstellen."
+          ]
+        },
+        {
+          "h": "Kan ik natte staart thuis behandelen?",
+          "p": [
+            "Nee. Hamsters met diarree verliezen veel vocht, nog meer als ze ook stoppen met eten. Dierenartsen vullen het aan met vocht onder de huid of via de mond en kiezen medicijnen die bij de oorzaak passen. Merck en RSPCA waarschuwen dat sommige antibiotica dodelijk kunnen zijn voor hamsters of ernstige darmproblemen veroorzaken, dus geef nooit medicijnen die over zijn of voor mensen bedoeld zijn. Houd hem thuis rustig, houd water en zijn gewone voer dichtbij en breng hem naar een dierenarts. Vraag de dierenarts voordat je iets met een spuit geeft."
+          ]
+        }
+      ]
+    }
+  ]
+}

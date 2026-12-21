@@ -35,8 +35,14 @@ function draw(d) {
   }));
 }
 
+/** Pytanie przed włączeniem (lista i „Zapisz i włącz”); bez kraju, systemu i buildu ostrzega, że zobaczą wszyscy. */
+function askLive(n) {
+  const wide = !(n.regions && n.regions.length) && !n.platform && !n.minAndroid && !n.minIos;
+  return ask({ title: "Włączyć ogłoszenie?", text: (wide ? "Nie ustawiono kraju, systemu ani buildu: zobaczą je WSZYSCY użytkownicy 1.3+. " : "") + "Telefony z 1.3 zobaczą je przy następnym pobraniu ustawień (do kilkunastu minut).", ok: wide ? "Włącz dla wszystkich" : "Włącz", danger: wide });
+}
+
 async function setStatus(it, status) {
-  if (status === "live" && !(await ask({ title: "Włączyć ogłoszenie?", text: "Telefony z 1.3 zobaczą je przy następnym pobraniu ustawień (do kilkunastu minut).", ok: "Włącz" }))) return;
+  if (status === "live" && !(await askLive(it))) return;
   if (status === "stopped" && !(await ask({ title: "Zatrzymać ogłoszenie?", text: "Zniknie przy następnym pobraniu ustawień. Kto już je widział, nie zobaczy go drugi raz.", ok: "Zatrzymaj", danger: true }))) return;
   api("announcements/status", { id: it.id, status }).then(() => { toast(status === "live" ? "Włączone." : "Zatrzymane."); load(); }).catch((e) => toast(apiError(e), { error: true }));
 }
@@ -100,9 +106,13 @@ function editor(it) {
     const save = (status) => {
       const body = read(status);
       if (!body.title.pl || !body.title.en || !body.text.pl || !body.text.en) { say("notice-msg", "Wpisz tytuł i tekst po polsku i po angielsku.", true); return; }
-      say("notice-msg", "Zapisuję…");
-      api("announcements/save", body).then(() => { close(); toast(status === "live" ? "Zapisane i włączone." : "Zapisane jako szkic."); load(); })
-        .catch((e) => say("notice-msg", apiError(e), true));
+      const go = () => {
+        say("notice-msg", "Zapisuję…");
+        api("announcements/save", body).then(() => { close(); toast(status === "live" ? "Zapisane i włączone." : "Zapisane jako szkic."); load(); })
+          .catch((e) => say("notice-msg", apiError(e), true));
+      };
+      if (status !== "live") { go(); return; }
+      askLive(body).then((yes) => { if (yes) go(); });
     };
     box.append(
       el("form", { class: "form notice-form", onsubmit: (ev) => ev.preventDefault() }, [
@@ -111,11 +121,11 @@ function editor(it) {
         imagePicker(a.image, a.imageW, a.imageH, (s) => { img.path = s.path; img.w = s.w; img.h = s.h; refresh(); }), alt,
         el("label", {}, ["Przycisk prowadzi do", target]),
         el("div", { class: "row" }, [el("label", {}, ["Od (włącznie)", from]), el("label", {}, ["Do (włącznie, najwyżej 62 dni)", until])]),
+        el("p", { class: "hint", text: "Test: ustaw system, kraj PL, „od buildu” = numer buildu testowego i datę końca = dziś. Po teście zatrzymaj." }),
         el("details", {}, [el("summary", { text: "Kto zobaczy (kraje, system, wersje, gatunki)" }),
           el("label", {}, ["Tylko kraje (kody po przecinku)", regions]), el("label", {}, ["Bez krajów", exclude]), el("label", {}, ["System", platform]),
           el("div", { class: "row" }, [el("label", {}, ["Android od buildu", nums[0]]), el("label", {}, ["Android do buildu (0 = bez)", nums[1]])]),
           el("div", { class: "row" }, [el("label", {}, ["iOS od buildu", nums[2]]), el("label", {}, ["iOS do buildu (0 = bez)", nums[3]])]),
-          el("p", { class: "hint", text: "Test: ustaw system, kraj PL, „od buildu” = numer buildu testowego i datę końca = dziś. Po teście zatrzymaj." }),
           el("label", {}, ["Gatunki (co najmniej 1 aktywny zwierzak)", species])]),
         el("label", { class: "check" }, [lossSafe, el("span", {}, ["Bezpieczne po stracie", el("small", { text: "Może się pokazać w 30 dni po stracie zwierzaka. Nigdy przy Plusie i poleceniach." })])]),
         el("label", {}, ["Priorytet (0–100, wyższy wygrywa)", priority]),

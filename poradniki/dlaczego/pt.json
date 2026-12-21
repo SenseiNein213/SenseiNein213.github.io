@@ -5,7 +5,8 @@
    "guinea": "Porquinho-da-índia",
    "rat": "Rato",
    "budgie": "Periquito",
-   "python": "Píton-bola"
+   "python": "Píton-bola",
+   "hamster": "Hamster"
   },
   "check": "Marque o que você vê",
   "checkText": "O conselho muda conforme você marca. Ele ajuda a decidir com que pressa ligar. Não substitui o veterinário.",
@@ -479,6 +480,314 @@
      "p": [
       "A RSPCA sugere de 27 a 30 °C de dia, com um ponto quente de 30 a 32 °C. À noite pode cair para 24 a 27 °C. Ela indica umidade de cerca de 75%. O PetMD fala em 40 a 60% para pítons, então pergunte ao seu veterinário.",
       "Pode ser só que o camundongo descongelado esteja frio. Aqueça dentro de um saco fechado em água quente até uns 37 °C. Nunca no micro-ondas."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "por-que-meu-coelho-faz-coco-pequeno",
+   "short": "Cocô pequeno",
+   "title": "Por que meu coelho faz cocô pequeno? O que cada tipo de cocô quer dizer",
+   "h1": "Por que meu coelho faz cocô pequeno?",
+   "description": "Cocô pequeno, mole, grudado ou que não aparece pode ser o primeiro sinal de estase intestinal. Veja como é o cocô normal e quando ligar agora.",
+   "answer": "Cocô pequeno, seco ou em menos quantidade muitas vezes quer dizer que o intestino está mais lento, e pode ser o começo de uma estase intestinal. Ligue para o veterinário hoje. Ligue agora se ele também está comendo menos, parou de fazer cocô ou parece mal. O cocô saudável é redondo, seco e abundante. Os cachinhos moles e grudentos são cecotrofos, que o coelho normalmente come, então achar esses também vale uma ligação.",
+   "signs": [
+    "Nenhum cocô novo",
+    "Cocô pequeno ou pouco, e come menos ou nada",
+    "Cocôs minúsculos cobertos de muco transparente ou amarelado",
+    "Diarreia líquida, ou qualquer cocô aguado em coelho filhote",
+    "Barriga inchada, ou está quieto e faz pouco cocô",
+    "Cocôs presos em fios de pelo, e ele parece quieto ou mal",
+    "Moscas ou larvas em volta do bumbum sujo",
+    "Cocô menor, mais seco ou mais duro que o normal, mesmo comendo",
+    "Menos cocô que o normal",
+    "Cocô mole ou pastoso, ou cocô grudado no bumbum",
+    "Cachinhos moles e grudentos (cecotrofos) deixados na gaiola",
+    "Cocô deformado, ou qualquer coisa diferente das bolinhas redondas normais",
+    "Cocôs presos em fios de pelo na troca de pelo, mas come bem e faz bastante cocô grande",
+    "Bastante cocô redondo e seco, como sempre"
+   ],
+   "results": {
+    "now": "Ligue agora, a qualquer hora, para um veterinário ou clínica de emergência que atenda coelhos. Não espere para ver se aparece mais cocô.",
+    "today": "Ligue hoje para o veterinário, o quanto antes, e leve uma amostra de cocô fresco se puder. Se ele parar de comer ou de fazer cocô, trate como emergência.",
+    "watch": "Olhe o cocô todo dia e escove todo dia o coelho que está trocando de pelo. Ligue para o veterinário assim que o cocô ficar menor ou mais escasso, ou ele comer menos.",
+    "none": "Marque tudo o que você vê agora. Se seu coelho parou de fazer cocô ou de comer, ligue para o veterinário agora, mesmo que nada mais da lista combine."
+   },
+   "causes": [
+    [
+     "Estase intestinal (o intestino fica lento ou para)",
+     "Cocô muito pequeno ou nenhum, às vezes com muco, come menos, barriga inchada",
+     "Atendimento de emergência. O veterinário pode fazer raio-X para descartar obstrução e depois dar remédio para dor e para o intestino voltar a funcionar."
+    ],
+    [
+     "Pouco feno e muita comida rica",
+     "Cecotrofos não comidos ou pastosos, bumbum sujo, muita ração ou petisco na dieta",
+     "O veterinário procura outras causas e ajuda você a passar para uma dieta que seja quase toda de feno."
+    ],
+    [
+     "Dor, estresse ou doença em outro lugar",
+     "Cocô menor ou mais mole e um coelho mais quieto. Dentes, infecções e problemas urinários são causas comuns",
+     "Um exame para achar e tratar a causa. O cocô costuma melhorar quando a causa é tratada."
+    ],
+    [
+     "Sobrepeso ou articulações rígidas",
+     "Cecotrofos normais amassados no pelo, muitas vezes em coelho pesado ou idoso",
+     "Um plano para perder peso, ou tratamento para artrite, para ele voltar a alcançar o bumbum."
+    ],
+    [
+     "Pelo engolido na troca de pelo",
+     "Cocôs presos em fios de pelo, como um colar de pérolas",
+     "Escovação diária e bastante feno. Precisa de veterinário se o cocô ficar pequeno ou ele parecer mal."
+    ],
+    [
+     "Infecção ou parasitas",
+     "Diarreia líquida, principalmente em filhotes",
+     "Atendimento urgente e exame de fezes para achar a causa. Em um filhote, cada hora conta."
+    ]
+   ],
+   "steps": [
+    "Olhe a caixinha agora. Repare quanto cocô tem comparado com o normal, o tamanho e o formato, e se há muco ou cachinhos moles. Anote quando você viu cocô fresco pela última vez e quando ele comeu pela última vez.",
+    "Ligue para um veterinário que atenda coelhos. Diga primeiro se ele está comendo e fazendo cocô, depois descreva o que encontrou.",
+    "Guarde alguns cocôs frescos e os cachinhos moles que achar num saquinho ou pote limpo para levar. O veterinário pode querer examinar.",
+    "Deixe feno fresco e água bem perto. Deixe ele escolher e não atrase a ligação por causa disso.",
+    "Não dê nenhum remédio sem o veterinário aprovar. Alguns antibióticos podem deixar o coelho muito mal.",
+    "Se o bumbum estiver sujo, mantenha limpo e olhe com frequência, porque cocô seco atrai moscas. Pergunte ao veterinário como limpar com segurança.",
+    "Daqui em diante, olhe o cocô todo dia e escove todo dia o coelho que está trocando de pelo."
+   ],
+   "sections": [
+    {
+     "h": "Como é o cocô normal de coelho?",
+     "p": [
+      "Coelhos fazem dois tipos de cocô. O que você vê na caixinha são bolinhas redondas, secas e que esfarelam, feitas principalmente de feno mastigado. O segundo tipo, os cecotrofos, parecem um cachinho de uva pequeno e escuro, mole, brilhante e com cheiro forte. O coelho come esses direto do bumbum, quase sempre quando ninguém está olhando, porque eles têm nutrientes importantes. Num coelho saudável você quase nunca deveria encontrar cecotrofos."
+     ]
+    },
+    {
+     "h": "Por que o cocô do meu coelho está pequeno, seco ou em menos quantidade?",
+     "p": [
+      "Cocô pequeno muitas vezes quer dizer que menos comida está passando pelo intestino. A RWAF diz que cocô pequeno e seco, ou mais duro e em menos quantidade, deve acender o alerta, e que o coelho precisa ver um veterinário o quanto antes. Cocô muito pequeno ou que não aparece é um dos principais sinais de estase intestinal, uma emergência em que o intestino fica lento ou para. Se ele também está comendo menos, quieto ou com a barriga inchada, ligue agora. Depois do tratamento de uma estase, os primeiros cocôs costumam ser pequenos e deformados. Isso é esperado, mas avise o veterinário."
+     ]
+    },
+    {
+     "h": "É cocô mole, cecotrofo ou diarreia?",
+     "p": [
+      "Cachinhos moles e grudentos deixados na gaiola geralmente são cecotrofos que o coelho não comeu. Nossas fontes veem isso de jeitos diferentes. A House Rabbit Society diz que muitos cecotrofos não comidos costumam indicar comida rica demais e pouco feno. A PDSA diz para marcar veterinário se você achar algum, porque o coelho só deixa de comer esses quando algo está errado. Seguimos a PDSA e sugerimos ligar no mesmo dia. Cocô pastoso como pasta de dente grudado no bumbum geralmente é cecotrofo mal formado, muitas vezes por excesso de comida com amido, dor ou estresse. Diarreia líquida de verdade é rara em coelho adulto e, em qualquer idade, é um sinal de alerta sério. Num filhote pode matar em poucas horas, então vá ao veterinário na hora."
+     ]
+    },
+    {
+     "h": "Por que o cocô do meu coelho sai preso em fios de pelo?",
+     "p": [
+      "Cocôs presos em fios de pelo, como um colar de pérolas, mostram que seu coelho está eliminando pelo engolido. Isso é comum na troca de pelo. A RWAF diz que basta observar se ele come bem e faz bastante cocô grande. Se ele estiver quieto ou mal, a estase pode estar começando e ele precisa de veterinário com urgência. Escove todo dia o coelho que está trocando de pelo para ele engolir menos pelo. Pelo parado no intestino costuma ser consequência de um intestino lento, não a causa."
+     ]
+    },
+    {
+     "h": "Quanto tempo um coelho pode ficar sem fazer cocô?",
+     "p": [
+      "Não existe número de horas seguro. A House Rabbit Society trata 12 horas ou mais sem comer ou sem fazer cocô como emergência. A PDSA avisa que mais de seis horas sem comida podem levar à estase intestinal, que pode matar. Nós usamos o limite mais curto. Se você não vê cocô novo, ou ele recusa toda a comida, ligue para o veterinário agora e não espere as horas passarem."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "por-que-meu-porquinho-da-india-nao-quer-comer",
+   "short": "Não come",
+   "title": "Por que meu porquinho-da-índia não quer comer? Quando é emergência",
+   "h1": "Por que meu porquinho-da-índia não quer comer?",
+   "description": "Porquinho-da-índia que para de comer pode ter estase intestinal muito rápido. Veja quais sinais pedem ligar já, o que pode causar e o que fazer enquanto liga.",
+   "answer": "Porquinhos-da-índia comem dia e noite, e o intestino deles precisa de comida passando o tempo todo. As causas mais comuns de não comer são dentes doloridos, estase intestinal, dor ou doença, falta de vitamina C, estresse e calor. Se o seu porquinho recusa toda comida, come menos que o normal, faz menos cocô ou nenhum, ou está encolhido ou fraco, ligue para o veterinário agora, mesmo de noite. A RSPCA diz que qualquer mudança no jeito de comer ou no cocô pede veterinário imediatamente.",
+   "signs": [
+    "Recusa toda comida, até o legume preferido",
+    "Come menos que o normal, mesmo que ainda coma e faça cocô",
+    "Come legumes macios mas deixa o feno ou a ração",
+    "Pouco cocô, cocô pequeno ou nenhum, ou diarreia",
+    "Encolhido, rangendo os dentes, ou com a barriga inchada ou dura",
+    "Mole, frio ao toque, ou deitado parado sem reagir",
+    "Babando, respirando rápido e curto ou fraco num lugar quente",
+    "Sangue no xixi, ou fazendo força ou gritando ao fazer xixi",
+    "Deixa a comida cair, tem o queixo molhado ou mastiga de um jeito estranho, mas come o mesmo de sempre",
+    "Pelo áspero, juntas inchadas ou mancando",
+    "Olhos lacrimejando, nariz escorrendo ou espirros",
+    "Mudou a comida há pouco tempo, mas come e faz cocô como sempre",
+    "Mudança de casa ou companheiro novo, mas come e faz cocô como sempre"
+   ],
+   "results": {
+    "now": "Ligue agora para um veterinário ou clínica de emergência que atenda porquinhos-da-índia, mesmo de noite. Um porquinho que para de comer pode ter estase intestinal, e isso pode ameaçar a vida dele em um ou dois dias.",
+    "today": "Ligue hoje para um veterinário que atenda porquinhos-da-índia e peça o primeiro horário disponível. Tenha anotado o horário da última refeição e do último cocô. Se antes da consulta ele começar a comer menos ou fazer menos cocô, ligue agora.",
+    "watch": "Confira a comida e o cocô várias vezes hoje e anote os horários. Pese seu porquinho todo dia na mesma balança. Ligue para o veterinário agora se ele comer menos que o normal ou fizer menos cocô.",
+    "none": "Marque tudo o que combina. Se o seu porquinho parou de comer, ligue para o veterinário agora, mesmo que nada mais da lista combine."
+   },
+   "causes": [
+    [
+     "Problemas nos dentes",
+     "Deixa a comida cair, queixo molhado, deixa o feno ou o que é mais duro, quer comer mas não come",
+     "O veterinário examina os dentes do fundo, muitas vezes com sedação e raio-x. Alguns porquinhos precisam desgastar os dentes até uma vez por mês."
+    ],
+    [
+     "Estase intestinal (o intestino fica lento)",
+     "Pouco ou nenhum apetite, pouco cocô ou nenhum, postura encolhida, ranger de dentes, barriga inchada",
+     "Atendimento de emergência, muitas vezes com raio-x, soro, remédio para dor e alimentação assistida."
+    ],
+    [
+     "Falta de vitamina C",
+     "Pouco apetite, pelo áspero, juntas inchadas, mancando, perda de peso",
+     "O veterinário procura outras causas também e dá vitamina C pela boca ou por injeção."
+    ],
+    [
+     "Dor ou doença em outra parte",
+     "Olhos lacrimejando, nariz escorrendo, espirros, sangue no xixi, força para fazer xixi",
+     "Exame e testes para achar a causa. O veterinário escolhe remédios seguros para porquinhos-da-índia."
+    ],
+    [
+     "Estresse ou troca brusca de comida",
+     "Come menos depois de mudança de casa, companheiro novo, muito manuseio ou troca rápida de comida",
+     "O veterinário descarta outras causas. Comida nova deve entrar aos poucos, em duas a quatro semanas."
+    ],
+    [
+     "Excesso de calor",
+     "Lugar quente, babando, respiração rápida e curta, fraqueza, gengivas pálidas",
+     "Resfriamento e atendimento de emergência. Porquinhos-da-índia podem sofrer com o calor a partir de uns 24 °C."
+    ]
+   ],
+   "steps": [
+    "Descubra quando ele comeu e fez cocô pela última vez. Anote os dois horários, porque o veterinário vai perguntar.",
+    "Ligue para um veterinário que atenda porquinhos-da-índia. Diga primeiro há quantas horas ele está sem comer e depois descreva o cocô e qualquer outro sinal.",
+    "Deixe feno fresco, água e o legume preferido bem perto dele. Veja se ele realmente mastiga e engole, e não deixe isso atrasar a ligação.",
+    "Se o lugar estiver quente e ele estiver babando, ofegante ou fraco, enrole-o numa toalha molhada com água fresca e vá ao veterinário na hora. Não perca muito tempo resfriando em casa.",
+    "Ligue para o veterinário antes de alimentar com seringa. Pergunte se ele precisa, o que usar e como.",
+    "Não dê remédio de gente nem sobra de antibiótico. Alguns antibióticos seguros para outros bichos podem matar um porquinho-da-índia.",
+    "Deixe o ambiente calmo e mexa nele o mínimo possível."
+   ],
+   "sections": [
+    {
+     "h": "Quanto tempo um porquinho-da-índia pode ficar sem comer?",
+     "p": [
+      "Nenhuma das nossas fontes dá um número seguro de horas. Porquinhos-da-índia comem dia e noite, e o intestino deles depende de comida passando o tempo todo. A PDSA alerta que o porquinho que para de comer corre risco de estase intestinal, que ameaça a vida. O PetMD diz que a estase pode matar em 24 a 48 horas sem tratamento. A RSPCA orienta procurar o veterinário imediatamente se o jeito de comer mudar ou se o cocô diminuir ou parar. Então, se o seu porquinho recusa toda comida ou come menos que o normal, ligue agora. Não espere passar horas."
+     ]
+    },
+    {
+     "h": "Por que meu porquinho-da-índia não come, não faz cocô e fica parado?",
+     "p": [
+      "Trate como emergência. Não comer, fazer pouco cocô ou nenhum, ficar encolhido e ranger os dentes são sinais de estase intestinal, quando o intestino fica lento. O veterinário pode precisar de raio-x para ver os gases e como o intestino está se movendo. Barriga inchada com fraqueza de repente pode ser o estômago cheio de gás e torcido, o que pode matar muito rápido. Porquinho frio também é mau sinal, porque a VCA liga temperatura do corpo baixa a menor chance de sobreviver. Ligue agora."
+     ]
+    },
+    {
+     "h": "Por que meu porquinho-da-índia come legumes mas não come feno?",
+     "p": [
+      "Pense primeiro nos dentes. Os dentes do porquinho-da-índia crescem a vida toda, e o feno ajuda a desgastá-los. Com os dentes doloridos, ele pode recusar o que é mais duro e continuar querendo o que é macio. Problemas nos dentes do fundo quase nunca aparecem com o porquinho acordado, então dentes da frente normais não descartam nada. A PDSA diz que o feno deve ser de 85 a 90 por cento da dieta, e o PetMD alerta que pouco feno pode deixar o intestino lento. Ligue agora para o veterinário, porque a RSPCA diz que qualquer mudança no jeito de comer pede veterinário imediatamente."
+     ]
+    },
+    {
+     "h": "A falta de vitamina C pode fazer o porquinho-da-índia parar de comer?",
+     "p": [
+      "Pode. Porquinhos-da-índia não produzem vitamina C e precisam recebê-la na comida todo dia. O Merck cita perda de apetite, problemas nos dentes, juntas inchadas, pelo áspero e manqueira entre os sinais de falta. A vitamina C da ração se perde com calor, luz e umidade, então ração velha pode não dar o suficiente. Pimentão, brócolis, salsinha e couve têm bastante. Não tente resolver com vitamina C sozinha um porquinho que parou de comer. Um veterinário precisa achar a causa e definir a dose."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "por-que-meu-hamster-esta-com-diarreia",
+   "short": "Rabo molhado",
+   "title": "Por que meu hamster está com diarreia (rabo molhado)? Quando é emergência",
+   "h1": "Por que meu hamster está com diarreia e o rabo molhado?",
+   "description": "Rabo molhado é diarreia no hamster e pode matar em poucos dias. Veja quais sinais pedem veterinário já, o que causa e o que fazer enquanto isso.",
+   "answer": "Rabo molhado é o nome dado à diarreia no hamster. Ela pode vir de uma infecção grave por bactérias, de estresse, de parasitas, de alguns antibióticos ou de uma troca brusca de comida. O hamster perde líquido muito rápido e esconde a doença até estar muito mal, por isso o rabo molhado pode matar em poucos dias, às vezes de repente. Se o pelo embaixo do rabo estiver molhado ou sujo, ou o cocô estiver mole ou líquido, ligue já para um veterinário que atenda hamsters, mesmo de noite.",
+   "signs": [
+    "Pelo molhado ou sujo embaixo do rabo",
+    "Cocô líquido ou aguado, ou com sangue",
+    "Cocô mais mole ou mais úmido que o normal, mesmo com o pelo embaixo do rabo ainda limpo",
+    "Não come ou não bebe",
+    "Encolhido, sonolento ou fraco em horários em que costuma estar ativo",
+    "Olhos fundos ou sem brilho",
+    "Barriga inchada ou dura, ou fazendo força para evacuar",
+    "Algo rosado ou vermelho saindo pelo bumbum",
+    "Perdendo peso na balança de cozinha",
+    "Comendo um pouco menos que o normal, com cocô firme e seco",
+    "Mudança de casa, gaiola nova ou comida nova nesta semana, com cocô firme e seco",
+    "Comeu mais fruta ou verdura que o normal, com cocô firme e seco"
+   ],
+   "results": {
+    "now": "Ligue agora para um veterinário ou uma clínica de emergência que atenda hamsters, a qualquer hora. Não espere amanhecer para ver se melhora. Um bicho tão pequeno pode piorar muito rápido.",
+    "today": "Ligue hoje para um veterinário que atenda hamsters e peça o primeiro horário livre. Olhe embaixo do rabo a cada poucas horas. Se o pelo ficar molhado ou sujo, o cocô ficar mole ou ele parar de comer, ligue já.",
+    "watch": "Confira o cocô e o pelo embaixo do rabo de manhã e à noite, deixe a gaiola tranquila e limpa e não troque a comida de novo. Ligue já para o veterinário assim que vir cocô mole ou pelo molhado.",
+    "none": "Marque tudo o que você está vendo agora. Olhe embaixo do rabo e no canto que ele usa como banheiro. Se o pelo ali estiver molhado ou sujo, ligue já para um veterinário, mesmo que nada mais da lista se encaixe."
+   },
+   "causes": [
+    [
+     "Ileíte proliferativa (uma infecção intestinal por bactéria)",
+     "Principalmente hamsters sírios jovens, de cerca de 3 a 10 semanas. Diarreia aguada, rabo molhado, falta de apetite, fraqueza",
+     "Soro, antibióticos e alimentação por seringa, às vezes com internação. Alguns hamsters morrem mesmo com atendimento rápido."
+    ],
+    [
+     "Outras infecções intestinais",
+     "Diarreia, desidratação, perda de peso e às vezes morte súbita. Algumas passam pelo cocô",
+     "Exame de uma amostra de cocô, soro e o remédio certo para a causa."
+    ],
+    [
+     "Diarreia depois de antibióticos",
+     "Um hamster adulto, poucos dias depois de começar certos antibióticos, como a penicilina",
+     "Ligue já para o veterinário que receitou. Alguns antibióticos desequilibram as bactérias do intestino e podem matar hamsters."
+    ],
+    [
+     "Parasitas",
+     "Hamsters jovens ou estressados com diarreia, às vezes com vermes visíveis no cocô",
+     "Exame de cocô e remédio contra o parasita."
+    ],
+    [
+     "Troca brusca de comida ou comida fresca demais",
+     "Cocô mole depois de uma ração nova, muita fruta ou verdura, ou petiscos com açúcar",
+     "Uma consulta para descartar infecção e depois uma dieta estável com pouca comida fresca."
+    ],
+    [
+     "Intestino entupido ou prolapso",
+     "Fazendo força, barriga inchada ou tecido saindo pelo bumbum, muitas vezes depois de diarreia",
+     "Atendimento de emergência na hora."
+    ]
+   ],
+   "steps": [
+    "Ligue para um veterinário que atenda bichos pequenos como hamsters. Diga primeiro que ele está com rabo molhado, depois a idade, quando você percebeu e se ele está comendo e bebendo.",
+    "Conte ao veterinário qualquer mudança recente, como mudança de casa, hamster novo, comida nova ou antibióticos. Se puder, leve um cocô fresco num pote limpo.",
+    "Se ele divide a gaiola, passe ele para outra gaiola limpa. Pergunte ao veterinário se os outros hamsters precisam de consulta.",
+    "Deixe água fresca e a comida de sempre ao alcance dele. Não ofereça comidas novas nem mais fruta ou verdura.",
+    "Não dê nenhum remédio, de gente ou de outro bicho, nem antibiótico que sobrou. Alguns antibióticos podem matar um hamster.",
+    "Deixe o cômodo calmo e sem calor, e mexa nele o mínimo possível. Lave as mãos depois de tocar nele, na forração ou no cocô, porque alguns desses germes podem passar para pessoas."
+   ],
+   "sections": [
+    {
+     "h": "Rabo molhado é a mesma coisa que diarreia?",
+     "p": [
+      "Sim. Os veterinários chamam de rabo molhado a diarreia no hamster, seja qual for a causa. A causa mais conhecida é a ileíte proliferativa, uma infecção pela bactéria Lawsonia intracellularis. Ela atinge mais os hamsters sírios jovens, de cerca de 3 a 10 semanas, mas o rabo molhado pode aparecer em qualquer idade. Outros germes, parasitas, alguns antibióticos e trocas bruscas de comida parecem iguais em casa. Só o veterinário consegue diferenciar, muitas vezes com uma amostra de cocô."
+     ]
+    },
+    {
+     "h": "Em quanto tempo o rabo molhado pode matar um hamster?",
+     "p": [
+      "As fontes que usamos não dão um número seguro de horas. A Wood Green diz que o rabo molhado pode matar em poucos dias, e a PDSA cita a morte súbita entre os sinais. A RSPCA avisa que o hamster pode piorar muito rápido e muitas vezes só mostra sinais pequenos até estar muito doente. Os conselhos sobre o prazo também mudam. O PetMD diz que o ideal é o hamster passar por um veterinário de animais exóticos em até 24 horas, enquanto a RSPCA diz para ir imediatamente. Seguimos o conselho mais rápido: ligue já, mesmo de noite."
+     ]
+    },
+    {
+     "h": "Um hamster pode sobreviver ao rabo molhado?",
+     "p": [
+      "Muitos sobrevivem, principalmente com tratamento cedo, mas as fontes não concordam sobre a chance. O PetMD diz que muitos hamsters se recuperam totalmente se tratados cedo, e que muitas vezes melhoram em dois ou três dias. A Wood Green diz que o rabo molhado muitas vezes não responde bem ao tratamento, e o VCA diz que eles podem morrer mesmo com tratamento cedo e forte. Então não espere para ver no que dá. Hamsters que se recuperam podem depois ter o intestino entupido ou tecido saindo pelo bumbum. Ligue para o veterinário na hora se ele fizer força ou estiver com a barriga inchada."
+     ]
+    },
+    {
+     "h": "Por que meu hamster pegou rabo molhado? Estresse e outras causas",
+     "p": [
+      "O estresse é a causa mais citada. O Merck lista viagens, gaiola cheia demais, cirurgia, doença e mudanças na dieta. A Wood Green acrescenta mudanças no ambiente, outro bicho por perto e gaiola suja. O PetMD também cita calor e umidade alta. Fruta, verdura ou petiscos com açúcar em excesso, ou uma troca brusca de ração, também podem fazer mal ao intestino. Em hamsters adultos, alguns antibióticos como a penicilina podem causar diarreia poucos dias depois do começo."
+     ]
+    },
+    {
+     "h": "Meu hamster está com o rabo molhado, mas não vejo diarreia. Ainda é rabo molhado?",
+     "p": [
+      "Trate como rabo molhado até o veterinário dizer o contrário. As fontes que usamos ligam o pelo molhado e sujo embaixo do rabo à diarreia e não descrevem nenhum tipo inofensivo. A RSPCA coloca cocô molhado ou diarreia que suja a parte de trás entre os motivos para ir ao veterinário imediatamente. Procure cocô mole no canto do banheiro e na forração, mas não deixe essa busca atrasar a ligação."
+     ]
+    },
+    {
+     "h": "Dá para tratar rabo molhado em casa?",
+     "p": [
+      "Não. Hamsters com diarreia perdem muito líquido, ainda mais quando também param de comer. O veterinário repõe esse líquido com soro embaixo da pele ou pela boca e escolhe o remédio de acordo com a causa. O Merck e a RSPCA avisam que alguns antibióticos podem matar hamsters ou causar problemas graves no intestino, então nunca dê remédio que sobrou nem remédio de gente. Em casa, deixe ele calmo, com água e a comida de sempre por perto, e leve ao veterinário. Pergunte ao veterinário antes de dar qualquer coisa por seringa."
      ]
     }
    ]

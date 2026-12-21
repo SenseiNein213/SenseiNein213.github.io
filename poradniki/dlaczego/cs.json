@@ -1,0 +1,796 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Králík",
+   "guinea": "Morče",
+   "rat": "Potkan",
+   "budgie": "Andulka",
+   "python": "Krajta královská",
+   "hamster": "Křeček"
+  },
+  "check": "Zaškrtni, co vidíš",
+  "checkText": "Rada níže se mění podle toho, co zaškrtneš. Pomůže ti rozhodnout, jak rychle volat. Veterináře nenahradí.",
+  "now": "Zavolej veterináři ihned, i v noci",
+  "today": "Zavolej veterináři dnes",
+  "watch": "Pozorně sleduj",
+  "steps": "Co dělat hned teď",
+  "causes": "Co to může být",
+  "more": "Další průvodci",
+  "app": "Drobné příznaky pohromadě",
+  "appText": "Tiny Paws ti připomene denní kontrolu a drží pohromadě váhu, poznámky i léky, takže změnu zpozoruješ dřív. Základ je zdarma a funguje bez účtu."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "proc-muj-kralik-nezere",
+   "short": "Nežere",
+   "title": "Proč můj králík nežere? Kdy jde o pohotovost",
+   "h1": "Proč můj králík nežere?",
+   "description": "Králík, který přestane jíst, může mít bolest nebo zpomalené střevo. Zjisti, kolik hodin bez jídla je příliš, které příznaky znamenají volat ihned a co dělat doma.",
+   "answer": "Králík, který přestane jíst, má často bolavou tlamu, stres nebo zpomalené střevo. Každé z toho se může během několika hodin zhoršit. Pokud králík odmítá veškeré krmivo, nesnědl nic šest hodin nebo přestal dělat bobky, zavolej veterináři ihned, i v noci. Jí-li méně než obvykle, zavolej dnes, i když vypadá čile.",
+   "signs": [
+    "Nic nesnědl šest hodin nebo déle",
+    "Žádné nové bobky, nebo odmítá i oblíbenou pochutinu",
+    "Je schoulený, schovává se nebo se nechce hýbat",
+    "Hlasitě skřípe zuby",
+    "Nafouklé nebo citlivé bříško, studené uši, slabost nebo průjem",
+    "Jí méně než obvykle, ale pořád jí",
+    "Pamlsky bere, ale seno nebo granule nechává",
+    "Bobky jsou menší, méně početné nebo nepravidelného tvaru",
+    "Mokrá brada, slintání nebo mu při žvýkání padá jídlo z tlamy",
+    "Tento týden nové krmivo, ale jí a dělá bobky jako obvykle",
+    "Nedávné stěhování nebo nové zvíře, ale jí jako obvykle"
+   ],
+   "results": {
+    "now": "Zavolej veterináři nebo pohotovostní klinice, která ošetřuje králíky, ihned, v kteroukoli hodinu. Nečekej přes noc, jestli se to samo zlepší.",
+    "today": "Zavolej veterináři dnes, co nejdřív, a nenechávej to na zítřek. Pokud králík přestane jíst nebo dělat bobky, považuj to za pohotovost.",
+    "watch": "Během dne dál kontroluj příjem potravy a bobky a zapisuj si časy. Jakmile králík začne jíst méně než obvykle, zavolej veterináři.",
+    "none": "Zaškrtni vše, co teď vidíš. Pokud králík přestal jíst, zavolej veterináři ihned, i když nic dalšího ze seznamu nesedí."
+   },
+   "causes": [
+    [
+     "Problémy se zuby",
+     "Mokrá brada, padající jídlo, hubnutí, výběr měkké stravy",
+     "Veterinář prohlédne tlamu, často v sedaci. Přerostlé zuby je možná nutné pravidelně zkracovat."
+    ],
+    [
+     "Stres",
+     "Slabší chuť k jídlu po stěhování, hlasitém zvuku nebo novém zvířeti",
+     "Veterinář hledá jiné příčiny a pomůže králíkovi znovu začít jíst."
+    ],
+    [
+     "Střevní stáze (střevo zpomalí nebo se zastaví)",
+     "Malá nebo žádná chuť k jídlu, málo nebo žádné bobky, schoulená poloha, skřípání zubů",
+     "Pohotovostní péče, často s infuzí, tlumením bolesti a přikrmováním. Mnoho králíků zůstává v péči kliniky."
+    ],
+    [
+     "Bolest nebo nemoc jinde v těle",
+     "Je zticha, schovává se, je mu nepohodlně, jí méně",
+     "Vyšetření a testy, které najdou zdroj, například artritidu, infekci nebo potíže s močením."
+    ],
+    [
+     "Příliš málo vlákniny nebo náhlá změna krmiva",
+     "Žije hlavně z granulí či pamlsků, nebo se právě změnilo krmivo",
+     "Veterinář léčí střevo a pomůže ti sestavit krmnou dávku založenou na senu."
+    ],
+    [
+     "Ucpání ve střevě",
+     "Náhle přestane jíst a velmi rychle onemocní",
+     "Okamžitá pohotovostní péče, někdy i operace."
+    ]
+   ],
+   "steps": [
+    "Zjisti, kdy králík naposledy jedl a naposledy dělal bobky. Oba časy si zapiš, veterinář se na ně zeptá.",
+    "Zavolej veterináři, který ošetřuje králíky. Nejdřív řekni, kolik hodin králík nejedl, potom popiš bobky, držení těla a případnou nedávnou operaci.",
+    "Dej králíkovi na dosah čerstvé seno, vodu a známou zeleninu. Nech ho vybrat a nenech, aby to zdrželo telefonát.",
+    "Nekrm násilím ani stříkačkou, dokud králíka veterinář neprohlédl nebo neposoudil a neřekl ti to.",
+    "Nepodávej žádné léky, lidské ani zvířecí, dokud je neschválí veterinář. Po nesprávném léku může králík vážně onemocnět.",
+    "Drž v místnosti klid a králíka bez nutnosti nehlaď ani nezvedej. Pokud spolu vycházejí klidně, nech u něj jeho kamaráda."
+   ],
+   "sections": [
+    {
+     "h": "Jak dlouho může králík vydržet bez jídla?",
+     "p": [
+      "Žádný počet hodin není bezpečný a naše zdroje vedou hranici na různých místech. PDSA varuje, že více než šest hodin bez jídla může vést k střevní stázi, která může být smrtelná. PetMD říká, že po více než osmi hodinách je potřeba veterinář. House Rabbit Society označuje 12 hodin a více za pohotovost. Používáme nejkratší hranici, šest hodin. Nečekej na ni, pokud králík odmítá veškeré krmivo nebo vypadá nemocně. PetMD také upozorňuje, že po 24 hodinách či déle se může rozvinout selhání jater."
+     ]
+    },
+    {
+     "h": "Proč můj králík nežere ani nedělá bobky, nebo jen leží?",
+     "p": [
+      "Když králík nežere a zároveň nedělá bobky, jde o pohotovost. Když se střevo zpomalí nebo zastaví, mohou se v něm hromadit plyny a bolest ztěžuje jídlo ještě víc. Říká se tomu střevní stáze nebo GI stáze. Veterinář může potřebovat rentgen, aby ji odlišil od ucpání, proto nepředpokládej, že jde jen o plyny. Ležení se posuzuje hůř. Králík, který nehybně sedí, je schoulený, schovává se nebo si nemůže najít pohodlnou polohu, může mít bolest. Pokud navíc nejí, volej ihned."
+     ]
+    },
+    {
+     "h": "Proč můj králík jí pamlsky, ale ne seno ani granule, a chová se normálně?",
+     "p": [
+      "Nejdřív pomysli na zuby. Blue Cross uvádí zálibu v měkké potravě mezi příznaky potíží se zuby. Zadní zuby jsou skryté, takže normální přední zuby problém nevylučují. Králík, který ještě běhá a hraje si, dělá veterinářům menší starosti než ten schoulený v rohu. Přesto je potřeba volat ještě týž den, protože jíst méně než obvykle je samo o sobě varování. Pokud přestane jíst úplně, zavolej veterináři ihned, jakkoli čile vypadá. Nečekej, až uplyne šest hodin."
+     ]
+    },
+    {
+     "h": "Co když králík nejí po kastraci nebo sterilizaci?",
+     "p": [
+      "Bolest může králíka od jídla odradit, proto se v ordinaci zeptej na tlumení bolesti. Blue Cross uvádí, že samice nemusí první večer chtít jíst. Blue Cross i House Rabbit Society radí kontaktovat veterináře, pokud králík nejí ani po 24 hodinách. My bychom byli opatrnější a zavolali bychom do ordinace ještě tentýž večer. Volej okamžitě, pokud bobků ubývá nebo žádné nejsou, nebo je králík slabý, zesmutnělý či se nechce hýbat."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "proc-moje-morce-hubne",
+   "short": "Hubne",
+   "title": "Proč moje morče hubne? Příčiny a kdy volat",
+   "h1": "Proč moje morče hubne?",
+   "description": "Hubnutí morčete často ukazuje na bolavé zuby, potíže se střevem nebo nadměrně aktivní štítnou žlázu. Zjisti, kdy jde o pohotovost, kdy volat dnes a jak správně vážit.",
+   "answer": "Morčata často hubnou kvůli bolavým nebo přerostlým zubům, potížím se střevem, infekci nebo, u starších zvířat, nadměrně aktivní štítné žláze. Každé nevysvětlené hubnutí patří k veterináři, i když morče pořád jí. Pokud přestalo jíst nebo dělá málo bobků či žádné, nečekej. Zavolej veterináři ihned, i v noci.",
+   "signs": [
+    "Přestalo jíst, jí mnohem méně nebo jen čichá k jídlu",
+    "Mnohem méně bobků než obvykle, žádné, nebo průjem",
+    "Dýchá s otevřenou tlamičkou nebo těžko popadá dech",
+    "Oteklé bříško, křeče, je schlíplé, studené nebo leží a nereaguje",
+    "Krev v moči, namáhá se nebo piští při močení, nebo žádná moč",
+    "Váha je při druhém vážení opět nižší",
+    "Hubne, ale jí jako obvykle nebo víc než obvykle",
+    "Mokrá brada, slintání nebo mu při žvýkání padá jídlo",
+    "Vypadávání srsti, strupovitá kůže nebo neustálé škrábání",
+    "Jednou mírně nižší váha, ale jí a dělá bobky normálně",
+    "Zadní část vypadá hubenější, ale váha je stálá"
+   ],
+   "results": {
+    "now": "Zavolej veterináři nebo pohotovostní klinice ihned, i v noci. Morče, které nejí nebo nedělá bobky, se může rychle zhoršit, proto nečekej na další vážení.",
+    "today": "Zavolej veterináři, který ošetřuje morčata, dnes a požádej o nejbližší termín. Vezmi s sebou záznamy o váze. Pokud se před návštěvou zhorší jedení nebo ubude bobků, považuj to za pohotovost.",
+    "watch": "Zítra zvaž morče znovu ve stejnou dobu a na stejné váze. Pokud je váha stále nižší, zavolej veterináři ještě téhož dne. Dál kontroluj příjem potravy a bobky.",
+    "none": "Zaškrtni vše, co sedí. Pokud si nejsi jistý, nejdřív morče zvaž a podívej se na bobky."
+   },
+   "causes": [
+    [
+     "Zubní choroba",
+     "Padá mu jídlo, mokrá brada, vybírá měkkou potravu, jídlo ho zajímá, ale nejí",
+     "Veterinář vyšetří zadní zuby, často v sedaci s rentgenem. Zkracování může být potřeba opakovat."
+    ],
+    [
+     "Potíže se střevem",
+     "Jí méně, málo nebo malé bobky, průjem, schoulená poloha",
+     "Stav se může rychle stát kritickým. Veterinář může podat infuzi, podpůrné krmení a další péči."
+    ],
+    [
+     "Infekce",
+     "Slzící oči nebo rýma, hlučné dýchání, nakloněná hlava, slabá chuť k jídlu",
+     "Veterinář hledá zdroj a vybere antibiotikum, které je pro morčata bezpečné."
+    ],
+    [
+     "Močové nebo ledvinové kameny",
+     "Krev v moči, namáhavé močení, pištění, schoulená poloha, slabá chuť k jídlu",
+     "Ucpání je život ohrožující. Veterinář použije rentgen nebo ultrazvuk a některé kameny vyžadují operaci."
+    ],
+    [
+     "Nadměrně aktivní štítná žláza",
+     "Hubne přes dobrou chuť k jídlu, víc pije, neklid, měkké bobky, obvykle starší tří let",
+     "Veterinář zkontroluje hladiny hormonů štítné žlázy a prohmatá krk. Léčba to může udržet pod kontrolou."
+    ],
+    [
+     "Roztoči",
+     "Intenzivní svědění, strupovitá kůže, vypadávání srsti, malátnost",
+     "Silné svědění může vyvolat křeče. Veterinář roztoče potvrdí a předepíše bezpečnou léčbu proti parazitům."
+    ]
+   ],
+   "steps": [
+    "Pokud sedí některý naléhavý příznak, nejdřív zavolej veterináři. Potom nabídni čerstvé seno, vodu a oblíbenou zeleninu a sleduj, jestli morče opravdu žvýká a polyká.",
+    "Během několika příštích hodin spočítej bobky na čisté ploše a porovnej jejich velikost s bobky spolubydlícího morčete.",
+    "Važ morče na kuchyňské váze v krabici nebo misce. Zapiš gramy, datum a čas.",
+    "Prohlédni bradu, řezáky, kůži a zadeček. Nic nezasouvej do tlamy a zuby si sám nezkracuj.",
+    "Než zkusíš krmit stříkačkou, zavolej veterináři. Zeptej se, zda to morče potřebuje, čím krmit a jak.",
+    "Nepodávej lidské léky ani zbylá antibiotika. Některá běžná antibiotika mohou morče zabít."
+   ],
+   "sections": [
+    {
+     "h": "Proč morče hubne, ale pořád jí?",
+     "p": [
+      "Dívej se pozorně, co se děje u misky. Morče s bolavými zuby se o jídlo může stále zajímat, ale nechává ho padat nebo polyká jen velmi málo. Zadní zuby způsobují mnoho těchto potíží, takže normální přední zuby je nevylučují. Pokud morče opravdu jí dobře nebo víc než dřív, přichází v úvahu nadměrně aktivní štítná žláza, hlavně po třetím roce věku. Zánět ucha se také může projevit jen hubnutím. Zavolej veterináři dnes."
+     ]
+    },
+    {
+     "h": "Kolik hubnutí je příliš a jak často vážit?",
+     "p": [
+      "Važ každý týden ve stejnou denní dobu. V rozsáhlé britské studii vážila polovina dospělých morčat mezi 900 a 1190 g, ale zdravá velikost se liší. Porovnávej morče s jeho vlastními dřívějšími váhami. Zdroje, které jsme použili, neuvádějí žádný bezpečný počet gramů. Úbytek 50 g je 5 procent u zvířete o váze 1000 g, ale 7 procent u 700 g. RSPCA Australia říká, že každý nevysvětlený úbytek vyžaduje veterináře okamžitě."
+     ]
+    },
+    {
+     "h": "Proč moje morče hubne a vypadává mu srst?",
+     "p": [
+      "Častou příčinou jsou roztoči. Způsobují silné svědění, strupy a vypadávání srsti a morče, které je postižené hodně, může zhubnout. Nedostatek vitaminu C může také způsobit vypadávání srsti spolu s oteklými klouby a viklavými zuby. U samic mohou srst prořídnout cysty na vaječnících produkující hormony, často na obou stranách a bez svědění. Cysty mohou také snižovat chuť k jídlu. Doma to vypadá podobně, proto nech veterináře zkontrolovat kůži, zuby i bříško."
+     ]
+    },
+    {
+     "h": "Je normální, že staré morče zhubne?",
+     "p": [
+      "Nesvaluj to na stáří. Morčata se považují za starší zhruba od tří let. Některá ztrácejí svalovinu nad boky, protože se méně hýbou, takže zadní část může vypadat kostnatě. Klesající váha je ale něco jiného. U starších zvířat může souviset s nemocí zubů, střev nebo ledvin, nebo se štítnou žlázou. Wood Green radí nejdřív navštívit veterináře a teprve potom měnit krmení. Važ každý týden, abys změnu zachytil včas."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "proc-muj-potkan-kycha",
+   "short": "Kýchá",
+   "title": "Proč můj potkan kýchá? Kdy se obávat a co dělat",
+   "h1": "Proč můj potkan kýchá?",
+   "description": "Kýchání potkana může mít původ v prachu, amoniaku nebo infekci dýchacích cest. Zjisti, které příznaky vyžadují veterináře ještě dnes večer, které telefonát dnes a co změnit doma.",
+   "answer": "Potkani kýchají, když dýchací cesty dráždí prach nebo amoniak, nebo když mají infekci dýchacích cest, která je u potkanů velmi častá. Více než pár kýchnutí za hodinu či dvě zaslouží kontrolu u veterináře, i když se potkan chová normálně. Dýchání s otevřenou tlamičkou, ztěžka se zvedající boky nebo sípání je pohotovost. Zavolej veterináři hned, i v noci.",
+   "signs": [
+    "Dýchá s otevřenou tlamičkou nebo lapá po dechu",
+    "Boky nebo břicho se při každém nádechu ztěžka zvedají",
+    "Kašel, nebo sípání či praskání při dýchání",
+    "Hlava nakloněná na stranu nebo ztrácí rovnováhu",
+    "Sedí schoulený a skoro se nehýbe, nebo odmítá veškeré jídlo",
+    "Více než pár kýchnutí během hodiny či dvou",
+    "Klapavé nebo frkavé zvuky, ale dýchání vypadá lehce",
+    "Červené nebo rezavé strupy kolem nosu nebo očí",
+    "Jí méně, hubne, nebo srst vypadá zježená a načepýřená",
+    "Jedno nebo dvě kýchnutí a pak několik hodin nic",
+    "Krátké kýchnutí po vložení čerstvé podestýlky"
+   ],
+   "results": {
+    "now": "Zavolej veterináři nebo pohotovostní klinice ihned, i v noci, a řekni, že se potkan namáhavě nadechuje nebo je velmi nemocný. Cestou ho drž v klidu v malé, vzdušné přepravce.",
+    "today": "Zavolej veterináři, který ošetřuje potkany, dnes a požádej o nejbližší termín. Infekce plic se u potkanů může během několika dní zhoršit, proto volej znovu hned, jakmile se změní dýchání.",
+    "watch": "Odstraň prach a pachy, pak ráno a večer počítej kýchnutí a potkana važ. Zavolej veterináři, pokud se kýchání často vrací nebo se objeví jakýkoli nový příznak.",
+    "none": "Zaškrtni vše, co právě vidíš nebo slyšíš. Nejdřív si několik minut tiše sedni ke kleci, protože potkani nemoc skrývají."
+   },
+   "causes": [
+    [
+     "Bakteriální infekce, často Mycoplasma",
+     "Kýchání, frkání, rezavé zbarvení, zježená srst, později hubnutí a těžké dýchání",
+     "Veterinář může předepsat antibiotika. Mohou příznaky zmírnit, ale Mycoplasma se nevyléčí a často se znovu rozhoří."
+    ],
+    [
+     "Prach, amoniak nebo silné pachy",
+     "Kýchání při čerstvé podestýlce, špinavé kleci, kouři, svíčkách nebo čisticích sprejích",
+     "Dráždivá látka se odstraní. Podrážděné dýchací cesty umožní infekci vstoupit, takže pokračující kýchání pořád patří k veterináři."
+    ],
+    [
+     "Virová infekce",
+     "Kýchání, vyhýbání se světlu, oteklý krk, načervenalý výtok kolem očí",
+     "Často trvá dva až tři týdny a snadno se šíří. Veterinář zkontroluje, zda nepřibyla bakteriální infekce."
+    ],
+    [
+     "Stres navíc k infekci",
+     "Kýchání nebo červené zbarvení po stěhování, rvačce nebo hlučných dnech",
+     "Stres může oslabit imunitu. Veterinář hledá nemoc a ty mezitím uklidni prostředí."
+    ],
+    [
+     "Infekce, která se dostala do plic",
+     "Sípání, zvedající se boky, otevřená tlamička, schoulené tělo, hubnutí",
+     "Je to pohotovost. Klinika může podat kyslík, infuzi a několik léků."
+    ]
+   ],
+   "steps": [
+    "Pokud sedí některý naléhavý příznak, nejdřív zavolej veterináři. Jinak potkana několik minut pozoruj z dálky. Podívej se na boky a tlamičku a poslouchej, jestli nesípe, nepraská nebo neklape.",
+    "Natoč kýchání nebo zvuk na telefon a zapiš si, kolik kýchnutí za hodinu slyšíš.",
+    "Vyndej znečištěnou podestýlku i prašnou, borovou nebo cedrovou. Nahraď ji obyčejnou papírovou podestýlkou.",
+    "Z místnosti odstraň kouř, vaping, svíčky, spreje a parfémované čisticí prostředky. Kleci zajisti čerstvý vzduch bez průvanu.",
+    "Potkana zvaž na kuchyňské váze a zapiš, co jí, aby veterinář viděl případný úbytek.",
+    "Nové nebo hostující potkany drž stranou. Než oddělíš spolubydlící, zeptej se veterináře, a nepodávej zbylé ani lidské léky."
+   ],
+   "sections": [
+    {
+     "h": "Proč potkan hodně kýchá, ale chová se normálně?",
+     "p": [
+      "Potkani nemoc skrývají, takže normální chování infekci nevylučuje. První příznaky mohou být nenápadné, například občasné kýchnutí a malý červený strup u nosu. Během několika dní až týdne se někteří potkani velmi zhorší. RSPCA Australia doporučuje kontrolu u veterináře při více než pár kýchnutích za hodinu či dvě. PetMD je přísnější a chce, aby veterinář viděl okamžitě každého potkana s příznaky infekce dýchacích cest."
+     ]
+    },
+    {
+     "h": "Je normální, že nový potkan v prvních dnech kýchá?",
+     "p": [
+      "Stává se to, ale neodbývej to jako zvykání si. Většina potkanů nosí Mycoplasmu a stres ze stěhování může oslabit jejich obranu. Prach z nové podestýlky může přispět. Nového potkana drž odděleně od ostatních potkanů nejméně dva týdny. Zavolej veterináři dnes, pokud je kýchání časté nebo si všimneš červených strupů, klapání či slabé chuti k jídlu. Volej ihned, pokud sípá nebo se namáhavě nadechuje."
+     ]
+    },
+    {
+     "h": "Je ta červená věc kolem nosu potkana krev?",
+     "p": [
+      "Většinou jde o porfyrin, červený pigment ve slzách, který tvoří žláza za okem. Odtéká nosem a zasychá do strupů, které vypadají jako krev. Můžeš ho najít i na předních tlapkách po čištění. Když je potkan ve stresu nebo nemocný, žláza ho tvoří víc. Je to tedy důvod zavolat veterináři, zvlášť spolu s kýcháním. Pokud to vypadá jako čerstvá, tekoucí krev, volej ihned."
+     ]
+    },
+    {
+     "h": "Můj potkan kýchá, když je nadšený, nebo vydává klapavé zvuky. Co to znamená?",
+     "p": [
+      "Nenašli jsme žádný veterinární zdroj, který by vzrušení považoval za bezpečné vysvětlení kýchání. Počítej kýchnutí i tehdy, když je potkan klidný. Klapání, někdy nazývané „snicking“, je uváděným příznakem chronické choroby dýchacích cest u potkanů. Při klapání zavolej veterináři dnes, i když přichází a odchází. Sípání nebo praskání patří k pokročilým příznakům, stejně jako dýchání břichem nebo otevřenou tlamičkou. Ty vyžadují veterináře ihned."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "proc-moje-andulka-je-nacepyrena",
+   "short": "Načepýřená",
+   "title": "Proč je moje andulka načepýřená? Zima, odpočinek, nebo nemoc",
+   "h1": "Proč je moje andulka načepýřená?",
+   "description": "Andulky se načepýří, aby se zahřály, ale dlouhé načepýření může znamenat nemoc. Zjisti, které příznaky znamenají volat veterináře ihned a jak udržet nemocného ptáka v teple.",
+   "answer": "Andulky se načepýří, aby zachytily teplý vzduch, takže krátké chvíle v chladnější místnosti mohou být normální. Andulka, která zůstává načepýřená dlouho, může být prochladlá nebo nemocná a ptáci nemoc dobře skrývají. Zavolej veterináři ihned, i v noci, pokud je navíc na dně klece, slabá nebo jí při každém nádechu poskakuje ocas.",
+   "signs": [
+    "Ocas se při každém nádechu pohybuje nahoru a dolů, zatímco sedí",
+    "Dýchá s otevřeným zobákem nebo sípe",
+    "Leží nebo je schoulená na dně klece",
+    "Je slabá, padá, neustále cuká nebo na mě nereaguje",
+    "Vůbec nejí, namáhá se při kálení nebo je v trusu krev",
+    "Zůstává načepýřená dlouho, i v teplé místnosti",
+    "Spí víc než obvykle nebo má přes den zavřené oči",
+    "Jí méně nebo je znatelně hubenější",
+    "Trusu je méně, je tekutý nebo má jinou barvu",
+    "V chladnější místnosti se načepýří, pak se uhladí a je čilá",
+    "Odpočívá na jedné noze, pak normálně používá obě"
+   ],
+   "results": {
+    "now": "Zavolej veterináři pro ptáky nebo pohotovostní klinice, která ošetřuje ptáky, ihned, v kteroukoli hodinu. Andulku drž v teple, ve tmě a v klidu, zatímco zařizuješ cestu.",
+    "today": "Zavolej veterináři, který ošetřuje ptáky, dnes, co nejdřív, i když se andulka při tvém příchodu oživí. Pokud přestane sedět na bidýlku, zeslábne, sedí na dně klece nebo se namáhavě nadechuje, jeď ihned.",
+    "watch": "Zkontroluj, že místnost není chladná, a brzy se podívej znovu. Zapisuj si jedení a trus a zavolej veterináři, pokud načepýření trvá nebo se změní cokoli dalšího.",
+    "none": "Zaškrtni vše, co právě vidíš. Nejdřív několik minut pozoruj z dálky, protože ptáci mívají tendenci slabost skrývat."
+   },
+   "causes": [
+    [
+     "Chladná místnost nebo odpočinek",
+     "Načepýří se, pak se uhladí, pohybuje se a jí jako obvykle",
+     "Místnost ohřej a pozoruj. Pokud načepýření neustoupí, zavolej veterináři."
+    ],
+    [
+     "Infekce nebo podráždění dýchacích cest",
+     "Načepýřená, zavřené oči, poskakující ocas, kýchání, sípání nebo změněný hlas",
+     "Rychlá veterinární péče. Někteří ptáci potřebují před vyšetřením kyslík."
+    ],
+    [
+     "Celkové onemocnění",
+     "Načepýřená, tichá, spí víc, jí méně, změněný trus",
+     "Veterinář ptáka vyšetří a může navrhnout testy, které najdou příčinu."
+    ],
+    [
+     "Zadržené vejce u samice",
+     "Na dně klece, slabá, namáhá se, oteklé bříško, poskakující ocas",
+     "Naléhavá veterinární péče, často s rentgenem. Některé ptáky je potřeba při snesení vejce podpořit."
+    ],
+    [
+     "Výpary z přehřátých pánví s nepřilnavým povrchem",
+     "Náhlé potíže s dýcháním nebo kolaps po vaření",
+     "Pohotovost. Tyto výpary mohou ptáky náhle usmrtit."
+    ]
+   ],
+   "steps": [
+    "Andulku tiše pozoruj z druhé strany místnosti. Všímej si poskakujícího ocasu, zavřených očí a toho, zda udrží bidýlko.",
+    "Pokud sedí některý naléhavý příznak, nejdřív zavolej veterináři, který ošetřuje ptáky, a teprve potom dělej cokoli dalšího.",
+    "Místnost vyhřej na 27 až 32 °C, dokud ptáka nevyšetří veterinář. U klece měj teploměr.",
+    "Přepravku nebo klec zakryj ze všech stran kromě jedné, aby netáhlo. Drž klid a nech prostor pro vzduch.",
+    "Zkontroluj, zda se pták nepřehřívá. Pokud lapá po dechu nebo roztahuje křídla, je mu pravděpodobně příliš horko, tak teplo sniž.",
+    "Nepodávej žádné léky z obchodu pro zvířata. Mohou zbytečně zabrat čas, který pták nemá, a příčinu musí najít veterinář."
+   ],
+   "sections": [
+    {
+     "h": "Kdy je normální, že je andulka načepýřená nebo stojí na jedné noze?",
+     "p": [
+      "Načepýření zachycuje teplý vzduch a ptáci často odpočívají s jednou nohou zastrčenou v peří, aby ztráceli méně tepla. Důležité je, jak dlouho to trvá a co dalšího vidíš. Andulka, která se brzy uhladí, pohybuje se a jí jako obvykle, vzbuzuje méně obav. Ta, která je pořád načepýřená nebo sedí nízko nad nohama, může být prochladlá nebo nemocná. Pokud se ohřátím místnosti nic nezmění, zavolej veterináři dnes. Kulhání nebo nepoužívání jedné nohy také vyžaduje telefonát dnes."
+     ]
+    },
+    {
+     "h": "Proč je moje andulka načepýřená a ospalá, nebo sedí na dně klece?",
+     "p": [
+      "Spaní víc než obvykle je u ptáků znakem nemoci. Sezení na dně klece je závažnější. Merck považuje ptáka, který je schoulený, slabý nebo leží na dně klece, za pohotovost. U samice to může znamenat zadržené vejce. Nečekej, jak dopadne noc. VCA uvádí, že když domácí pták ukáže příznaky, je pravděpodobně nemocný už dny či týdny."
+     ]
+    },
+    {
+     "h": "Co když je andulka načepýřená a třese se, nebo jí poskakuje ocas?",
+     "p": [
+      "Samotné třesení neříká, zda je andulka prochladlá, nebo nemocná. Místnost ohřej a zavolej veterináři dnes. Pokud neustále cuká, ztrácí rovnováhu nebo padá, volej ihned. Ocas poskakující s každým nádechem znamená, že pták dýchá s námahou. VCA říká, že pták, který to dělá, má okamžitě vyšetřit veterinář. Drž ho v klidu a nemanipuluj s ním víc, než je nutné."
+     ]
+    },
+    {
+     "h": "Jak teplo udržovat u nemocné andulky?",
+     "p": [
+      "Merck radí místnost vyhřát na 27 až 32 °C, dokud ptáka neuvidí veterinář. Pokud místnost vyhřát nemůžeš, doporučuje vyhřívací podložku na nízký stupeň pod klecí a kolem ní. Mezi podložku a klec dej ručníky. Taková úprava míří na 24 až 29 °C. Lapání po dechu nebo roztažená křídla znamenají, že je pravděpodobně příliš horko. Teplo šetří energii, ale nemoc neléčí, takže veterináře nikdy nenahradí."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "proc-moje-krajta-kralovska-nezere",
+   "short": "Nežere",
+   "title": "Proč moje krajta královská nežere? Kdy zavolat veterináře",
+   "h1": "Proč moje krajta královská nežere?",
+   "description": "Chladné terárium, stres, svlékání nebo zima často zastaví jedení krajty královské, ale může za to i nemoc. Zjisti, které příznaky vyžadují veterináře ihned a co zkontrolovat doma.",
+   "answer": "Krajty královské často odmítají potravu kvůli stresu, chladnému teráriu, blížícímu se svlékání nebo zimě. Nemoc může vypadat stejně. Zdravý dospělý had se stálou váhou může půst držet i několik týdnů. Čerstvě vylíhnuté mládě nebo jakýkoli hubnoucí had potřebuje veterináře mnohem dřív. Pokud dýchá s otevřenou tlamou, dělá bubliny nebo leží ochable, zavolej veterináři ihned.",
+   "signs": [
+    "Dýchání s otevřenou tlamou, sípání, bublání nebo bubliny u nosu či tlamy",
+    "Leží ochable, nesvine se a neodplazí se",
+    "Červené šupiny na břiše, nebo had působí slabě, například samice s vejci",
+    "Kousnutí od živé myši nebo potkana, i malé",
+    "Kroutí krkem a zírá vzhůru, nebo se nedokáže převrátit zpět na břicho",
+    "Zakalený nebo sýrovitý hlen v tlamě nebo červené, oteklé dásně",
+    "Váha klesla o 10 procent nebo víc, nebo páteř víc vystupuje",
+    "Čerstvě vylíhnuté nebo mladé zvíře odmítlo dvě krmení za sebou",
+    "Drobné černé nebo červené tečky pohybující se kolem očí nebo brady",
+    "Dospělý had vynechá jedno nebo dvě krmení, váha stálá, chová se normálně",
+    "Zakalené modravé oči a matná kůže před svlékáním"
+   ],
+   "results": {
+    "now": "Zavolej veterináři pro plazy nebo pohotovostní klinice ihned, i v noci. Řekni, co vidíš, a zeptej se, jak hada cestou udržet v teple.",
+    "today": "Zavolej veterináři pro plazy dnes a požádej o nejbližší termín. Připrav si váhu, datum posledního krmení a teploty v teráriu.",
+    "watch": "Zkontroluj terárium, važ hada každý týden a zapisuj každé odmítnuté krmení. Pokud vynechá víc než dvě krmení mimo svlékání, objednej se k veterináři, i když je váha stálá.",
+    "none": "Zatím nic nezaškrtnuto. Podívej se na dýchání, tlamu, kůži a páteř a zaškrtni, co sedí."
+   },
+   "causes": [
+    [
+     "Stres nebo nový domov",
+     "Schovává se, nedávno se stěhoval nebo nemá kde se cítit v krytu",
+     "Často začne jíst, jakmile si zvykne, což může trvat týdny. Pokud to trvá dlouho nebo klesá váha, jdi k veterináři."
+    ],
+    [
+     "Terárium je příliš chladné nebo špatná vlhkost",
+     "Teploměry ukazují mimo rozsah, nebo stará kůže odchází po kouscích",
+     "Chuť k jídlu se může vrátit, jakmile je terárium v pořádku. Prochladlý had také snáz onemocní."
+    ],
+    [
+     "Svlékání, zima nebo období rozmnožování",
+     "Zakalené oči, chladnější měsíce, nebo samice nesoucí vejce",
+     "Obvykle to přejde. Slabá nebo nereagující samice, která může nést vejce, potřebuje veterináře okamžitě."
+    ],
+    [
+     "Infekce dýchacích cest",
+     "Hlen, sípání, bublání, bubliny nebo otevřená tlama",
+     "Veterinář hledá příčinu a může provést rentgen nebo výtěry. Těžké případy vyžadují hospitalizaci."
+    ],
+    [
+     "Zánět tlamy",
+     "Červené nebo krvácející dásně, hustý nebo sýrovitý hlen, kyselý zápach",
+     "Vyžaduje veterinární léčbu, často týdny. Může se vyskytnout spolu s infekcí plic."
+    ],
+    [
+     "Roztoči nebo vnitřní paraziti",
+     "Pohybující se tečky, dlouhé koupání ve vodě, tečky ve vodě nebo hubnutí",
+     "Veterinář parazita určí a léčí. Při roztočích je nutné celé terárium důkladně vyčistit."
+    ]
+   ],
+   "steps": [
+    "Za dobrého světla se podívej na dýchání, pysky, břicho a páteř. Pokud cokoli odpovídá příznaku, při kterém se má volat ihned, dál nepokračuj a zavolej.",
+    "Dvěma teploměry změř teplý a chladný konec. Vytápění uprav přes termostat a nad každou lampu dej ochranný kryt.",
+    "Hada zvaž na digitální kuchyňské váze a zapiš s datem. Opakuj jednou týdně, vždy ve stejnou dobu.",
+    "Zkontroluj, že na každém konci je těsný úkryt a čerstvá voda. Pak hada nech v klidu, zvlášť při svlékání.",
+    "Při dalším krmení nabídni jednoho rozmraženého, ohřátého hlodavce večer pomocí kleští. Nemá být širší než had.",
+    "Nestrkej mu potravu do tlamy a nikdy nenechávej v teráriu živého hlodavce. Násilné krmení je záležitost veterináře."
+   ],
+   "sections": [
+    {
+     "h": "Může krajta královská vydržet 2 týdny, 2 měsíce, 6 měsíců nebo rok bez jídla?",
+     "p": [
+      "Zdraví dospělí jedí obvykle jednou za jeden až dva týdny, takže dvoutýdenní mezera může být jen jedno vynechané krmení. Někteří po stěhování nebo přes zimu odmítají potravu týdny až měsíce.",
+      "Žádný z našich zdrojů neuvádí počet měsíců, který by byl bezpečný. Jeden radí veterináře po více než pár vynechaných krmeních mimo svlékání. Pokud had nejedl dva měsíce, šest měsíců nebo rok, objednej vyšetření, i když vypadá dobře."
+     ]
+    },
+    {
+     "h": "Kolik hubnutí je příliš a co mláďata?",
+     "p": [
+      "Zavolej veterináři při 10 procentech. U dospělého hada o váze 1500 g je to 150 g. Je to orientační pravidlo, ne bezpečná tolerance. Stálý pokles nebo víc vystupující páteř jsou důvod volat dřív.",
+      "Mláďata se nemají posuzovat podle půstů dospělých. Mladé krajty rostou a potřebují jídlo nejméně jednou týdně. Zavolej po dvou odmítnutých krmeních, nebo dřív, pokud váha klesá."
+     ]
+    },
+    {
+     "h": "Proč nežere po svlékání, v zimě nebo v novém domově?",
+     "p": [
+      "Mnoho hadů odmítá potravu při svlékání, které může trvat 7 až 14 dní. Pokud odmítá i po svlečení staré kůže, zkontroluj zbytky kůže nebo očních víček. Oční víčka sám neloupej. Pokud zůstanou, zavolej veterináři, protože mohou poškodit oko.",
+      "V zimě zkontroluj, zda terárium nevychladlo spolu s místností. Dospělí také mohou v tomto období zpomalit. Nový had může několik týdnů odmítat potravu. Dobrý nápad je veterinární kontrola do týdne od přivezení domů."
+     ]
+    },
+    {
+     "h": "Je to teplota v teráriu, vlhkost, nebo mražená myš?",
+     "p": [
+      "RSPCA doporučuje přes den 27 až 30 °C s teplým místem 30 až 32 °C. V noci teplota může klesnout na 24 až 27 °C. Uvádí vlhkost zhruba 75 procent. PetMD říká 40 až 60 procent pro krajty, proto se zeptej veterináře.",
+      "Rozmražená myš může být prostě příliš studená. Ohřej ji v uzavřeném sáčku v horké vodě zhruba na 37 °C. Nikdy ji neohřívej v mikrovlnce."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "proc-ma-muj-kralik-male-bobky",
+   "short": "Malé bobky",
+   "title": "Proč má můj králík malé bobky? Co znamená každý druh trusu",
+   "h1": "Proč má můj králík malé bobky?",
+   "description": "Malé, měkké, ulpívající nebo chybějící bobky králíka mohou být ranou známkou střevní stáze. Zjisti, jak vypadají normální bobky a kdy zavolat veterináři ihned.",
+   "answer": "Malé, suché nebo méně početné bobky často znamenají, že se střevo zpomaluje, což může být začátek střevní stáze. Zavolej veterináři dnes. Volej ihned, pokud králík navíc jí méně, přestal dělat bobky nebo vypadá nemocně. Zdravé bobky jsou kulaté, suché a početné. Měkké, lepkavé shluky jsou cekotrofy, které králíci normálně požírají, takže i jejich nález stojí za telefonát.",
+   "signs": [
+    "Vůbec žádné nové bobky",
+    "Malé nebo málo bobků a jí méně nebo nejí vůbec",
+    "Drobné bobky obalené čirým nebo žlutým hlenem",
+    "Vodnatý průjem, nebo jakýkoli řídký trus u mladého králíka",
+    "Nafouklé bříško, nebo je zticha a nemocný a má málo bobků",
+    "Bobky navlečené na chlupech a králík je zticha nebo nemocný",
+    "Mouchy nebo larvy kolem špinavého zadečku",
+    "Bobky menší, sušší nebo tvrdší než obvykle, i když ještě jí",
+    "Méně bobků než obvykle",
+    "Měkký nebo kašovitý trus, nebo trus přilepený na zadečku",
+    "Měkké, lepkavé shluky (cekotrofy) zbylé v kleci",
+    "Tvarově nepravidelné bobky, nebo cokoli jiného než normální kulaté",
+    "Bobky navlečené na chlupech při línání, králík dobře jí a dělá spoustu velkých bobků",
+    "Spousta kulatých, suchých bobků, stejně jako obvykle"
+   ],
+   "results": {
+    "now": "Zavolej veterináři nebo pohotovostní klinice, která ošetřuje králíky, ihned, v kteroukoli hodinu. Nečekej, jestli se objeví další bobky.",
+    "today": "Zavolej veterináři dnes, co nejdřív, a pokud můžeš, vezmi čerstvý vzorek trusu. Pokud králík přestane jíst nebo dělat bobky, považuj to za pohotovost.",
+    "watch": "Bobky kontroluj každý den a línajícího králíka denně kartáčuj. Zavolej veterináři hned, jakmile se bobky zmenší nebo jich ubude, nebo králík jí méně.",
+    "none": "Zaškrtni vše, co teď vidíš. Pokud králík přestal dělat bobky nebo jíst, zavolej veterináři ihned, i když nic dalšího ze seznamu nesedí."
+   },
+   "causes": [
+    [
+     "Střevní stáze (střevo zpomalí nebo se zastaví)",
+     "Velmi malé nebo žádné bobky, někdy s hlenem, jí méně, nafouklé bříško",
+     "Pohotovostní péče. Veterinář může udělat rentgen, aby vyloučil ucpání, pak podá léky proti bolesti a léky na rozhýbání střeva."
+    ],
+    [
+     "Příliš málo sena, příliš bohaté krmivo",
+     "Nesnědené nebo kašovité cekotrofy, špinavý zadeček, hodně granulí či pamlsků v krmné dávce",
+     "Veterinář zkontroluje jiné příčiny a pomůže ti přejít na stravu převážně ze sena."
+    ],
+    [
+     "Bolest, stres nebo nemoc jinde",
+     "Menší nebo měkčí trus a tišší králík. Častými zdroji jsou zuby, infekce a potíže s močením",
+     "Vyšetření, které najde a vyléčí příčinu. Trus se po léčbě příčiny často upraví."
+    ],
+    [
+     "Nadváha nebo ztuhlé klouby",
+     "Normální cekotrofy rozmačkané v srsti, často u těžkého nebo staršího králíka",
+     "Plán na snížení váhy, nebo léčba artritidy, aby se králík dostal k zadečku."
+    ],
+    [
+     "Spolknutá srst při línání",
+     "Bobky spojené chlupy jako perly na šňůrce",
+     "Denní kartáčování a spousta sena. Veterinář je potřeba, pokud se bobky zmenší nebo králík vypadá nemocně."
+    ],
+    [
+     "Infekce nebo paraziti",
+     "Vodnatý průjem, nejčastěji u mladých králíků",
+     "Naléhavá péče a rozbor trusu, který najde příčinu. U králíčete je důležitá každá hodina."
+    ]
+   ],
+   "steps": [
+    "Podívej se hned na podestýlku. Všimni si, kolik je bobků oproti normálu, jejich velikosti a tvaru a případného hlenu či měkkých shluků. Zapiš, kdy jsi naposledy viděl čerstvé bobky a kdy králík naposledy jedl.",
+    "Zavolej veterináři, který ošetřuje králíky. Nejdřív řekni, zda králík jí a dělá bobky, potom popiš, co jsi našel.",
+    "Pár čerstvých bobků a případné měkké shluky dej do čistého sáčku nebo nádobky, abys je vzal s sebou. Veterinář je může chtít vyšetřit.",
+    "Drž čerstvé seno a vodu na dosah. Nech králíka vybrat a nenech, aby to zdrželo telefonát.",
+    "Nepodávej žádné léky, dokud je veterinář neschválí. Po některých antibiotikách může králík vážně onemocnět.",
+    "Pokud má špinavý zadeček, udržuj ho čistý a často kontroluj, protože zaschlý trus přitahuje mouchy. Zeptej se veterináře, jak ho bezpečně očistit.",
+    "Od teď kontroluj bobky každý den a línajícího králíka kartáčuj denně."
+   ],
+   "sections": [
+    {
+     "h": "Jak vypadají normální králičí bobky?",
+     "p": [
+      "Králíci dělají dva druhy trusu. Ty, které vidíš na záchodku, jsou kulaté, suché a drobivé, vzniklé hlavně ze sežvýkaného sena. Druhý druh, cekotrofy, vypadají jako malý tmavý hrozen, jsou měkké, lesklé a páchnoucí. Králíci je požírají přímo od zadečku, většinou když se nikdo nedívá, protože obsahují důležité živiny. U zdravého králíka je najdeš jen zřídka."
+     ]
+    },
+    {
+     "h": "Proč má králík malé, suché nebo méně bobků než obvykle?",
+     "p": [
+      "Malé bobky často znamenají, že střevem prochází méně potravy. RWAF říká, že malé a suché, nebo tvrdší a méně početné bobky by měly spustit poplach a králík by měl k veterináři co nejdřív. Velmi malé nebo chybějící bobky jsou hlavním znakem střevní stáze, pohotovosti, při které se střevo zpomaluje nebo zastavuje. Pokud králík navíc jí méně, je zticha nebo nafouklý, volej ihned. Po léčbě střevní stáze jsou první bobky často malé a nepravidelného tvaru. To se dá očekávat, ale veterináři to řekni."
+     ]
+    },
+    {
+     "h": "Je to měkký trus, cekotrofy, nebo průjem?",
+     "p": [
+      "Měkké, lepkavé shluky zbylé v kleci jsou obvykle cekotrofy, které králík nesnědl. Naše zdroje to vidí různě. House Rabbit Society říká, že spousta nesnědených cekotrofů často ukazuje na bohaté krmivo a příliš málo sena. PDSA radí objednat se k veterináři, pokud nějaké najdeš, protože králíci je nechávají jen tehdy, když je něco špatně. Řídíme se PDSA a doporučujeme zavolat týž den. Kašovitý trus jako zubní pasta přilepený na zadečku jsou obvykle špatně vytvořené cekotrofy, často z příliš škrobnatého krmiva, bolesti nebo stresu. Skutečný vodnatý průjem je u dospělých králíků vzácný a je vážným varováním v jakémkoli věku. U králíčete může zabít během hodin, jdi proto k veterináři okamžitě."
+     ]
+    },
+    {
+     "h": "Proč jsou králíkovy bobky navlečené za sebou?",
+     "p": [
+      "Bobky spojené chlupy jako perly na šňůrce ukazují, že králík vylučuje spolknutou srst. Při línání je to běžné. RWAF říká, že pokud králík dobře jí a dělá spoustu velkých bobků, stačí sledovat. Pokud je zticha nebo nemocný, může začínat střevní stáze a potřebuje veterináře naléhavě. Línajícího králíka kartáčuj každý den, aby polykal méně srsti. Srst uvízlá ve střevě je obvykle následek pomalého střeva, ne příčina."
+     ]
+    },
+    {
+     "h": "Jak dlouho může králík vydržet bez bobků?",
+     "p": [
+      "Žádný počet hodin není bezpečný. House Rabbit Society označuje 12 hodin a více bez jídla nebo bobků za pohotovost. PDSA varuje, že více než šest hodin bez jídla může vést ke střevní stázi, která může být smrtelná. Používáme kratší hranici. Pokud nevidíš žádné nové bobky nebo králík odmítá veškeré krmivo, zavolej veterináři ihned a nečekej, až hodiny uplynou."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "proc-moje-morce-nezere",
+   "short": "Nežere",
+   "title": "Proč moje morče nežere? Kdy jde o pohotovost",
+   "h1": "Proč moje morče nežere?",
+   "description": "Morče, které přestane jíst, může rychle dostat střevní stázi. Zjisti, které příznaky znamenají volat ihned, co to může způsobit a co dělat, zatímco voláš veterináři.",
+   "answer": "Morčata se pasou dnem i nocí a jejich střevo potřebuje stálý přísun potravy. Častými příčinami, proč nejí, jsou bolavé zuby, střevní stáze, bolest nebo nemoc, příliš málo vitaminu C, stres a horko. Pokud morče odmítá veškeré jídlo, jí méně než obvykle, dělá méně bobků nebo žádné, nebo je schoulené či slabé, zavolej veterináři ihned, i v noci. RSPCA říká, že jakákoli změna v jedení nebo bobcích vyžaduje veterináře okamžitě.",
+   "signs": [
+    "Odmítá veškeré jídlo, i oblíbenou zeleninu",
+    "Jí méně než obvykle, i když ještě jí a dělá bobky",
+    "Jí měkkou zeleninu, ale seno nebo granule nechává",
+    "Málo, malé nebo žádné bobky, nebo průjem",
+    "Schoulené, skřípe zuby, nebo oteklé či tvrdé bříško",
+    "Schlíplé, studené na dotek, nebo leží bez hnutí a nereaguje",
+    "Slintá, rychle a mělce dýchá nebo je slabé v teplé místnosti",
+    "Krev v moči, nebo se namáhá či piští při močení",
+    "Nechává padat jídlo, má mokrou bradu nebo divně žvýká, ale jí pořád stejně",
+    "Zježená srst, oteklé klouby nebo kulhání",
+    "Slzící oči nebo rýma, nebo kýchání",
+    "Nedávno se změnilo krmivo, ale jí a dělá bobky jako obvykle",
+    "Stěhování nebo nový kamarád, ale jí a dělá bobky jako obvykle"
+   ],
+   "results": {
+    "now": "Zavolej veterináři nebo pohotovostní klinice, která ošetřuje morčata, ihned, i v noci. Morče, které přestane jíst, může dostat střevní stázi, a ta se může během dne či dvou stát život ohrožující.",
+    "today": "Zavolej veterináři, který ošetřuje morčata, dnes a požádej o nejbližší termín. Připrav si časy posledního jídla a posledních bobků. Pokud před návštěvou začne jíst méně nebo dělat méně bobků, volej ihned.",
+    "watch": "Dnes několikrát zkontroluj příjem potravy a bobky a zapisuj časy. Morče važ každý den na stejné váze. Pokud jí méně než obvykle nebo dělá méně bobků, zavolej veterináři ihned.",
+    "none": "Zaškrtni vše, co sedí. Pokud morče přestalo jíst, zavolej veterináři ihned, i když nic dalšího ze seznamu nesedí."
+   },
+   "causes": [
+    [
+     "Problémy se zuby",
+     "Padá mu jídlo, mokrá brada, nechává seno nebo tvrdší jídlo, chce jídlo, ale nesní ho",
+     "Veterinář vyšetří zadní zuby, často v sedaci s rentgenem. Některá morčata potřebují zkrácení až každý měsíc."
+    ],
+    [
+     "Střevní stáze (střevo se zpomaluje)",
+     "Malá nebo žádná chuť k jídlu, málo nebo žádné bobky, schoulená poloha, skřípání zubů, nafouklé bříško",
+     "Pohotovostní péče, často s rentgenem, infuzí, tlumením bolesti a přikrmováním."
+    ],
+    [
+     "Příliš málo vitaminu C",
+     "Slabá chuť k jídlu, zježená srst, oteklé klouby, kulhání, hubnutí",
+     "Veterinář hledá i jiné příčiny a podá vitamin C ústy nebo injekcí."
+    ],
+    [
+     "Bolest nebo nemoc jinde",
+     "Slzící oči nebo rýma, kýchání, krev v moči, namáhavé močení",
+     "Vyšetření a testy, které najdou příčinu. Veterinář vybere léky, které jsou pro morčata bezpečné."
+    ],
+    [
+     "Stres nebo náhlá změna krmiva",
+     "Jí méně po stěhování, novém kamarádovi, hodně chování v ruce nebo rychlé změně krmiva",
+     "Veterinář vyloučí jiné příčiny. Nové krmivo se má zavádět pomalu, během dvou až čtyř týdnů."
+    ],
+    [
+     "Přehřátí",
+     "Teplá místnost, slintání, rychlé mělké dýchání, slabost, bledé dásně",
+     "Pohotovostní zchlazení a péče. Morčata se mohou přehřát už od zhruba 24 °C."
+    ]
+   ],
+   "steps": [
+    "Zjisti, kdy morče naposledy jedlo a naposledy dělalo bobky. Oba časy si zapiš, veterinář se na ně zeptá.",
+    "Zavolej veterináři, který ošetřuje morčata. Nejdřív řekni, jak dlouho nejedlo, potom popiš bobky a další příznaky.",
+    "Dej na dosah čerstvé seno, vodu a oblíbenou zeleninu. Sleduj, jestli opravdu žvýká a polyká, a nenech, aby to zdrželo telefonát.",
+    "Pokud je v místnosti horko a morče slintá, lapá po dechu nebo je slabé, zabal ho do chladného mokrého ručníku a jeď ihned k veterináři. Nezdržuj se dlouhým chlazením doma.",
+    "Než zkusíš krmit stříkačkou, zavolej veterináři. Zeptej se, zda to morče potřebuje, čím krmit a jak.",
+    "Nepodávej lidské léky ani zbylá antibiotika. Některá antibiotika bezpečná pro jiná zvířata mohou morče zabít.",
+    "Drž v místnosti klid a s morčetem manipuluj co nejméně."
+   ],
+   "sections": [
+    {
+     "h": "Jak dlouho může morče vydržet bez jídla?",
+     "p": [
+      "Žádný z našich zdrojů neuvádí bezpečný počet hodin. Morčata se pasou dnem i nocí a jejich střevo závisí na tom, že jím potrava neustále prochází. PDSA varuje, že morče, které přestane jíst, je ohroženo střevní stází, která ohrožuje život. PetMD říká, že střevní stáze může být bez léčby smrtelná během 24 až 48 hodin. RSPCA radí kontaktovat veterináře okamžitě, pokud se změní jedení nebo bobky zpomalí či se zastaví. Pokud tedy morče odmítá veškeré jídlo nebo jí méně než obvykle, volej ihned. Nečekej, až uplynou hodiny."
+     ]
+    },
+    {
+     "h": "Proč moje morče nejí ani nedělá bobky a jen sedí?",
+     "p": [
+      "Ber to jako pohotovost. Nejedení, málo či žádné bobky, schoulená poloha a skřípání zubů jsou známky střevní stáze, při které se střevo zpomaluje. Veterinář může potřebovat rentgen, aby viděl plyn a pohyb střeva. Oteklé bříško s náhlou slabostí může znamenat, že se žaludek naplnil plynem a překroutil, což může rychle zabít. Morče, které je studené na dotek, je také špatné znamení, protože VCA spojuje nízkou tělesnou teplotu s nižší šancí na přežití. Volej ihned."
+     ]
+    },
+    {
+     "h": "Proč moje morče jí zeleninu, ale ne seno?",
+     "p": [
+      "Nejdřív pomysli na zuby. Zuby morčat rostou celý život a seno pomáhá je obrušovat. Bolavé zuby mohou způsobit, že morče odmítá tvrdší potravu, ale měkčí chce dál. Potíže se zadními zuby jsou u bdělého morčete jen zřídka vidět, takže normální přední zuby je nevylučují. PDSA říká, že seno má tvořit 85 až 90 procent krmné dávky, a PetMD varuje, že příliš málo sena může zpomalit střevo. Zavolej veterináři ihned, protože RSPCA říká, že jakákoli změna v jedení vyžaduje veterináře okamžitě."
+     ]
+    },
+    {
+     "h": "Může morče kvůli nedostatku vitaminu C přestat jíst?",
+     "p": [
+      "Ano. Morčata si vitamin C neumějí vyrobit a musí ho přijímat potravou každý den. Merck uvádí ztrátu chuti k jídlu, potíže se zuby, oteklé klouby, zježenou srst a kulhání mezi příznaky nedostatku. Vitamin C v granulích se rozkládá teplem, světlem a vlhkostí, takže staré granule ho nemusí dodat dost. Bohatá na něj je paprika, brokolice, petržel a kadeřávek. U morčete, které přestalo jíst, se problém nesnaž vyřešit samotným vitaminem C. Příčinu a dávku musí určit veterinář."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "proc-ma-muj-krecek-mokry-ocasek",
+   "short": "Mokrý ocásek",
+   "title": "Proč má můj křeček mokrý ocásek? Kdy jde o pohotovost",
+   "h1": "Proč má můj křeček mokrý ocásek?",
+   "description": "Mokrý ocásek je průjem u křečka a může zabít během několika dní. Zjisti, které příznaky znamenají volat ihned, co ho způsobuje a co dělat, zatímco čekáš.",
+   "answer": "Mokrý ocásek (wet tail) je název pro průjem u křečků. Může pocházet z vážné bakteriální infekce, stresu, parazitů, některých antibiotik nebo náhlé změny krmiva. Křečci rychle ztrácejí tekutiny a nemoc skrývají, dokud nejsou velmi nemocní, takže mokrý ocásek může zabít během několika dní, někdy náhle. Pokud je srst pod ocáskem mokrá nebo špinavá, nebo je trus měkký či řídký, zavolej veterináři, který ošetřuje křečky, ihned, i v noci.",
+   "signs": [
+    "Mokrá nebo špinavá srst pod ocáskem",
+    "Řídké nebo vodnaté bobky, nebo v nich krev",
+    "Bobky měkčí nebo vlhčí než obvykle, i když je srst pod ocáskem pořád čistá",
+    "Nejí a nepije",
+    "Schoulený, ospalý nebo slabý v době, kdy je obvykle aktivní",
+    "Zapadlé nebo matné oči",
+    "Oteklé nebo tvrdé bříško, nebo se namáhá při kálení",
+    "Ze zadečku mu vyčnívá něco růžového nebo červeného",
+    "Hubne na kuchyňské váze",
+    "Jí trochu méně než obvykle, bobky jsou pevné a suché",
+    "Tento týden stěhování, nová klec nebo nové krmivo, bobky pevné a suché",
+    "Snědl víc ovoce nebo zeleniny než obvykle, bobky pevné a suché"
+   ],
+   "results": {
+    "now": "Zavolej veterináři nebo pohotovostní klinice, která ošetřuje křečky, ihned, v kteroukoli hodinu. Nečekej do rána, jestli se to zlepší. Tak malé zvíře se může zhoršit velmi rychle.",
+    "today": "Zavolej veterináři, který ošetřuje křečky, dnes a požádej o první volný termín. Každých pár hodin zkontroluj, co je pod ocáskem. Pokud je srst mokrá nebo špinavá, bobky změknou nebo křeček přestane jíst, volej ihned.",
+    "watch": "Ráno a večer kontroluj bobky a srst pod ocáskem, drž klec v klidu a čistou a už krmivo nemeň. Jakmile uvidíš měkké bobky nebo mokrou srst, zavolej veterináři ihned.",
+    "none": "Zaškrtni vše, co teď vidíš. Podívej se pod ocásek a do rohu, který používá jako toaletu. Pokud je tam srst mokrá nebo špinavá, zavolej veterináři ihned, i když nic dalšího ze seznamu nesedí."
+   },
+   "causes": [
+    [
+     "Proliferativní ileitida (bakteriální infekce střeva)",
+     "Většinou mladí křečci zlatí, zhruba 3 až 10 týdnů staří. Vodnatý průjem, mokrý ocásek, žádná chuť k jídlu, slabost",
+     "Infuze, antibiotika a krmení stříkačkou, někdy v hospitalizaci. Někteří křečci umírají i při včasné péči."
+    ],
+    [
+     "Jiné střevní infekce",
+     "Průjem, dehydratace, hubnutí, někdy náhlé úmrtí. Některé se šíří trusem",
+     "Testy vzorku trusu, infuze a vhodný lék podle příčiny."
+    ],
+    [
+     "Průjem po antibiotikách",
+     "Dospělý křeček, několik dní po zahájení některých antibiotik, například penicilinu",
+     "Zavolej ihned veterináři, který je předepsal. Některá antibiotika naruší střevní bakterie a pro křečky mohou být smrtelná."
+    ],
+    [
+     "Paraziti",
+     "Mladí nebo stresovaní křečci s průjmem, někdy jsou v trusu vidět červi",
+     "Test vzorku trusu a lék proti parazitovi."
+    ],
+    [
+     "Náhlá změna krmiva nebo příliš mnoho čerstvé stravy",
+     "Měkký trus po nových granulích, hodně ovoce či zeleniny nebo sladkých pamlsků",
+     "Kontrola, která vyloučí infekci, a pak stálá strava jen s malým množstvím čerstvé potravy."
+    ],
+    [
+     "Ucpané střevo nebo prolaps",
+     "Namáhání při kálení, oteklé bříško nebo tkáň vyčnívající ze zadečku, často po průjmu",
+     "Okamžitá pohotovostní péče."
+    ]
+   ],
+   "steps": [
+    "Zavolej veterináři, který ošetřuje drobná zvířata jako křečky. Nejdřív řekni, že má mokrý ocásek, pak uveď věk, kdy jsi to poprvé viděl a zda jí a pije.",
+    "Řekni veterináři, co se nedávno změnilo, například stěhování, nový křeček, nové krmivo nebo antibiotika. Pokud můžeš, přines čerstvé bobky v čisté nádobce.",
+    "Pokud sdílí klec, přesuň ho do samostatné čisté klece. Zeptej se veterináře, zda se mají zkontrolovat i ostatní křečci.",
+    "Nech čerstvou vodu a obvyklé krmivo na dosah. Nepřidávej nové potraviny ani další ovoce a zeleninu.",
+    "Nepodávej žádné léky, lidské ani zvířecí, ani zbylá antibiotika. Některá antibiotika mohou křečka zabít.",
+    "V místnosti udržuj klid a nenech ji přehřát a manipuluj s ním co nejméně. Po doteku křečka, jeho podestýlky nebo bobků si umyj ruce, protože některé z těchto zárodků se mohou přenést na lidi."
+   ],
+   "sections": [
+    {
+     "h": "Je mokrý ocásek totéž co průjem?",
+     "p": [
+      "Ano. Veterináři používají označení mokrý ocásek pro průjem u křečků, ať je příčina jakákoli. Nejznámější příčinou je proliferativní ileitida, infekce bakterií Lawsonia intracellularis. Nejvíc zasáhne mladé křečky zlaté ve věku zhruba 3 až 10 týdnů, ale mokrý ocásek se může objevit v jakémkoli věku. Jiné zárodky, paraziti, některá antibiotika a náhlé změny krmiva mohou doma vypadat stejně. Rozlišit je dokáže jen veterinář, často podle vzorku trusu."
+     ]
+    },
+    {
+     "h": "Jak rychle může mokrý ocásek křečka zabít?",
+     "p": [
+      "Zdroje, které jsme použili, neuvádějí žádný bezpečný počet hodin. Wood Green říká, že mokrý ocásek může být smrtelný během několika dní, a PDSA uvádí náhlé úmrtí mezi příznaky. RSPCA varuje, že křečci se mohou zhoršit velmi rychle a často ukazují jen drobné příznaky, dokud nejsou velmi nemocní. I rady o načasování se liší. PetMD říká, že křeček s mokrým ocáskem by ideálně měl vidět veterináře pro exotická zvířata do 24 hodin, zatímco RSPCA radí jít okamžitě. Řídíme se rychlejší radou: volej ihned, i v noci."
+     ]
+    },
+    {
+     "h": "Může křeček mokrý ocásek přežít?",
+     "p": [
+      "Mnozí ano, zvlášť při včasné léčbě, ale zdroje se neshodují, jak je to pravděpodobné. PetMD říká, že mnoho křečků se při včasné léčbě plně zotaví, často se zlepší během dvou až tří dnů. Wood Green říká, že mokrý ocásek na léčbu často nereaguje dobře, a VCA uvádí, že křečci mohou zemřít i při včasné silné léčbě. Nečekej proto, jak to dopadne. Křečci, kteří se zotaví, mohou později dostat ucpané střevo nebo vypadnutí tkáně ze zadečku. Zavolej ihned veterináři, pokud vidíš namáhání při kálení nebo oteklé bříško."
+     ]
+    },
+    {
+     "h": "Proč můj křeček dostal mokrý ocásek? Stres a další spouštěče",
+     "p": [
+      "Nejčastěji uváděným spouštěčem je stres. Merck uvádí cestování, přeplněnost, operaci, nemoc a změny stravy. Wood Green přidává změny prostředí, jiné zvíře poblíž a špinavou klec. PetMD uvádí také horko a vysokou vlhkost. Střevo může rozhodit i příliš mnoho ovoce, zeleniny či sladkých pamlsků nebo náhlá změna granulí. U dospělých křečků mohou některá antibiotika, například penicilin, způsobit průjem několik dní po zahájení."
+     ]
+    },
+    {
+     "h": "Můj křeček má mokrý ocásek, ale průjem nevidím. Je to pořád mokrý ocásek?",
+     "p": [
+      "Ber to jako mokrý ocásek, dokud veterinář neřekne něco jiného. Zdroje, které jsme použili, spojují mokrou, špinavou srst pod ocáskem s průjmem a neuvádějí žádnou neškodnou variantu. RSPCA uvádí vodnaté bobky nebo průjem, který zašpiní zadeček, jako důvod jít k veterináři okamžitě. Prohlédni kout s toaletou a podestýlku, jestli tam nejsou měkké bobky, ale nenech, aby hledání zdrželo telefonát."
+     ]
+    },
+    {
+     "h": "Mohu mokrý ocásek léčit doma?",
+     "p": [
+      "Ne. Křečci s průjmem ztrácejí hodně tekutin, ještě víc, když přestanou jíst. Veterináři je nahrazují infuzí pod kůži nebo ústy a vybírají léky podle příčiny. Merck a RSPCA varují, že některá antibiotika mohou být pro křečky smrtelná nebo způsobit vážné potíže se střevem, proto nikdy nepodávej zbylé ani lidské léky. Doma mu zajisti klid, vodu a obvyklé krmivo nablízku a dovez ho k veterináři. Než cokoli podáš stříkačkou, zeptej se veterináře."
+     ]
+    }
+   ]
+  }
+ ]
+}

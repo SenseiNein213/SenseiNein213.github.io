@@ -1,0 +1,796 @@
+{
+ "ui": {
+  "names": {
+   "rabbit": "Tavşan",
+   "guinea": "Kobay",
+   "rat": "Sıçan",
+   "budgie": "Muhabbet kuşu",
+   "python": "Kraliyet pitonu",
+   "hamster": "Hamster"
+  },
+  "check": "Gördüklerini işaretle",
+  "checkText": "Aşağıdaki öneri işaretledikçe değişir. Ne kadar acele edip aramanız gerektiğine karar vermenize yardım eder. Veterinerin yerini tutmaz.",
+  "now": "Gece de olsa hemen veteriner ara",
+  "today": "Bugün veteriner ara",
+  "watch": "Yakından izle",
+  "steps": "Şimdi ne yapmalı",
+  "causes": "Ne olabilir",
+  "more": "Diğer rehberler",
+  "app": "Küçük belirtileri tek yerde tut",
+  "appText": "Minik Patiler günlük kontrolü hatırlatır, kilo, notlar ve ilaçları bir arada tutar. Böylece bir değişikliği daha erken fark edersiniz. Temel özellikler ücretsizdir ve hesap olmadan çalışır."
+ },
+ "guides": [
+  {
+   "animal": "rabbit",
+   "slug": "tavsanim-neden-yemek-yemiyor",
+   "short": "Yemiyor",
+   "title": "Tavşanım neden yemek yemiyor? Ne zaman acil durumdur",
+   "h1": "Tavşanım neden yemek yemiyor?",
+   "description": "Yemeyi bırakan tavşan ağrı çekiyor ya da bağırsak durgunluğu yaşıyor olabilir. Kaç saatin çok olduğunu, hangi belirtilerde hemen aramak gerektiğini ve evde neler yapılacağını öğrenin.",
+   "answer": "Yemeyi bırakan bir tavşanda çoğunlukla ağız ağrısı, stres ya da yavaşlamış bir bağırsak vardır. Bunların hepsi birkaç saat içinde ciddileşebilir. Tavşanınız her yemeği reddediyorsa, altı saattir hiçbir şey yememişse ya da dışkı yapmayı bıraktıysa, gece de olsa hemen bir veteriner arayın. Normalden az yiyorsa, canlı görünse bile bugün arayın.",
+   "signs": [
+    "Altı saat ya da daha uzun süredir hiçbir şey yemedi",
+    "Yeni dışkı yok ya da en sevdiği yiyeceği bile reddediyor",
+    "Büzülmüş, saklanıyor ya da hareket etmek istemiyor",
+    "Dişlerini yüksek sesle gıcırdatıyor",
+    "Karnı şişkin ya da hassas, kulakları soğuk, halsiz ya da ishali var",
+    "Normalden az yiyor ama yine de yiyor",
+    "Ödül yiyecekleri alıyor ama otunu ya da yemini (pelet) bırakıyor",
+    "Dışkılar daha küçük, daha az ya da şekli bozuk",
+    "Çenesi ıslak, salya akıtıyor ya da yiyeceği ağzından düşürüyor",
+    "Bu hafta yeni bir yiyecek verdim ama her zamanki gibi yiyor ve dışkılıyor",
+    "Yakın zamanda taşındık ya da yeni bir hayvan geldi ama her zamanki gibi yiyor"
+   ],
+   "results": {
+    "now": "Tavşan bakan bir veteriner ya da acil kliniği şimdi arayın, saat kaç olursa olsun. Düzelip düzelmediğini görmek için geceyi beklemeyin.",
+    "today": "Veterinerinizi bugün, en kısa sürede arayın ve yarına bırakmayın. Yemeyi ya da dışkılamayı bırakırsa bunu acil durum sayın.",
+    "watch": "Gün boyunca yiyeceğe ve dışkıya bakmaya devam edin, saatleri not edin. Tavşanınız normalden az yemeye başlar başlamaz veterineri arayın.",
+    "none": "Şu anda gördüğünüz her şeyi işaretleyin. Tavşanınız yemeyi bıraktıysa, listedeki başka hiçbir şey uymasa bile hemen bir veteriner arayın."
+   },
+   "causes": [
+    [
+     "Diş sorunları",
+     "Islak çene, yiyeceğin ağızdan düşmesi, kilo kaybı, yumuşak yiyecekleri seçme",
+     "Veteriner ağzı, çoğunlukla sedasyon altında kontrol eder. Aşırı uzamış dişlerin düzenli kesilmesi gerekebilir."
+    ],
+    [
+     "Stres",
+     "Taşınma, yüksek ses ya da yeni bir hayvandan sonra iştahın azalması",
+     "Veteriner başka nedenleri araştırır ve tavşanınızın yeniden yemesine yardım eder."
+    ],
+    [
+     "Bağırsak durgunluğu (bağırsak yavaşlar ya da durur)",
+     "Az iştah ya da hiç iştah yok, az dışkı ya da hiç dışkı yok, büzülmüş duruş, diş gıcırdatma",
+     "Acil bakım gerekir, çoğunlukla sıvı, ağrı kesici ve destekli besleme yapılır. Birçok tavşan klinikte kalır."
+    ],
+    [
+     "Başka bir yerde ağrı ya da hastalık",
+     "Sessiz, saklanıyor, rahatsız, daha az yiyor",
+     "Kaynağı bulmak için muayene ve testler yapılır. Örneğin artrit, enfeksiyon ya da idrar yolu sorunu olabilir."
+    ],
+    [
+     "Çok az lif ya da ani yem değişikliği",
+     "Çoğunlukla pelet ya da ödül yiyeceklerle besleniyor ya da yemi yeni değişti",
+     "Veteriner bağırsağı tedavi eder ve ot ağırlıklı bir beslenme planı yapmanıza yardım eder."
+    ],
+    [
+     "Bağırsakta tıkanma",
+     "Birden yemeyi bırakır ve çok hızlı kötüleşir",
+     "Hemen acil bakım gerekir, bazen ameliyat da yapılır."
+    ]
+   ],
+   "steps": [
+    "Tavşanınızın en son ne zaman yediğini ve en son ne zaman dışkıladığını belirleyin. İkisini de yazın, çünkü veteriner soracaktır.",
+    "Tavşan bakan bir veteriner arayın. Önce yemeden geçen saatleri söyleyin, sonra dışkıyı, duruşunu ve yakın zamanda geçirdiği bir ameliyat varsa onu anlatın.",
+    "Taze otu, suyu ve alışık olduğu yeşilliği kolayca ulaşabileceği yere koyun. Seçimi tavşana bırakın ve bunun aramayı geciktirmesine izin vermeyin.",
+    "Bir veteriner tavşanınızı muayene edip ya da durumunu değerlendirip size söylemedikçe zorla ya da şırıngayla yedirmeyin.",
+    "Veterinerinizin onayı olmadan hiçbir ilaç vermeyin, ister insan ister hayvan ilacı olsun. Yanlış ilaç tavşanı ciddi şekilde hasta edebilir.",
+    "Oda sessiz olsun ve tavşanınıza mümkün olduğunca az dokunun. Birbiriyle sakin olan bir eşi varsa yanında bırakın."
+   ],
+   "sections": [
+    {
+     "h": "Bir tavşan yemeden ne kadar durabilir?",
+     "p": [
+      "Güvenli bir saat sayısı yoktur ve kaynaklarımız sınırı farklı yerlere koyuyor. PDSA, altı saatten uzun süre yemek yememenin ölümcül olabilen bağırsak durgunluğuna yol açabileceği konusunda uyarır. PetMD, sekiz saatten fazlasında veteriner gerektiğini söyler. House Rabbit Society, 12 saat ve üstünü acil durum sayar. Biz en kısa sınırı, yani altı saati esas alıyoruz. Tavşanınız her yiyeceği reddediyorsa ya da hasta görünüyorsa bu süreyi beklemeyin. PetMD ayrıca 24 saat ya da daha uzun sürede karaciğer yetmezliğinin gelişebileceği konusunda uyarır."
+     ]
+    },
+    {
+     "h": "Tavşanım neden yemiyor ve dışkılamıyor ya da sadece yatıyor?",
+     "p": [
+      "Hem yememek hem dışkılamamak acil durumdur. Bağırsak yavaşlayınca ya da durunca gaz birikebilir ve ağrı yemeyi daha da zorlaştırır. Buna bağırsak durgunluğu ya da GI stazı denir. Veterinerin bunu tıkanıklıktan ayırmak için röntgen çekmesi gerekebilir, bu yüzden sadece gaz olduğunu varsaymayın. Yatıyor olması daha zor değerlendirilir. Hareketsiz kalan, büzülen, saklanan ya da rahat edemeyen bir tavşan ağrı çekiyor olabilir. Bir de yemiyorsa hemen arayın."
+     ]
+    },
+    {
+     "h": "Tavşanım neden ödül yiyecekleri yiyor ama otu ve peleti yemiyor, üstelik normal davranıyor?",
+     "p": [
+      "Önce dişleri düşünün. Blue Cross, yumuşak yiyecekleri tercih etmeyi diş sorunlarının belirtileri arasında sayar. Arka dişler görünmez, bu yüzden ön dişlerin normal olması sorunu dışlamaz. Hâlâ koşup oynayan bir tavşan, köşede büzülmüş bir tavşana göre veterinerleri daha az endişelendirir. Yine de aynı gün aranmalıdır, çünkü normalden az yemek tek başına bir uyarıdır. Tamamen yemeyi bırakırsa, ne kadar canlı görünürse görünsün hemen bir veteriner arayın. Altı saatin dolmasını beklemeyin."
+     ]
+    },
+    {
+     "h": "Kısırlaştırmadan sonra tavşanım yemiyorsa ne olur?",
+     "p": [
+      "Ağrı tavşanın iştahını kesebilir, bu yüzden kliniğe ağrı kesici konusunu sorun. Blue Cross, dişilerin ilk akşam yemek istemeyebileceğini söyler. Blue Cross ve House Rabbit Society, tavşan 24 saat sonra hâlâ yemiyorsa veterinerle görüşülmesini söyler. Biz daha temkinli davranıp aynı akşam kliniği aramanızı öneririz. Dışkı azalır ya da durursa, tavşanınız halsiz, mutsuz ya da hareket etmek istemiyorsa hemen arayın."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "kobayim-neden-kilo-kaybediyor",
+   "short": "Kilo kaybı",
+   "title": "Kobayım neden kilo kaybediyor? Nedenleri ve ne zaman aranmalı",
+   "h1": "Kobayım neden kilo kaybediyor?",
+   "description": "Kobaylarda kilo kaybı çoğunlukla ağrılı dişlere, bağırsak sorunlarına ya da aşırı çalışan tiroide işaret eder. Ne zaman acil olduğunu, ne zaman bugün aranacağını ve nasıl tartılacağını görün.",
+   "answer": "Kobaylar çoğunlukla ağrılı ya da aşırı uzamış dişler, bağırsak sorunları, enfeksiyon ya da yaşlılarda aşırı çalışan tiroid yüzünden kilo kaybeder. Açıklayamadığınız her kilo kaybı, kobayınız yemeye devam etse bile veteriner gerektirir. Yemeyi bıraktıysa ya da çok az dışkı yapıyorsa ya da hiç yapmıyorsa beklemeyin. Gece de olsa hemen bir veteriner arayın.",
+   "signs": [
+    "Yemeyi bıraktı, çok daha az yiyor ya da yiyeceği sadece kokluyor",
+    "Her zamankinden çok daha az dışkı, hiç dışkı yok ya da ishal",
+    "Ağzı açık nefes alıyor ya da nefes almakta zorlanıyor",
+    "Karnı şişkin, nöbet geçiriyor, gevşek ve cansız, soğuk ya da yatıp tepki vermiyor",
+    "İdrarda kan var, işerken ıkınıyor ya da çığlık atıyor ya da hiç idrar yok",
+    "İkinci tartıda kilo yine düşük",
+    "Kilo veriyor ama her zamanki gibi ya da daha fazla yiyor",
+    "Çenesi ıslak, salya akıtıyor ya da çiğnerken yiyeceği düşürüyor",
+    "Tüy dökülmesi, kabuklu deri ya da sürekli kaşınma",
+    "Kilo bir kez biraz düşük ama yeme ve dışkı normal",
+    "Arka kısım daha ince görünüyor ama kilo sabit"
+   ],
+   "results": {
+    "now": "Bir veteriner ya da acil kliniği şimdi arayın, gece de olsa. Yemeyen ve dışkı yapmayan bir kobay hızla kötüleşebilir, bu yüzden bir sonraki tartıyı beklemeyin.",
+    "today": "Kobay bakan bir veterineri bugün arayın ve en erken randevuyu isteyin. Kilo notlarınızı yanınıza alın. Muayeneden önce yeme ya da dışkı azalırsa bunu acil durum sayın.",
+    "watch": "Yarın aynı saatte, aynı terazide yeniden tartın. Kilo hâlâ düşükse o gün bir veteriner arayın. Yiyeceği ve dışkıyı izlemeye devam edin.",
+    "none": "Uyan her şeyi işaretleyin. Emin değilseniz önce kobayınızı tartın ve dışkılara bakın."
+   },
+   "causes": [
+    [
+     "Diş hastalığı",
+     "Yiyeceği düşürme, ıslak çene, yumuşak yiyecek seçme, yiyeceğe ilgi var ama yemiyor",
+     "Veteriner arka dişleri, çoğunlukla sedasyon altında ve röntgenle inceler. Kesme işleminin tekrarlanması gerekebilir."
+    ],
+    [
+     "Bağırsak sorunu",
+     "Az yeme, küçük ya da az dışkı, ishal, büzülmüş duruş",
+     "Hızla kritik hale gelebilir. Veteriner sıvı, besleme desteği ve başka bakım verebilir."
+    ],
+    [
+     "Enfeksiyon",
+     "Sulanan göz ya da burun, gürültülü nefes, başın yana eğilmesi, kötü yeme",
+     "Veteriner kaynağı arar ve kobaylar için güvenli bir antibiyotik seçer."
+    ],
+    [
+     "Mesane ya da böbrek taşları",
+     "İdrarda kan, ıkınma, çığlık atma, büzülmüş duruş, kötü iştah",
+     "Tıkanma yaşamı tehdit eder. Veteriner röntgen ya da ultrason kullanır, bazı taşlar ameliyat gerektirir."
+    ],
+    [
+     "Aşırı çalışan tiroid",
+     "İyi iştaha rağmen zayıflama, daha çok su içme, huzursuzluk, yumuşak dışkı, çoğunlukla üç yaşın üzerinde",
+     "Veteriner tiroid düzeylerine bakar ve boynu yoklar. Tedavi hastalığı kontrol altına alabilir."
+    ],
+    [
+     "Uyuz akarı",
+     "Şiddetli kaşıntı, kabuklu deri, tüy dökülmesi, düşük enerji",
+     "Şiddetli kaşıntı nöbetleri tetikleyebilir. Veteriner akarı doğrular ve güvenli bir parazit tedavisi yazar."
+    ]
+   ],
+   "steps": [
+    "Acil bir belirti uyuyorsa başka bir şey yapmadan önce veteriner arayın. Sonra taze ot, su ve sevdiği bir sebze verin ve kobayınızın gerçekten çiğneyip yutup yutmadığına bakın.",
+    "Önümüzdeki birkaç saat boyunca temiz bir alandaki dışkıları sayın ve boyutlarını varsa kafes arkadaşınınkiyle karşılaştırın.",
+    "Mutfak terazisinde bir kutu ya da kase içinde tartın. Gramı, tarihi ve saati yazın.",
+    "Çeneye, ön dişlere, cilde ve popo bölgesine bakın. Ağzına bir şey sokmayın, dişlerini kendiniz kesmeyin.",
+    "Şırıngayla beslemeyi denemeden önce veterineri arayın. Kobayınızın buna ihtiyacı olup olmadığını, ne kullanılacağını ve nasıl yapılacağını sorun.",
+    "İnsan ilacı ya da artan antibiyotik vermeyin. Yaygın bazı antibiyotikler bir kobayı öldürebilir."
+   ],
+   "sections": [
+    {
+     "h": "Kobayım neden kilo kaybediyor ama hâlâ yiyor?",
+     "p": [
+      "Yem kabında olanlara yakından bakın. Dişleri ağrıyan bir kobay yiyeceğe ilgi göstermeye devam edebilir ama onu düşürür ya da çok az yutar. Bu sorunların çoğuna arka dişler neden olur, bu yüzden ön dişlerin normal olması onları dışlamaz. Gerçekten iyi ya da eskisinden fazla yiyorsa, özellikle üç yaşından sonra, aşırı çalışan tiroid olabilir. Kulak enfeksiyonları da kilo kaybından başka pek bir belirti vermeden ortaya çıkabilir. Bugün bir veteriner arayın."
+     ]
+    },
+    {
+     "h": "Ne kadar kilo kaybı çoktur ve ne sıklıkla tartmalıyım?",
+     "p": [
+      "Her hafta, günün aynı saatinde tartın. Büyük bir İngiltere çalışmasında yetişkinlerin yarısı 900 ile 1190 g arasında çıkmıştır, ama sağlıklı boyut değişir. Kobayınızı kendi önceki tartılarıyla karşılaştırın. Kullandığımız kaynaklar güvenli bir gram sayısı vermez. 50 g kaybetmek, 1000 g'lık bir hayvanda yüzde 5, 700 g'lık bir hayvanda yüzde 7 eder. RSPCA Avustralya, açıklanamayan her kilo kaybının hemen veteriner gerektirdiğini söyler."
+     ]
+    },
+    {
+     "h": "Kobayım neden hem kilo hem tüy kaybediyor?",
+     "p": [
+      "Akarlar sık görülen bir nedendir. Şiddetli kaşıntıya, kabuklara ve tüy dökülmesine yol açarlar, çok etkilenen bir kobay kilo da kaybedebilir. C vitamini eksikliği de tüy dökülmesine, şişmiş eklemlere ve gevşek dişlere yol açabilir. Dişilerde hormon üreten yumurtalık kistleri, çoğunlukla kaşıntısız ve iki yanda tüyleri seyreltebilir. Kistler iştahı da azaltabilir. Bunlar evde birbirine benzer görünür, bu yüzden cildi, dişleri ve karnı bir veterinere baktırın."
+     ]
+    },
+    {
+     "h": "Yaşlı bir kobayın zayıflaması normal midir?",
+     "p": [
+      "Bunu yaşa bağlamayın. Kobaylar yaklaşık üç yaşından sonra yaşlı sayılır. Bazıları daha az hareket ettikleri için kalça çevresinde kas kaybeder ve arka kısım kemikli görünebilir. Düşen kilo ise farklıdır. Yaşlı hayvanlarda diş, bağırsak ya da böbrek hastalığından ya da tiroidden kaynaklanabilir. Wood Green, beslenmeyi değiştirmeden önce önce bir veteriner görmeyi önerir. Erken fark etmek için her hafta tartın."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rat",
+   "slug": "sicanim-neden-hapsiriyor",
+   "short": "Hapşırık",
+   "title": "Sıçanım neden hapşırıyor? Ne zaman endişelenmeli ve ne yapmalı",
+   "h1": "Sıçanım neden hapşırıyor?",
+   "description": "Sıçanlarda hapşırık toz, amonyak ya da göğüs enfeksiyonundan olabilir. Hangi belirtilerin bu gece veteriner gerektirdiğini, hangilerinde bugün aranacağını ve evde neyin değişeceğini görün.",
+   "answer": "Sıçanlar toz ya da amonyak hava yollarını tahriş ettiğinde ya da solunum yolu enfeksiyonu olduğunda hapşırır. Bu enfeksiyon sıçanlarda çok yaygındır. Bir iki saat içinde birkaç hapşırıktan fazlası, sıçanınız normal davransa bile veteriner kontrolünü hak eder. Ağzı açık nefes alma, yanların inip kalkması ya da hırıltı acil durumdur. Gece de olsa hemen bir veteriner arayın.",
+   "signs": [
+    "Ağzı açık nefes alıyor ya da nefes nefese",
+    "Her nefeste yanları ya da karnı belirgin şekilde inip kalkıyor",
+    "Öksürüyor ya da nefes alırken hırıltı ya da çıtırtı sesi çıkıyor",
+    "Başı bir yana eğik ya da dengesini kaybediyor",
+    "Büzülmüş oturuyor ve neredeyse hiç hareket etmiyor ya da tüm yiyeceği reddediyor",
+    "Bir iki saat içinde birkaç hapşırıktan fazlası",
+    "Tıkırtı ya da burun çekme sesleri var ama nefes alışı rahat görünüyor",
+    "Burun ya da gözlerin çevresinde kırmızı ya da paslı renkli kabuklar",
+    "Daha az yiyor, kilo veriyor ya da tüyleri bakımsız ve kabarık",
+    "Bir iki hapşırık, sonra saatlerce yok",
+    "Yeni talaş koyduktan sonra kısa bir hapşırık"
+   ],
+   "results": {
+    "now": "Bir veteriner ya da acil kliniği şimdi arayın, gece de olsa. Sıçanınızın nefes almakta zorlandığını ya da çok hasta olduğunu söyleyin. Yolda sıçanı küçük, havadar bir taşıma kabında sakin tutun.",
+    "today": "Sıçan bakan bir veterineri bugün arayın ve en erken randevuyu isteyin. Sıçanlarda göğüs enfeksiyonları günler içinde kötüleşebilir, bu yüzden nefes değişirse hemen yeniden arayın.",
+    "watch": "Tozu ve kokuları giderin, sonra sabah ve akşam hapşırıkları sayın ve sıçanınızı tartın. Hapşırık sık geri gelirse ya da yeni bir belirti çıkarsa veteriner arayın.",
+    "none": "Şu anda gördüğünüz ya da duyduğunuz her şeyi işaretleyin. Önce birkaç dakika kafesin yanında sessizce oturun, çünkü sıçanlar hastalığı saklar."
+   },
+   "causes": [
+    [
+     "Bakteriyel enfeksiyon, çoğunlukla Mycoplasma",
+     "Hapşırık, burun çekme, paslı renkli lekeler, bakımsız tüy, sonra kilo kaybı ve zor nefes",
+     "Veteriner antibiyotik yazabilir. Belirtileri hafifletebilirler ama Mycoplasma tamamen geçmez ve sık sık yeniden alevlenir."
+    ],
+    [
+     "Toz, amonyak ya da keskin kokular",
+     "Yeni talaşın yanında, kirli bir kafeste, dumanda, mum ya da temizlik spreylerinin yanında hapşırık",
+     "Tahriş edici neden ortadan kaldırılır. Tahriş olmuş hava yolları enfeksiyona kapı açar, bu yüzden hapşırık sürerse yine de veteriner gerekir."
+    ],
+    [
+     "Viral enfeksiyon",
+     "Hapşırık, parlak ışıktan kaçınma, şiş boyun, gözlerin çevresinde kırmızımsı akıntı",
+     "Çoğunlukla iki üç hafta sürer ve kolay bulaşır. Veteriner, üstüne bakteriyel enfeksiyon olup olmadığına bakar."
+    ],
+    [
+     "Enfeksiyona eklenen stres",
+     "Taşınma, kavga ya da gürültülü birkaç günün ardından hapşırık ya da kırmızı leke",
+     "Stres bağışıklığı zayıflatabilir. Siz çevreyi sakinleştirirken veteriner hastalığı araştırır."
+    ],
+    [
+     "Akciğerlere ulaşmış enfeksiyon",
+     "Hırıltı, yanların belirgin şekilde inip kalkması, açık ağız, büzülmüş vücut, kilo kaybı",
+     "Bu bir acil durumdur. Klinik oksijen, sıvı ve birkaç ilaç verebilir."
+    ]
+   ],
+   "steps": [
+    "Acil bir belirti uyuyorsa başka bir şey yapmadan önce veteriner arayın. Aksi halde sıçanınızı birkaç dakika uzaktan izleyin. Yanlarına ve ağzına bakın, hırıltı, çıtırtı ya da tıkırtı sesi dinleyin.",
+    "Hapşırığı ya da sesi telefonla kaydedin ve bir saatte kaç hapşırık duyduğunuzu yazın.",
+    "Kirlenmiş talaşı ve tozlu, çam ya da sedir talaşını çıkarın. Yerine sade, kağıt esaslı talaş koyun.",
+    "Duman, elektronik sigara, mum, sprey ve kokulu temizleyicileri odadan uzak tutun. Kafese hava akımı olmadan temiz hava verin.",
+    "Sıçanınızı mutfak terazisinde tartın ve ne yediğini not edin, böylece veteriner bir düşüş olup olmadığını görebilir.",
+    "Yeni ya da misafir sıçanları uzak tutun. Kafes arkadaşlarını ayırmadan önce veterinere sorun ve artan ya da insan ilacı vermeyin."
+   ],
+   "sections": [
+    {
+     "h": "Sıçanım çok hapşırıyor ama normal davranıyor, neden?",
+     "p": [
+      "Sıçanlar hastalığı saklar, bu yüzden normal davranış enfeksiyonu dışlamaz. İlk belirtiler ara sıra bir hapşırık ve burun yanında hafif kırmızı bir kabuk kadar küçük olabilir. Günler ile bir hafta içinde bazı sıçanlar çok hasta olur. RSPCA Avustralya, bir iki saat içinde birkaç hapşırıktan fazlası için veteriner kontrolü önerir. PetMD daha katıdır ve solunum yolu enfeksiyonu belirtisi olan her sıçanın hemen görülmesini ister."
+     ]
+    },
+    {
+     "h": "Yeni bir sıçanın ilk günlerde hapşırması normal mi?",
+     "p": [
+      "Olabilir ama bunu alışma süreci diye geçiştirmeyin. Çoğu sıçan Mycoplasma taşır ve taşınmanın stresi savunmalarını zayıflatabilir. Yeni talaşın tozu da buna katkıda bulunabilir. Yeni bir sıçanı diğer sıçanlarınızdan en az iki hafta ayrı tutun. Hapşırık sıksa ya da kırmızı kabuklar, tıkırtı ya da kötü iştah fark ederseniz bugün bir veteriner arayın. Hırıltı varsa ya da nefes almakta zorlanıyorsa hemen arayın."
+     ]
+    },
+    {
+     "h": "Sıçanımın burnundaki kırmızı şey kan mı?",
+     "p": [
+      "Genellikle porfirindir. Gözün arkasındaki bir bezin yaptığı, gözyaşındaki kırmızı bir pigmenttir. Burundan akar ve kurudukça kana benzeyen kabuklar oluşturur. Tımar sonrasında ön bacaklarda da bulabilirsiniz. Sıçan stresli ya da hasta olduğunda bez daha fazla üretir. Bu yüzden, özellikle hapşırıkla birlikteyse, veteriner aramak için bir nedendir. Taze, akan kan gibi görünüyorsa hemen arayın."
+     ]
+    },
+    {
+     "h": "Sıçanım heyecanlandığında hapşırıyor ya da tıkırtı sesi çıkarıyor. Bunun anlamı ne?",
+     "p": [
+      "Heyecanı hapşırık için güvenli bir açıklama sayan bir veteriner kaynağı bulamadık. Sıçanınız sakinken de hapşırıkları sayın. Bazen çıtlama da denen tıkırtı, sıçanlarda kronik solunum hastalığının bilinen bir belirtisidir. Gelip gitse bile tıkırtı için bugün bir veteriner arayın. Hırıltı ya da çıtırtı ileri belirtilerdendir, karınla ya da açık ağızla nefes almak da öyle. Bunlar için hemen veteriner gerekir."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "budgie",
+   "slug": "muhabbet-kusum-neden-tuylerini-kabartiyor",
+   "short": "Tüylerini kabartıyor",
+   "title": "Muhabbet kuşum neden tüylerini kabartıyor? Üşümüş, dinleniyor ya da hasta",
+   "h1": "Muhabbet kuşum neden tüylerini kabartıyor?",
+   "description": "Muhabbet kuşları ısınmak için tüylerini kabartır ama uzun süre kabarık kalması hastalık olabileceğini gösterir. Hangi belirtilerde hemen veteriner aranacağını ve hasta bir kuşun nasıl sıcak tutulacağını görün.",
+   "answer": "Muhabbet kuşları sıcak havayı tutmak için tüylerini kabartır, bu yüzden serin bir odada kısa süreler normal olabilir. Uzun süre kabarık kalan bir muhabbet kuşu üşümüş ya da hasta olabilir ve kuşlar hastalığı iyi saklar. Aynı zamanda kafes tabanındaysa, halsizse ya da her nefeste kuyruğu inip kalkıyorsa, gece de olsa hemen bir veteriner arayın.",
+   "signs": [
+    "Otururken her nefeste kuyruğu aşağı yukarı inip kalkıyor",
+    "Ağzı açık nefes alıyor ya da hırıltı çıkarıyor",
+    "Kafesin tabanında yatıyor ya da büzülmüş duruyor",
+    "Halsiz, düşüyor, sürekli seğiriyor ya da bana tepki vermiyor",
+    "Hiç yemiyor, ıkınıyor ya da dışkıda kan var",
+    "Sıcak bir odada bile uzun süre kabarık kalıyor",
+    "Her zamankinden çok uyuyor ya da gündüz gözleri kapalı",
+    "Daha az yiyor ya da belirgin şekilde zayıfladı",
+    "Dışkılar daha az, sulu ya da yeni bir renkte",
+    "Serin bir odada kabarıyor, sonra tüyleri yatıyor ve hareketleniyor",
+    "Tek ayak üstünde dinleniyor, sonra iki ayağını da normal kullanıyor"
+   ],
+   "results": {
+    "now": "Kuş bakan bir veteriner ya da acil kliniğini şimdi arayın, saat kaç olursa olsun. Gitmeye hazırlanırken muhabbet kuşunuzu sıcak, karanlık ve sessiz tutun.",
+    "today": "Kuş bakan bir veterineri bugün, en kısa sürede arayın, siz içeri girince muhabbet kuşunuz canlansa bile. Tüneyemez, halsiz kalır, kafes tabanında oturur ya da nefes almakta zorlanırsa hemen gidin.",
+    "watch": "Odanın serin olmadığından emin olun ve kısa süre sonra yeniden bakın. Yemeyi ve dışkıyı not edin, kabarıklık sürerse ya da başka bir şey değişirse veteriner arayın.",
+    "none": "Şu anda gördüğünüz her şeyi işaretleyin. Önce birkaç dakika uzaktan izleyin, çünkü kuşlar halsizliği saklama eğilimindedir."
+   },
+   "causes": [
+    [
+     "Serin oda ya da dinlenme",
+     "Kabarır, sonra tüyleri yatar, dolaşır ve her zamanki gibi yer",
+     "Odayı ısıtın ve izleyin. Kabarıklık geçmezse veteriner arayın."
+    ],
+    [
+     "Solunum enfeksiyonu ya da tahrişi",
+     "Tüyler kabarık, gözler kapalı, kuyruk inip kalkıyor, hapşırık, hırıltı ya da değişmiş ses",
+     "Hemen veteriner bakımı gerekir. Bazı kuşlar muayeneden önce oksijene ihtiyaç duyar."
+    ],
+    [
+     "Genel hastalık",
+     "Kabarık, sessiz, daha çok uyuyor, daha az yiyor, dışkı değişmiş",
+     "Veteriner kuşunuzu muayene eder ve nedeni bulmak için test önerebilir."
+    ],
+    [
+     "Dişide yumurta sıkışması",
+     "Kafes tabanında, halsiz, ıkınıyor, karnı şiş, kuyruk inip kalkıyor",
+     "Acil veteriner bakımı gerekir, çoğunlukla röntgenle. Bazı kuşların yumurtayı çıkarması için yardım gerekir."
+    ],
+    [
+     "Aşırı ısınmış yapışmaz tavalardan çıkan dumanlar",
+     "Yemek pişirdikten sonra ani nefes darlığı ya da çökme",
+     "Acil durumdur. Bu dumanlar kuşları birdenbire öldürebilir."
+    ]
+   ],
+   "steps": [
+    "Muhabbet kuşunuzu odanın karşı tarafından sessizce izleyin. Kuyruğun inip kalkmasına, kapalı gözlere ve tünüp tünemediğine bakın.",
+    "Acil bir belirti uyuyorsa başka bir şey yapmadan önce kuş bakan bir veteriner arayın.",
+    "Veteriner kuşunuzu görene kadar odayı 27 ile 32 °C arasına ısıtın. Kafesin yanında bir termometre kullanın.",
+    "Hava akımını önlemek için taşıma kabını ya da kafesi bir yanı hariç her yandan örtün. Oda sessiz olsun ve hava için yer bırakın.",
+    "Aşırı ısınmaya bakın. Kuşunuz soluyorsa ya da kanatlarını açıyorsa muhtemelen çok sıcaktır, ısıyı düşürün.",
+    "Evcil hayvan mağazasından ilaç vermeyin. Kuşunuzun olmayan zamanını boşa harcayabilir ve nedeni bir veterinerin bulması gerekir."
+   ],
+   "sections": [
+    {
+     "h": "Muhabbet kuşunun tüylerini kabartması ya da tek ayak üstünde durması ne zaman normaldir?",
+     "p": [
+      "Kabartma sıcak havayı tutar ve kuşlar daha az ısı kaybetmek için çoğunlukla bir ayaklarını tüylerinin içine çekerek dinlenir. Önemli olan ne kadar sürdüğü ve başka ne gördüğünüzdür. Kısa sürede tüyleri yatan, dolaşan ve her zamanki gibi yiyen bir muhabbet kuşu daha az endişe vericidir. Hep kabarık olan ya da ayaklarının üstünde alçak oturan bir kuş üşümüş ya da hasta olabilir. Odayı ısıtmak bir şey değiştirmiyorsa bugün veteriner arayın. Topallama ya da bir ayağı hiç kullanmama da bugün arama gerektirir."
+     ]
+    },
+    {
+     "h": "Muhabbet kuşum neden kabarık ve uykulu ya da kafesin dibinde oturuyor?",
+     "p": [
+      "Her zamankinden çok uyumak kuşlarda hastalık belirtisidir. Kafes tabanında oturmak daha ciddidir. Merck, büzülmüş, halsiz ya da kafes tabanında yatan bir kuşu acil durum sayar. Dişilerde bu, yumurtanın sıkıştığı anlamına gelebilir. Gecenin nasıl geçeceğini görmek için beklemeyin. VCA, bir evcil kuş belirti gösterdiğinde muhtemelen günlerdir ya da haftalardır hasta olduğunu belirtir."
+     ]
+    },
+    {
+     "h": "Muhabbet kuşum kabarık ve titriyorsa ya da kuyruğu inip kalkıyorsa ne olur?",
+     "p": [
+      "Tek başına titreme, muhabbet kuşunun üşüdüğünü mü hasta mı olduğunu söylemez. Odayı ısıtın ve bugün bir veteriner arayın. Sürekli seğiriyorsa, dengesini kaybediyorsa ya da düşüyorsa hemen arayın. Her nefeste kuyruğun inip kalkması, kuşunuzun nefes almak için çok çabaladığı anlamına gelir. VCA, bunu yapan bir kuşun hemen bir veteriner tarafından görülmesi gerektiğini söyler. Onu sakin tutun ve gerektiğinden fazla ellemeyin."
+     ]
+    },
+    {
+     "h": "Hasta bir muhabbet kuşunu ne kadar sıcak tutmalıyım?",
+     "p": [
+      "Merck, veteriner kuşu görene kadar odanın 27 ile 32 °C arasında olmasını önerir. Odayı ısıtamıyorsanız kafesin altına ve çevresine düşük ayarda bir ısıtma yastığı koymayı önerir. Yastıkla kafes arasına havlu koyun. Bu düzenek 24 ile 29 °C hedefler. Soluma ya da açık kanatlar muhtemelen çok sıcak olduğu anlamına gelir. Sıcaklık enerji tasarrufu sağlar ama hastalığı tedavi etmez, bu yüzden hiçbir zaman veterinerin yerini tutmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "python",
+   "slug": "kraliyet-pitonum-neden-yemiyor",
+   "short": "Yemiyor",
+   "title": "Kraliyet pitonum neden yemek yemiyor? Ne zaman veteriner aranmalı",
+   "h1": "Kraliyet pitonum neden yemek yemiyor?",
+   "description": "Soğuk bir teraryum, stres, deri değişimi ya da kış çoğu zaman kraliyet pitonunun yemesini durdurur ama hastalık da durdurabilir. Hangi belirtilerde hemen veteriner gerektiğini ve evde nelere bakılacağını görün.",
+   "answer": "Kraliyet pitonları çoğunlukla stres, soğuk bir teraryum, yaklaşan bir deri değişimi ya da kış yüzünden yemeyi reddeder. Hastalık da aynı görünebilir. Kilosu sabit sağlıklı bir yetişkin haftalarca aç kalabilir. Yumurtadan yeni çıkmış yavru ya da kilo kaybeden her yılan çok daha erken veteriner gerektirir. Ağzı açık nefes alıyorsa, kabarcık üflüyorsa ya da gevşek yatıyorsa hemen bir veteriner arayın.",
+   "signs": [
+    "Ağzı açık nefes alma, hırıltı, guruldama ya da burun ya da ağızda kabarcık",
+    "Gevşek yatıyor, kıvrılmıyor ve uzaklaşmıyor",
+    "Karında kırmızı pullar var ya da yılan halsiz görünüyor, örneğin yumurtalı bir dişi",
+    "Canlı fare ya da sıçandan ısırık yarası, küçük bile olsa",
+    "Boynunu bükerek yukarı bakıyor ya da ters döndüğünde kendini düzeltemiyor",
+    "Ağızda bulanık ya da peynirimsi sümük ya da kırmızı, şiş diş etleri",
+    "Kilo yüzde 10 ya da daha fazla düştü ya da omurga daha keskin görünüyor",
+    "Yavru ya da genç yılan üst üste iki öğünü reddetti",
+    "Gözlerin ya da çenenin çevresinde dolaşan küçük siyah ya da kırmızı benekler",
+    "Yetişkin bir ya da iki öğün atladı, kilosu sabit, normal davranıyor",
+    "Deri değişiminden önce bulanık mavi gözler ve donuk deri"
+   ],
+   "results": {
+    "now": "Bir sürüngen veterineri ya da acil kliniği şimdi arayın, gece de olsa. Gördüklerinizi anlatın ve yolda yılanı nasıl sıcak tutacağınızı sorun.",
+    "today": "Sürüngen veterinerini bugün arayın ve en erken randevuyu isteyin. Kiloyu, son öğün tarihini ve teraryum sıcaklıklarını hazır tutun.",
+    "watch": "Teraryumu kontrol edin, yılanı haftada bir tartın ve reddedilen her öğünü yazın. Deri değişimi dışında ikiden fazla öğün kaçırırsa, kilosu sabit olsa bile veteriner randevusu alın.",
+    "none": "Henüz bir şey işaretlenmedi. Nefese, ağza, cilde ve omurgaya bakın, sonra uyan her şeyi işaretleyin."
+   },
+   "causes": [
+    [
+     "Stres ya da yeni bir yuva",
+     "Saklanıyor, yakın zamanda taşındı ya da örtülü hissedeceği bir yeri yok",
+     "Alıştıktan sonra çoğunlukla yemeye başlar, bu haftalar sürebilir. Uzarsa ya da kilo düşerse veteriner gerekir."
+    ],
+    [
+     "Teraryum çok soğuk ya da nem yanlış",
+     "Termometreler aralığın dışında gösteriyor ya da eski deri parça parça çıkıyor",
+     "Teraryum düzelince iştah geri gelebilir. Soğuk bir yılan daha kolay hastalanır."
+    ],
+    [
+     "Deri değişimi, kış ya da üreme mevsimi",
+     "Bulanık gözler, soğuk aylar ya da yumurta taşıyan bir dişi",
+     "Genellikle geçer. Yumurta taşıyor olabilecek halsiz ya da tepkisiz bir dişi hemen veteriner gerektirir."
+    ],
+    [
+     "Solunum enfeksiyonu",
+     "Sümük, hırıltı, guruldama, kabarcık ya da açık ağız",
+     "Veteriner nedeni arar ve röntgen ya da sürüntü alabilir. Ağır vakalar hastane bakımı gerektirir."
+    ],
+    [
+     "Ağız çürümesi",
+     "Kırmızı ya da kanayan diş etleri, kalın ya da peynirimsi sümük, ekşi koku",
+     "Veteriner tedavisi gerekir, çoğunlukla haftalarca. Akciğer enfeksiyonuyla birlikte olabilir."
+    ],
+    [
+     "Akarlar ya da iç parazitler",
+     "Hareket eden benekler, uzun süre suda kalma, sudaki benekler ya da kilo kaybı",
+     "Veteriner parazitin türünü belirler ve tedavi eder. Akarlarda tüm teraryum derinlemesine temizlenmelidir."
+    ]
+   ],
+   "steps": [
+    "İyi ışıkta nefese, dudaklara, karına ve omurgaya bakın. Herhangi bir şey \"hemen\" belirtilerinden birine uyuyorsa burada durun ve arayın.",
+    "Sıcak ucu ve serin ucu iki termometreyle ölçün. Isıtmayı bir termostatla düzeltin ve her lambanın üstüne koruma koyun.",
+    "Yılanı dijital mutfak terazisinde tartın ve tarihle birlikte yazın. Haftada bir, aynı noktada tekrarlayın.",
+    "Her uçta rahat bir saklanma yeri ve taze su olduğundan emin olun. Sonra yılanı rahat bırakın, özellikle deri değişimi sırasında.",
+    "Bir sonraki beslemede geceleyin maşayla çözülmüş, ısıtılmış bir kemirgen sunun. Yılanın en geniş yerinden daha geniş olmasın.",
+    "Yiyeceği zorla ağzına sokmayın ve teraryumda asla canlı kemirgen bırakmayın. Zorla besleme veterinerlerin işidir."
+   ],
+   "sections": [
+    {
+     "h": "Bir kraliyet pitonu 2 hafta, 2 ay, 6 ay ya da bir yıl yemeden durabilir mi?",
+     "p": [
+      "Sağlıklı yetişkinler genellikle bir ile iki haftada bir yer, bu yüzden iki haftalık bir ara sadece kaçırılmış tek bir öğün olabilir. Bazıları taşınmadan sonra ya da kış boyunca haftalarca, aylarca yemeyi reddeder.",
+      "Kaynaklarımızın hiçbiri güvenli bir ay sayısı vermez. Biri, deri değişimi dışında birkaç öğünden fazla kaçırıldığında veteriner önerir. Yılanınız iki ay, altı ay ya da bir yıldır yemiyorsa, iyi görünse bile muayene randevusu alın."
+     ]
+    },
+    {
+     "h": "Ne kadar kilo kaybı çoktur ve yavrular için ne denir?",
+     "p": [
+      "Yüzde 10'da bir veteriner arayın. 1500 g'lık bir yetişkin için bu 150 g eder. Bu bir pratik kuraldır, güvenli bir pay değildir. Sürekli düşüş ya da keskinleşen bir omurga daha erken aramak için nedendir.",
+      "Yavruları yetişkinlerin aç kalma süreleriyle değerlendirmeyin. Genç pitonlar büyür ve haftada en az bir kez yemeye ihtiyaç duyar. İki reddedilen öğünden sonra, kilo düşüyorsa daha da erken arayın."
+     ]
+    },
+    {
+     "h": "Deri değişiminden sonra, kışın ya da yeni evde neden yemiyor?",
+     "p": [
+      "Birçok yılan deri değişimi sırasında yemeyi reddeder, bu 7 ile 14 gün sürebilir. Eski deri çıktıktan sonra da reddediyorsa, takılı kalmış deriye ya da göz pullarına bakın. Göz pullarını kendiniz soymayın. Kalırlarsa veteriner arayın, çünkü gözü zedeleyebilirler.",
+      "Kışın teraryumun oda ile birlikte soğuyup soğumadığına bakın. Yetişkinler bu mevsimde yavaşlayabilir. Yeni bir yılan birkaç hafta yemeyi reddedebilir. Eve getirdikten sonraki bir hafta içinde veteriner kontrolü iyi bir fikirdir."
+     ]
+    },
+    {
+     "h": "Sorun teraryum sıcaklığı mı, nem mi, yoksa donmuş fare mi?",
+     "p": [
+      "RSPCA gündüz 27 ile 30 °C, sıcak noktada 30 ile 32 °C önerir. Geceler 24 ile 27 °C'ye düşebilir. Nem için yaklaşık yüzde 75 önerir. PetMD piton için yüzde 40 ile 60 der, bu yüzden veterinerinize sorun.",
+      "Çözülmüş bir fare sadece çok soğuk olabilir. Kapalı bir poşette sıcak suda yaklaşık 37 °C'ye kadar ısıtın. Asla mikrodalgada ısıtmayın."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "tavsanimin-kakasi-neden-kucuk",
+   "short": "Küçük dışkı",
+   "title": "Tavşanımın kakası neden küçük? Her dışkı türü ne anlama gelir",
+   "h1": "Tavşanımın kakası neden küçük?",
+   "description": "Küçük, yumuşak, yapışmış ya da hiç olmayan tavşan dışkısı bağırsak durgunluğunun erken belirtisi olabilir. Normal dışkının nasıl göründüğünü ve ne zaman hemen veteriner aranacağını görün.",
+   "answer": "Küçük, kuru ya da az dışkı çoğunlukla bağırsağın yavaşladığını gösterir ve bağırsak durgunluğunun başlangıcı olabilir. Bugün veterinerinizi arayın. Tavşanınız aynı zamanda daha az yiyorsa, dışkılamayı bıraktıysa ya da kötü görünüyorsa hemen arayın. Sağlıklı dışkı yuvarlak, kuru ve boldur. Tavşanların normalde yediği yumuşak, yapışkan kümeler sekotroplardır, bunları bulmanız da veteriner aramak için bir nedendir.",
+   "signs": [
+    "Hiç yeni dışkı yok",
+    "Küçük ya da az dışkı var ve daha az yiyor ya da hiç yemiyor",
+    "Küçücük dışkılar berrak ya da sarı sümükle kaplı",
+    "Sulu ishal ya da genç bir tavşanda herhangi bir sulu dışkı",
+    "Karnı şiş ya da sessiz ve kötü görünüyor ve az dışkı var",
+    "Dışkılar tüye dizilmiş ve tavşanınız sessiz ya da kötü görünüyor",
+    "Kirli poposunun çevresinde sinekler ya da kurtçuklar",
+    "Dışkılar her zamankinden daha küçük, daha kuru ya da daha sert, yine de yiyor",
+    "Her zamankinden daha az dışkı",
+    "Yumuşak ya da bulamaç gibi dışkı ya da popoya yapışmış dışkı",
+    "Kafeste bırakılmış yumuşak, yapışkan kümeler (sekotroplar)",
+    "Şekli bozuk dışkılar ya da normal yuvarlak olanlardan başka bir şey",
+    "Tüy değişimi sırasında tüye dizilmiş dışkılar, ama iyi yiyor ve bol miktarda büyük dışkı yapıyor",
+    "Bol miktarda yuvarlak, kuru dışkı, her zamanki gibi"
+   ],
+   "results": {
+    "now": "Tavşan bakan bir veteriner ya da acil kliniği şimdi arayın, saat kaç olursa olsun. Daha fazla dışkı çıkıp çıkmadığını görmek için beklemeyin.",
+    "today": "Veterinerinizi bugün, en kısa sürede arayın ve mümkünse taze bir dışkı örneği götürün. Tavşanınız yemeyi ya da dışkılamayı bırakırsa bunu acil durum sayın.",
+    "watch": "Dışkıyı her gün kontrol etmeye devam edin ve tüy değiştiren bir tavşanı her gün tarayın. Dışkılar küçülür ya da azalırsa ya da tavşanınız daha az yerse hemen veterineri arayın.",
+    "none": "Şu anda gördüğünüz her şeyi işaretleyin. Tavşanınız dışkılamayı ya da yemeyi bıraktıysa, listedeki başka hiçbir şey uymasa bile hemen bir veteriner arayın."
+   },
+   "causes": [
+    [
+     "Bağırsak durgunluğu (bağırsak yavaşlar ya da durur)",
+     "Çok küçük dışkı ya da hiç dışkı yok, bazen sümükle, daha az yeme, şiş karın",
+     "Acil bakım gerekir. Veteriner tıkanıklığı dışlamak için röntgen çekebilir, sonra ağrı kesici ve bağırsağı harekete geçiren ilaç verir."
+    ],
+    [
+     "Çok az ot, çok fazla zengin yiyecek",
+     "Yenmemiş ya da bulamaç gibi sekotroplar, kirli popo, beslenmede bol pelet ya da ödül yiyecek",
+     "Veteriner başka nedenleri kontrol eder ve çoğunlukla ottan oluşan bir beslenmeye geçmenize yardım eder."
+    ],
+    [
+     "Başka yerde ağrı, stres ya da hastalık",
+     "Daha küçük ya da yumuşak dışkı ve daha sessiz bir tavşan. Dişler, enfeksiyonlar ve idrar yolu sorunları sık kaynaklardır",
+     "Nedeni bulmak ve tedavi etmek için muayene. Neden tedavi edilince dışkı çoğunlukla düzelir."
+    ],
+    [
+     "Kilolu olma ya da sert eklemler",
+     "Tüye yapışıp ezilmiş normal sekotroplar, çoğunlukla ağır ya da yaşlı bir tavşanda",
+     "Bir kilo planı ya da artrit tedavisi, böylece tavşanınız poposuna yeniden uzanabilir."
+    ],
+    [
+     "Tüy değişiminde yutulan tüy",
+     "Tüy telleriyle birbirine bağlı dışkılar, inci dizisi gibi",
+     "Her gün tarama ve bol ot. Dışkılar küçülürse ya da tavşanınız kötü görünürse veteriner gerekir."
+    ],
+    [
+     "Enfeksiyon ya da parazitler",
+     "Sulu ishal, en çok genç tavşanlarda",
+     "Acil bakım ve nedeni bulmak için dışkı testi. Bebek bir tavşanda her saat önemlidir."
+    ]
+   ],
+   "steps": [
+    "Hemen tuvalet kabına bakın. Normale göre dışkı sayısını, boyutunu ve şeklini, sümük ya da yumuşak kümeleri not edin. Taze dışkıyı en son ne zaman gördüğünüzü ve tavşanınızın en son ne zaman yediğini yazın.",
+    "Tavşan bakan bir veteriner arayın. Önce tavşanınızın yiyip yemediğini ve dışkılayıp dışkılamadığını söyleyin, sonra bulduklarınızı anlatın.",
+    "Yanınızda götürmek için birkaç taze dışkıyı ve yumuşak kümeleri temiz bir poşete ya da kaba koyun. Veteriner test etmek isteyebilir.",
+    "Taze otu ve suyu kolayca ulaşabileceği yere koyun. Seçimi tavşana bırakın ve bunun aramayı geciktirmesine izin vermeyin.",
+    "Veterinerinizin onayı olmadan hiçbir ilaç vermeyin. Bazı antibiyotikler tavşanı çok hasta edebilir.",
+    "Poposu kirliyse temiz tutun ve sık sık kontrol edin, çünkü kurumuş dışkı sinek çeker. Güvenle nasıl temizleneceğini veterinerinize sorun.",
+    "Bundan sonra dışkıyı her gün kontrol edin ve tüy değiştiren bir tavşanı her gün tarayın."
+   ],
+   "sections": [
+    {
+     "h": "Normal tavşan dışkısı nasıl görünür?",
+     "p": [
+      "Tavşanlar iki tür dışkı yapar. Tuvalet kabında gördükleriniz yuvarlak, kuru ve ufalanandır, çoğunlukla çiğnenmiş ottan oluşur. İkinci tür olan sekotroplar küçük, koyu bir üzüm salkımına benzer, yumuşak, parlak ve kokuludur. Tavşanlar bunları doğrudan anüslerinden yer, çoğunlukla kimse bakmazken, çünkü önemli besinler taşırlar. Sağlıklı bir tavşanda bunları nadiren bulmalısınız."
+     ]
+    },
+    {
+     "h": "Tavşanımın dışkısı neden küçük, kuru ya da her zamankinden az?",
+     "p": [
+      "Küçük dışkılar çoğunlukla bağırsaktan daha az yiyeceğin geçtiği anlamına gelir. RWAF, küçük ve kuru ya da daha sert ve daha az olan dışkıların alarm zillerini çaldırması gerektiğini ve tavşanın mümkün olan en kısa sürede veteriner görmesi gerektiğini söyler. Çok küçük ya da hiç olmayan dışkı, bağırsağın yavaşladığı ya da durduğu bir acil durum olan bağırsak durgunluğunun ana belirtisidir. Tavşanınız aynı zamanda daha az yiyorsa, sessizse ya da şişkinse hemen arayın. Bağırsak durgunluğu tedavisinden sonra ilk dışkılar çoğunlukla küçük ve şekilsizdir. Bu beklenen bir durumdur ama veterinerinize söyleyin."
+     ]
+    },
+    {
+     "h": "Yumuşak dışkı mı, sekotrop mu, ishal mi?",
+     "p": [
+      "Kafeste bırakılmış yumuşak, yapışkan kümeler genellikle tavşanınızın yemediği sekotroplardır. Kaynaklarımız bunu farklı görüyor. House Rabbit Society, çok sayıda yenmemiş sekotropun çoğunlukla zengin yiyeceğe ve çok az ota işaret ettiğini söyler. PDSA, herhangi birini bulursanız veteriner randevusu almanızı söyler, çünkü tavşanlar bunları sadece bir şey yanlışken bırakır. Biz PDSA'yı izliyor ve aynı gün aramayı öneriyoruz. Popoya yapışmış diş macunu gibi bulamaç dışkı genellikle kötü oluşmuş sekotroplardır, çoğunlukla çok nişastalı yiyecekten, ağrıdan ya da stresten. Gerçek sulu ishal yetişkin tavşanlarda nadirdir ve her yaşta ciddi bir uyarı işaretidir. Bebek bir tavşanda saatler içinde öldürebilir, bu yüzden hemen bir veterinere gidin."
+     ]
+    },
+    {
+     "h": "Tavşanımın dışkısı neden birbirine bağlı?",
+     "p": [
+      "Tüy tellerine bağlı dışkılar, inci dizisi gibi, tavşanınızın yuttuğu tüyü dışkıladığını gösterir. Tüy değişimi sırasında yaygındır. RWAF, tavşanınız iyi yiyor ve bol miktarda büyük dışkı yapıyorsa izlemenin yeterli olduğunu söyler. Sessizse ya da kötü görünüyorsa bağırsak durgunluğu başlıyor olabilir ve acilen veteriner gerekir. Tüy değiştiren tavşanı her gün tarayın ki daha az tüy yutsun. Bağırsakta takılı kalan tüy genellikle yavaş bir bağırsağın sonucudur, nedeni değil."
+     ]
+    },
+    {
+     "h": "Bir tavşan dışkılamadan ne kadar durabilir?",
+     "p": [
+      "Güvenli bir saat sayısı yoktur. House Rabbit Society, 12 saat ya da daha uzun süre yememeyi ya da dışkılamamayı acil durum sayar. PDSA, altı saatten uzun süre yemek yememenin ölümcül olabilen bağırsak durgunluğuna yol açabileceği konusunda uyarır. Biz kısa sınırı esas alıyoruz. Yeni dışkı görmüyorsanız ya da tavşanınız her yiyeceği reddediyorsa hemen bir veteriner arayın ve saatlerin dolmasını beklemeyin."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "kobayim-neden-yemek-yemiyor",
+   "short": "Yemiyor",
+   "title": "Kobayım neden yemek yemiyor? Ne zaman acil durumdur",
+   "h1": "Kobayım neden yemek yemiyor?",
+   "description": "Yemeyi bırakan bir kobayda bağırsak durgunluğu hızla gelişebilir. Hangi belirtilerde hemen aramak gerektiğini, nedenlerin neler olabileceğini ve veterineri ararken ne yapılacağını görün.",
+   "answer": "Kobaylar gece gündüz otlar ve bağırsakları sürekli yiyecek akışına ihtiyaç duyar. Yememenin yaygın nedenleri ağrıyan dişler, bağırsak durgunluğu, ağrı ya da hastalık, çok az C vitamini, stres ve sıcaktır. Kobayınız her yiyeceği reddediyorsa, her zamankinden az yiyorsa, daha az dışkı yapıyorsa ya da hiç yapmıyorsa ya da büzülmüş ya da halsizse, gece de olsa hemen bir veteriner arayın. RSPCA, yeme ya da dışkıdaki her değişikliğin hemen veteriner gerektirdiğini söyler.",
+   "signs": [
+    "Her yiyeceği, en sevdiği sebzeleri bile reddediyor",
+    "Her zamankinden az yiyor, yine de yiyor ve dışkılıyor olsa bile",
+    "Yumuşak sebzeleri yiyor ama otunu ya da peletini bırakıyor",
+    "Az, küçük ya da hiç dışkı yok ya da ishal",
+    "Büzülmüş, dişlerini gıcırdatıyor ya da karnı şiş ya da sert",
+    "Gevşek ve cansız, dokununca soğuk ya da hareketsiz yatıyor ve tepki vermiyor",
+    "Sıcak bir odada salya akıtıyor, hızlı ve sığ nefes alıyor ya da halsiz",
+    "İdrarda kan var ya da işerken ıkınıyor ya da çığlık atıyor",
+    "Yiyeceği düşürüyor, çenesi ıslak ya da tuhaf çiğniyor, ama yine de her zamanki kadar yiyor",
+    "Tüyleri bakımsız, eklemleri şiş ya da topallıyor",
+    "Sulanan göz ya da burun ya da hapşırık",
+    "Yakın zamanda yiyecek değişti ama her zamanki gibi yiyor ve dışkılıyor",
+    "Taşınma ya da yeni bir arkadaş oldu ama her zamanki gibi yiyor ve dışkılıyor"
+   ],
+   "results": {
+    "now": "Kobay bakan bir veteriner ya da acil kliniği şimdi arayın, gece de olsa. Yemeyi bırakan bir kobayda bağırsak durgunluğu gelişebilir ve bu bir iki gün içinde yaşamı tehdit edebilir.",
+    "today": "Kobay bakan bir veterineri bugün arayın ve en erken randevuyu isteyin. Son öğünün ve son dışkının saatlerini hazır tutun. Muayeneden önce daha az yemeye ya da daha az dışkılamaya başlarsa hemen arayın.",
+    "watch": "Bugün yiyeceği ve dışkıyı birkaç kez kontrol edin ve saatleri not edin. Kobayınızı her gün aynı terazide tartın. Her zamankinden az yerse ya da daha az dışkı yaparsa hemen bir veteriner arayın.",
+    "none": "Uyan her şeyi işaretleyin. Kobayınız yemeyi bıraktıysa, listedeki başka hiçbir şey uymasa bile hemen bir veteriner arayın."
+   },
+   "causes": [
+    [
+     "Diş sorunları",
+     "Yiyeceği düşürüyor, ıslak çene, otu ya da sert yiyecekleri bırakıyor, yiyecek istiyor ama yemiyor",
+     "Veteriner arka dişleri, çoğunlukla sedasyon altında ve röntgenle kontrol eder. Bazı kobayların her ay kesime ihtiyacı olur."
+    ],
+    [
+     "Bağırsak durgunluğu (bağırsak yavaşlar)",
+     "Az iştah ya da hiç iştah yok, az dışkı ya da hiç dışkı yok, büzülmüş duruş, diş gıcırdatma, şiş karın",
+     "Acil bakım gerekir, çoğunlukla röntgen, sıvı, ağrı kesici ve destekli besleme yapılır."
+    ],
+    [
+     "Çok az C vitamini",
+     "Kötü iştah, bakımsız tüy, şiş eklemler, topallama, kilo kaybı",
+     "Veteriner başka nedenleri de araştırır ve C vitaminini ağızdan ya da enjeksiyonla verir."
+    ],
+    [
+     "Başka yerde ağrı ya da hastalık",
+     "Sulanan göz ya da burun, hapşırık, idrarda kan, işerken ıkınma",
+     "Nedeni bulmak için muayene ve testler. Veteriner kobaylar için güvenli ilaçlar seçer."
+    ],
+    [
+     "Stres ya da ani yem değişikliği",
+     "Taşınma, yeni bir arkadaş, çok fazla tutulma ya da yemin hızla değişmesinden sonra daha az yeme",
+     "Veteriner başka nedenleri dışlar. Yeni yiyecek yavaş yavaş, iki ile dört hafta içinde verilmelidir."
+    ],
+    [
+     "Isı stresi",
+     "Sıcak oda, salya akıtma, hızlı ve sığ nefes, halsizlik, soluk diş eti",
+     "Acil soğutma ve bakım. Kobaylar yaklaşık 24 °C'den itibaren aşırı ısınabilir."
+    ]
+   ],
+   "steps": [
+    "Kobayınızın en son ne zaman yediğini ve en son ne zaman dışkıladığını belirleyin. İkisini de yazın, çünkü veteriner soracaktır.",
+    "Kobay bakan bir veteriner arayın. Önce ne kadar süredir yemediğini söyleyin, sonra dışkıları ve diğer belirtileri anlatın.",
+    "Taze otu, suyu ve sevdiği bir sebzeyi kolayca ulaşabileceği yere koyun. Gerçekten çiğneyip yutup yutmadığına bakın ve bunun aramayı geciktirmesine izin vermeyin.",
+    "Oda sıcaksa ve kobayınız salya akıtıyor, soluyor ya da halsizse, onu serin, ıslak bir havluya sarın ve hemen veterinere gidin. Evde soğutmak için uzun zaman harcamayın.",
+    "Şırıngayla beslemeyi denemeden önce veterineri arayın. Kobayınızın buna ihtiyacı olup olmadığını, ne kullanılacağını ve nasıl yapılacağını sorun.",
+    "İnsan ilacı ya da artan antibiyotik vermeyin. Diğer evcil hayvanlar için güvenli olan bazı antibiyotikler bir kobayı öldürebilir.",
+    "Oda sessiz olsun ve kobayınıza mümkün olduğunca az dokunun."
+   ],
+   "sections": [
+    {
+     "h": "Bir kobay yemeden ne kadar durabilir?",
+     "p": [
+      "Kaynaklarımızın hiçbiri güvenli bir saat sayısı vermez. Kobaylar gece gündüz otlar ve bağırsakları sürekli yiyecek akışına bağlıdır. PDSA, yemeyi bırakan bir kobayın yaşamı tehdit eden bağırsak durgunluğu riski taşıdığı konusunda uyarır. PetMD, bağırsak durgunluğunun tedavi edilmezse 24 ile 48 saat içinde ölümcül olabileceğini söyler. RSPCA, yeme değişirse ya da dışkı yavaşlar ya da durursa hemen bir veterinerle görüşülmesini söyler. Bu yüzden kobayınız her yiyeceği reddediyorsa ya da her zamankinden az yiyorsa hemen arayın. Saatlerin geçmesini beklemeyin."
+     ]
+    },
+    {
+     "h": "Kobayım neden yemiyor ve dışkılamıyor, sadece hareketsiz oturuyor?",
+     "p": [
+      "Bunu acil durum sayın. Yememek, az dışkı ya da hiç dışkı olmaması, büzülmüş duruş ve diş gıcırdatma, bağırsağın yavaşladığı bağırsak durgunluğunun belirtileridir. Veterinerin gazı ve bağırsağın nasıl hareket ettiğini görmek için röntgen çekmesi gerekebilir. Ani halsizlikle birlikte şiş bir karın, midenin gazla dolup döndüğü anlamına gelebilir ve bu hızla öldürebilir. Dokununca soğuk olan bir kobay da kötü bir işarettir, çünkü VCA düşük vücut sıcaklığını daha düşük hayatta kalma oranıyla ilişkilendirir. Hemen arayın."
+     ]
+    },
+    {
+     "h": "Kobayım neden sebze yiyor ama otu yemiyor?",
+     "p": [
+      "Önce dişleri düşünün. Kobay dişleri ömür boyu uzar ve ot onları aşındırmaya yardımcı olur. Ağrıyan dişler, kobayın daha yumuşak yiyecekleri hâlâ isterken daha sert yiyecekleri reddetmesine yol açabilir. Arka diş sorunları kobay uyanıkken nadiren görülür, bu yüzden normal ön dişler onları dışlamaz. PDSA, otun beslenmenin yüzde 85 ile 90'ını oluşturması gerektiğini söyler ve PetMD, çok az otun bağırsağı yavaşlatabileceği konusunda uyarır. Hemen bir veteriner arayın, çünkü RSPCA yemedeki her değişikliğin hemen veteriner gerektirdiğini söyler."
+     ]
+    },
+    {
+     "h": "Çok az C vitamini kobayın yemesini durdurabilir mi?",
+     "p": [
+      "Evet. Kobaylar C vitamini yapamaz ve her gün yiyecekle almak zorundadır. Merck, iştah kaybını, diş sorunlarını, şiş eklemleri, bakımsız tüyü ve topallamayı eksikliğin belirtileri arasında sayar. Peletlerdeki C vitamini ısı, ışık ve nemle bozulur, bu yüzden eski peletler yeterli vermeyebilir. Dolmalık biber, brokoli, maydanoz ve kıvırcık lahana zengindir. Yemeyi bırakmış bir kobayı sadece C vitaminiyle düzeltmeye çalışmayın. Nedeni bir veterinerin bulması ve dozu belirlemesi gerekir."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "hamsterimin-kuyrugu-neden-islak",
+   "short": "Islak kuyruk",
+   "title": "Hamsterimin kuyruğu neden ıslak? Ne zaman acil durumdur",
+   "h1": "Hamsterimin kuyruğu neden ıslak?",
+   "description": "Islak kuyruk hamsterde ishaldir ve birkaç gün içinde öldürebilir. Hangi belirtilerde hemen aramak gerektiğini, nedenlerini ve beklerken ne yapılacağını öğrenin.",
+   "answer": "Islak kuyruk, hamsterlerdeki ishalin adıdır. Ciddi bir bakteriyel enfeksiyondan, stresten, parazitlerden, bazı antibiyotiklerden ya da ani yem değişikliğinden olabilir. Hamsterler hızla sıvı kaybeder ve çok hasta olana kadar hastalığı saklar, bu yüzden ıslak kuyruk birkaç gün içinde, bazen birdenbire öldürebilir. Kuyruğun altındaki tüy ıslak ya da kirliyse ya da dışkılar yumuşak ya da sulu ise, gece de olsa hemen hamster bakan bir veteriner arayın.",
+   "signs": [
+    "Kuyruğun altındaki tüy ıslak ya da kirli",
+    "Sulu ya da akıcı dışkı ya da içinde kan",
+    "Dışkılar her zamankinden yumuşak ya da ıslak, kuyruğun altındaki tüy hâlâ temiz olsa bile",
+    "Yemiyor ya da içmiyor",
+    "Büzülmüş, uykulu ya da normalde aktif olduğu saatlerde halsiz",
+    "Çökmüş ya da donuk gözler",
+    "Karnı şiş ya da sert ya da ıkınıyor",
+    "Anüsünden pembe ya da kırmızı bir şey çıkıyor",
+    "Mutfak terazisinde kilo veriyor",
+    "Her zamankinden biraz az yiyor, dışkılar sert ve kuru",
+    "Bu hafta taşınma, yeni kafes ya da yeni yiyecek oldu, dışkılar sert ve kuru",
+    "Her zamankinden fazla meyve ya da sebze yedi, dışkılar sert ve kuru"
+   ],
+   "results": {
+    "now": "Hamster bakan bir veteriner ya da acil kliniği şimdi arayın, saat kaç olursa olsun. Düzelip düzelmediğini görmek için sabahı beklemeyin. Bu kadar küçük bir hayvan çok hızlı kötüleşebilir.",
+    "today": "Hamster bakan bir veterineri bugün arayın ve ilk boş randevuyu isteyin. Kuyruğun altını birkaç saatte bir kontrol edin. Tüy ıslanırsa ya da kirlenirse, dışkılar yumuşarsa ya da hamsteriniz yemeyi bırakırsa hemen arayın.",
+    "watch": "Dışkıyı ve kuyruğun altındaki tüyü sabah ve akşam kontrol edin, kafesi sessiz ve temiz tutun ve yemi bir daha değiştirmeyin. Yumuşak dışkı ya da ıslak tüy görür görmez hemen bir veteriner arayın.",
+    "none": "Şu anda gördüğünüz her şeyi işaretleyin. Kuyruğun altına ve tuvalet olarak kullandığı köşeye bakın. Oradaki tüy ıslak ya da kirliyse, listedeki başka hiçbir şey uymasa bile hemen bir veteriner arayın."
+   },
+   "causes": [
+    [
+     "Proliferatif ileit (bakteriyel bağırsak enfeksiyonu)",
+     "Çoğunlukla 3 ile 10 haftalık genç Suriye hamsterleri. Sulu ishal, ıslak kuyruk, iştahsızlık, halsizlik",
+     "Sıvı, antibiyotik ve şırıngayla besleme, bazen hastanede. Erken bakıma rağmen bazı hamsterler ölür."
+    ],
+    [
+     "Diğer bağırsak enfeksiyonları",
+     "İshal, susuz kalma (dehidrasyon), kilo kaybı, bazen ani ölüm. Bazıları dışkıyla yayılır",
+     "Dışkı örneğinde testler, sıvı ve nedene uygun ilaç."
+    ],
+    [
+     "Antibiyotik sonrası ishal",
+     "Penisilin gibi bazı antibiyotiklere başladıktan birkaç gün sonra yetişkin bir hamster",
+     "Onları yazan veterineri hemen arayın. Bazı antibiyotikler bağırsak bakterilerini bozar ve hamsterler için ölümcül olabilir."
+    ],
+    [
+     "Parazitler",
+     "İshalli genç ya da stresli hamsterler, bazen dışkıda görülen solucanlar",
+     "Dışkı örneğinde test ve parazite karşı ilaç."
+    ],
+    [
+     "Ani yem değişikliği ya da çok fazla taze yiyecek",
+     "Yeni pelet, çok meyve ya da sebze ya da şekerli ödüllerden sonra yumuşak dışkı",
+     "Enfeksiyonu dışlamak için kontrol, sonra sadece az miktarda taze yiyecekle sabit bir beslenme."
+    ],
+    [
+     "Bağırsak tıkanması ya da prolapsus",
+     "Ikınma, şiş karın ya da anüsten dışarı çıkan doku, çoğunlukla ishalden sonra",
+     "Hemen acil bakım gerekir."
+    ]
+   ],
+   "steps": [
+    "Hamster gibi küçük hayvanlara bakan bir veteriner arayın. Önce ıslak kuyruk olduğunu söyleyin, sonra yaşını, ilk ne zaman gördüğünüzü ve yiyip içip içmediğini söyleyin.",
+    "Veterinere yakın zamanda değişen her şeyi söyleyin, örneğin taşınma, yeni bir hamster, yeni yiyecek ya da antibiyotik. Mümkünse temiz bir kapta taze bir dışkı getirin.",
+    "Kafesi paylaşıyorsa onu ayrı, temiz bir kafese alın. Diğer hamsterlerin kontrole ihtiyacı olup olmadığını veterinere sorun.",
+    "Taze suyu ve her zamanki yiyeceğini kolayca ulaşabileceği yere bırakın. Yeni yiyecek ya da fazladan meyve ve sebze eklemeyin.",
+    "İnsan ya da hayvan ilacı ve artan antibiyotik vermeyin. Bazı antibiyotikler bir hamsteri öldürebilir.",
+    "Oda sessiz olsun ve çok sıcak olmasın, hamstere mümkün olduğunca az dokunun. Ona, yatağına ya da dışkısına dokunduktan sonra ellerinizi yıkayın, çünkü bu mikropların bir kısmı insanlara bulaşabilir."
+   ],
+   "sections": [
+    {
+     "h": "Islak kuyruk ishalle aynı şey mi?",
+     "p": [
+      "Evet. Veterinerler nedeni ne olursa olsun, hamsterlerdeki ishale ıslak kuyruk der. En bilinen neden, Lawsonia intracellularis bakterisinin yol açtığı proliferatif ileittir. En çok yaklaşık 3 ile 10 haftalık genç Suriye hamsterlerini vurur ama ıslak kuyruk her yaşta olabilir. Diğer mikroplar, parazitler, bazı antibiyotikler ve ani yem değişiklikleri evde aynı görünebilir. Bunları sadece bir veteriner, çoğunlukla bir dışkı örneğiyle ayırt edebilir."
+     ]
+    },
+    {
+     "h": "Islak kuyruk bir hamsteri ne kadar hızlı öldürebilir?",
+     "p": [
+      "Kullandığımız kaynaklar güvenli bir saat sayısı vermez. Wood Green, ıslak kuyruğun günler içinde ölümcül olabileceğini söyler ve PDSA ani ölümü belirtiler arasında sayar. RSPCA, hamsterlerin çok hızlı kötüleşebileceği ve çok hasta olana kadar çoğunlukla sadece küçük belirtiler gösterdiği konusunda uyarır. Zamanlamaya ilişkin tavsiyeler de farklıdır. PetMD, ıslak kuyruklu bir hamsterin ideal olarak 24 saat içinde egzotik hayvan veterineri görmesi gerektiğini söyler, RSPCA ise hemen gidilmesini söyler. Biz daha hızlı tavsiyeyi izliyoruz: gece de olsa hemen arayın."
+     ]
+    },
+    {
+     "h": "Bir hamster ıslak kuyruktan kurtulabilir mi?",
+     "p": [
+      "Birçoğu kurtulabilir, özellikle erken tedaviyle, ama kaynaklar bunun ne kadar olası olduğu konusunda aynı fikirde değil. PetMD, erken tedavi edilirse birçok hamsterin tamamen iyileştiğini, çoğunlukla iki üç gün içinde düzeldiğini söyler. Wood Green, ıslak kuyruğun çoğunlukla tedaviye iyi yanıt vermediğini söyler ve VCA, hamsterlerin erken ve güçlü tedaviye rağmen ölebileceğini belirtir. Bu yüzden nasıl gideceğini görmek için beklemeyin. İyileşen hamsterler sonradan bağırsak tıkanması ya da anüsten dışarı çıkan doku yaşayabilir. Ikınma ya da şiş karın görürseniz hemen bir veteriner arayın."
+     ]
+    },
+    {
+     "h": "Hamsterim neden ıslak kuyruğa yakalandı? Stres ve diğer tetikleyiciler",
+     "p": [
+      "Stres en sık anılan tetikleyicidir. Merck, seyahati, kalabalığı, ameliyatı, hastalığı ve beslenme değişikliklerini sayar. Wood Green, çevredeki değişiklikleri, yakındaki başka bir hayvanı ve kirli bir kafesi ekler. PetMD ayrıca sıcağı ve yüksek nemi sayar. Çok fazla meyve, sebze ya da şekerli ödül ya da peletin aniden değiştirilmesi de bağırsağı bozabilir. Yetişkin hamsterlerde penisilin gibi bazı antibiyotikler başladıktan birkaç gün sonra ishale yol açabilir."
+     ]
+    },
+    {
+     "h": "Hamsterimin kuyruğu ıslak ama ishal görmüyorum. Yine de ıslak kuyruk mu?",
+     "p": [
+      "Bir veteriner aksini söyleyene kadar ıslak kuyruk sayın. Kullandığımız kaynaklar kuyruğun altındaki ıslak, kirli tüyü ishalle ilişkilendirir ve zararsız bir türünü anlatmaz. RSPCA, ıslak dışkıyı ya da arka tarafı kirleten ishali hemen veteriner görmek için bir neden olarak sayar. Tuvalet köşesine ve yatağa yumuşak dışkı için bakın ama bu kontrolün veteriner aramayı geciktirmesine izin vermeyin."
+     ]
+    },
+    {
+     "h": "Islak kuyruğu evde tedavi edebilir miyim?",
+     "p": [
+      "Hayır. İshalli hamsterler çok sıvı kaybeder, yemeyi de bıraktıklarında daha da fazla. Veterinerler bunu deri altı ya da ağızdan sıvıyla yerine koyar ve nedene uygun ilaç seçer. Merck ve RSPCA, bazı antibiyotiklerin hamsterler için ölümcül olabileceği ya da ciddi bağırsak sorunlarına yol açabileceği konusunda uyarır, bu yüzden asla artan ya da insan ilacı vermeyin. Evde onu sessiz tutun, suyu ve her zamanki yiyeceğini yakın bırakın ve bir veterinere götürün. Şırıngayla bir şey vermeden önce veterinere sorun."
+     ]
+    }
+   ]
+  }
+ ]
+}

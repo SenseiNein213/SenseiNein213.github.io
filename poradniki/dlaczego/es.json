@@ -5,7 +5,8 @@
    "guinea": "Cobaya",
    "rat": "Rata",
    "budgie": "Periquito",
-   "python": "Pitón bola"
+   "python": "Pitón bola",
+   "hamster": "Hámster"
   },
   "check": "Marca lo que ves",
   "checkText": "El consejo cambia según lo que marques. Te ayuda a decidir con qué prisa llamar. No sustituye al veterinario.",
@@ -479,6 +480,314 @@
      "p": [
       "La RSPCA propone de 27 a 30 °C de día, con un punto caliente de 30 a 32 °C. De noche puede bajar a entre 24 y 27 °C. Da una humedad de alrededor del 75 %. PetMD dice del 40 al 60 % para pitones, así que pregunta a tu veterinario.",
       "Puede que el ratón descongelado esté simplemente frío. Caliéntalo dentro de una bolsa cerrada en agua caliente hasta unos 37 °C. Nunca en el microondas."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "por-que-mi-conejo-hace-cacas-pequenas",
+   "short": "Cacas pequeñas",
+   "title": "¿Por qué mi conejo hace cacas pequeñas? Qué significa cada tipo de caca",
+   "h1": "¿Por qué mi conejo hace cacas pequeñas?",
+   "description": "Cacas pequeñas, blandas, pegadas o que no aparecen pueden ser la primera señal de estasis intestinal. Mira cómo es una caca normal y cuándo llamar ya.",
+   "answer": "Cacas pequeñas, secas o más escasas suelen indicar que el intestino va más lento, y puede ser el comienzo de una estasis intestinal. Llama hoy al veterinario. Llama ya si además come menos, ha dejado de hacer caca o lo ves mal. La caca sana es redonda, seca y abundante. Los racimos blandos y pegajosos son cecotrofos, que el conejo normalmente se come, así que encontrarlos también merece una llamada.",
+   "signs": [
+    "No hay ninguna caca nueva",
+    "Cacas pequeñas o escasas, y come menos o nada",
+    "Cacas diminutas cubiertas de moco transparente o amarillento",
+    "Diarrea líquida, o cualquier caca aguada en un conejo joven",
+    "Barriga hinchada, o está decaído y hace pocas cacas",
+    "Cacas unidas por pelo, y lo ves decaído o mal",
+    "Moscas o gusanos alrededor de un trasero sucio",
+    "Cacas más pequeñas, secas o duras de lo normal, aunque todavía coma",
+    "Menos cacas de lo normal",
+    "Caca blanda o pastosa, o caca pegada al trasero",
+    "Racimos blandos y pegajosos (cecotrofos) en la jaula o el arenero",
+    "Cacas deformes, o cualquier cosa distinta de las bolitas redondas normales",
+    "Cacas unidas por pelo durante la muda, pero come bien y hace muchas cacas grandes",
+    "Muchas cacas redondas y secas, como siempre"
+   ],
+   "results": {
+    "now": "Llama ahora, a cualquier hora, a un veterinario o a una clínica de urgencias que atienda conejos. No esperes a ver si aparecen más cacas.",
+    "today": "Llama hoy a tu veterinario, lo antes posible, y lleva una muestra de caca fresca si puedes. Si deja de comer o de hacer caca, trátalo como una urgencia.",
+    "watch": "Revisa las cacas todos los días y cepilla a diario a un conejo en muda. Llama al veterinario en cuanto las cacas sean más pequeñas o escasas, o coma menos.",
+    "none": "Marca todo lo que veas ahora mismo. Si tu conejo ha dejado de hacer caca o de comer, llama ya al veterinario aunque nada más de la lista encaje."
+   },
+   "causes": [
+    [
+     "Estasis intestinal (el intestino va lento o se para)",
+     "Cacas muy pequeñas o ninguna, a veces con moco, come menos, barriga hinchada",
+     "Atención urgente. El veterinario puede hacer radiografías para descartar una obstrucción y luego dar analgésicos y medicinas para que el intestino se mueva."
+    ],
+    [
+     "Poco heno y mucha comida rica",
+     "Cecotrofos sin comer o pastosos, trasero sucio, mucho pienso (pellets) o premios en la dieta",
+     "El veterinario busca otras causas y te ayuda a pasar a una dieta que sea sobre todo heno."
+    ],
+    [
+     "Dolor, estrés o enfermedad en otra parte",
+     "Cacas más pequeñas o blandas y un conejo más apagado. Dientes, infecciones y problemas de orina son causas frecuentes",
+     "Una revisión para encontrar y tratar la causa. La caca suele mejorar cuando se trata."
+    ],
+    [
+     "Sobrepeso o articulaciones rígidas",
+     "Cecotrofos normales aplastados en el pelo, a menudo en un conejo pesado o mayor",
+     "Un plan para bajar de peso, o tratamiento para la artritis, para que vuelva a alcanzar su trasero."
+    ],
+    [
+     "Pelo tragado durante la muda",
+     "Cacas unidas por hebras de pelo, como un collar de perlas",
+     "Cepillado diario y mucho heno. Hace falta veterinario si las cacas se vuelven pequeñas o lo ves mal."
+    ],
+    [
+     "Infección o parásitos",
+     "Diarrea líquida, sobre todo en conejos jóvenes",
+     "Atención urgente y un análisis de caca para encontrar la causa. En un conejo bebé, cada hora cuenta."
+    ]
+   ],
+   "steps": [
+    "Mira el arenero ahora. Fíjate en cuántas cacas hay comparado con lo normal, su tamaño y forma, y si hay moco o racimos blandos. Apunta cuándo viste cacas frescas por última vez y cuándo comió por última vez.",
+    "Llama a un veterinario que atienda conejos. Di primero si come y hace caca, y luego describe lo que encontraste.",
+    "Guarda unas cacas frescas y los racimos blandos que haya en una bolsa o bote limpio para llevarlos. El veterinario puede querer analizarlos.",
+    "Deja heno fresco y agua a su alcance. Que elija él, y no retrases la llamada por esto.",
+    "No le des ninguna medicina sin permiso del veterinario. Algunos antibióticos pueden ponerlo muy grave.",
+    "Si tiene el trasero sucio, mantenlo limpio y revísalo a menudo, porque la caca seca atrae moscas. Pregunta al veterinario cómo limpiarlo sin riesgo.",
+    "A partir de ahora, revisa las cacas todos los días y cepilla a diario a un conejo en muda."
+   ],
+   "sections": [
+    {
+     "h": "¿Cómo es la caca normal de un conejo?",
+     "p": [
+      "Los conejos hacen dos tipos de caca. Las que ves en el arenero son bolitas redondas, secas y que se deshacen, hechas sobre todo de heno masticado. El segundo tipo, los cecotrofos, parecen un racimo de uvas pequeño y oscuro, blando, brillante y con mal olor. El conejo se los come directamente al salir, casi siempre cuando nadie mira, porque tienen nutrientes importantes. En un conejo sano casi nunca deberías encontrarlos."
+     ]
+    },
+    {
+     "h": "¿Por qué mi conejo hace cacas pequeñas, secas o menos de lo normal?",
+     "p": [
+      "Las cacas pequeñas suelen indicar que pasa menos comida por el intestino. La RWAF dice que unas cacas pequeñas y secas, o más duras y en menor cantidad, deben encender las alarmas, y que el conejo debe ver a un veterinario lo antes posible. Las cacas muy pequeñas o que no aparecen son una señal principal de estasis intestinal, una urgencia en la que el intestino va lento o se para. Si además come menos, está decaído o tiene la barriga hinchada, llama ya. Después del tratamiento de una estasis, las primeras cacas suelen ser pequeñas y deformes. Es lo esperado, pero díselo al veterinario."
+     ]
+    },
+    {
+     "h": "¿Es caca blanda, cecotrofos o diarrea?",
+     "p": [
+      "Los racimos blandos y pegajosos que aparecen en la jaula suelen ser cecotrofos que el conejo no se comió. Nuestras fuentes lo ven de forma distinta. House Rabbit Society dice que muchos cecotrofos sin comer suelen indicar comida demasiado rica y poco heno. La PDSA dice que pidas cita con el veterinario si encuentras alguno, porque los conejos solo los dejan cuando algo va mal. Seguimos a la PDSA y aconsejamos llamar ese mismo día. La caca pastosa como pasta de dientes pegada al trasero suele ser cecotrofos mal formados, a menudo por exceso de comida con almidón, dolor o estrés. La diarrea líquida de verdad es rara en conejos adultos y a cualquier edad es una señal de alarma seria. En un conejo bebé (gazapo) puede matar en pocas horas, así que ve al veterinario de inmediato."
+     ]
+    },
+    {
+     "h": "¿Por qué las cacas de mi conejo salen unidas?",
+     "p": [
+      "Las cacas unidas por hebras de pelo, como un collar de perlas, muestran que tu conejo está expulsando pelo tragado. Es frecuente durante la muda. La RWAF dice que basta con vigilarlo si come bien y hace muchas cacas grandes. Si está decaído o mal, puede estar empezando una estasis y necesita veterinario con urgencia. Cepilla a diario a un conejo en muda para que trague menos pelo. El pelo atascado en el intestino suele ser consecuencia de un intestino lento, no la causa."
+     ]
+    },
+    {
+     "h": "¿Cuánto tiempo puede estar un conejo sin hacer caca?",
+     "p": [
+      "No hay un número de horas seguro. House Rabbit Society considera urgencia 12 horas o más sin comer o sin hacer caca. La PDSA avisa de que más de seis horas sin comer pueden llevar a una estasis intestinal, que puede ser mortal. Nosotros usamos el límite más corto. Si no ves cacas nuevas, o rechaza toda la comida, llama ya al veterinario y no esperes a que pasen las horas."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "por-que-mi-cobaya-no-come",
+   "short": "No come",
+   "title": "¿Por qué mi cobaya o cuyo no come? Cuándo es una urgencia",
+   "h1": "¿Por qué mi cobaya (cuyo) no come?",
+   "description": "Una cobaya que deja de comer puede sufrir estasis intestinal muy rápido. Mira qué señales significan llamar ya, qué puede causarlo y qué hacer mientras llamas.",
+   "answer": "Las cobayas comen día y noche, y su intestino necesita que la comida pase sin parar. Las causas más comunes de que no coma son dientes doloridos, estasis intestinal, dolor o enfermedad, falta de vitamina C, estrés y calor. Si tu cobaya rechaza toda la comida, come menos de lo normal, hace menos cacas o ninguna, o está encorvada o débil, llama ya al veterinario, también de noche. RSPCA dice que cualquier cambio en cómo come o en sus cacas necesita veterinario de inmediato.",
+   "signs": [
+    "Rechaza toda la comida, incluso su verdura favorita",
+    "Come menos de lo normal, aunque todavía coma y haga caca",
+    "Come verdura blanda pero deja el heno o el pienso (pellets)",
+    "Pocas cacas, muy pequeñas o ninguna, o diarrea",
+    "Encorvada, rechina los dientes, o tiene la barriga hinchada o dura",
+    "Floja, fría al tacto, o tumbada sin moverse y sin responder",
+    "Babea, respira rápido y corto o está débil en un lugar caluroso",
+    "Sangre en la orina, o hace fuerza o chilla al orinar",
+    "Se le cae la comida, tiene la barbilla mojada o mastica raro, pero come lo mismo que siempre",
+    "Pelo áspero, articulaciones hinchadas o cojea",
+    "Le lloran los ojos, le moquea la nariz o estornuda",
+    "Le cambiaste la comida hace poco, pero come y hace caca como siempre",
+    "Una mudanza o un compañero nuevo, pero come y hace caca como siempre"
+   ],
+   "results": {
+    "now": "Llama ahora a un veterinario o a una clínica de urgencias que atienda cobayas, también de noche. Una cobaya que deja de comer puede sufrir estasis intestinal, y eso puede poner su vida en peligro en uno o dos días.",
+    "today": "Llama hoy a un veterinario que atienda cobayas y pide la primera cita disponible. Ten a mano la hora de la última comida y de las últimas cacas. Si antes de la cita empieza a comer menos o a hacer menos cacas, llama ya.",
+    "watch": "Revisa la comida y las cacas varias veces hoy y apunta las horas. Pésala cada día en la misma báscula. Llama ya al veterinario si come menos de lo normal o hace menos cacas.",
+    "none": "Marca todo lo que encaje. Si tu cobaya ha dejado de comer, llama ya al veterinario, aunque nada más de la lista encaje."
+   },
+   "causes": [
+    [
+     "Problemas de dientes",
+     "Se le cae la comida, barbilla mojada, deja el heno o lo más duro, quiere comer pero no come",
+     "El veterinario revisa las muelas, a menudo con sedación y radiografías. Algunas cobayas necesitan limarlas hasta una vez al mes."
+    ],
+    [
+     "Estasis intestinal (el intestino se frena)",
+     "Poco o nada de apetito, pocas cacas o ninguna, postura encorvada, rechina los dientes, barriga hinchada",
+     "Atención urgente, a menudo con radiografías, sueros, calmantes y alimentación asistida."
+    ],
+    [
+     "Falta de vitamina C",
+     "Poco apetito, pelo áspero, articulaciones hinchadas, cojera, pérdida de peso",
+     "El veterinario busca también otras causas y le da vitamina C por la boca o inyectada."
+    ],
+    [
+     "Dolor o enfermedad en otra parte",
+     "Ojos llorosos o nariz con mocos, estornudos, sangre en la orina, hace fuerza al orinar",
+     "Exploración y pruebas para encontrar la causa. El veterinario elige medicinas seguras para cobayas."
+    ],
+    [
+     "Estrés o un cambio brusco de comida",
+     "Come menos tras una mudanza, un compañero nuevo, mucha manipulación o un cambio rápido de comida",
+     "El veterinario descarta otras causas. La comida nueva se introduce poco a poco, en dos a cuatro semanas."
+    ],
+    [
+     "Golpe de calor",
+     "Lugar caluroso, babeo, respiración rápida y corta, debilidad, encías pálidas",
+     "Enfriamiento y atención de urgencia. Las cobayas pueden sufrir por calor desde unos 24 °C (75 °F)."
+    ]
+   ],
+   "steps": [
+    "Calcula cuándo comió y cuándo hizo caca por última vez. Apunta las dos horas, porque el veterinario te las va a preguntar.",
+    "Llama a un veterinario que atienda cobayas. Di primero cuántas horas lleva sin comer y después describe las cacas y cualquier otra señal.",
+    "Pon heno fresco, agua y su verdura favorita a su alcance. Mira si de verdad mastica y traga, y no dejes que esto retrase la llamada.",
+    "Si hace calor y tu cobaya babea, jadea o está débil, envuélvela en una toalla mojada con agua fresca y ve al veterinario enseguida. No pierdas mucho tiempo enfriándola en casa.",
+    "Llama al veterinario antes de darle comida con jeringa. Pregunta si la necesita, qué usar y cómo.",
+    "No le des medicinas de personas ni antibióticos sobrantes. Algunos antibióticos seguros para otras mascotas pueden matar a una cobaya.",
+    "Mantén la habitación tranquila y tócala lo menos posible."
+   ],
+   "sections": [
+    {
+     "h": "¿Cuánto tiempo puede estar una cobaya sin comer?",
+     "p": [
+      "Ninguna de nuestras fuentes da un número de horas seguro. Las cobayas comen día y noche, y su intestino depende de que la comida avance todo el tiempo. PDSA advierte que una cobaya que deja de comer corre el riesgo de sufrir estasis intestinal, que pone su vida en peligro. PetMD dice que la estasis puede ser mortal en 24 a 48 horas sin tratamiento. RSPCA aconseja consultar al veterinario de inmediato si cambia su forma de comer o hace menos cacas o ninguna. Así que, si tu cobaya rechaza toda la comida o come menos de lo normal, llama ya. No esperes a que pasen horas."
+     ]
+    },
+    {
+     "h": "¿Por qué mi cobaya no come ni hace caca y se queda quieta?",
+     "p": [
+      "Trátalo como una urgencia. No comer, hacer pocas cacas o ninguna, estar encorvada y rechinar los dientes son señales de estasis intestinal, cuando el intestino se frena. Puede que el veterinario necesite radiografías para ver los gases y cómo se mueve el intestino. Una barriga hinchada con debilidad repentina puede ser un estómago lleno de gas y girado, que puede matar muy rápido. Que esté fría también es mala señal, porque VCA relaciona una temperatura corporal baja con menos supervivencia. Llama ya."
+     ]
+    },
+    {
+     "h": "¿Por qué mi cobaya come verdura pero no heno?",
+     "p": [
+      "Piensa primero en los dientes. Los dientes de las cobayas crecen toda la vida y el heno ayuda a desgastarlos. Con los dientes doloridos, una cobaya puede rechazar lo más duro y seguir queriendo lo blando. Los problemas de las muelas casi nunca se ven con la cobaya despierta, así que unos dientes delanteros normales no los descartan. PDSA dice que el heno debe ser entre el 85 y el 90 por ciento de la dieta, y PetMD advierte que poco heno puede frenar el intestino. Llama ya al veterinario, porque RSPCA dice que cualquier cambio en cómo come necesita veterinario de inmediato."
+     ]
+    },
+    {
+     "h": "¿La falta de vitamina C puede hacer que una cobaya no coma?",
+     "p": [
+      "Sí. Las cobayas no fabrican vitamina C y tienen que tomarla con la comida cada día. Merck menciona la pérdida de apetito, los problemas de dientes, las articulaciones hinchadas, el pelo áspero y la cojera entre las señales de que les falta. La vitamina C del pienso se pierde con el calor, la luz y la humedad, así que un pienso viejo puede no dar suficiente. El pimiento morrón, el brócoli, el perejil y la col rizada (kale) tienen mucha. No intentes arreglar con vitamina C sola a una cobaya que ha dejado de comer. Un veterinario tiene que encontrar la causa y decidir la dosis."
+     ]
+    }
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "por-que-mi-hamster-tiene-cola-mojada",
+   "short": "Cola mojada",
+   "title": "¿Por qué mi hámster tiene cola mojada? Cuándo es urgente",
+   "h1": "¿Por qué mi hámster tiene cola mojada?",
+   "description": "La cola mojada es diarrea en un hámster y puede matarlo en pocos días. Mira qué señales piden un veterinario ya, qué la causa y qué hacer mientras tanto.",
+   "answer": "Cola mojada es el nombre que se da a la diarrea en los hámsteres. Puede venir de una infección grave por bacterias, del estrés, de parásitos, de algunos antibióticos o de un cambio brusco de comida. Los hámsteres pierden líquido muy rápido y esconden que están enfermos hasta que están muy mal, así que la cola mojada puede ser mortal en pocos días, a veces de forma repentina. Si el pelo bajo la cola está mojado o sucio, o las heces son blandas o líquidas, llama ya a un veterinario que atienda hámsteres, también de noche.",
+   "signs": [
+    "Pelo mojado o sucio bajo la cola",
+    "Heces líquidas o aguadas, o con sangre",
+    "Heces más blandas o húmedas de lo normal, aunque el pelo bajo la cola siga limpio",
+    "No come o no bebe",
+    "Encorvado, adormilado o débil a horas en que suele estar activo",
+    "Ojos hundidos o apagados",
+    "Barriga hinchada o dura, o hace fuerza al hacer sus necesidades",
+    "Algo rosado o rojo le sale por el trasero",
+    "Pierde peso en la báscula de cocina",
+    "Come un poco menos de lo normal, con heces firmes y secas",
+    "Mudanza, jaula nueva o comida nueva esta semana, con heces firmes y secas",
+    "Comió más fruta o verdura de lo normal, con heces firmes y secas"
+   ],
+   "results": {
+    "now": "Llama ahora a un veterinario o a una clínica de urgencias que atienda hámsteres, a cualquier hora. No esperes a la mañana para ver si mejora. Un animal tan pequeño puede empeorar muy rápido.",
+    "today": "Llama hoy a un veterinario que atienda hámsteres y pide la primera cita libre. Mira bajo la cola cada pocas horas. Si el pelo se moja o se ensucia, las heces se ablandan o tu hámster deja de comer, llama ya.",
+    "watch": "Revisa las heces y el pelo bajo la cola por la mañana y por la noche, mantén la jaula tranquila y limpia, y no vuelvas a cambiar la comida. Llama ya al veterinario en cuanto veas heces blandas o el pelo mojado.",
+    "none": "Marca todo lo que veas ahora mismo. Mira bajo la cola y en el rincón que usa como baño. Si el pelo está mojado o sucio, llama ya a un veterinario, aunque nada más de la lista encaje."
+   },
+   "causes": [
+    [
+     "Ileítis proliferativa (una infección intestinal por bacterias)",
+     "Sobre todo hámsteres sirios jóvenes, de unas 3 a 10 semanas. Diarrea aguada, cola mojada, sin apetito, debilidad",
+     "Líquidos, antibióticos y alimentación con jeringa, a veces con ingreso en la clínica. Algunos hámsteres mueren aun con atención temprana."
+    ],
+    [
+     "Otras infecciones intestinales",
+     "Diarrea, deshidratación, pérdida de peso y a veces muerte repentina. Algunas se contagian por las heces",
+     "Análisis de una muestra de heces, líquidos y el medicamento adecuado para la causa."
+    ],
+    [
+     "Diarrea después de antibióticos",
+     "Un hámster adulto, pocos días después de empezar ciertos antibióticos, como la penicilina",
+     "Llama ya al veterinario que los recetó. Algunos antibióticos alteran las bacterias del intestino y pueden ser mortales para los hámsteres."
+    ],
+    [
+     "Parásitos",
+     "Hámsteres jóvenes o estresados con diarrea, a veces con gusanos visibles en las heces",
+     "Un análisis de heces y un medicamento contra el parásito."
+    ],
+    [
+     "Cambio brusco de comida o demasiada comida fresca",
+     "Heces blandas después de un pienso nuevo, mucha fruta o verdura, o premios con azúcar",
+     "Una revisión para descartar infección y luego una dieta estable con poca comida fresca."
+    ],
+    [
+     "Intestino bloqueado o prolapso",
+     "Hace fuerza, tiene la barriga hinchada o le sale tejido por el trasero, a menudo después de una diarrea",
+     "Atención de urgencia de inmediato."
+    ]
+   ],
+   "steps": [
+    "Llama a un veterinario que atienda animales pequeños como los hámsteres. Di primero que tiene cola mojada, y luego su edad, cuándo lo viste y si come y bebe.",
+    "Cuenta al veterinario cualquier cambio reciente, como una mudanza, un hámster nuevo, comida nueva o antibióticos. Si puedes, lleva unas heces frescas en un recipiente limpio.",
+    "Si comparte jaula, pásalo a otra jaula limpia. Pregunta al veterinario si los demás hámsteres necesitan una revisión.",
+    "Deja agua fresca y su comida de siempre a su alcance. No añadas alimentos nuevos ni más fruta o verdura.",
+    "No le des ninguna medicina, ni de personas ni de otros animales, ni antibióticos sobrantes. Algunos antibióticos pueden matar a un hámster.",
+    "Mantén la habitación tranquila y sin calor, y tócalo lo menos posible. Lávate las manos después de tocarlo a él, su lecho o sus heces, porque algunos de estos microbios pueden pasar a las personas."
+   ],
+   "sections": [
+    {
+     "h": "¿La cola mojada es lo mismo que la diarrea?",
+     "p": [
+      "Sí. Los veterinarios llaman cola mojada a la diarrea en los hámsteres, sea cual sea la causa. La causa más conocida es la ileítis proliferativa, una infección por la bacteria Lawsonia intracellularis. Afecta sobre todo a hámsteres sirios jóvenes, de unas 3 a 10 semanas, pero la cola mojada puede aparecer a cualquier edad. Otros microbios, los parásitos, algunos antibióticos y los cambios bruscos de comida se ven igual en casa. Solo un veterinario puede distinguirlos, a menudo con una muestra de heces."
+     ]
+    },
+    {
+     "h": "¿Con qué rapidez puede matar la cola mojada a un hámster?",
+     "p": [
+      "Las fuentes que usamos no dan un número de horas seguro. Wood Green dice que la cola mojada puede ser mortal en pocos días, y PDSA incluye la muerte repentina entre las señales. RSPCA advierte que los hámsteres pueden empeorar muy rápido y que a menudo solo muestran señales pequeñas hasta que están muy enfermos. Los consejos sobre el tiempo también cambian. PetMD dice que lo ideal es que un veterinario de exóticos vea al hámster en menos de 24 horas, mientras que RSPCA dice que hay que ir de inmediato. Seguimos el consejo más rápido: llama ya, también de noche."
+     ]
+    },
+    {
+     "h": "¿Un hámster puede sobrevivir a la cola mojada?",
+     "p": [
+      "Muchos sí, sobre todo con tratamiento temprano, pero las fuentes no coinciden en cuántos. PetMD dice que muchos hámsteres se recuperan del todo si se tratan pronto, y que a menudo mejoran en dos o tres días. Wood Green dice que la cola mojada a menudo no responde bien al tratamiento, y VCA dice que pueden morir aun con un tratamiento temprano y fuerte. Así que no esperes a ver qué pasa. Los hámsteres que se recuperan pueden tener más tarde el intestino bloqueado o tejido que sale por el trasero. Llama al veterinario enseguida si ves que hace fuerza o tiene la barriga hinchada."
+     ]
+    },
+    {
+     "h": "¿Por qué mi hámster tiene cola mojada? El estrés y otras causas",
+     "p": [
+      "El estrés es la causa que más se menciona. Merck nombra los viajes, el exceso de animales en la jaula, las operaciones, las enfermedades y los cambios de dieta. Wood Green añade los cambios en su entorno, otro animal cerca y una jaula sucia. PetMD también menciona el calor y la humedad alta. Demasiada fruta, verdura o premios con azúcar, o un cambio brusco de pienso, también pueden alterar el intestino. En hámsteres adultos, algunos antibióticos como la penicilina pueden causar diarrea pocos días después de empezar."
+     ]
+    },
+    {
+     "h": "Mi hámster tiene la cola mojada pero no veo diarrea. ¿Es cola mojada igual?",
+     "p": [
+      "Trátalo como cola mojada hasta que un veterinario diga lo contrario. Las fuentes que usamos relacionan el pelo mojado y sucio bajo la cola con la diarrea y no describen ningún tipo inofensivo. RSPCA incluye las heces mojadas o la diarrea que ensucia la parte trasera entre los motivos para ir al veterinario de inmediato. Busca heces blandas en el rincón que usa como baño y en el lecho, pero no dejes que eso retrase la llamada."
+     ]
+    },
+    {
+     "h": "¿Puedo tratar la cola mojada en casa?",
+     "p": [
+      "No. Los hámsteres con diarrea pierden mucho líquido, sobre todo si además dejan de comer. El veterinario lo repone con líquidos bajo la piel o por la boca y elige el medicamento según la causa. Merck y RSPCA advierten que algunos antibióticos pueden ser mortales para los hámsteres o causarles problemas graves en el intestino, así que nunca le des medicinas sobrantes ni de personas. En casa, mantenlo tranquilo, deja cerca el agua y su comida de siempre, y llévalo al veterinario. Pregunta al veterinario antes de darle nada con jeringa."
      ]
     }
    ]

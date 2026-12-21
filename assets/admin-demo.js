@@ -199,6 +199,12 @@ const ROUTES = {
   notify: () => ({ total: 3, iosEu: 2, android: 1, people: [{ email: "ola@example.com", kind: "ios_eu", lang: "de", at: new Date().toISOString() }, { email: "jan@example.com", kind: "android", lang: "pl", at: new Date().toISOString() }, { email: "marie@example.com", kind: "ios_eu", lang: "fr", at: new Date().toISOString() }] }),
   site: () => { const d = Array.from({ length: 20 }, (_, i) => ({ day: dayOf(i), views: 20 + Math.round(rnd(i) * 30), visitors: 12 + Math.round(rnd(i) * 18), appStore: Math.round(rnd(i + 3) * 5), appStoreVisitors: Math.round(rnd(i + 3) * 4), play: Math.round(rnd(i + 9) * 3), playVisitors: Math.round(rnd(i + 9) * 2) })); return { days: d, views30: 712, visitors30: 431, appStore30: 42, play30: 21, pages: [{ name: "/", count: 340 }, { name: "/pl/", count: 160 }, { name: "/guides/rabbit-food/", count: 92 }], referrers: [{ name: "facebook.com", count: 210 }, { name: "google.com", count: 84 }], languages: [{ name: "en", count: 470 }, { name: "pl", count: 170 }] }; },
   analytics: (b) => analytics(b.days, b.platform), "analytics/live": live,
+  "studio/overview": () => ({ generatedAt: new Date().toISOString(), live: live(),
+    revenuecat: { metrics: [{ id: "active_trials", name: "Active Trials", value: 0, unit: "#", period: "P0D" }, { id: "active_subscriptions", name: "Active Subscriptions", value: 10, unit: "#", period: "P0D" }, { id: "mrr", name: "MRR", value: 19.88, unit: "$", period: "P28D" },
+      { id: "revenue", name: "Revenue", value: 122.36, unit: "$", period: "P28D" }, { id: "new_customers", name: "New Customers", value: 296, unit: "#", period: "P28D" }, { id: "active_users", name: "Active Users", value: 296, unit: "#", period: "P28D" }] },
+    play: { crashRate7d: null, anrRate7d: null, daily: [] },
+    appStore: { averageRating: 5, downloadsYesterday: 14, reviews: [{ rating: 5, title: "Cudowna aplikacja", body: "Wreszcie wszystko o moim psie w jednym miejscu. Polecam!", territory: "POL", createdDate: new Date(NOW - 2 * D).toISOString() }, { rating: 5, title: "Love it", body: "Simple and helpful reminders for the vet.", territory: "USA", createdDate: new Date(NOW - 5 * D).toISOString() }] },
+    sources: [{ key: "live", label: "Serwer (na żywo)", ok: true }, { key: "revenuecat", label: "RevenueCat", ok: true }, { key: "appstore", label: "App Store", ok: true }, { key: "play", label: "Google Play", ok: false, error: "brak danych z Google" }] }),
 };
 
 /** ?demo=1&stan=404 (stary serwer) albo &stan=offline (bez internetu): podgląd tych stanów. */

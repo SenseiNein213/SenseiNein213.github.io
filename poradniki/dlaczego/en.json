@@ -5,7 +5,8 @@
    "guinea": "Guinea pig",
    "rat": "Rat",
    "budgie": "Budgie",
-   "python": "Ball python"
+   "python": "Ball python",
+   "hamster": "Hamster"
   },
   "check": "Tick what you see",
   "checkText": "The advice below changes as you tick. It helps you decide how fast to call. It can’t replace a vet.",
@@ -808,6 +809,560 @@
     [
      "ReptiFiles: Ball Python Feeding",
      "https://reptifiles.com/ball-python/care-guide/ball-python-feeding"
+    ]
+   ]
+  },
+  {
+   "animal": "rabbit",
+   "slug": "why-is-my-rabbits-poop-small",
+   "short": "Small poop",
+   "title": "Why is my rabbit's poop small? What each kind of poop means",
+   "h1": "Why is my rabbit's poop small?",
+   "description": "Small, soft, stuck or missing rabbit poop can be an early sign of gut stasis. See what normal droppings look like and when to call a vet now.",
+   "answer": "Small, dry or fewer droppings often mean the gut is slowing down, which can be the start of gut stasis. Call your vet today. Call now if your rabbit is also eating less, has stopped pooping, or seems unwell. Healthy poop is round, dry and plentiful. Soft, sticky clusters are cecotropes, which rabbits normally eat, so finding them is also worth a call.",
+   "signs": [
+    [
+     "now",
+     "No new droppings at all"
+    ],
+    [
+     "now",
+     "Small or few droppings, and eating less or not at all"
+    ],
+    [
+     "now",
+     "Tiny droppings coated in clear or yellow mucus"
+    ],
+    [
+     "now",
+     "Watery diarrhea, or any runny poop in a young rabbit"
+    ],
+    [
+     "now",
+     "Bloated belly, or quiet and unwell with few droppings"
+    ],
+    [
+     "now",
+     "Droppings strung on hair, and your rabbit seems quiet or unwell"
+    ],
+    [
+     "now",
+     "Flies or maggots around a dirty bottom"
+    ],
+    [
+     "today",
+     "Droppings smaller, drier or harder than usual, even if it still eats"
+    ],
+    [
+     "today",
+     "Fewer droppings than usual"
+    ],
+    [
+     "today",
+     "Soft or mushy poop, or poop stuck to its bottom"
+    ],
+    [
+     "today",
+     "Soft, sticky clusters (cecotropes) left in the cage"
+    ],
+    [
+     "today",
+     "Misshapen droppings, or anything other than normal round ones"
+    ],
+    [
+     "watch",
+     "Droppings strung on hair during a moult, while eating well and passing plenty of large droppings"
+    ],
+    [
+     "watch",
+     "Plenty of round, dry droppings, the same as usual"
+    ]
+   ],
+   "results": {
+    "now": "Call a vet or an emergency clinic that sees rabbits now, at any hour. Do not wait to see if more droppings appear.",
+    "today": "Call your vet today, as soon as you can, and take a fresh poop sample if possible. If your rabbit stops eating or pooping, treat it as an emergency.",
+    "watch": "Keep checking the droppings every day and brush a moulting rabbit daily. Call your vet as soon as droppings get smaller or fewer, or your rabbit eats less.",
+    "none": "Tick everything you can see right now. If your rabbit has stopped pooping or eating, call a vet now, even if nothing else on the list fits."
+   },
+   "causes": [
+    [
+     "Gut stasis (the gut slows or stops)",
+     "Very small or no droppings, sometimes with mucus, eating less, bloated belly",
+     "Emergency care. The vet may take X-rays to rule out a blockage, then give pain relief and medicine to get the gut moving."
+    ],
+    [
+     "Too little hay, too much rich food",
+     "Uneaten or mushy cecotropes, a dirty bottom, lots of pellets or treats in the diet",
+     "The vet checks for other causes and helps you move to a diet that is mostly hay."
+    ],
+    [
+     "Pain, stress or illness elsewhere",
+     "Smaller or softer poop and a quieter rabbit. Teeth, infections and urine trouble are common sources",
+     "An exam to find and treat the cause. The poop often settles once the cause is treated."
+    ],
+    [
+     "Overweight or stiff joints",
+     "Normal cecotropes squashed into the fur, often in a heavy or older rabbit",
+     "A weight plan, or treatment for arthritis, so your rabbit can reach its bottom again."
+    ],
+    [
+     "Swallowed fur during a moult",
+     "Droppings joined on strands of hair, like a string of pearls",
+     "Daily brushing and plenty of hay. A vet is needed if droppings get small or your rabbit seems unwell."
+    ],
+    [
+     "Infection or parasites",
+     "Watery diarrhea, most often in young rabbits",
+     "Urgent care and a poop test to find the cause. In a baby rabbit, every hour counts."
+    ]
+   ],
+   "steps": [
+    "Look at the litter now. Note how many droppings there are compared with normal, their size and shape, and any mucus or soft clusters. Write down when you last saw fresh droppings and when your rabbit last ate.",
+    "Call a vet who sees rabbits. Say first whether your rabbit is eating and pooping, then describe what you found.",
+    "Put a few fresh droppings and any soft clusters in a clean bag or pot to take with you. The vet may want to test them.",
+    "Keep fresh hay and water within easy reach. Let your rabbit choose, and do not let this delay the call.",
+    "Give no medicine unless your vet has approved it. Some antibiotics can make a rabbit very ill.",
+    "If its bottom is dirty, keep it clean and check it often, because dried poop draws flies. Ask your vet how to clean it safely.",
+    "From now on, check the droppings every day, and brush a moulting rabbit every day."
+   ],
+   "sections": [
+    {
+     "h": "What does normal rabbit poop look like?",
+     "p": [
+      "Rabbits make two kinds of poop. The ones you see in the litter box are round, dry and crumbly, made mostly of chewed hay. The second kind, cecotropes, look like a small dark bunch of grapes, soft, shiny and smelly. Rabbits eat them straight from the bottom, mostly when nobody is watching, because they hold important nutrients. In a healthy rabbit you should rarely find them."
+     ]
+    },
+    {
+     "h": "Why is my rabbit's poop small, dry or fewer than usual?",
+     "p": [
+      "Small droppings often mean less food is moving through the gut. RWAF says droppings that are small and dry, or harder with fewer of them, should ring alarm bells, and the rabbit should see a vet as soon as possible. Very small or missing droppings are a main sign of gut stasis, an emergency where the gut slows or stops. If your rabbit is also eating less, quiet or bloated, call now. After treatment for gut stasis, the first droppings are often small and misshapen. That is expected, but tell your vet."
+     ]
+    },
+    {
+     "h": "Is it soft poop, cecotropes or diarrhea?",
+     "p": [
+      "Soft, sticky clusters left in the cage are usually cecotropes your rabbit did not eat. Our sources see this differently. House Rabbit Society says lots of uneaten cecotropes often point to rich food and too little hay. PDSA says to book a vet if you find any, because rabbits only leave them when something is wrong. We follow PDSA and suggest a call the same day. Mushy poop like toothpaste stuck to the bottom is usually badly formed cecotropes, often from too much starchy food, pain or stress. True watery diarrhea is rare in adult rabbits and is a serious warning sign at any age. In a baby rabbit it can kill within hours, so go to a vet at once."
+     ]
+    },
+    {
+     "h": "Why is my rabbit's poop strung together?",
+     "p": [
+      "Droppings joined on strands of hair, like a string of pearls, show your rabbit is passing swallowed fur. It is common during a moult. RWAF says this is fine to watch if your rabbit eats well and passes plenty of large droppings. If it is quiet or unwell, gut stasis may be starting and it needs a vet urgently. Brush a moulting rabbit every day so it swallows less fur. Fur stuck in the gut is usually a result of a slow gut, not the cause."
+     ]
+    },
+    {
+     "h": "How long can a rabbit go without pooping?",
+     "p": [
+      "There is no safe number of hours. House Rabbit Society calls 12 hours or more without eating or pooping an emergency. PDSA warns that more than six hours without food can lead to gut stasis, which can be fatal. We use the shorter limit. If you see no new droppings, or your rabbit refuses all food, call a vet now and do not wait for the hours to pass."
+     ]
+    }
+   ],
+   "checked": "2026-12-19",
+   "sources": [
+    [
+     "RWAF: Moulting",
+     "https://rabbitwelfare.co.uk/moulting/"
+    ],
+    [
+     "House Rabbit Society: The Mystery of Rabbit Poop",
+     "https://rabbit.org/the-scoop-on-poop/"
+    ],
+    [
+     "House Rabbit Society: Cecotropes",
+     "https://rabbit.org/care/cecotropes/"
+    ],
+    [
+     "House Rabbit Society: GI Stasis, The Silent Killer",
+     "https://rabbit.org/care/gi-stasis/"
+    ],
+    [
+     "PDSA: Diarrhoea in rabbits",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/diarrhoea-in-rabbits"
+    ],
+    [
+     "PDSA: Reduced Appetite in a Rabbit",
+     "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-rabbit-isn-t-eating-properly"
+    ],
+    [
+     "PDSA: Why is my pet off their food?",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/why-is-my-pet-off-their-food"
+    ],
+    [
+     "Merck Veterinary Manual: Digestive Disorders of Rabbits",
+     "https://www.merckvetmanual.com/all-other-pets/rabbits/digestive-disorders-of-rabbits"
+    ],
+    [
+     "VCA: Gastrointestinal Stasis in Rabbits",
+     "https://vcahospitals.com/know-your-pet/gastrointestinal-stasis-in-rabbits"
+    ],
+    [
+     "PetMD (Melissa Witherell, DVM): Gastrointestinal (GI) Stasis in Rabbits",
+     "https://www.petmd.com/rabbit/conditions/digestive/gastrointestinal-gi-stasis-rabbits"
+    ]
+   ]
+  },
+  {
+   "animal": "guinea",
+   "slug": "why-is-my-guinea-pig-not-eating",
+   "short": "Not eating",
+   "title": "Why is my guinea pig not eating? When it is an emergency",
+   "h1": "Why is my guinea pig not eating?",
+   "description": "A guinea pig that stops eating can develop gut stasis fast. See which signs mean call now, what can cause it, and what to do while you call the vet.",
+   "answer": "Guinea pigs graze day and night, and their gut needs a steady flow of food. Common causes of not eating are sore teeth, gut stasis, pain or illness, too little vitamin C, stress and heat. If your guinea pig refuses all food, eats less than usual, passes fewer or no droppings, or is hunched or weak, call a vet now, even at night. RSPCA says any change in eating or droppings needs a vet immediately.",
+   "signs": [
+    [
+     "now",
+     "Refuses all food, even its favorite vegetables"
+    ],
+    [
+     "now",
+     "Eats less than usual, even if it still eats and poops"
+    ],
+    [
+     "now",
+     "Eats soft vegetables but leaves its hay or pellets"
+    ],
+    [
+     "now",
+     "Few, small or no droppings, or diarrhea"
+    ],
+    [
+     "now",
+     "Hunched, grinding its teeth, or a swollen or firm belly"
+    ],
+    [
+     "now",
+     "Limp, cold to the touch, or lying still and not responding"
+    ],
+    [
+     "now",
+     "Drooling, fast shallow breathing or weakness in a warm room"
+    ],
+    [
+     "now",
+     "Blood in the urine, or straining or crying while peeing"
+    ],
+    [
+     "today",
+     "Drops food, has a wet chin, or chews oddly, but still eats as much as usual"
+    ],
+    [
+     "today",
+     "Rough coat, swollen joints or limping"
+    ],
+    [
+     "today",
+     "Runny eyes or nose, or sneezing"
+    ],
+    [
+     "watch",
+     "Food changed recently, but eating and pooping as usual"
+    ],
+    [
+     "watch",
+     "A move or a new companion, but eating and pooping as usual"
+    ]
+   ],
+   "results": {
+    "now": "Call a vet or an emergency clinic that sees guinea pigs now, also at night. A guinea pig that stops eating can develop gut stasis, and that can become life-threatening within a day or two.",
+    "today": "Call a vet who sees guinea pigs today and ask for the earliest visit. Have the times of the last meal and last droppings ready. If it starts eating less or passing fewer droppings before the visit, call now.",
+    "watch": "Check food and droppings several times today and note the times. Weigh your guinea pig on the same scale each day. Call a vet now if it eats less than usual or passes fewer droppings.",
+    "none": "Tick everything that fits. If your guinea pig has stopped eating, call a vet now, even if nothing else on the list fits."
+   },
+   "causes": [
+    [
+     "Tooth problems",
+     "Drops food, wet chin, leaves hay or harder foods, wants food but does not eat it",
+     "The vet checks the back teeth, often under sedation with x-rays. Some guinea pigs need trims as often as every month."
+    ],
+    [
+     "Gut stasis (the gut slows down)",
+     "Little or no appetite, few or no droppings, hunched posture, teeth grinding, bloated belly",
+     "Emergency care, often with x-rays, fluids, pain relief and assisted feeding."
+    ],
+    [
+     "Too little vitamin C",
+     "Poor appetite, rough coat, swollen joints, limping, weight loss",
+     "The vet looks for other causes too and gives vitamin C by mouth or by injection."
+    ],
+    [
+     "Pain or illness elsewhere",
+     "Runny eyes or nose, sneezing, blood in the urine, straining to pee",
+     "An exam and tests to find the cause. The vet chooses medicines that are safe for guinea pigs."
+    ],
+    [
+     "Stress or a sudden food change",
+     "Eats less after a move, a new companion, a lot of handling, or a quick switch of food",
+     "The vet rules out other causes. New food should be brought in slowly, over two to four weeks."
+    ],
+    [
+     "Heat stress",
+     "Warm room, drooling, fast shallow breathing, weakness, pale gums",
+     "Emergency cooling and care. Guinea pigs can overheat from about 24 °C (75 °F)."
+    ]
+   ],
+   "steps": [
+    "Work out when your guinea pig last ate and last pooped. Write down both times, because the vet will ask.",
+    "Call a vet who sees guinea pigs. Say how long it has gone without food first, then describe the droppings and any other signs.",
+    "Put fresh hay, water and a favorite vegetable within easy reach. Watch whether it really chews and swallows, and do not let this delay the call.",
+    "If the room is hot and your guinea pig is drooling, panting or weak, wrap it in a cool, wet towel and go to the vet straight away. Do not spend long cooling it at home.",
+    "Call the vet before you try syringe feeding. Ask whether your guinea pig needs it, what to use and how.",
+    "Give no human medicine or leftover antibiotics. Some antibiotics that are safe for other pets can kill a guinea pig.",
+    "Keep the room quiet and handle your guinea pig as little as you can."
+   ],
+   "sections": [
+    {
+     "h": "How long can a guinea pig go without eating?",
+     "p": [
+      "None of our sources gives a safe number of hours. Guinea pigs graze day and night, and their gut depends on food moving through it all the time. PDSA warns that a guinea pig that stops eating is at risk of gut stasis, which is life-threatening. PetMD says gut stasis can become fatal within 24 to 48 hours without treatment. RSPCA says to contact a vet immediately if eating changes or droppings slow down or stop. So if your guinea pig refuses all food or eats less than usual, call now. Do not wait for hours to pass."
+     ]
+    },
+    {
+     "h": "Why is my guinea pig not eating or pooping, and just sitting still?",
+     "p": [
+      "Treat this as an emergency. Not eating, few or no droppings, a hunched posture and teeth grinding are signs of gut stasis, where the gut slows down. A vet may need x-rays to see the gas and how the gut is moving. A swollen belly with sudden weakness can mean the stomach has filled with gas and twisted, which can kill quickly. A guinea pig that feels cold is also a bad sign, because VCA links a low body temperature with lower survival. Call now."
+     ]
+    },
+    {
+     "h": "Why does my guinea pig eat vegetables but not hay?",
+     "p": [
+      "Think of the teeth first. Guinea pig teeth grow all their lives, and hay helps wear them down. Sore teeth can make a guinea pig refuse harder foods while it still wants softer ones. Problems with the back teeth are rarely visible while a guinea pig is awake, so normal front teeth do not rule them out. PDSA says hay should make up 85 to 90 percent of the diet, and PetMD warns that too little hay can slow the gut. Call a vet now, because RSPCA says any change in eating needs a vet immediately."
+     ]
+    },
+    {
+     "h": "Can too little vitamin C stop a guinea pig from eating?",
+     "p": [
+      "Yes. Guinea pigs cannot make vitamin C and must get it from food every day. Merck lists loss of appetite, dental problems, swollen joints, a rough coat and limping among the signs of too little. Vitamin C in pellets breaks down with heat, light and moisture, so old pellets may not give enough. Bell pepper, broccoli, parsley and kale are rich in it. Do not try to fix a guinea pig that has stopped eating with vitamin C alone. A vet needs to find the cause and set the dose."
+     ]
+    }
+   ],
+   "checked": "2026-12-19",
+   "sources": [
+    [
+     "PDSA: Your guinea pigs’ diet",
+     "https://www.pdsa.org.uk/guineapigdiet"
+    ],
+    [
+     "PDSA: Guinea pig health",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health"
+    ],
+    [
+     "RSPCA: Guinea Pig Health & Welfare Tips",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/health"
+    ],
+    [
+     "PetMD (Melissa Witherell, DVM): GI Stasis in Guinea Pigs",
+     "https://www.petmd.com/exotic/gi-stasis-in-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Common Health Problems of Guinea Pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/disorders-and-diseases-of-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Nutritional Problems of Guinea Pigs",
+     "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/nutritional-problems-of-guinea-pigs"
+    ],
+    [
+     "Merck Veterinary Manual: Noninfectious Diseases of Guinea Pigs",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/guinea-pigs/noninfectious-diseases-of-guinea-pigs"
+    ],
+    [
+     "VCA Animal Hospitals: Health Problems in Guinea Pigs",
+     "https://vcahospitals.com/know-your-pet/guinea-pigs-problems"
+    ],
+    [
+     "RSPCA Australia: What dental problems do guinea pigs get?",
+     "https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-dental-problems-do-guinea-pigs-get"
+    ],
+    [
+     "RSPCA Australia: What are common health problems in guinea pigs?",
+     "https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-are-common-health-problems-in-guinea-pigs"
+    ],
+    [
+     "RSPCA Australia: Will my guinea pigs be affected by heat?",
+     "https://kb.rspca.org.au/knowledge-base/will-my-guinea-pigs-be-affected-by-heat/"
+    ]
+   ]
+  },
+  {
+   "animal": "hamster",
+   "slug": "why-does-my-hamster-have-wet-tail",
+   "short": "Wet tail",
+   "title": "Why does my hamster have wet tail? When it is an emergency",
+   "h1": "Why does my hamster have wet tail?",
+   "description": "Wet tail is diarrhea in a hamster, and it can kill within days. Learn which signs mean call now, what causes it, and what to do while you wait.",
+   "answer": "Wet tail is the name for diarrhea in hamsters. It can come from a serious bacterial infection, stress, parasites, some antibiotics or a sudden change of food. Hamsters lose fluid fast and hide illness until they are very sick, so wet tail can kill within days, sometimes suddenly. If the fur under the tail is wet or dirty, or the droppings are soft or runny, call a vet who sees hamsters now, even at night.",
+   "signs": [
+    [
+     "now",
+     "Wet or dirty fur under the tail"
+    ],
+    [
+     "now",
+     "Runny or watery droppings, or blood in them"
+    ],
+    [
+     "now",
+     "Droppings softer or wetter than usual, even if the fur under the tail is still clean"
+    ],
+    [
+     "now",
+     "Not eating or drinking"
+    ],
+    [
+     "now",
+     "Hunched up, sleepy or weak at times it is usually active"
+    ],
+    [
+     "now",
+     "Sunken or dull eyes"
+    ],
+    [
+     "now",
+     "Swollen or firm belly, or straining"
+    ],
+    [
+     "now",
+     "Something pink or red sticking out of its bottom"
+    ],
+    [
+     "now",
+     "Losing weight on the kitchen scale"
+    ],
+    [
+     "today",
+     "Eating a little less than usual, with firm, dry droppings"
+    ],
+    [
+     "watch",
+     "A move, new cage or new food this week, with firm, dry droppings"
+    ],
+    [
+     "watch",
+     "Ate more fruit or vegetables than usual, with firm, dry droppings"
+    ]
+   ],
+   "results": {
+    "now": "Call a vet or an emergency clinic that sees hamsters now, at any hour. Do not wait until morning to see if it gets better. An animal this small can go downhill very quickly.",
+    "today": "Call a vet who sees hamsters today and ask for the first free appointment. Check under the tail every few hours. If the fur gets wet or dirty, the droppings get soft, or your hamster stops eating, call now.",
+    "watch": "Check the droppings and the fur under the tail morning and evening, keep the cage quiet and clean, and do not change the food again. Call a vet now as soon as you see soft droppings or wet fur.",
+    "none": "Tick everything you can see right now. Look under the tail and in the corner it uses as a toilet. If the fur there is wet or dirty, call a vet now, even if nothing else on the list fits."
+   },
+   "causes": [
+    [
+     "Proliferative ileitis (a bacterial gut infection)",
+     "Mostly young Syrian hamsters, about 3 to 10 weeks old. Watery diarrhea, wet tail, no appetite, weakness",
+     "Fluids, antibiotics and syringe feeding, sometimes in the hospital. Some hamsters die even with early care."
+    ],
+    [
+     "Other gut infections",
+     "Diarrhea, drying out, weight loss, sometimes sudden death. Some spread through droppings",
+     "Tests on a dropping sample, fluids and the right medicine for the cause."
+    ],
+    [
+     "Diarrhea after antibiotics",
+     "An adult hamster, a few days after starting certain antibiotics such as penicillin",
+     "Call the vet who prescribed them now. Some antibiotics upset the gut bacteria and can be deadly to hamsters."
+    ],
+    [
+     "Parasites",
+     "Young or stressed hamsters with diarrhea, sometimes worms seen in the droppings",
+     "A test on a dropping sample and medicine against the parasite."
+    ],
+    [
+     "Sudden food change or too much fresh food",
+     "Soft droppings after new pellets, lots of fruit or vegetables, or sugary treats",
+     "A check to rule out infection, then a steady diet with only small amounts of fresh food."
+    ],
+    [
+     "Blocked gut or prolapse",
+     "Straining, a swollen belly, or tissue sticking out of the bottom, often after diarrhea",
+     "Emergency care straight away."
+    ]
+   ],
+   "steps": [
+    "Call a vet who sees small pets like hamsters. Say it has wet tail first, then give its age, when you first saw it, and whether it eats and drinks.",
+    "Tell the vet about anything that changed recently, such as a move, a new hamster, new food or antibiotics. Bring a fresh dropping in a clean container if you can.",
+    "If it shares a cage, move it to a separate clean cage. Ask the vet whether the other hamsters need a check.",
+    "Leave fresh water and its usual food within easy reach. Do not add new foods or extra fruit and vegetables.",
+    "Give no medicine, human or animal, and no leftover antibiotics. Some antibiotics can kill a hamster.",
+    "Keep the room quiet and not hot, and handle it as little as you can. Wash your hands after touching it, its bedding or droppings, because some of these germs can spread to people."
+   ],
+   "sections": [
+    {
+     "h": "Is wet tail the same as diarrhea?",
+     "p": [
+      "Yes. Vets use wet tail as a name for diarrhea in hamsters, whatever the cause. The best known cause is proliferative ileitis, an infection with the bacteria Lawsonia intracellularis. It hits young Syrian hamsters of about 3 to 10 weeks hardest, but wet tail can happen at any age. Other germs, parasites, some antibiotics and sudden food changes can look the same at home. Only a vet can tell them apart, often with a dropping sample."
+     ]
+    },
+    {
+     "h": "How fast can wet tail kill a hamster?",
+     "p": [
+      "The sources we used give no safe number of hours. Wood Green says wet tail can be fatal within days, and PDSA lists sudden death among the signs. RSPCA warns that hamsters can go downhill very quickly and often show only small signs until they are very ill. Advice on timing differs too. PetMD says a hamster with wet tail should ideally see an exotic pet vet within 24 hours, while RSPCA says to go immediately. We follow the faster advice: call now, even at night."
+     ]
+    },
+    {
+     "h": "Can a hamster survive wet tail?",
+     "p": [
+      "Many can, especially with early treatment, but the sources do not agree on how likely it is. PetMD says many hamsters recover fully if treated early, often improving within two to three days. Wood Green says wet tail often does not respond well to treatment, and VCA says hamsters may die even with early, strong treatment. So do not wait to see how it goes. Hamsters that recover can later get a blocked gut or tissue pushed out of the bottom. Call a vet at once if you see straining or a swollen belly."
+     ]
+    },
+    {
+     "h": "Why did my hamster get wet tail? Stress and other triggers",
+     "p": [
+      "Stress is the trigger named most often. Merck lists travel, crowding, surgery, illness and changes of diet. Wood Green adds changes in its surroundings, another animal nearby and a dirty cage. PetMD also lists heat and high humidity. Too much fruit, vegetables or sugary treats, or a sudden switch of pellets, can upset the gut too. In adult hamsters, some antibiotics such as penicillin can cause diarrhea a few days after they start."
+     ]
+    },
+    {
+     "h": "My hamster has a wet tail but I see no diarrhea. Is it still wet tail?",
+     "p": [
+      "Treat it as wet tail until a vet says otherwise. The sources we used link wet, dirty fur under the tail to diarrhea and do not describe a harmless kind. RSPCA lists wet droppings or diarrhea that soils the rear end as a reason to see a vet immediately. Check the toilet corner and the bedding for soft droppings, but do not let the search delay the call."
+     ]
+    },
+    {
+     "h": "Can I treat wet tail at home?",
+     "p": [
+      "No. Hamsters with diarrhea lose a lot of fluid, more so when they also stop eating. Vets replace it with fluids under the skin or by mouth, and they choose medicine to suit the cause. Merck and RSPCA warn that some antibiotics can be deadly to hamsters or cause serious gut problems, so never give leftover or human medicine. At home, keep it quiet, keep water and its usual food close, and get it to a vet. Ask the vet before you give anything by syringe."
+     ]
+    }
+   ],
+   "checked": "2026-12-19",
+   "sources": [
+    [
+     "PetMD (Melissa Witherell, DVM): Wet Tail in Hamsters",
+     "https://www.petmd.com/exotic/condition/wet-tail-in-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Disorders and Diseases of Hamsters",
+     "https://www.merckvetmanual.com/all-other-pets/hamsters/disorders-and-diseases-of-hamsters"
+    ],
+    [
+     "Merck Veterinary Manual: Hamsters",
+     "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+    ],
+    [
+     "VCA Animal Hospitals: Health Problems in Rodents",
+     "https://vcahospitals.com/know-your-pet/health-problems-in-rodents"
+    ],
+    [
+     "RSPCA: Signs of illness in hamsters (PDF)",
+     "https://www.rspca.org.uk/documents/1494939/7712578/Signs+of+illness+in+hamsters+(PDF+179KB).pdf/676b120f-85b2-1cd1-fdd5-b82bf558932c?t=1559143356209"
+    ],
+    [
+     "RSPCA: Hamster Health & Welfare Tips",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/health"
+    ],
+    [
+     "RSPCA: What To Feed a Pet Hamster",
+     "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/diet"
+    ],
+    [
+     "PDSA: Hamsters as pets",
+     "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/hamsters-as-pets"
+    ],
+    [
+     "Wood Green: Your hamster's health, what to look out for",
+     "https://woodgreen.org.uk/pet-advice/hamster/your-hamsters-health-what-to-look-out-for/"
     ]
    ]
   }

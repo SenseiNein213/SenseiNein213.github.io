@@ -224,7 +224,7 @@ function accountRow(a) {
     el("span", { class: "main" }, [
       el("span", { class: "top" }, [el("span", { class: "nick", text: a.nick || "Konto bez profilu" }), ...tags]),
       el("span", { class: "sub", text: a.nick
-        ? a.posts + " " + plural(a.posts, ["post", "posty", "postów"]) + ", " + a.comments + " " + plural(a.comments, ["komentarz", "komentarze", "komentarzy"]) + (a.reported ? ", zgłoszeń: " + a.reported : "")
+        ? (a.posts ?? 0) + " " + plural(a.posts ?? 0, ["post", "posty", "postów"]) + ", " + (a.comments ?? 0) + " " + plural(a.comments ?? 0,["komentarz", "komentarze", "komentarzy"]) + (a.reported ? ", zgłoszeń: " + a.reported : "")
         : "Używa tylko kopii i wspólnej opieki, " + a.uid.slice(0, 8) }),
     ]), icon("next", "go"),
   ], "account", () => openAccount(a));
@@ -236,7 +236,7 @@ function openAccount(a) {
     const lock = (v) => d.querySelectorAll(".sheet-body button").forEach((b) => { b.disabled = v; });
     const send = (path, body, text) => { lock(true); api(path, body).then(() => { close(); toast(text); reload().catch(() => {}); }).catch((e) => { note.textContent = apiError(e); lock(false); }); };
     const rows = [["Identyfikator", a.uid], ["Od", a.since ? when(a.since) : ""]];
-    if (a.nick) rows.push(["Ostatni wpis", a.lastActive ? when(a.lastActive) : "jeszcze nic nie napisano"], ["Posty i komentarze", a.posts + " i " + a.comments], ["Zgłoszenia innych osób", String(a.reported)]);
+    if (a.nick) rows.push(["Ostatni wpis", a.lastActive ? when(a.lastActive) : "jeszcze nic nie napisano"], ["Posty i komentarze", (a.posts ?? 0) + " i " + (a.comments ?? 0)], ["Zgłoszenia innych osób", String(a.reported ?? 0)]);
     rows.push(["Kopia i wspólna opieka", a.household ? "włączona" : "wyłączona"]);
     box.append(el("div", { class: "who-big" }, [el("img", { class: "avatar", alt: "", width: 64, height: 64, src: a.avatar ? media(a.avatar) : LOGO }), el("div", {}, rankTags(a))]),
       el("dl", { class: "facts" }, rows.filter((r) => r[1]).flatMap((r) => [el("dt", { text: r[0] }), el("dd", { text: r[1] })])));

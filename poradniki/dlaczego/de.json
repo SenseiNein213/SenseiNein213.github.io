@@ -1,0 +1,796 @@
+{
+  "ui": {
+    "names": {
+      "rabbit": "Kaninchen",
+      "guinea": "Meerschweinchen",
+      "rat": "Ratte",
+      "budgie": "Wellensittich",
+      "python": "Königspython",
+      "hamster": "Hamster"
+    },
+    "check": "Hake an, was du siehst",
+    "checkText": "Der Rat unten ändert sich mit deinen Häkchen. Er hilft dir zu entscheiden, wie schnell du anrufen solltest. Er ersetzt keinen Tierarzt.",
+    "now": "Ruf sofort eine Tierarztpraxis an, auch nachts",
+    "today": "Ruf heute eine Tierarztpraxis an",
+    "watch": "Behalte es genau im Auge",
+    "steps": "Was du jetzt tun kannst",
+    "causes": "Was es sein kann",
+    "more": "Weitere Ratgeber",
+    "app": "Die kleinen Anzeichen an einem Ort",
+    "appText": "Kleine Pfoten erinnert dich an den täglichen Check und hält Gewicht, Notizen und Medikamente zusammen, damit du eine Veränderung früher bemerkst. Die Grundfunktionen sind kostenlos und funktionieren ohne Konto."
+  },
+  "guides": [
+    {
+      "animal": "rabbit",
+      "slug": "warum-frisst-mein-kaninchen-nicht",
+      "short": "Frisst nicht",
+      "title": "Warum frisst mein Kaninchen nicht? Wann es ein Notfall ist",
+      "h1": "Warum frisst mein Kaninchen nicht?",
+      "description": "Ein Kaninchen, das nicht mehr frisst, kann Schmerzen haben oder einen stillstehenden Darm. Erfahre, wie viele Stunden zu lang sind, welche Anzeichen einen sofortigen Anruf bedeuten und was du zu Hause tun kannst.",
+      "answer": "Ein Kaninchen, das nicht mehr frisst, hat oft Schmerzen im Maul, Stress oder einen Darm, der langsamer geworden ist. Jedes davon kann innerhalb weniger Stunden ernst werden. Wenn dein Kaninchen alles Futter verweigert, seit sechs Stunden nichts gefressen hat oder keinen Kot mehr absetzt, ruf sofort eine Tierarztpraxis an, auch nachts. Wenn es weniger frisst als sonst, ruf heute an, auch wenn es munter wirkt.",
+      "signs": [
+        "Seit sechs Stunden oder länger nichts gefressen",
+        "Kein neuer Kot, oder es verweigert sogar sein Lieblingsfutter",
+        "Zusammengekauert, versteckt oder will sich nicht bewegen",
+        "Knirscht laut mit den Zähnen",
+        "Aufgeblähter oder schmerzhafter Bauch, kalte Ohren, Schwäche oder Durchfall",
+        "Frisst weniger als sonst, frisst aber noch",
+        "Nimmt Leckerlis, lässt aber Heu oder Pellets liegen",
+        "Der Kot ist kleiner, weniger oder unförmig",
+        "Nasses Kinn, Sabbern oder Futter fällt aus dem Maul",
+        "Neues Futter in dieser Woche, aber es frisst und kotet wie immer",
+        "Kürzlich umgezogen oder ein neues Tier im Haus, aber es frisst wie immer"
+      ],
+      "results": {
+        "now": "Ruf jetzt, zu jeder Uhrzeit, eine Tierarztpraxis oder Tierklinik an, die Kaninchen behandelt. Warte nicht bis zum nächsten Morgen, ob es besser wird.",
+        "today": "Ruf heute so bald wie möglich deine Tierarztpraxis an und schieb es nicht auf morgen. Wenn dein Kaninchen nicht mehr frisst oder kotet, behandle es wie einen Notfall.",
+        "watch": "Beobachte Futter und Kot im Lauf des Tages weiter und notiere die Uhrzeiten. Ruf die Tierarztpraxis an, sobald dein Kaninchen weniger frisst als sonst.",
+        "none": "Hake alles an, was du gerade siehst. Wenn dein Kaninchen nicht mehr frisst, ruf sofort eine Tierarztpraxis an, auch wenn sonst nichts auf der Liste passt."
+      },
+      "causes": [
+        [
+          "Zahnprobleme",
+          "Nasses Kinn, Futter fällt aus dem Maul, Gewichtsverlust, bevorzugt weiches Futter",
+          "Die Tierarztpraxis untersucht das Maul, oft unter Sedierung. Zu lange Zähne müssen unter Umständen regelmäßig gekürzt werden."
+        ],
+        [
+          "Stress",
+          "Weniger Appetit nach einem Umzug, lautem Lärm oder einem neuen Tier",
+          "Die Tierarztpraxis sucht nach anderen Ursachen und hilft, dass dein Kaninchen wieder frisst."
+        ],
+        [
+          "Darmstillstand (der Darm wird langsamer oder steht still)",
+          "Wenig oder kein Appetit, wenig oder kein Kot, zusammengekauerte Haltung, Zähneknirschen",
+          "Notfallversorgung, oft mit Infusionen, Schmerzmitteln und Zufüttern. Viele Kaninchen bleiben in der Klinik."
+        ],
+        [
+          "Schmerzen oder Krankheit an anderer Stelle",
+          "Ruhig, versteckt, unwohl, frisst weniger",
+          "Eine Untersuchung und Tests, um die Quelle zu finden, zum Beispiel Arthrose, eine Infektion oder Probleme mit den Harnwegen."
+        ],
+        [
+          "Zu wenig Rohfaser oder ein plötzlicher Futterwechsel",
+          "Lebt hauptsächlich von Pellets oder Leckerlis, oder das Futter wurde gerade gewechselt",
+          "Die Tierarztpraxis behandelt den Darm und hilft dir, einen Futterplan auf Heubasis zu erstellen."
+        ],
+        [
+          "Verstopfung im Darm",
+          "Hört plötzlich auf zu fressen und wird sehr schnell sehr krank",
+          "Sofortige Notfallversorgung, manchmal mit einer Operation."
+        ]
+      ],
+      "steps": [
+        "Finde heraus, wann dein Kaninchen zuletzt gefressen und zuletzt gekotet hat. Schreib beide Zeiten auf, denn die Tierarztpraxis fragt danach.",
+        "Ruf eine Tierarztpraxis an, die Kaninchen behandelt. Nenne zuerst, wie viele Stunden es nichts gefressen hat, und beschreibe dann Kot, Haltung und eine eventuelle kürzliche Operation.",
+        "Stell frisches Heu, Wasser und vertrautes Grünfutter in Reichweite. Lass dein Kaninchen selbst wählen und verzögere dadurch den Anruf nicht.",
+        "Füttere nicht mit Gewalt und nicht mit der Spritze, es sei denn, eine Tierarztpraxis hat dein Kaninchen untersucht oder beurteilt und es dir gesagt.",
+        "Gib keine Medikamente, weder für Menschen noch für Tiere, außer deine Tierarztpraxis hat sie erlaubt. Das falsche Mittel kann ein Kaninchen schwer krank machen.",
+        "Halte den Raum ruhig und fass dein Kaninchen so wenig wie möglich an. Lass einen vertrauten Partner bei ihm, wenn die beiden ruhig zusammen sind."
+      ],
+      "sections": [
+        {
+          "h": "Wie lange kann ein Kaninchen ohne Futter auskommen?",
+          "p": [
+            "Es gibt keine sichere Stundenzahl, und unsere Quellen ziehen die Grenze an verschiedenen Stellen. PDSA warnt, dass mehr als sechs Stunden ohne Futter zu einem Darmstillstand führen können, der tödlich sein kann. PetMD sagt, mehr als acht Stunden brauchen eine Tierarztpraxis. Die House Rabbit Society nennt 12 Stunden oder mehr einen Notfall. Wir nehmen die kürzeste Grenze, sechs Stunden. Warte nicht darauf, wenn dein Kaninchen alles Futter verweigert oder krank aussieht. PetMD warnt außerdem, dass nach 24 Stunden oder mehr ein Leberversagen entstehen kann."
+          ]
+        },
+        {
+          "h": "Warum frisst und kotet mein Kaninchen nicht, oder liegt nur da?",
+          "p": [
+            "Wenn dein Kaninchen weder frisst noch kotet, ist das ein Notfall. Wenn der Darm langsamer wird oder stillsteht, können sich Gase bilden, und der Schmerz macht das Fressen noch schwerer. Man nennt das Darmstillstand oder GI-Stase. Eine Tierarztpraxis braucht vielleicht Röntgenbilder, um das von einer Verstopfung zu unterscheiden, also geh nicht davon aus, dass es nur Blähungen sind. Das Liegen ist schwerer einzuschätzen. Ein Kaninchen, das still sitzt, sich zusammenkauert, versteckt oder nicht bequem liegen kann, hat vielleicht Schmerzen. Wenn es dazu nicht frisst, ruf sofort an."
+          ]
+        },
+        {
+          "h": "Warum frisst mein Kaninchen Leckerlis, aber kein Heu und keine Pellets, und wirkt normal?",
+          "p": [
+            "Denk zuerst an die Zähne. Blue Cross nennt die Vorliebe für weiches Futter unter den Anzeichen von Zahnproblemen. Die hinteren Zähne sieht man nicht, also schließen normale Schneidezähne ein Problem nicht aus. Ein Kaninchen, das noch herumläuft und spielt, beunruhigt Tierärztinnen und Tierärzte weniger als eines, das sich in einer Ecke zusammenkauert. Es braucht trotzdem noch am selben Tag einen Anruf, denn weniger Fressen als sonst ist schon für sich eine Warnung. Wenn es gar nichts mehr frisst, ruf sofort an, egal wie munter es wirkt. Warte nicht, bis sechs Stunden vergangen sind."
+          ]
+        },
+        {
+          "h": "Was ist, wenn mein Kaninchen nach der Kastration nicht frisst?",
+          "p": [
+            "Schmerzen können einem Kaninchen den Appetit nehmen, also frag in der Praxis nach Schmerzmitteln. Blue Cross sagt, Weibchen mögen am ersten Abend vielleicht nicht fressen. Blue Cross und die House Rabbit Society raten beide, die Tierarztpraxis zu kontaktieren, wenn ein Kaninchen nach 24 Stunden nicht frisst. Wir wären vorsichtiger und würden noch am selben Abend in der Praxis anrufen. Ruf sofort an, wenn der Kot weniger wird oder ausbleibt oder dein Kaninchen schwach oder elend ist oder sich nicht bewegen will."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "guinea",
+      "slug": "warum-nimmt-mein-meerschweinchen-ab",
+      "short": "Nimmt ab",
+      "title": "Warum nimmt mein Meerschweinchen ab? Ursachen und wann du anrufen solltest",
+      "h1": "Warum nimmt mein Meerschweinchen ab?",
+      "description": "Gewichtsverlust beim Meerschweinchen deutet oft auf wunde Zähne, Darmprobleme oder eine Schilddrüsenüberfunktion hin. Erfahre, wann es ein Notfall ist, wann du heute anrufen solltest und wie du richtig wiegst.",
+      "answer": "Meerschweinchen nehmen oft wegen wunder oder zu langer Zähne, Darmproblemen, einer Infektion oder, bei älteren Tieren, einer Schilddrüsenüberfunktion ab. Jeder Gewichtsverlust, den du dir nicht erklären kannst, gehört in eine Tierarztpraxis, auch wenn dein Meerschweinchen noch frisst. Wenn es nicht mehr frisst oder wenig bis gar keinen Kot absetzt, warte nicht. Ruf sofort eine Tierarztpraxis an, auch nachts.",
+      "signs": [
+        "Hat aufgehört zu fressen, frisst viel weniger oder schnuppert nur am Futter",
+        "Deutlich weniger Kot als sonst, keiner oder Durchfall",
+        "Atmet mit offenem Maul oder ringt nach Luft",
+        "Aufgeblähter Bauch, Krampfanfälle, schlaff, kalt oder liegt reglos da und reagiert nicht",
+        "Blut im Urin, presst oder schreit beim Pinkeln oder setzt keinen Urin ab",
+        "Das Gewicht ist bei der zweiten Wägung wieder gesunken",
+        "Nimmt ab, frisst aber wie gewohnt oder sogar mehr",
+        "Nasses Kinn, Sabbern oder Futter fällt beim Kauen heraus",
+        "Haarausfall, krustige Haut oder ständiges Kratzen",
+        "Ein einzelnes etwas niedrigeres Gewicht bei normalem Fressen und normalem Kot",
+        "Das Hinterteil wirkt schmaler, aber das Gewicht ist stabil"
+      ],
+      "results": {
+        "now": "Ruf jetzt eine Tierarztpraxis oder Tierklinik an, auch nachts. Ein Meerschweinchen, das nicht frisst oder keinen Kot absetzt, kann schnell abbauen, also warte nicht bis zur nächsten Wägung.",
+        "today": "Ruf heute eine Tierarztpraxis an, die Meerschweinchen behandelt, und bitte um den frühesten Termin. Bring deine Gewichtsnotizen mit. Wenn Fressen oder Kot vor dem Termin nachlassen, behandle es wie einen Notfall.",
+        "watch": "Wiege morgen zur gleichen Uhrzeit auf der gleichen Waage noch einmal. Wenn das Gewicht weiter niedriger ist, ruf noch am selben Tag eine Tierarztpraxis an. Beobachte weiter Futter und Kot.",
+        "none": "Hake alles an, was passt. Wenn du unsicher bist, wiege dein Meerschweinchen und sieh dir zuerst den Kot an."
+      },
+      "causes": [
+        [
+          "Zahnerkrankung",
+          "Futter fällt heraus, nasses Kinn, bevorzugt weiches Futter, zeigt Interesse am Futter, frisst aber nicht",
+          "Die Tierarztpraxis untersucht die hinteren Zähne, oft unter Sedierung mit Röntgenbildern. Das Kürzen muss unter Umständen wiederholt werden."
+        ],
+        [
+          "Darmprobleme",
+          "Frisst weniger, kleiner oder wenig Kot, Durchfall, zusammengekauerte Haltung",
+          "Das kann schnell kritisch werden. Die Tierarztpraxis gibt vielleicht Infusionen, Fütterungshilfe und weitere Behandlung."
+        ],
+        [
+          "Infektion",
+          "Tränende Augen oder laufende Nase, laute Atmung, Kopfschiefhaltung, frisst schlecht",
+          "Die Tierarztpraxis sucht die Quelle und wählt ein Antibiotikum, das für Meerschweinchen sicher ist."
+        ],
+        [
+          "Blasen- oder Nierensteine",
+          "Blut im Urin, Pressen, Schreien, zusammengekauerte Haltung, schlechter Appetit",
+          "Ein Verschluss ist lebensbedrohlich. Die Tierarztpraxis nutzt Röntgen oder Ultraschall, und manche Steine müssen operiert werden."
+        ],
+        [
+          "Schilddrüsenüberfunktion",
+          "Dünner trotz gutem Appetit, trinkt mehr, unruhig, weicher Kot; meist älter als drei Jahre",
+          "Die Tierarztpraxis prüft die Schilddrüsenwerte und tastet den Hals ab. Die Behandlung kann die Erkrankung unter Kontrolle bringen."
+        ],
+        [
+          "Milben",
+          "Starker Juckreiz, krustige Haut, Haarausfall, wenig Energie",
+          "Starker Juckreiz kann Krampfanfälle auslösen. Die Tierarztpraxis bestätigt die Milben und verschreibt ein sicheres Mittel gegen Parasiten."
+        ]
+      ],
+      "steps": [
+        "Wenn ein dringendes Anzeichen passt, ruf zuerst eine Tierarztpraxis an, bevor du etwas anderes tust. Biete dann frisches Heu, Wasser und ein Lieblingsgemüse an und achte darauf, ob dein Meerschweinchen wirklich kaut und schluckt.",
+        "Zähle in den nächsten Stunden den Kot auf einer sauberen Fläche und vergleiche seine Größe mit dem eines Partnertiers.",
+        "Wiege auf einer Küchenwaage in einer Schachtel oder Schüssel. Schreib Gramm, Datum und Uhrzeit auf.",
+        "Sieh dir Kinn, Schneidezähne, Haut und Hinterteil an. Steck nichts ins Maul und kürze die Zähne nicht selbst.",
+        "Ruf die Tierarztpraxis an, bevor du es mit der Spritze fütterst. Frag, ob dein Meerschweinchen das braucht, was du nehmen sollst und wie.",
+        "Gib keine Medikamente für Menschen und keine übrig gebliebenen Antibiotika. Manche gängigen Antibiotika können ein Meerschweinchen töten."
+      ],
+      "sections": [
+        {
+          "h": "Warum nimmt mein Meerschweinchen ab, obwohl es noch frisst?",
+          "p": [
+            "Sieh genau hin, was am Futternapf passiert. Ein Meerschweinchen mit wunden Zähnen zeigt vielleicht weiter Interesse am Futter, lässt es aber fallen oder schluckt kaum etwas. Die hinteren Zähne verursachen viele dieser Probleme, also schließen normale Schneidezähne sie nicht aus. Wenn es wirklich gut oder mehr als vorher frisst, ist eine Schilddrüsenüberfunktion möglich, meist nach dem dritten Lebensjahr. Auch Ohrentzündungen zeigen sich manchmal kaum anders als durch Gewichtsverlust. Ruf heute eine Tierarztpraxis an."
+          ]
+        },
+        {
+          "h": "Wie viel Gewichtsverlust ist zu viel, und wie oft sollte ich wiegen?",
+          "p": [
+            "Wiege jede Woche zur gleichen Tageszeit. In einer großen britischen Studie wog die Hälfte der erwachsenen Tiere zwischen 900 und 1190 g, aber die gesunde Größe ist unterschiedlich. Vergleiche dein Meerschweinchen mit seinen eigenen früheren Gewichten. Die Quellen, die wir genutzt haben, nennen keine sichere Grammzahl. 50 g Verlust sind 5 Prozent bei einem Tier von 1000 g, aber 7 Prozent bei 700 g. RSPCA Australia sagt, jeder unerklärliche Verlust gehört sofort in eine Tierarztpraxis."
+          ]
+        },
+        {
+          "h": "Warum verliert mein Meerschweinchen Gewicht und Haare?",
+          "p": [
+            "Milben sind ein häufiger Grund. Sie verursachen starken Juckreiz, Krusten und Haarausfall, und ein stark betroffenes Meerschweinchen kann abnehmen. Auch ein Mangel an Vitamin C kann Haarausfall verursachen, dazu geschwollene Gelenke und lockere Zähne. Bei Weibchen können hormonbildende Eierstockzysten das Fell lichten, oft auf beiden Seiten und ohne Juckreiz. Zysten können auch den Appetit verringern. Das sieht zu Hause ähnlich aus, also lass Haut, Zähne und Bauch von einer Tierarztpraxis untersuchen."
+          ]
+        },
+        {
+          "h": "Ist es normal, dass ein altes Meerschweinchen dünn wird?",
+          "p": [
+            "Schieb es nicht aufs Alter. Meerschweinchen gelten ab etwa drei Jahren als älter. Manche verlieren über der Hüfte Muskeln, weil sie sich weniger bewegen, sodass das Hinterteil knochig wirken kann. Fallendes Gewicht ist etwas anderes. Bei älteren Tieren kann es von Zähnen, Darm- oder Nierenerkrankungen oder der Schilddrüse kommen. Wood Green rät, zuerst eine Tierarztpraxis aufzusuchen, bevor du das Futter änderst. Wiege wöchentlich, damit du es früh merkst."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "rat",
+      "slug": "warum-niest-meine-ratte",
+      "short": "Niesen",
+      "title": "Warum niest meine Ratte? Wann du dir Sorgen machen solltest und was zu tun ist",
+      "h1": "Warum niest meine Ratte?",
+      "description": "Niesen bei Ratten kann von Staub, Ammoniak oder einer Atemwegsinfektion kommen. Erfahre, welche Anzeichen heute Abend zum Tierarzt führen, welche einen Anruf heute brauchen und was du zu Hause ändern solltest.",
+      "answer": "Ratten niesen, wenn Staub oder Ammoniak die Atemwege reizen oder wenn sie eine Atemwegsinfektion haben, die bei Ratten sehr häufig ist. Mehr als ein paar Niesen in ein bis zwei Stunden gehört in eine Tierarztpraxis, auch wenn sich deine Ratte normal verhält. Atmen mit offenem Maul, sich hebende Flanken oder Keuchen sind ein Notfall. Ruf sofort eine Tierarztpraxis an, auch nachts.",
+      "signs": [
+        "Atmet mit offenem Maul oder schnappt nach Luft",
+        "Flanken oder Bauch heben sich bei jedem Atemzug stark",
+        "Hustet, oder beim Atmen sind Keuchen oder Knistern zu hören",
+        "Kopf zur Seite geneigt oder verliert das Gleichgewicht",
+        "Sitzt zusammengekauert und bewegt sich kaum, oder verweigert jedes Futter",
+        "Mehr als ein paar Niesen in ein bis zwei Stunden",
+        "Klick- oder Schnüffelgeräusche, aber die Atmung wirkt mühelos",
+        "Rote oder rostfarbene Krusten an Nase oder Augen",
+        "Frisst weniger, nimmt ab oder das Fell sieht struppig und aufgeplustert aus",
+        "Ein- oder zweimal geniest, danach stundenlang nicht mehr",
+        "Kurzes Niesen, nachdem ich frische Einstreu eingefüllt habe"
+      ],
+      "results": {
+        "now": "Ruf jetzt eine Tierarztpraxis oder Tierklinik an, auch nachts, und sag, dass deine Ratte Mühe mit dem Atmen hat oder sehr krank ist. Halte die Ratte auf dem Weg ruhig in einer kleinen, gut belüfteten Transportbox.",
+        "today": "Ruf heute eine Tierarztpraxis an, die Ratten behandelt, und bitte um den frühesten Termin. Brustinfektionen bei Ratten können sich innerhalb von Tagen verschlimmern, also ruf sofort wieder an, wenn sich die Atmung verändert.",
+        "watch": "Entferne Staub und Gerüche, zähle dann morgens und abends die Niesen und wiege deine Ratte. Ruf eine Tierarztpraxis an, wenn das Niesen oft wiederkommt oder ein neues Anzeichen dazukommt.",
+        "none": "Hake alles an, was du gerade siehst oder hörst. Setz dich vorher einige Minuten ruhig neben den Käfig, denn Ratten verstecken Krankheit."
+      },
+      "causes": [
+        [
+          "Bakterielle Infektion, oft Mykoplasmen",
+          "Niesen, Schniefen, rostfarbene Verfärbungen, struppiges Fell, später Gewichtsverlust und schwere Atmung",
+          "Die Tierarztpraxis verschreibt vielleicht Antibiotika. Sie können die Anzeichen lindern, aber Mykoplasmen werden nicht geheilt und flammen oft wieder auf."
+        ],
+        [
+          "Staub, Ammoniak oder starke Gerüche",
+          "Niesen bei frischer Einstreu, schmutzigem Käfig, Rauch, Kerzen oder Reinigungssprays",
+          "Der Reizstoff wird entfernt. Gereizte Atemwege lassen Infektionen leichter herein, also braucht anhaltendes Niesen trotzdem eine Tierarztpraxis."
+        ],
+        [
+          "Virusinfektion",
+          "Niesen, meidet helles Licht, geschwollener Hals, rötlicher Ausfluss um die Augen",
+          "Sie dauert oft zwei bis drei Wochen und steckt leicht an. Die Tierarztpraxis prüft, ob eine bakterielle Infektion dazugekommen ist."
+        ],
+        [
+          "Stress zusätzlich zu einer Infektion",
+          "Niesen oder rote Verfärbung nach einem Umzug, einem Streit oder ein paar lauten Tagen",
+          "Stress kann die Abwehr schwächen. Die Tierarztpraxis sucht nach einer Erkrankung, während du die Umgebung beruhigst."
+        ],
+        [
+          "Infektion, die die Lunge erreicht hat",
+          "Keuchen, sich hebende Flanken, offenes Maul, zusammengekauerter Körper, Gewichtsverlust",
+          "Das ist ein Notfall. Eine Klinik gibt vielleicht Sauerstoff, Infusionen und mehrere Medikamente."
+        ]
+      ],
+      "steps": [
+        "Wenn ein dringendes Anzeichen passt, ruf zuerst eine Tierarztpraxis an, bevor du etwas anderes tust. Sonst beobachte deine Ratte einige Minuten aus der Entfernung. Sieh auf Flanken und Maul und achte auf Keuchen, Knistern oder Klicken.",
+        "Film das Niesen oder das Geräusch mit dem Handy und schreib auf, wie oft du in einer Stunde niesen hörst.",
+        "Nimm verschmutzte Einstreu und jede staubige Streu aus Kiefer oder Zeder heraus. Ersetze sie durch schlichte Einstreu auf Papierbasis.",
+        "Halte Rauch, E-Zigaretten, Kerzen, Sprays und parfümierte Reiniger aus dem Raum fern. Sorge für frische Luft am Käfig, aber ohne Zugluft.",
+        "Wiege deine Ratte auf einer Küchenwaage und notiere, was sie frisst, damit die Tierarztpraxis einen Rückgang sehen kann.",
+        "Halte neue oder zu Besuch kommende Ratten fern. Frag die Tierarztpraxis, bevor du Käfiggenossen trennst, und gib keine übrig gebliebenen Medikamente oder Medikamente für Menschen."
+      ],
+      "sections": [
+        {
+          "h": "Warum niest meine Ratte oft, verhält sich aber normal?",
+          "p": [
+            "Ratten verstecken Krankheit, also schließt normales Verhalten eine Infektion nicht aus. Frühe Anzeichen können so klein sein wie gelegentliches Niesen und eine kleine rote Kruste an der Nase. Innerhalb von Tagen bis zu einer Woche werden manche Ratten sehr krank. RSPCA Australia empfiehlt einen Tierarztbesuch bei mehr als ein paar Niesen in ein bis zwei Stunden. PetMD ist strenger und will jede Ratte mit Anzeichen einer Atemwegsinfektion sofort sehen lassen."
+          ]
+        },
+        {
+          "h": "Ist es normal, dass eine neue Ratte in den ersten Tagen niest?",
+          "p": [
+            "Es kommt vor, aber tu es nicht als Eingewöhnung ab. Die meisten Ratten tragen Mykoplasmen in sich, und der Stress eines Umzugs kann ihre Abwehr schwächen. Staub von neuer Einstreu kann dazukommen. Halte eine neue Ratte mindestens zwei Wochen getrennt von deinen anderen Ratten. Ruf heute eine Tierarztpraxis an, wenn das Niesen häufig ist oder du rote Krusten, Klicken oder schlechten Appetit bemerkst. Ruf sofort an, wenn sie keucht oder Mühe mit dem Atmen hat."
+          ]
+        },
+        {
+          "h": "Ist das Rote um die Nase meiner Ratte Blut?",
+          "p": [
+            "Meistens ist es Porphyrin, ein roter Farbstoff in den Tränen, den eine Drüse hinter dem Auge bildet. Er fließt durch die Nase ab und trocknet zu Krusten, die wie Blut aussehen. Du findest ihn nach dem Putzen vielleicht auch an den Vorderpfoten. Die Drüse bildet mehr davon, wenn eine Ratte gestresst oder krank ist. Es ist also ein Grund, eine Tierarztpraxis anzurufen, besonders zusammen mit Niesen. Wenn es wie frisches, fließendes Blut aussieht, ruf sofort an."
+          ]
+        },
+        {
+          "h": "Meine Ratte niest, wenn sie aufgeregt ist, oder macht Klickgeräusche. Was bedeutet das?",
+          "p": [
+            "Wir haben keine tierärztliche Quelle gefunden, die Aufregung als harmlose Erklärung fürs Niesen gelten lässt. Zähl die Niesen auch, wenn deine Ratte ruhig ist. Klicken, manchmal Snicking genannt, steht auf der Liste der Anzeichen einer chronischen Atemwegserkrankung bei Ratten. Ruf heute eine Tierarztpraxis an, wenn deine Ratte klickt, auch wenn es nur zeitweise ist. Keuchen oder Knistern gehören zu den fortgeschrittenen Anzeichen, ebenso Atmen mit dem Bauch oder mit offenem Maul. Das braucht sofort eine Tierarztpraxis."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "budgie",
+      "slug": "warum-ist-mein-wellensittich-aufgeplustert",
+      "short": "Aufgeplustert",
+      "title": "Warum ist mein Wellensittich aufgeplustert? Kälte, Ruhe oder Krankheit",
+      "h1": "Warum ist mein Wellensittich aufgeplustert?",
+      "description": "Wellensittiche plustern sich auf, um warm zu bleiben, aber lange aufgeplustert zu sitzen kann Krankheit bedeuten. Erfahre, welche Anzeichen einen sofortigen Anruf in der Tierarztpraxis bedeuten und wie du einen kranken Vogel warm hältst.",
+      "answer": "Wellensittiche plustern sich auf, um warme Luft im Gefieder zu halten, also können kurze Phasen in einem kühlen Raum normal sein. Ein Wellensittich, der lange aufgeplustert bleibt, friert vielleicht oder ist krank, und Vögel verstecken Krankheit gut. Ruf sofort eine Tierarztpraxis an, auch nachts, wenn er außerdem auf dem Käfigboden sitzt, schwach ist oder bei jedem Atemzug mit dem Schwanz wippt.",
+      "signs": [
+        "Der Schwanz wippt beim Sitzen bei jedem Atemzug auf und ab",
+        "Atmet mit offenem Schnabel oder keucht",
+        "Liegt oder kauert unten auf dem Käfigboden",
+        "Schwach, fällt, zuckt ständig oder reagiert nicht auf mich",
+        "Frisst gar nicht, presst oder Blut im Kot",
+        "Bleibt lange aufgeplustert, auch in einem warmen Raum",
+        "Schläft mehr als sonst oder hat tagsüber die Augen geschlossen",
+        "Frisst weniger oder ist sichtbar dünner",
+        "Weniger Kot, dünnflüssiger Kot oder eine neue Farbe",
+        "Plustert sich in einem kühlen Raum auf, streicht das Gefieder dann glatt und wird aktiv",
+        "Ruht auf einem Bein, benutzt dann beide Füße normal"
+      ],
+      "results": {
+        "now": "Ruf jetzt, zu jeder Uhrzeit, eine auf Vögel spezialisierte Tierarztpraxis oder eine Notfallklinik an, die Vögel behandelt. Halte deinen Wellensittich warm, dunkel und ruhig, während du den Weg dorthin organisierst.",
+        "today": "Ruf heute so bald wie möglich eine Tierarztpraxis an, die Vögel behandelt, auch wenn dein Wellensittich munter wird, sobald du näher kommst. Wenn er nicht mehr auf der Stange sitzt, schwach wird, auf dem Käfigboden sitzt oder Mühe mit dem Atmen hat, geh sofort hin.",
+        "watch": "Prüfe, ob der Raum nicht zu kühl ist, und sieh bald wieder nach. Notiere Fressen und Kot und ruf eine Tierarztpraxis an, wenn das Aufplustern anhält oder sich etwas anderes ändert.",
+        "none": "Hake alles an, was du gerade siehst. Beobachte ihn vorher einige Minuten aus der Entfernung, denn Vögel verbergen Schwäche gern."
+      },
+      "causes": [
+        [
+          "Kühler Raum oder Ruhe",
+          "Plustert sich auf, streicht dann das Gefieder glatt, bewegt sich und frisst wie gewohnt",
+          "Wärme den Raum und beobachte. Wenn sich das Aufplustern nicht legt, ruf eine Tierarztpraxis an."
+        ],
+        [
+          "Atemwegsinfektion oder Reizung",
+          "Gesträubtes Gefieder, geschlossene Augen, Schwanzwippen, Niesen, Keuchen oder veränderte Stimme",
+          "Schnelle tierärztliche Versorgung. Manche Vögel brauchen vor der Untersuchung Sauerstoff."
+        ],
+        [
+          "Allgemeine Erkrankung",
+          "Aufgeplustert, ruhig, schläft mehr, frisst weniger, veränderter Kot",
+          "Die Tierarztpraxis untersucht deinen Vogel und schlägt vielleicht Tests vor, um die Ursache zu finden."
+        ],
+        [
+          "Legenot bei einem Weibchen",
+          "Auf dem Käfigboden, schwach, presst, geschwollener Bauch, Schwanzwippen",
+          "Dringende tierärztliche Versorgung, oft mit Röntgenbild. Manche Vögel brauchen Hilfe, das Ei abzulegen."
+        ],
+        [
+          "Dämpfe von überhitzten Pfannen mit Antihaftbeschichtung",
+          "Plötzliche Atemnot oder Zusammenbruch nach dem Kochen",
+          "Notfall. Diese Dämpfe können Vögel plötzlich töten."
+        ]
+      ],
+      "steps": [
+        "Beobachte deinen Wellensittich ruhig von der anderen Seite des Raums. Achte auf Schwanzwippen, geschlossene Augen und darauf, ob er auf der Stange sitzen kann.",
+        "Wenn ein dringendes Anzeichen passt, ruf zuerst eine Tierarztpraxis an, die Vögel behandelt, bevor du etwas anderes tust.",
+        "Wärme den Raum auf 27 bis 32 °C, bis eine Tierarztpraxis deinen Vogel sehen kann. Stell ein Thermometer in die Nähe des Käfigs.",
+        "Deck Transportbox oder Käfig auf allen Seiten außer einer ab, um Zugluft zu vermeiden. Halte den Raum ruhig und lass Platz für Luft.",
+        "Prüfe auf Überhitzung. Wenn dein Vogel hechelt oder die Flügel abspreizt, ist es wahrscheinlich zu heiß, also senke die Wärme.",
+        "Gib keine Mittel aus der Zoohandlung. Sie können Zeit kosten, die dein Vogel nicht hat, und eine Tierarztpraxis muss die Ursache finden."
+      ],
+      "sections": [
+        {
+          "h": "Wann ist es normal, dass ein Wellensittich aufgeplustert ist oder auf einem Bein steht?",
+          "p": [
+            "Das Aufplustern hält warme Luft im Gefieder, und Vögel ruhen oft mit einem im Gefieder verborgenen Bein, um weniger Wärme zu verlieren. Entscheidend ist, wie lange es dauert und was du sonst siehst. Ein Wellensittich, der sich bald glättet, herumläuft und wie gewohnt frisst, beunruhigt weniger. Einer, der immer aufgeplustert ist oder tief über seinen Füßen sitzt, friert vielleicht oder ist krank. Ruf heute eine Tierarztpraxis an, wenn sich durch Aufwärmen des Raums nichts ändert. Auch Hinken oder ein Fuß, der nie benutzt wird, braucht heute einen Anruf."
+          ]
+        },
+        {
+          "h": "Warum ist mein Wellensittich aufgeplustert und müde, oder sitzt unten im Käfig?",
+          "p": [
+            "Mehr zu schlafen als sonst ist bei Vögeln ein Zeichen für Krankheit. Auf dem Käfigboden zu sitzen ist ernster. Merck behandelt einen Vogel, der zusammengekauert oder schwach ist oder auf dem Käfigboden liegt, als Notfall. Bei einem Weibchen kann es heißen, dass ein Ei festsitzt. Warte nicht ab, wie die Nacht verläuft. VCA weist darauf hin, dass ein Heimvogel, wenn er Symptome zeigt, wahrscheinlich schon seit Tagen oder Wochen krank ist."
+          ]
+        },
+        {
+          "h": "Was ist, wenn mein Wellensittich aufgeplustert ist und zittert, oder mit dem Schwanz wippt?",
+          "p": [
+            "Zittern allein sagt nicht, ob ein Wellensittich friert oder krank ist. Wärme den Raum und ruf heute eine Tierarztpraxis an. Wenn er ständig zuckt, das Gleichgewicht verliert oder fällt, ruf sofort an. Schwanzwippen bei jedem Atemzug heißt, dass dein Vogel sich beim Atmen anstrengt. VCA sagt, dass ein Vogel, der das tut, sofort von einer Tierarztpraxis gesehen werden sollte. Halte ihn ruhig und fass ihn nicht öfter an als nötig."
+          ]
+        },
+        {
+          "h": "Wie warm sollte ich einen kranken Wellensittich halten?",
+          "p": [
+            "Merck rät zu einem Raum mit 27 bis 32 °C, bis eine Tierarztpraxis den Vogel sehen kann. Wenn du den Raum nicht erwärmen kannst, schlägt es ein Wärmekissen auf niedriger Stufe unter und um den Käfig vor. Leg Handtücher zwischen Kissen und Käfig. Dieser Aufbau soll 24 bis 29 °C erreichen. Hecheln oder abgespreizte Flügel bedeuten, dass es wahrscheinlich zu heiß ist. Wärme spart Energie, behandelt aber die Krankheit nicht, also ersetzt sie nie die Tierarztpraxis."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "python",
+      "slug": "warum-frisst-mein-koenigspython-nicht",
+      "short": "Frisst nicht",
+      "title": "Warum frisst mein Königspython nicht? Wann du zur Tierarztpraxis solltest",
+      "h1": "Warum frisst mein Königspython nicht?",
+      "description": "Ein kaltes Terrarium, Stress, eine Häutung oder der Winter lassen einen Königspython oft nicht fressen, aber auch Krankheit kann der Grund sein. Erfahre, welche Anzeichen sofort eine Tierarztpraxis brauchen und was du zu Hause prüfen kannst.",
+      "answer": "Königspythons verweigern oft das Futter wegen Stress, einem zu kalten Terrarium, einer bevorstehenden Häutung oder des Winters. Krankheit kann genauso aussehen. Ein gesundes erwachsenes Tier mit stabilem Gewicht kann wochenlang fasten. Ein Jungtier oder jede Schlange, die abnimmt, braucht viel früher eine Tierarztpraxis. Wenn sie mit offenem Maul atmet, Blasen bläst oder schlaff daliegt, ruf sofort eine Tierarztpraxis an.",
+      "signs": [
+        "Atmet mit offenem Maul, keucht, gurgelt oder hat Blasen an Nase oder Maul",
+        "Liegt schlaff da, rollt sich nicht ein und weicht nicht aus",
+        "Rote Bauchschuppen, oder die Schlange wirkt schwach, zum Beispiel ein Weibchen mit Eiern",
+        "Bisswunde von einer lebenden Maus oder Ratte, auch eine kleine",
+        "Verdreht den Hals und starrt nach oben oder kann sich nicht selbst aufrichten",
+        "Trüber oder käsiger Schleim im Maul, oder rotes, geschwollenes Zahnfleisch",
+        "Das Gewicht ist um 10 Prozent oder mehr gesunken, oder die Wirbelsäule wirkt schärfer",
+        "Ein Jungtier hat zwei Mahlzeiten hintereinander abgelehnt",
+        "Winzige schwarze oder rote Punkte, die sich um Augen oder Kinn bewegen",
+        "Ein erwachsenes Tier lässt eine oder zwei Mahlzeiten aus, das Gewicht ist stabil und es verhält sich normal",
+        "Trübe blaue Augen und matte Haut vor einer Häutung"
+      ],
+      "results": {
+        "now": "Ruf jetzt eine Tierarztpraxis für Reptilien oder eine Notfallklinik an, auch nachts. Sag, was du siehst, und frag, wie du die Schlange auf dem Weg warm hältst.",
+        "today": "Ruf heute eine Tierarztpraxis für Reptilien an und bitte um den frühesten Termin. Halte Gewicht, Datum der letzten Mahlzeit und die Terrarientemperaturen bereit.",
+        "watch": "Prüfe das Terrarium, wiege die Schlange wöchentlich und schreib jede abgelehnte Mahlzeit auf. Wenn sie außerhalb einer Häutung mehr als zwei Mahlzeiten auslässt, vereinbare einen Tierarzttermin, auch wenn das Gewicht stabil ist.",
+        "none": "Noch nichts angehakt. Sieh dir Atmung, Maul, Haut und Wirbelsäule an und hake an, was passt."
+      },
+      "causes": [
+        [
+          "Stress oder ein neues Zuhause",
+          "Versteckt sich, ist kürzlich umgezogen oder hat keinen Platz, an dem sie sich geborgen fühlt",
+          "Fängt oft an zu fressen, sobald sie sich eingewöhnt hat, was Wochen dauern kann. Tierarztpraxis, wenn es sich hinzieht oder das Gewicht sinkt"
+        ],
+        [
+          "Terrarium zu kalt oder Luftfeuchtigkeit nicht richtig",
+          "Thermometer zeigen Werte außerhalb des Bereichs, oder die alte Haut kommt in Stücken ab",
+          "Der Appetit kehrt vielleicht zurück, sobald das Terrarium stimmt. Eine kalte Schlange wird auch leichter krank"
+        ],
+        [
+          "Häutung, Winter oder Fortpflanzungszeit",
+          "Trübe Augen, kältere Monate oder ein Weibchen mit Eiern",
+          "Geht meist vorbei. Ein schwaches oder reaktionsloses Weibchen, das Eier tragen könnte, braucht sofort eine Tierarztpraxis"
+        ],
+        [
+          "Atemwegsinfektion",
+          "Schleim, Keuchen, Gurgeln, Blasen oder ein offenes Maul",
+          "Die Tierarztpraxis sucht die Ursache und macht vielleicht Röntgenbilder oder Abstriche. Schwere Fälle brauchen Klinikbehandlung"
+        ],
+        [
+          "Maulfäule",
+          "Rotes oder blutendes Zahnfleisch, dicker oder käsiger Schleim, ein säuerlicher Geruch",
+          "Braucht tierärztliche Behandlung, oft über Wochen. Sie kann zusammen mit einer Lungeninfektion auftreten"
+        ],
+        [
+          "Milben oder Darmparasiten",
+          "Sich bewegende Punkte, langes Baden, Punkte im Wasser oder Gewichtsverlust",
+          "Die Tierarztpraxis bestimmt den Parasiten und behandelt ihn. Bei Milben muss das ganze Terrarium gründlich gereinigt werden"
+        ]
+      ],
+      "steps": [
+        "Sieh dir bei gutem Licht Atmung, Lippen, Bauch und Wirbelsäule an. Wenn etwas zu einem Anzeichen aus der Gruppe „Sofort“ passt, hör hier auf und ruf an.",
+        "Miss das warme und das kühle Ende mit zwei Thermometern. Regle die Heizung über einen Thermostat und sichere jede Lampe mit einem Schutzgitter.",
+        "Wiege die Schlange auf einer digitalen Küchenwaage und schreib das Gewicht mit Datum auf. Wiederhole es einmal pro Woche am gleichen Punkt.",
+        "Prüfe, dass an jedem Ende ein enges Versteck und frisches Wasser da sind. Lass die Schlange dann in Ruhe, vor allem während einer Häutung.",
+        "Biete bei der nächsten Fütterung abends mit einer Pinzette ein aufgetautes, angewärmtes Nagetier an. Es sollte nicht breiter sein als die Schlange.",
+        "Zwing kein Futter ins Maul und lass niemals ein lebendes Nagetier im Terrarium. Zwangsfütterung ist Sache der Tierärztinnen und Tierärzte."
+      ],
+      "sections": [
+        {
+          "h": "Kann ein Königspython 2 Wochen, 2 Monate, 6 Monate oder ein Jahr ohne Futter bleiben?",
+          "p": [
+            "Gesunde erwachsene Tiere fressen meist alle ein bis zwei Wochen, also kann eine Lücke von zwei Wochen nur eine ausgelassene Mahlzeit sein. Manche verweigern nach einem Umzug oder im Winter wochen- bis monatelang das Futter.",
+            "Keine unserer Quellen nennt eine Zahl von Monaten, die sicher ist. Eine rät zu einer Tierarztpraxis nach mehr als ein paar ausgelassenen Mahlzeiten außerhalb einer Häutung. Wenn deine Schlange zwei Monate, sechs Monate oder ein Jahr nichts gefressen hat, vereinbare eine Untersuchung, auch wenn sie gesund aussieht."
+          ]
+        },
+        {
+          "h": "Wie viel Gewichtsverlust ist zu viel, und was gilt für Jungtiere?",
+          "p": [
+            "Ruf bei 10 Prozent eine Tierarztpraxis an. Bei einem erwachsenen Tier von 1500 g sind das 150 g. Das ist eine Faustregel, kein sicherer Spielraum. Ein stetiger Rückgang oder eine schärfere Wirbelsäule sind ein Grund, früher anzurufen.",
+            "Jungtiere solltest du nicht an den Fastenzeiten erwachsener Tiere messen. Junge Pythons wachsen und brauchen mindestens einmal pro Woche Futter. Ruf nach zwei abgelehnten Mahlzeiten an, oder früher, wenn das Gewicht sinkt."
+          ]
+        },
+        {
+          "h": "Warum frisst sie nach einer Häutung, im Winter oder in einem neuen Zuhause nicht?",
+          "p": [
+            "Viele Schlangen verweigern das Futter während der Häutung, die 7 bis 14 Tage dauern kann. Wenn deine auch nach dem Abstreifen der alten Haut noch verweigert, prüfe, ob Haut oder Augenkappen hängen geblieben sind. Zieh Augenkappen nicht selbst ab. Ruf eine Tierarztpraxis an, wenn sie dranbleiben, denn sie können das Auge schädigen.",
+            "Prüfe im Winter, ob das Terrarium zusammen mit dem Raum abgekühlt ist. Erwachsene Tiere werden in dieser Jahreszeit auch langsamer. Eine neue Schlange verweigert vielleicht ein paar Wochen das Futter. Eine tierärztliche Untersuchung innerhalb einer Woche nach dem Einzug ist eine gute Idee."
+          ]
+        },
+        {
+          "h": "Liegt es an der Terrarientemperatur, der Luftfeuchtigkeit oder an der aufgetauten Maus?",
+          "p": [
+            "Die RSPCA schlägt tagsüber 27 bis 30 °C vor, mit einer Wärmestelle von 30 bis 32 °C. Nachts darf es auf 24 bis 27 °C sinken. Sie nennt eine Luftfeuchtigkeit von etwa 75 Prozent. PetMD sagt 40 bis 60 Prozent für Pythons, also frag deine Tierarztpraxis.",
+            "Eine aufgetaute Maus ist vielleicht einfach zu kalt. Wärme sie in einem verschlossenen Beutel in heißem Wasser auf etwa 37 °C an. Nimm dafür niemals die Mikrowelle."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "rabbit",
+      "slug": "warum-ist-der-kot-meines-kaninchens-klein",
+      "short": "Kleiner Kot",
+      "title": "Warum ist der Kot meines Kaninchens klein? Was jede Kotart bedeutet",
+      "h1": "Warum ist der Kot meines Kaninchens klein?",
+      "description": "Kleiner, weicher, verklebter oder fehlender Kaninchenkot kann ein frühes Zeichen für einen Darmstillstand sein. Erfahre, wie normaler Kot aussieht und wann du sofort eine Tierarztpraxis anrufen solltest.",
+      "answer": "Kleiner, trockener oder weniger Kot bedeutet oft, dass der Darm langsamer wird, was der Beginn eines Darmstillstands sein kann. Ruf heute eine Tierarztpraxis an. Ruf sofort an, wenn dein Kaninchen außerdem weniger frisst, nicht mehr kotet oder krank wirkt. Gesunder Kot ist rund, trocken und reichlich. Weiche, klebrige Häufchen sind Blinddarmkot, den Kaninchen normalerweise selbst fressen, also ist es auch einen Anruf wert, wenn du welche findest.",
+      "signs": [
+        "Überhaupt kein neuer Kot",
+        "Kleiner oder wenig Kot, und es frisst weniger oder gar nicht",
+        "Winziger Kot, überzogen von klarem oder gelbem Schleim",
+        "Wässriger Durchfall, oder irgendein dünner Kot bei einem jungen Kaninchen",
+        "Aufgeblähter Bauch, oder ruhig und krank mit wenig Kot",
+        "Kot, der an Haaren aufgereiht ist, und das Kaninchen wirkt ruhig oder krank",
+        "Fliegen oder Maden um ein verschmutztes Hinterteil",
+        "Kot kleiner, trockener oder härter als sonst, auch wenn es noch frisst",
+        "Weniger Kot als sonst",
+        "Weicher oder breiiger Kot, oder Kot, der am Hinterteil klebt",
+        "Weiche, klebrige Häufchen (Blinddarmkot) im Käfig",
+        "Unförmiger Kot, oder alles außer normalen runden Kügelchen",
+        "Kot an Haaren aufgereiht während des Fellwechsels, bei gutem Fressen und vielen großen Kotkügelchen",
+        "Viele runde, trockene Kotkügelchen, wie immer"
+      ],
+      "results": {
+        "now": "Ruf jetzt, zu jeder Uhrzeit, eine Tierarztpraxis oder Tierklinik an, die Kaninchen behandelt. Warte nicht, ob noch mehr Kot kommt.",
+        "today": "Ruf heute so bald wie möglich deine Tierarztpraxis an und nimm wenn möglich eine frische Kotprobe mit. Wenn dein Kaninchen nicht mehr frisst oder kotet, behandle es wie einen Notfall.",
+        "watch": "Kontrolliere den Kot weiter jeden Tag und bürste ein Kaninchen im Fellwechsel täglich. Ruf eine Tierarztpraxis an, sobald der Kot kleiner oder weniger wird oder dein Kaninchen weniger frisst.",
+        "none": "Hake alles an, was du gerade siehst. Wenn dein Kaninchen nicht mehr kotet oder frisst, ruf sofort eine Tierarztpraxis an, auch wenn sonst nichts auf der Liste passt."
+      },
+      "causes": [
+        [
+          "Darmstillstand (der Darm wird langsamer oder steht still)",
+          "Sehr kleiner oder gar kein Kot, manchmal mit Schleim, frisst weniger, aufgeblähter Bauch",
+          "Notfallversorgung. Die Tierarztpraxis macht vielleicht Röntgenbilder, um eine Verstopfung auszuschließen, und gibt dann Schmerzmittel und Medikamente, die den Darm wieder in Gang bringen."
+        ],
+        [
+          "Zu wenig Heu, zu viel gehaltvolles Futter",
+          "Nicht gefressener oder breiiger Blinddarmkot, ein verschmutztes Hinterteil, viele Pellets oder Leckerlis im Futter",
+          "Die Tierarztpraxis sucht nach anderen Ursachen und hilft dir, auf ein Futter umzustellen, das hauptsächlich aus Heu besteht."
+        ],
+        [
+          "Schmerzen, Stress oder Krankheit an anderer Stelle",
+          "Kleinerer oder weicherer Kot und ein ruhigeres Kaninchen. Zähne, Infektionen und Probleme mit den Harnwegen sind häufige Quellen",
+          "Eine Untersuchung, um die Ursache zu finden und zu behandeln. Der Kot normalisiert sich oft, sobald die Ursache behandelt ist."
+        ],
+        [
+          "Übergewicht oder steife Gelenke",
+          "Normaler Blinddarmkot, der ins Fell gedrückt wird, oft bei einem schweren oder älteren Kaninchen",
+          "Ein Gewichtsplan oder eine Behandlung der Arthrose, damit dein Kaninchen wieder an sein Hinterteil kommt."
+        ],
+        [
+          "Verschlucktes Fell im Fellwechsel",
+          "Kotkügelchen, die an Haarsträhnen verbunden sind, wie eine Perlenkette",
+          "Tägliches Bürsten und reichlich Heu. Eine Tierarztpraxis ist nötig, wenn der Kot klein wird oder dein Kaninchen krank wirkt."
+        ],
+        [
+          "Infektion oder Parasiten",
+          "Wässriger Durchfall, am häufigsten bei jungen Kaninchen",
+          "Dringende Versorgung und ein Kottest, um die Ursache zu finden. Bei einem Kaninchenbaby zählt jede Stunde."
+        ]
+      ],
+      "steps": [
+        "Sieh dir jetzt die Einstreu an. Notiere, wie viel Kot im Vergleich zu sonst da ist, seine Größe und Form sowie Schleim oder weiche Häufchen. Schreib auf, wann du zuletzt frischen Kot gesehen hast und wann dein Kaninchen zuletzt gefressen hat.",
+        "Ruf eine Tierarztpraxis an, die Kaninchen behandelt. Sag zuerst, ob dein Kaninchen frisst und kotet, und beschreibe dann, was du gefunden hast.",
+        "Leg ein paar frische Kotkügelchen und weiche Häufchen in einen sauberen Beutel oder Becher, um sie mitzunehmen. Die Tierarztpraxis will sie vielleicht untersuchen.",
+        "Halte frisches Heu und Wasser in Reichweite. Lass dein Kaninchen selbst wählen und verzögere dadurch den Anruf nicht.",
+        "Gib keine Medikamente, außer deine Tierarztpraxis hat sie erlaubt. Manche Antibiotika können ein Kaninchen sehr krank machen.",
+        "Wenn das Hinterteil schmutzig ist, halte es sauber und prüfe es oft, denn getrockneter Kot lockt Fliegen an. Frag deine Tierarztpraxis, wie du es sicher säuberst.",
+        "Kontrolliere ab jetzt jeden Tag den Kot und bürste ein Kaninchen im Fellwechsel jeden Tag."
+      ],
+      "sections": [
+        {
+          "h": "Wie sieht normaler Kaninchenkot aus?",
+          "p": [
+            "Kaninchen machen zwei Arten von Kot. Der Kot, den du in der Toilette siehst, ist rund, trocken und bröselig und besteht hauptsächlich aus zerkautem Heu. Die zweite Art, der Blinddarmkot, sieht aus wie eine kleine dunkle Weintraube, weich, glänzend und streng riechend. Kaninchen fressen ihn direkt vom Hinterteil, meist wenn niemand zusieht, weil er wichtige Nährstoffe enthält. Bei einem gesunden Kaninchen findest du ihn selten."
+          ]
+        },
+        {
+          "h": "Warum ist der Kot meines Kaninchens klein, trocken oder weniger als sonst?",
+          "p": [
+            "Kleiner Kot bedeutet oft, dass weniger Futter durch den Darm läuft. RWAF sagt, dass kleiner, trockener oder härterer und weniger Kot die Alarmglocken läuten lassen sollte, und das Kaninchen sollte so bald wie möglich zu einer Tierarztpraxis. Sehr kleiner oder fehlender Kot ist ein Hauptzeichen für einen Darmstillstand, einen Notfall, bei dem der Darm langsamer wird oder stillsteht. Wenn dein Kaninchen außerdem weniger frisst, ruhig oder aufgebläht ist, ruf sofort an. Nach der Behandlung eines Darmstillstands ist der erste Kot oft klein und unförmig. Das ist zu erwarten, aber sag es deiner Tierarztpraxis."
+          ]
+        },
+        {
+          "h": "Ist es weicher Kot, Blinddarmkot oder Durchfall?",
+          "p": [
+            "Weiche, klebrige Häufchen im Käfig sind meist Blinddarmkot, den dein Kaninchen nicht gefressen hat. Unsere Quellen sehen das unterschiedlich. Die House Rabbit Society sagt, viel nicht gefressener Blinddarmkot deutet oft auf gehaltvolles Futter und zu wenig Heu hin. PDSA sagt, du sollst einen Tierarzttermin machen, wenn du welchen findest, denn Kaninchen lassen ihn nur liegen, wenn etwas nicht stimmt. Wir folgen PDSA und raten zu einem Anruf am selben Tag. Breiiger Kot wie Zahnpasta, der am Hinterteil klebt, ist meist schlecht geformter Blinddarmkot, oft von zu viel stärkehaltigem Futter, Schmerzen oder Stress. Echter wässriger Durchfall ist bei erwachsenen Kaninchen selten und in jedem Alter ein ernstes Warnzeichen. Bei einem Kaninchenbaby kann er innerhalb von Stunden töten, also geh sofort zu einer Tierarztpraxis."
+          ]
+        },
+        {
+          "h": "Warum ist der Kot meines Kaninchens aneinandergereiht?",
+          "p": [
+            "Kotkügelchen, die an Haarsträhnen verbunden sind wie eine Perlenkette, zeigen, dass dein Kaninchen verschlucktes Fell ausscheidet. Im Fellwechsel ist das häufig. RWAF sagt, das ist unbedenklich zu beobachten, wenn dein Kaninchen gut frisst und viele große Kotkügelchen absetzt. Wenn es ruhig oder krank wirkt, beginnt vielleicht ein Darmstillstand und es braucht dringend eine Tierarztpraxis. Bürste ein Kaninchen im Fellwechsel jeden Tag, damit es weniger Fell verschluckt. Fell im Darm ist meist die Folge eines trägen Darms, nicht die Ursache."
+          ]
+        },
+        {
+          "h": "Wie lange kann ein Kaninchen ohne Kot auskommen?",
+          "p": [
+            "Es gibt keine sichere Stundenzahl. Die House Rabbit Society nennt 12 Stunden oder mehr ohne Fressen oder Koten einen Notfall. PDSA warnt, dass mehr als sechs Stunden ohne Futter zu einem Darmstillstand führen können, der tödlich sein kann. Wir nehmen die kürzere Grenze. Wenn du keinen neuen Kot siehst oder dein Kaninchen alles Futter verweigert, ruf sofort eine Tierarztpraxis an und warte nicht, bis die Stunden vergangen sind."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "guinea",
+      "slug": "warum-frisst-mein-meerschweinchen-nicht",
+      "short": "Frisst nicht",
+      "title": "Warum frisst mein Meerschweinchen nicht? Wann es ein Notfall ist",
+      "h1": "Warum frisst mein Meerschweinchen nicht?",
+      "description": "Ein Meerschweinchen, das nicht mehr frisst, kann schnell einen Darmstillstand entwickeln. Erfahre, welche Anzeichen einen sofortigen Anruf bedeuten, was die Ursache sein kann und was du tun kannst, während du die Tierarztpraxis anrufst.",
+      "answer": "Meerschweinchen knabbern Tag und Nacht, und ihr Darm braucht einen stetigen Futterfluss. Häufige Ursachen für Nichtfressen sind wunde Zähne, Darmstillstand, Schmerzen oder Krankheit, zu wenig Vitamin C, Stress und Hitze. Wenn dein Meerschweinchen alles Futter verweigert, weniger frisst als sonst, weniger oder gar keinen Kot absetzt oder zusammengekauert oder schwach ist, ruf sofort eine Tierarztpraxis an, auch nachts. RSPCA sagt, jede Veränderung beim Fressen oder beim Kot gehört sofort in eine Tierarztpraxis.",
+      "signs": [
+        "Verweigert alles Futter, sogar sein Lieblingsgemüse",
+        "Frisst weniger als sonst, auch wenn es noch frisst und kotet",
+        "Frisst weiches Gemüse, lässt aber Heu oder Pellets liegen",
+        "Wenig, kleiner oder gar kein Kot, oder Durchfall",
+        "Zusammengekauert, knirscht mit den Zähnen oder hat einen geschwollenen oder harten Bauch",
+        "Schlaff, kalt anzufassen oder liegt still da und reagiert nicht",
+        "Sabbert, schnelle flache Atmung oder Schwäche in einem warmen Raum",
+        "Blut im Urin, oder presst oder schreit beim Pinkeln",
+        "Lässt Futter fallen, hat ein nasses Kinn oder kaut seltsam, frisst aber noch so viel wie sonst",
+        "Struppiges Fell, geschwollene Gelenke oder Hinken",
+        "Tränende Augen oder laufende Nase, oder Niesen",
+        "Futter vor Kurzem gewechselt, aber frisst und kotet wie sonst",
+        "Ein Umzug oder ein neuer Partner, aber frisst und kotet wie sonst"
+      ],
+      "results": {
+        "now": "Ruf jetzt eine Tierarztpraxis oder Tierklinik an, die Meerschweinchen behandelt, auch nachts. Ein Meerschweinchen, das aufhört zu fressen, kann einen Darmstillstand entwickeln, und der kann innerhalb von ein bis zwei Tagen lebensbedrohlich werden.",
+        "today": "Ruf heute eine Tierarztpraxis an, die Meerschweinchen behandelt, und bitte um den frühesten Termin. Halte die Zeiten der letzten Mahlzeit und des letzten Kots bereit. Wenn es vor dem Termin weniger frisst oder weniger Kot absetzt, ruf sofort an.",
+        "watch": "Kontrolliere Futter und Kot heute mehrmals und notiere die Zeiten. Wiege dein Meerschweinchen jeden Tag auf der gleichen Waage. Ruf sofort eine Tierarztpraxis an, wenn es weniger frisst als sonst oder weniger Kot absetzt.",
+        "none": "Hake alles an, was passt. Wenn dein Meerschweinchen nicht mehr frisst, ruf sofort eine Tierarztpraxis an, auch wenn sonst nichts auf der Liste passt."
+      },
+      "causes": [
+        [
+          "Zahnprobleme",
+          "Lässt Futter fallen, nasses Kinn, lässt Heu oder härteres Futter liegen, will Futter, frisst es aber nicht",
+          "Die Tierarztpraxis untersucht die hinteren Zähne, oft unter Sedierung mit Röntgenbildern. Manche Meerschweinchen brauchen das Kürzen schon jeden Monat."
+        ],
+        [
+          "Darmstillstand (der Darm wird langsamer)",
+          "Wenig oder kein Appetit, wenig oder kein Kot, zusammengekauerte Haltung, Zähneknirschen, aufgeblähter Bauch",
+          "Notfallversorgung, oft mit Röntgenbildern, Infusionen, Schmerzmitteln und Zufüttern."
+        ],
+        [
+          "Zu wenig Vitamin C",
+          "Schlechter Appetit, struppiges Fell, geschwollene Gelenke, Hinken, Gewichtsverlust",
+          "Die Tierarztpraxis sucht auch nach anderen Ursachen und gibt Vitamin C über das Maul oder als Spritze."
+        ],
+        [
+          "Schmerzen oder Krankheit an anderer Stelle",
+          "Tränende Augen oder laufende Nase, Niesen, Blut im Urin, Pressen beim Pinkeln",
+          "Eine Untersuchung und Tests, um die Ursache zu finden. Die Tierarztpraxis wählt Medikamente, die für Meerschweinchen sicher sind."
+        ],
+        [
+          "Stress oder ein plötzlicher Futterwechsel",
+          "Frisst weniger nach einem Umzug, einem neuen Partner, viel Anfassen oder einem schnellen Futterwechsel",
+          "Die Tierarztpraxis schließt andere Ursachen aus. Neues Futter sollte langsam eingeführt werden, über zwei bis vier Wochen."
+        ],
+        [
+          "Hitzestress",
+          "Warmer Raum, Sabbern, schnelle flache Atmung, Schwäche, blasses Zahnfleisch",
+          "Notfallkühlung und Versorgung. Meerschweinchen können ab etwa 24 °C überhitzen."
+        ]
+      ],
+      "steps": [
+        "Finde heraus, wann dein Meerschweinchen zuletzt gefressen und zuletzt gekotet hat. Schreib beide Zeiten auf, denn die Tierarztpraxis fragt danach.",
+        "Ruf eine Tierarztpraxis an, die Meerschweinchen behandelt. Sag zuerst, wie lange es nichts gefressen hat, und beschreibe dann den Kot und alle anderen Anzeichen.",
+        "Stell frisches Heu, Wasser und ein Lieblingsgemüse in Reichweite. Achte darauf, ob es wirklich kaut und schluckt, und verzögere dadurch den Anruf nicht.",
+        "Wenn der Raum heiß ist und dein Meerschweinchen sabbert, hechelt oder schwach ist, wickle es in ein kühles, nasses Handtuch und fahr sofort zur Tierarztpraxis. Verbring nicht viel Zeit damit, es zu Hause abzukühlen.",
+        "Ruf die Tierarztpraxis an, bevor du es mit der Spritze fütterst. Frag, ob dein Meerschweinchen das braucht, was du nehmen sollst und wie.",
+        "Gib keine Medikamente für Menschen und keine übrig gebliebenen Antibiotika. Manche Antibiotika, die für andere Haustiere sicher sind, können ein Meerschweinchen töten.",
+        "Halte den Raum ruhig und fass dein Meerschweinchen so wenig wie möglich an."
+      ],
+      "sections": [
+        {
+          "h": "Wie lange kann ein Meerschweinchen ohne Futter auskommen?",
+          "p": [
+            "Keine unserer Quellen nennt eine sichere Stundenzahl. Meerschweinchen knabbern Tag und Nacht, und ihr Darm ist darauf angewiesen, dass ständig Futter durchläuft. PDSA warnt, dass ein Meerschweinchen, das aufhört zu fressen, Gefahr läuft, einen Darmstillstand zu bekommen, der lebensbedrohlich ist. PetMD sagt, ein Darmstillstand kann ohne Behandlung innerhalb von 24 bis 48 Stunden tödlich werden. RSPCA sagt, du sollst sofort eine Tierarztpraxis kontaktieren, wenn sich das Fressen verändert oder der Kot weniger wird oder ausbleibt. Wenn dein Meerschweinchen also alles Futter verweigert oder weniger frisst als sonst, ruf sofort an. Warte nicht, bis Stunden vergangen sind."
+          ]
+        },
+        {
+          "h": "Warum frisst und kotet mein Meerschweinchen nicht und sitzt nur still da?",
+          "p": [
+            "Behandle das als Notfall. Nichtfressen, wenig oder kein Kot, eine zusammengekauerte Haltung und Zähneknirschen sind Anzeichen eines Darmstillstands, bei dem der Darm langsamer wird. Eine Tierarztpraxis braucht vielleicht Röntgenbilder, um die Gase und die Darmbewegung zu sehen. Ein geschwollener Bauch mit plötzlicher Schwäche kann bedeuten, dass sich der Magen mit Gas gefüllt und verdreht hat, was schnell töten kann. Ein Meerschweinchen, das sich kalt anfühlt, ist ebenfalls ein schlechtes Zeichen, denn VCA bringt eine niedrige Körpertemperatur mit geringeren Überlebenschancen in Verbindung. Ruf sofort an."
+          ]
+        },
+        {
+          "h": "Warum frisst mein Meerschweinchen Gemüse, aber kein Heu?",
+          "p": [
+            "Denk zuerst an die Zähne. Meerschweinchenzähne wachsen ein Leben lang, und Heu hilft, sie abzunutzen. Wunde Zähne können dazu führen, dass ein Meerschweinchen härteres Futter verweigert, während es weicheres noch will. Probleme mit den hinteren Zähnen sieht man bei einem wachen Meerschweinchen selten, also schließen normale Schneidezähne sie nicht aus. PDSA sagt, Heu sollte 85 bis 90 Prozent des Futters ausmachen, und PetMD warnt, dass zu wenig Heu den Darm verlangsamen kann. Ruf sofort eine Tierarztpraxis an, denn RSPCA sagt, jede Veränderung beim Fressen gehört sofort in eine Tierarztpraxis."
+          ]
+        },
+        {
+          "h": "Kann zu wenig Vitamin C ein Meerschweinchen vom Fressen abhalten?",
+          "p": [
+            "Ja. Meerschweinchen können kein Vitamin C bilden und müssen es jeden Tag über das Futter aufnehmen. Merck nennt Appetitlosigkeit, Zahnprobleme, geschwollene Gelenke, ein struppiges Fell und Hinken unter den Anzeichen eines Mangels. Vitamin C in Pellets zerfällt durch Wärme, Licht und Feuchtigkeit, also liefern alte Pellets vielleicht nicht genug. Paprika, Brokkoli, Petersilie und Grünkohl sind reich daran. Versuch nicht, ein Meerschweinchen, das aufgehört hat zu fressen, allein mit Vitamin C zu behandeln. Eine Tierarztpraxis muss die Ursache finden und die Dosis festlegen."
+          ]
+        }
+      ]
+    },
+    {
+      "animal": "hamster",
+      "slug": "warum-hat-mein-hamster-wet-tail",
+      "short": "Wet Tail",
+      "title": "Warum hat mein Hamster Wet Tail? Wann es ein Notfall ist",
+      "h1": "Warum hat mein Hamster Wet Tail?",
+      "description": "Wet Tail ist Durchfall beim Hamster und kann innerhalb von Tagen töten. Erfahre, welche Anzeichen einen sofortigen Anruf bedeuten, was die Ursachen sind und was du tun kannst, während du wartest.",
+      "answer": "Wet Tail (nasser Schwanz) ist der Name für Durchfall bei Hamstern. Er kann von einer ernsten bakteriellen Infektion, Stress, Parasiten, manchen Antibiotika oder einem plötzlichen Futterwechsel kommen. Hamster verlieren schnell Flüssigkeit und verstecken Krankheit, bis sie sehr krank sind, also kann Wet Tail innerhalb von Tagen töten, manchmal plötzlich. Wenn das Fell unter dem Schwanz nass oder schmutzig ist oder der Kot weich oder flüssig ist, ruf sofort eine Tierarztpraxis an, die Hamster behandelt, auch nachts.",
+      "signs": [
+        "Nasses oder schmutziges Fell unter dem Schwanz",
+        "Flüssiger oder wässriger Kot, oder Blut darin",
+        "Kot weicher oder nasser als sonst, auch wenn das Fell unter dem Schwanz noch sauber ist",
+        "Frisst oder trinkt nicht",
+        "Zusammengekauert, schläfrig oder schwach zu Zeiten, in denen er sonst aktiv ist",
+        "Eingesunkene oder matte Augen",
+        "Geschwollener oder harter Bauch, oder Pressen",
+        "Etwas Rosafarbenes oder Rotes ragt aus dem Hinterteil",
+        "Nimmt auf der Küchenwaage ab",
+        "Frisst etwas weniger als sonst, aber der Kot ist fest und trocken",
+        "Ein Umzug, ein neuer Käfig oder neues Futter in dieser Woche, aber der Kot ist fest und trocken",
+        "Hat mehr Obst oder Gemüse gefressen als sonst, aber der Kot ist fest und trocken"
+      ],
+      "results": {
+        "now": "Ruf jetzt, zu jeder Uhrzeit, eine Tierarztpraxis oder Tierklinik an, die Hamster behandelt. Warte nicht bis zum Morgen, ob es besser wird. Ein so kleines Tier kann sehr schnell abbauen.",
+        "today": "Ruf heute eine Tierarztpraxis an, die Hamster behandelt, und bitte um den ersten freien Termin. Sieh alle paar Stunden unter dem Schwanz nach. Wenn das Fell nass oder schmutzig wird, der Kot weich wird oder dein Hamster nicht mehr frisst, ruf sofort an.",
+        "watch": "Kontrolliere Kot und Fell unter dem Schwanz morgens und abends, halte den Käfig ruhig und sauber und wechsle das Futter nicht noch einmal. Ruf sofort eine Tierarztpraxis an, sobald du weichen Kot oder nasses Fell siehst.",
+        "none": "Hake alles an, was du gerade siehst. Sieh unter dem Schwanz und in der Ecke nach, die er als Toilette nutzt. Wenn das Fell dort nass oder schmutzig ist, ruf sofort eine Tierarztpraxis an, auch wenn sonst nichts auf der Liste passt."
+      },
+      "causes": [
+        [
+          "Proliferative Ileitis (eine bakterielle Darminfektion)",
+          "Meist junge Syrische Hamster, etwa 3 bis 10 Wochen alt. Wässriger Durchfall, Wet Tail, kein Appetit, Schwäche",
+          "Infusionen, Antibiotika und Zufüttern mit der Spritze, manchmal in der Klinik. Manche Hamster sterben trotz früher Versorgung."
+        ],
+        [
+          "Andere Darminfektionen",
+          "Durchfall, Austrocknung, Gewichtsverlust, manchmal plötzlicher Tod. Manche verbreiten sich über den Kot",
+          "Tests an einer Kotprobe, Infusionen und das richtige Medikament für die Ursache."
+        ],
+        [
+          "Durchfall nach Antibiotika",
+          "Ein erwachsener Hamster, einige Tage nach Beginn bestimmter Antibiotika wie Penicillin",
+          "Ruf sofort die Tierarztpraxis an, die sie verschrieben hat. Manche Antibiotika stören die Darmbakterien und können für Hamster tödlich sein."
+        ],
+        [
+          "Parasiten",
+          "Junge oder gestresste Hamster mit Durchfall, manchmal sind Würmer im Kot zu sehen",
+          "Ein Test an einer Kotprobe und ein Medikament gegen den Parasiten."
+        ],
+        [
+          "Plötzlicher Futterwechsel oder zu viel Frischfutter",
+          "Weicher Kot nach neuen Pellets, viel Obst oder Gemüse oder zuckrigen Leckerlis",
+          "Eine Untersuchung, um eine Infektion auszuschließen, dann ein gleichbleibendes Futter mit nur kleinen Mengen Frischfutter."
+        ],
+        [
+          "Darmverschluss oder Vorfall",
+          "Pressen, ein geschwollener Bauch oder Gewebe, das aus dem Hinterteil ragt, oft nach Durchfall",
+          "Sofortige Notfallversorgung."
+        ]
+      ],
+      "steps": [
+        "Ruf eine Tierarztpraxis an, die Kleintiere wie Hamster behandelt. Sag zuerst, dass es Wet Tail ist, und nenne dann das Alter, wann du es zuerst gesehen hast und ob er frisst und trinkt.",
+        "Sag der Tierarztpraxis, was sich kürzlich geändert hat, etwa ein Umzug, ein neuer Hamster, neues Futter oder Antibiotika. Bring wenn möglich frischen Kot in einem sauberen Behälter mit.",
+        "Wenn er mit anderen im Käfig lebt, setze ihn in einen eigenen sauberen Käfig. Frag die Tierarztpraxis, ob die anderen Hamster untersucht werden müssen.",
+        "Lass frisches Wasser und sein gewohntes Futter in Reichweite. Gib kein neues Futter und kein zusätzliches Obst oder Gemüse.",
+        "Gib keine Medikamente, weder für Menschen noch für Tiere, und keine übrig gebliebenen Antibiotika. Manche Antibiotika können einen Hamster töten.",
+        "Halte den Raum ruhig und nicht heiß und fass ihn so wenig wie möglich an. Wasch dir die Hände, nachdem du ihn, seine Einstreu oder seinen Kot berührt hast, denn manche dieser Keime können auf Menschen übergehen."
+      ],
+      "sections": [
+        {
+          "h": "Ist Wet Tail dasselbe wie Durchfall?",
+          "p": [
+            "Ja. Tierärztinnen und Tierärzte nutzen Wet Tail als Namen für Durchfall bei Hamstern, egal was die Ursache ist. Die bekannteste Ursache ist die proliferative Ileitis, eine Infektion mit den Bakterien Lawsonia intracellularis. Sie trifft junge Syrische Hamster von etwa 3 bis 10 Wochen am härtesten, aber Wet Tail kann in jedem Alter auftreten. Andere Keime, Parasiten, manche Antibiotika und plötzliche Futterwechsel können zu Hause genauso aussehen. Nur eine Tierarztpraxis kann sie unterscheiden, oft mit einer Kotprobe."
+          ]
+        },
+        {
+          "h": "Wie schnell kann Wet Tail einen Hamster töten?",
+          "p": [
+            "Die Quellen, die wir genutzt haben, nennen keine sichere Stundenzahl. Wood Green sagt, Wet Tail kann innerhalb von Tagen tödlich sein, und PDSA nennt plötzlichen Tod unter den Anzeichen. RSPCA warnt, dass Hamster sehr schnell abbauen können und oft nur kleine Anzeichen zeigen, bis sie sehr krank sind. Auch die Ratschläge zum Zeitpunkt unterscheiden sich. PetMD sagt, ein Hamster mit Wet Tail sollte idealerweise innerhalb von 24 Stunden eine Tierarztpraxis für Exoten sehen, während RSPCA sagt, sofort hinzugehen. Wir folgen dem schnelleren Rat: ruf sofort an, auch nachts."
+          ]
+        },
+        {
+          "h": "Kann ein Hamster Wet Tail überleben?",
+          "p": [
+            "Viele können das, besonders bei früher Behandlung, aber die Quellen sind sich nicht einig, wie wahrscheinlich es ist. PetMD sagt, viele Hamster erholen sich bei früher Behandlung vollständig und bessern sich oft innerhalb von zwei bis drei Tagen. Wood Green sagt, Wet Tail spricht oft nicht gut auf die Behandlung an, und VCA sagt, Hamster können trotz früher, starker Behandlung sterben. Warte also nicht ab, wie es läuft. Hamster, die sich erholen, können später einen Darmverschluss oder Gewebe bekommen, das aus dem Hinterteil gedrückt wird. Ruf sofort eine Tierarztpraxis an, wenn du Pressen oder einen geschwollenen Bauch siehst."
+          ]
+        },
+        {
+          "h": "Warum hat mein Hamster Wet Tail bekommen? Stress und andere Auslöser",
+          "p": [
+            "Stress ist der am häufigsten genannte Auslöser. Merck nennt Transport, Enge, Operationen, Krankheit und Futterwechsel. Wood Green fügt Veränderungen der Umgebung, ein anderes Tier in der Nähe und einen schmutzigen Käfig hinzu. PetMD nennt auch Hitze und hohe Luftfeuchtigkeit. Zu viel Obst, Gemüse oder zuckrige Leckerlis oder ein plötzlicher Wechsel der Pellets können den Darm ebenfalls durcheinanderbringen. Bei erwachsenen Hamstern können manche Antibiotika wie Penicillin einige Tage nach Beginn Durchfall verursachen."
+          ]
+        },
+        {
+          "h": "Mein Hamster hat einen nassen Schwanz, aber ich sehe keinen Durchfall. Ist es trotzdem Wet Tail?",
+          "p": [
+            "Behandle es als Wet Tail, bis eine Tierarztpraxis etwas anderes sagt. Die Quellen, die wir genutzt haben, verbinden nasses, schmutziges Fell unter dem Schwanz mit Durchfall und beschreiben keine harmlose Form. RSPCA nennt nassen Kot oder Durchfall, der das Hinterteil verschmutzt, als Grund, sofort eine Tierarztpraxis aufzusuchen. Sieh in der Toilettenecke und in der Einstreu nach weichem Kot, aber lass die Suche den Anruf nicht verzögern."
+          ]
+        },
+        {
+          "h": "Kann ich Wet Tail zu Hause behandeln?",
+          "p": [
+            "Nein. Hamster mit Durchfall verlieren viel Flüssigkeit, noch mehr, wenn sie auch nicht mehr fressen. Tierärztinnen und Tierärzte ersetzen sie mit Flüssigkeit unter die Haut oder über das Maul und wählen Medikamente passend zur Ursache. Merck und RSPCA warnen, dass manche Antibiotika für Hamster tödlich sein oder ernste Darmprobleme verursachen können, also gib niemals übrig gebliebene Medikamente oder Medikamente für Menschen. Halte ihn zu Hause ruhig, halte Wasser und sein gewohntes Futter bereit und bring ihn zu einer Tierarztpraxis. Frag die Tierarztpraxis, bevor du etwas mit der Spritze gibst."
+          ]
+        }
+      ]
+    }
+  ]
+}

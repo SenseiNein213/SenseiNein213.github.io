@@ -1,25 +1,88 @@
 {
   "id": "./",
-  "name": "Łąka: panel Małych Łapek",
-  "short_name": "Łąka",
-  "description": "Społeczność, treści i liczby aplikacji Małe Łapki w jednym miejscu.",
+  "name": "Centrum Małych Łapek",
+  "short_name": "Małe Łapki",
+  "description": "Panel właściciela: liczby, pieniądze, opinie i moderacja społeczności Małych Łapek.",
   "lang": "pl",
   "dir": "ltr",
-  "start_url": "./",
+  "start_url": "./#dzis",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#f6f0df",
   "theme_color": "#17402b",
-  "categories": ["business", "productivity"],
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "icons": [
-    { "src": "../assets/panel-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "../assets/panel-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "../assets/panel-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "../assets/panel-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../assets/panel-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../assets/panel-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "Zgłoszenia do sprawdzenia", "short_name": "Zgłoszenia", "url": "./#spolecznosc/zgloszenia", "icons": [{ "src": "../assets/panel-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "Analityka", "url": "./#analityka/przeglad", "icons": [{ "src": "../assets/panel-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "Konta", "url": "./#spolecznosc/konta", "icons": [{ "src": "../assets/panel-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "Linki kampanii", "url": "./#wiecej/kampanie", "icons": [{ "src": "../assets/panel-192.png", "sizes": "192x192", "type": "image/png" }] }
+    {
+      "name": "Zgłoszenia do sprawdzenia",
+      "short_name": "Zgłoszenia",
+      "url": "./#spolecznosc/zgloszenia",
+      "icons": [
+        {
+          "src": "../assets/panel-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Liczby",
+      "short_name": "Liczby",
+      "url": "./#analityka/przeglad",
+      "icons": [
+        {
+          "src": "../assets/panel-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Konta",
+      "short_name": "Konta",
+      "url": "./#spolecznosc/konta",
+      "icons": [
+        {
+          "src": "../assets/panel-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Linki kampanii",
+      "short_name": "Kampanie",
+      "url": "./#wiecej/kampanie",
+      "icons": [
+        {
+          "src": "../assets/panel-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
