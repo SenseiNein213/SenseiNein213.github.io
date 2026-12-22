@@ -50,13 +50,14 @@
   }, true);
 })();
 
-// Pasek z aplikacja w poradniku: na Androidzie prowadzi do zapisu na testy.
+// Pasek z aplikacja w poradniku i przycisk w menu: na Androidzie prowadza do Google Play.
 (function () {
-  var a = document.querySelector(".app-strip");
+  var a = document.querySelector(".app-strip"), nav = document.querySelector(".nav-cta"), bar = document.querySelector(".stick");
+  if (nav && bar && /Android/i.test(navigator.userAgent)) { nav.href = bar.dataset.beta; nav.textContent = bar.dataset.android; }
   if (a && /Android/i.test(navigator.userAgent)) { a.href = a.dataset.beta; a.querySelector("b").textContent = a.dataset.android; a.removeAttribute("rel"); }
 })();
 
-// Zaczeta kartka dziennika (poradniki): na Androidzie przycisk prowadzi do zapisu na testy. Napis przyklejonego przycisku pasuje do strony.
+// Zaczeta kartka dziennika (poradniki): na Androidzie przycisk prowadzi do Google Play. Napis przyklejonego przycisku pasuje do strony.
 (function () {
   var android = /Android/i.test(navigator.userAgent), page = document.querySelector(".page[data-stick]"), bar = document.querySelector(".stick a");
   document.querySelectorAll(".page-go a").forEach(function (a) { if (android) { a.href = a.dataset.beta; a.textContent = a.dataset.android; a.removeAttribute("rel"); } });
@@ -117,13 +118,13 @@ var EU_IPHONE = (function () {
   if (nav) nav.addEventListener("click", function () { document.querySelector(".nav-close").click(); boxes[0] && boxes[0].querySelector("input[type=email]").focus({ preventScroll: true }); });
 })();
 
-// Przycisk pobierania na dole ekranu telefonu: tylko gdy zadnego innego przycisku sklepu nie widac. Na Androidzie prowadzi do zapisu na testy.
+// Przycisk pobierania na dole ekranu telefonu: tylko gdy zadnego innego przycisku sklepu nie widac. Na Androidzie prowadzi do Google Play.
 (function () {
   var bar = document.querySelector(".stick");
   if (!bar || !window.IntersectionObserver) return;
   var a = bar.querySelector("a");
   if (/Android/i.test(navigator.userAgent)) { a.href = bar.dataset.beta; a.textContent = bar.dataset.android; a.removeAttribute("rel"); }
-  var all = Array.prototype.filter.call(document.querySelectorAll('main a[href*="apps.apple.com"], main a[href$="/beta/"], .app-strip, .eu-ios .notify, .contact, footer'), function (n) { return !bar.contains(n); });
+  var all = Array.prototype.filter.call(document.querySelectorAll('main a[href*="apps.apple.com"], main a[href*="play.google.com"], .app-strip, .eu-ios .notify, .contact, footer'), function (n) { return !bar.contains(n); });
   var seen = new Set();
   var io = new IntersectionObserver(function (list) {
     list.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });

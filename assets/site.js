@@ -11,21 +11,21 @@ var APPS = [
     slug: "tinypaws",
     icon: "tinypaws-ikona.png",
     status: "live", // soon | live
-    platforms: ["iPhone", "Android (beta)"],
+    platforms: ["iPhone", "Android"],
     appStore: "https://apps.apple.com/app/id6842184305",
-    googlePlay: "",
+    googlePlay: "https://play.google.com/store/apps/details?id=com.mysticapp.tinypaws",
     site: { pl: "https://tinypawsapp.com/pl/", en: "https://tinypawsapp.com/" }, // wlasna domena aplikacji (bez niej: <slug>/)
     privacyPath: "privacy/",
     shot: { pl: "tinypaws/telefon-pl-3.webp", en: "tinypaws/telefon-en-3.webp" }, // telefon na karcie aplikacji
     pl: {
       name: "Małe Łapki",
       subtitle: "Dziennik zdrowia małych zwierząt",
-      desc: "Waga, leki, szczepienia i codzienny przegląd królika, chomika, świnki morskiej i 20 innych gatunków. Aplikacja zna normy każdego gatunku i ostrzega, gdy coś się od nich odbiega."
+      desc: "Waga, leki, szczepienia i codzienny przegląd królika, chomika, świnki morskiej i 39 innych gatunków. Aplikacja zna normy każdego gatunku i ostrzega, gdy coś się od nich odbiega."
     },
     en: {
       name: "Tiny Paws",
       subtitle: "Health log for small pets",
-      desc: "Weight, medication, vaccinations and a daily check for rabbits, hamsters, guinea pigs and 20 other species. The app knows what is normal for each species and warns you when something is off."
+      desc: "Weight, medication, vaccinations and a daily check for rabbits, hamsters, guinea pigs and 39 other species. The app knows what is normal for each species and warns you when something is off."
     }
   }
 ];
@@ -33,13 +33,13 @@ var APPS = [
 var TEXT = {
   pl: {
     soon: "Wkrótce", live: "Dostępna",
-    more: "Poznaj aplikację", store: "Pobierz z App Store", help: "Pomoc", privacy: "Prywatność",
+    more: "Poznaj aplikację", store: "Pobierz z App Store", play: "Pobierz z Google Play", help: "Pomoc", privacy: "Prywatność",
     helpAnchor: "#pomoc", privacyPath: "polityka-prywatnosci/",
     future: "Miejsce na kolejną aplikację"
   },
   en: {
     soon: "Coming soon", live: "Available",
-    more: "About the app", store: "Download on the App Store", help: "Help", privacy: "Privacy",
+    more: "About the app", store: "Download on the App Store", play: "Get it on Google Play", help: "Help", privacy: "Privacy",
     helpAnchor: "#help", privacyPath: "privacy/",
     future: "Room for the next app"
   }
@@ -97,6 +97,7 @@ var TEXT = {
       var actions = el("div", { "class": "actions" });
       actions.appendChild(el("a", { href: home }, t.more));
       if (app.appStore) actions.appendChild(el("a", { href: app.appStore, rel: "noopener" }, t.store));
+      if (app.googlePlay) actions.appendChild(el("a", { href: app.googlePlay, rel: "noopener" }, t.play));
       about.appendChild(actions);
 
       var links = el("div", { "class": "links" });
