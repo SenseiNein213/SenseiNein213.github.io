@@ -6,7 +6,7 @@
 /** Podbita 21 gru 2026: Centrum na ekranie Dziś (admin-studio.js), nowy manifest i ikony. */
 const REV = "2026-12-21-c1";
 const A = "../assets/";
-const SHELL = ["./", "manifest.webmanifest", A + "admin.css", A + "admin.js", A + "admin-core.js", A + "admin-charts.js", A + "admin-people.js", A + "admin-content.js", A + "admin-analytics.js", A + "admin-studio.js", A + "admin-demo.js", A + "admin-notices.js", A + "admin-gallery.js",
+const SHELL = ["./", "manifest.webmanifest", A + "admin.css", A + "admin.js", A + "admin-core.js", A + "admin-charts.js", A + "admin-people.js", A + "admin-content.js", A + "admin-analytics.js", A + "admin-studio.js", A + "admin-fundacje.js", A + "admin-demo.js", A + "admin-notices.js", A + "admin-gallery.js",
   A + "nunito.ttf", A + "panel-192.png", A + "panel-180.png", A + "tinypaws-192.png"];
 const URLS = new Set(SHELL.map((p) => new URL(p, self.location).pathname));
 const HOME = new URL("./", self.location).pathname;

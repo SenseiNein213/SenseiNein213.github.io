@@ -7,6 +7,7 @@ import * as content from "./admin-content.js";
 import * as notices from "./admin-notices.js";
 import * as numbers from "./admin-analytics.js";
 import * as studio from "./admin-studio.js";
+import * as shelters from "./admin-fundacje.js";
 import { hideTip } from "./admin-charts.js";
 
 const NAV = [
@@ -14,7 +15,7 @@ const NAV = [
   { id: "analityka", name: "Liczby", icon: "chart", tabs: [["przeglad", "Przegląd"], ["uzytkownicy", "Użytkownicy"], ["powroty", "Powroty"], ["ruch", "Społeczność"], ["awarie", "Awarie"], ["strona", "Strona WWW"], ["wzrost", "Wzrost"]] },
   { id: "spolecznosc", name: "Społeczność", icon: "people", tabs: [["zgloszenia", "Zgłoszenia"], ["odwolania", "Odwołania"], ["konta", "Konta"], ["zablokowani", "Zablokowani"], ["odznaki", "Odznaki"], ["przychodnie", "Przychodnie"], ["temat", "Temat"], ["galeria", "Galeria"], ["dziennik", "Dziennik"]] },
   { id: "tresci", name: "Treści", icon: "doc", tabs: [["bledy", "Błędy od użytkowników"], ["teksty", "Poprawki tekstów"], ["normy", "Normy i pokarmy"], ["ustawienia", "Ustawienia aplikacji"], ["ogloszenia", "Ogłoszenia"], ["historia", "Historia zmian"]] },
-  { id: "wiecej", name: "Więcej", icon: "more", tabs: [["panel", "Panel"], ["kampanie", "Linki kampanii"]] },
+  { id: "wiecej", name: "Więcej", icon: "more", tabs: [["panel", "Panel"], ["fundacje", "Fundacje"], ["kampanie", "Linki kampanii"]] },
 ];
 /** Adresy sprzed przebudowy (zakładki w przeglądarce, stare linki). */
 const OLD = { start: "dzis", moderacja: "spolecznosc/zgloszenia", "moderacja/queue": "spolecznosc/zgloszenia", "moderacja/appeals": "spolecznosc/odwolania", "moderacja/bans": "spolecznosc/zablokowani", "moderacja/log": "spolecznosc/dziennik",
@@ -48,7 +49,7 @@ function buildNav() {
 
 const LEAD = { zgloszenia: "Sprawdzaj w ciągu 24 godzin. Autor dostaje uzasadnienie, a zgłaszający wynik.", odwolania: "Uwzględnienie odwołania cofa decyzję.", konta: "Osoby z profilem w społeczności. Dotknij konta, żeby nadać rangę albo zablokować.",
   zablokowani: "Kto nie może teraz pisać i dlaczego.", odznaki: "Wnioski o odznakę zweryfikowanego weterynarza.", przychodnie: "Zgłoszone przychodnie i opinie o nich.", temat: "Karta na Dziś i na górze Społeczności. Jeden temat naraz, następny można zaplanować.", galeria: "Zdjęcia z tematu do pokazania na stronie i na fanpage'u. Przegląd raz w tygodniu.", dziennik: "Wszystkie decyzje moderatorów.",
-  bledy: "Co użytkownicy uznali za błąd w poradach i normach.", teksty: "Poprawki docierają do telefonów bez nowej wersji aplikacji.", normy: "Poprawki docierają do telefonów bez nowej wersji aplikacji.", ustawienia: "Aplikacje pobierają zmiany przy otwarciu, w ciągu kilku minut.", ogloszenia: "Jednorazowe ogłoszenia z obrazem dla telefonów z 1.3 i nowszych.", historia: "Każdą zmianę ustawień i treści można cofnąć.", kampanie: "Link do posta, plakatu czy wydarzenia w sklepie." };
+  bledy: "Co użytkownicy uznali za błąd w poradach i normach.", teksty: "Poprawki docierają do telefonów bez nowej wersji aplikacji.", normy: "Poprawki docierają do telefonów bez nowej wersji aplikacji.", ustawienia: "Aplikacje pobierają zmiany przy otwarciu, w ciągu kilku minut.", ogloszenia: "Jednorazowe ogłoszenia z obrazem dla telefonów z 1.3 i nowszych.", historia: "Każdą zmianę ustawień i treści można cofnąć.", fundacje: "Panele dla fundacji i zaproszenia do nich.", kampanie: "Link do posta, plakatu czy wydarzenia w sklepie." };
 
 const lastTab = {}; // sekcja → ostatnio otwarta zakładka
 let here = ["", ""];
@@ -91,7 +92,7 @@ function hello() { const h = new Date().getHours(); return h >= 18 || h < 5 ? "D
 /** Dane danej zakładki: wczytujemy, gdy ktoś ją otwiera, i przy odświeżeniu. */
 const LOAD = {
   "spolecznosc/konta": () => (people.accountsLoaded() > 20 ? null : people.loadAccounts(false)), // dłuższej, doczytanej listy nie zwijamy
-  "spolecznosc/dziennik": people.loadLog, "tresci/teksty": content.loadContent, "tresci/normy": content.loadContent, "tresci/ustawienia": content.loadConfig, "tresci/historia": content.loadHistory, "tresci/ogloszenia": notices.load, "wiecej/kampanie": content.loadCampaigns,
+  "spolecznosc/dziennik": people.loadLog, "tresci/teksty": content.loadContent, "tresci/normy": content.loadContent, "tresci/ustawienia": content.loadConfig, "tresci/historia": content.loadHistory, "tresci/ogloszenia": notices.load, "wiecej/kampanie": content.loadCampaigns, "wiecej/fundacje": shelters.load,
 };
 function open(section, tab) {
   if (section === "analityka") numbers.showTab(tab);
@@ -374,6 +375,7 @@ setupLogin();
 people.setup({ wait, stats: drawStats });
 content.setup({ wait, stats: drawStats });
 notices.setup();
+shelters.setup();
 numbers.setup();
 setupPull();
 studio.start();

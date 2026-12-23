@@ -19,7 +19,7 @@
   <link rel="icon" href="../assets/panel-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/panel-180.png">
   <link rel="preload" href="../assets/nunito.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/admin.css?v=18b20761">
+  <link rel="stylesheet" href="../assets/admin.css?v=3a809d92">
   <link rel="modulepreload" href="../assets/admin-core.js">
   <link rel="modulepreload" href="../assets/admin-charts.js">
   <link rel="modulepreload" href="../assets/admin-people.js">
@@ -28,6 +28,7 @@
   <link rel="modulepreload" href="../assets/admin-notices.js">
   <link rel="modulepreload" href="../assets/admin-gallery.js">
   <link rel="modulepreload" href="../assets/admin-studio.js">
+  <link rel="modulepreload" href="../assets/admin-fundacje.js">
 </head>
 <body>
   <svg hidden aria-hidden="true">
@@ -320,6 +321,7 @@
         <nav class="tabs" id="tabs-wiecej" aria-label="Więcej"></nav>
         <div data-pane="panel" class="narrow">
           <div class="menu">
+            <a href="#wiecej/fundacje"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>Fundacje<small>Załóż panel i wyślij zaproszenie</small></span></a>
             <a href="#wiecej/kampanie"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg><span>Linki kampanii<small>Link do posta albo plakatu i liczba kliknięć</small></span></a>
             <a href="#spolecznosc/temat"><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>Temat (tydzień, miesiąc, wydarzenie)<small>Karta na Dziś i na górze Społeczności</small></span></a>
             <a href="#tresci/ustawienia"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><span>Ustawienia aplikacji<small>Komunikaty, wersje, funkcje, wyłącznik awaryjny</small></span></a>
@@ -329,6 +331,10 @@
             <div><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg><span>Liczby zapamiętane do pracy bez internetu<small>Tylko zbiorcza analityka, bez danych osób</small></span><button type="button" class="btn" id="clear-kept">Usuń</button></div>
             <button type="button" id="logout-2"><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg><span>Wyloguj</span></button>
           </div>
+        </div>
+        <div data-pane="fundacje" class="narrow" hidden>
+          <div class="row"><button type="button" class="btn primary" id="shelter-new">Nowa fundacja</button><button type="button" class="btn" id="shelter-reset">Nowe hasło dla osoby</button></div>
+          <div id="shelters"></div>
         </div>
         <div data-pane="kampanie" class="narrow" hidden>
           <form class="panel form" id="campaign-form">
@@ -357,6 +363,6 @@
   <div class="update" id="update" role="status" hidden><span>Jest nowa wersja panelu.</span><button type="button" class="btn primary" id="update-now">Odśwież</button><button type="button" class="btn" id="update-later">Później</button></div>
   <div class="toast" id="toast" role="status" popover="manual" hidden></div>
   <noscript>Panel potrzebuje JavaScriptu.</noscript>
-  <script type="module" src="../assets/admin.js?v=8291aa1d"></script>
+  <script type="module" src="../assets/admin.js?v=186a3cf0"></script>
 </body>
 </html>

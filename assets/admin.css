@@ -670,3 +670,13 @@ label.inline select { width: auto; }
 .cc-facts dt:first-of-type, .cc-facts dt:first-of-type + dd { border-top: 0; }
 .cc-facts dt { color: var(--ink); font-size: 16px; }
 .cc-facts dd { text-align: right; font-weight: 800; font-size: 18px; white-space: nowrap; }
+
+/* ---------- Więcej > Fundacje (admin-fundacje.js) ---------- */
+.shelters { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.shelters li { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.shelter-mark { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 3px solid var(--mark); border-radius: 12px; font-style: normal; font-weight: 800; }
+.shelter-name { flex: 1 1 200px; display: grid; }
+.shelter-name small { color: var(--muted); font-size: 14px; }
+.shelter-species { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; border: 0; }
+.shelter-species legend { margin-bottom: 4px; font-weight: 700; }
+.shelter-species label { display: inline-flex; flex-direction: row; align-items: center; gap: 8px; min-height: 36px; font-weight: 400; }
